@@ -83,3 +83,8 @@ Ajan modu "olağan dışı etkinlik" uyarısı verirse brief'e `mode: standard` 
 - **Kurtarma:** Engel veya hata anında Flow'da biten ama indirilmemiş klipler `out/<ad>/pending.json` dosyasına yazılır. Bir sonraki çalıştırma (engelden 45 dk sonra) **önce onları indirir**, kredi tekrar harcanmaz. Engel sürerken indirme denenmez (Flow'u daha da zorlamamak için).
 - Sayfada "unusual activity" yazısı veya "Failed" kutucuğu görülürse eklenti durur.
 - Ortak kuralı değişmedi: uyarı gelince 45 dk bekle, bir üretimi elle dene, sonra yeniden çalıştır.
+
+## v3: temiz Chrome sürücüsü (eklentisiz, önerilen)
+`python3 flow_driver.py login` temiz bir Chrome profili açar (bir kez Flow'a elle giriş yap). Sonra:
+`python3 flow_driver.py run briefs/<ad>.yaml --project <Flow proje adresi> --with-lock --max-credits 150`
+Eklenti ve debugger şeridi yok; Playwright gerçek fare/klavye ile, insan temposunda çalışır. Ayarları (Video, 16:9, Omni Flash, 360p, süre, x1) kendisi yapar ve doğrular, sahne başına: istem -> karakterler (`refs` ya da istemde geçen karakter adları) -> gönder -> bekle -> 720p indir. "Olağan dışı" yazısında durur; politika reddinde o sahneyi atlar. Chrome penceresini çalışma boyunca kapatma.
