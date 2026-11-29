@@ -1,0 +1,26 @@
+{
+ "url": "https://www.route-fifty.com/digital-government/2000/02/nsa-puts-system-back-online/277800/",
+ "w": 960,
+ "h": 760,
+ "scale": 1.5,
+ "headline": "NSA puts system back online",
+ "marks": [
+  {
+   "phrase": "did not affect intelligence collection",
+   "rects": [
+    [
+     818.359375,
+     557,
+     24.765625,
+     25
+    ],
+    [
+     250,
+     587,
+     250.328125,
+     25
+    ]
+   ]
+  }
+ ]
+}

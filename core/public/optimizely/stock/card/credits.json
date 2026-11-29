@@ -1,0 +1,62 @@
+[
+  {
+    "file": "credit-card-payment-terminal-1.jpg",
+    "query": "credit card payment terminal",
+    "type": "image",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/d/d9/Credit_card_terminal.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "title": "Credit card terminal.jpg",
+    "creator": "Izcool at English Wikipedia",
+    "license": "Public domain",
+    "licenseUrl": "",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:Credit_card_terminal.jpg",
+    "ext": ".jpg",
+    "source": "wikimedia",
+    "attribution": false,
+    "fetchedAt": "2026-11-17"
+  },
+  {
+    "file": "credit-card-payment-terminal-2.jpg",
+    "query": "credit card payment terminal",
+    "type": "image",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/89/Adyen_card_payment_terminal_%289607998259%29.jpg/1920px-Adyen_card_payment_terminal_%289607998259%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "title": "Adyen card payment terminal (9607998259).jpg",
+    "creator": "Alper Çuğun from Berlin, Germany",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:Adyen_card_payment_terminal_(9607998259).jpg",
+    "ext": ".jpg",
+    "source": "wikimedia",
+    "attribution": true,
+    "fetchedAt": "2026-11-17"
+  },
+  {
+    "file": "credit-card-payment-terminal-3.jpg",
+    "query": "credit card payment terminal",
+    "type": "image",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b2/Credit_card_terminal_in_Laos.jpg/1920px-Credit_card_terminal_in_Laos.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "title": "Credit card terminal in Laos.jpg",
+    "creator": "Basile Morin",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:Credit_card_terminal_in_Laos.jpg",
+    "ext": ".jpg",
+    "source": "wikimedia",
+    "attribution": true,
+    "fetchedAt": "2026-11-17"
+  },
+  {
+    "file": "credit-card-payment-terminal-4.jpg",
+    "query": "credit card payment terminal",
+    "type": "image",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7d/Ingenico_iCT250_payment_terminal_machine.jpg/1920px-Ingenico_iCT250_payment_terminal_machine.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "title": "Ingenico iCT250 payment terminal machine.jpg",
+    "creator": "VulcanSphere",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:Ingenico_iCT250_payment_terminal_machine.jpg",
+    "ext": ".jpg",
+    "source": "wikimedia",
+    "attribution": true,
+    "fetchedAt": "2026-11-17"
+  }
+]

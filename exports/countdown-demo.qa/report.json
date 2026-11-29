@@ -1,0 +1,378 @@
+{
+ "file": "../exports/countdown-demo.mp4",
+ "checks": [
+  {
+   "severity": "INFO",
+   "check": "text",
+   "t": 0.5,
+   "msg": "text in the picture 0:00.5-0:01.5: \"5 things to pack\"",
+   "fix": "blur it (ffmpeg delogo on the box) or regenerate with 'no writing or letters anywhere'"
+  },
+  {
+   "severity": "INFO",
+   "check": "text",
+   "t": 0.5,
+   "msg": "text in the picture 0:00.5-0:01.5: \"for a weekend\"",
+   "fix": "blur it (ffmpeg delogo on the box) or regenerate with 'no writing or letters anywhere'"
+  },
+  {
+   "severity": "INFO",
+   "check": "text",
+   "t": 0.5,
+   "msg": "text in the picture 0:00.5-0:01.5: \"hike\"",
+   "fix": "blur it (ffmpeg delogo on the box) or regenerate with 'no writing or letters anywhere'"
+  },
+  {
+   "severity": "INFO",
+   "check": "text",
+   "t": 2.5,
+   "msg": "text in the picture 0:02.5-0:03.5: \"A paper map\"",
+   "fix": "blur it (ffmpeg delogo on the box) or regenerate with 'no writing or letters anywhere'"
+  },
+  {
+   "severity": "INFO",
+   "check": "text",
+   "t": 2.5,
+   "msg": "text in the picture 0:02.5-0:03.5: \"Phones lose signal and battery; paper\"",
+   "fix": "blur it (ffmpeg delogo on the box) or regenerate with 'no writing or letters anywhere'"
+  },
+  {
+   "severity": "INFO",
+   "check": "text",
+   "t": 2.5,
+   "msg": "text in the picture 0:02.5-0:03.5: \"does neither.\"",
+   "fix": "blur it (ffmpeg delogo on the box) or regenerate with 'no writing or letters anywhere'"
+  },
+  {
+   "severity": "INFO",
+   "check": "text",
+   "t": 5.5,
+   "msg": "text in the picture 0:05.5-0:06.5: \"A warm layer\"",
+   "fix": "blur it (ffmpeg delogo on the box) or regenerate with 'no writing or letters anywhere'"
+  },
+  {
+   "severity": "INFO",
+   "check": "text",
+   "t": 5.5,
+   "msg": "text in the picture 0:05.5-0:06.5: \"Hilltops are colder than the car park.\"",
+   "fix": "blur it (ffmpeg delogo on the box) or regenerate with 'no writing or letters anywhere'"
+  },
+  {
+   "severity": "INFO",
+   "check": "text",
+   "t": 8.5,
+   "msg": "text in the picture 0:08.5-0:09.5: \"A headlamp\"",
+   "fix": "blur it (ffmpeg delogo on the box) or regenerate with 'no writing or letters anywhere'"
+  },
+  {
+   "severity": "INFO",
+   "check": "text",
+   "t": 8.5,
+   "msg": "text in the picture 0:08.5-0:09.5: \"Walks run late more often than they run\"",
+   "fix": "blur it (ffmpeg delogo on the box) or regenerate with 'no writing or letters anywhere'"
+  },
+  {
+   "severity": "INFO",
+   "check": "text",
+   "t": 8.5,
+   "msg": "text in the picture 0:08.5-0:09.5: \"early.\"",
+   "fix": "blur it (ffmpeg delogo on the box) or regenerate with 'no writing or letters anywhere'"
+  },
+  {
+   "severity": "INFO",
+   "check": "text",
+   "t": 11.5,
+   "msg": "text in the picture 0:11.5-0:12.5: \"More water than\"",
+   "fix": "blur it (ffmpeg delogo on the box) or regenerate with 'no writing or letters anywhere'"
+  },
+  {
+   "severity": "INFO",
+   "check": "text",
+   "t": 11.5,
+   "msg": "text in the picture 0:11.5-0:12.5: \"you think\"",
+   "fix": "blur it (ffmpeg delogo on the box) or regenerate with 'no writing or letters anywhere'"
+  },
+  {
+   "severity": "INFO",
+   "check": "text",
+   "t": 11.5,
+   "msg": "text in the picture 0:11.5-0:12.5: \"Thirst arrives after you needed the\"",
+   "fix": "blur it (ffmpeg delogo on the box) or regenerate with 'no writing or letters anywhere'"
+  },
+  {
+   "severity": "INFO",
+   "check": "text",
+   "t": 11.5,
+   "msg": "text in the picture 0:11.5-0:12.5: \"water.\"",
+   "fix": "blur it (ffmpeg delogo on the box) or regenerate with 'no writing or letters anywhere'"
+  },
+  {
+   "severity": "INFO",
+   "check": "text",
+   "t": 14.5,
+   "msg": "text in the picture 0:14.5-0:17.5: \"Someone who\"",
+   "fix": "blur it (ffmpeg delogo on the box) or regenerate with 'no writing or letters anywhere'"
+  },
+  {
+   "severity": "INFO",
+   "check": "text",
+   "t": 14.5,
+   "msg": "text in the picture 0:14.5-0:17.5: \"knows your route\"",
+   "fix": "blur it (ffmpeg delogo on the box) or regenerate with 'no writing or letters anywhere'"
+  },
+  {
+   "severity": "INFO",
+   "check": "text",
+   "t": 14.5,
+   "msg": "text in the picture 0:14.5-0:17.5: \"Tell a friend where you are going and\"",
+   "fix": "blur it (ffmpeg delogo on the box) or regenerate with 'no writing or letters anywhere'"
+  },
+  {
+   "severity": "INFO",
+   "check": "text",
+   "t": 14.5,
+   "msg": "text in the picture 0:14.5-0:17.5: \"when you'll be back.\"",
+   "fix": "blur it (ffmpeg delogo on the box) or regenerate with 'no writing or letters anywhere'"
+  }
+ ],
+ "human_must_check": [
+  "voice tone and timing (the gate cannot hear)",
+  "lip sync on talking shots",
+  "does each joke land (watch, do not read)",
+  "character consistency between shots (face, costume)"
+ ],
+ "streams": {
+  "format": 17.8,
+  "video": 17.8,
+  "audio": 17.792,
+  "w": 1080,
+  "h": 1920,
+  "fps": 30.0,
+  "has_audio": true
+ },
+ "life": {
+  "mean_change": 3.8,
+  "still_share": 0.87
+ },
+ "hook": 2.8,
+ "shots": 12,
+ "cuts_per_min": 40.4,
+ "silences": [],
+ "loudness": {
+  "lufs": -16.4,
+  "true_peak_db": -1.2,
+  "lra": 0.7
+ },
+ "ocr": "Apple Vision",
+ "burned_text": [
+  {
+   "text": "5 things to pack",
+   "start": 0.5,
+   "end": 1.5,
+   "box": [
+    0.11,
+    0.52,
+    0.79,
+    0.05
+   ]
+  },
+  {
+   "text": "for a weekend",
+   "start": 0.5,
+   "end": 1.5,
+   "box": [
+    0.15,
+    0.48,
+    0.69,
+    0.04
+   ]
+  },
+  {
+   "text": "hike",
+   "start": 0.5,
+   "end": 1.5,
+   "box": [
+    0.39,
+    0.42,
+    0.22,
+    0.05
+   ]
+  },
+  {
+   "text": "A paper map",
+   "start": 2.5,
+   "end": 3.5,
+   "box": [
+    0.08,
+    0.36,
+    0.49,
+    0.05
+   ]
+  },
+  {
+   "text": "Phones lose signal and battery; paper",
+   "start": 2.5,
+   "end": 3.5,
+   "box": [
+    0.08,
+    0.32,
+    0.71,
+    0.03
+   ]
+  },
+  {
+   "text": "does neither.",
+   "start": 2.5,
+   "end": 3.5,
+   "box": [
+    0.08,
+    0.3,
+    0.25,
+    0.02
+   ]
+  },
+  {
+   "text": "A warm layer",
+   "start": 5.5,
+   "end": 6.5,
+   "box": [
+    0.08,
+    0.36,
+    0.51,
+    0.05
+   ]
+  },
+  {
+   "text": "Hilltops are colder than the car park.",
+   "start": 5.5,
+   "end": 6.5,
+   "box": [
+    0.08,
+    0.32,
+    0.68,
+    0.02
+   ]
+  },
+  {
+   "text": "A headlamp",
+   "start": 8.5,
+   "end": 9.5,
+   "box": [
+    0.08,
+    0.36,
+    0.46,
+    0.05
+   ]
+  },
+  {
+   "text": "Walks run late more often than they run",
+   "start": 8.5,
+   "end": 9.5,
+   "box": [
+    0.08,
+    0.32,
+    0.74,
+    0.03
+   ]
+  },
+  {
+   "text": "early.",
+   "start": 8.5,
+   "end": 9.5,
+   "box": [
+    0.08,
+    0.3,
+    0.11,
+    0.02
+   ]
+  },
+  {
+   "text": "More water than",
+   "start": 11.5,
+   "end": 12.5,
+   "box": [
+    0.08,
+    0.37,
+    0.63,
+    0.04
+   ]
+  },
+  {
+   "text": "you think",
+   "start": 11.5,
+   "end": 12.5,
+   "box": [
+    0.07,
+    0.31,
+    0.38,
+    0.05
+   ]
+  },
+  {
+   "text": "Thirst arrives after you needed the",
+   "start": 11.5,
+   "end": 12.5,
+   "box": [
+    0.08,
+    0.28,
+    0.65,
+    0.02
+   ]
+  },
+  {
+   "text": "water.",
+   "start": 11.5,
+   "end": 12.5,
+   "box": [
+    0.08,
+    0.25,
+    0.12,
+    0.02
+   ]
+  },
+  {
+   "text": "Someone who",
+   "start": 14.5,
+   "end": 17.5,
+   "box": [
+    0.08,
+    0.37,
+    0.55,
+    0.04
+   ]
+  },
+  {
+   "text": "knows your route",
+   "start": 14.5,
+   "end": 17.5,
+   "box": [
+    0.07,
+    0.31,
+    0.68,
+    0.04
+   ]
+  },
+  {
+   "text": "Tell a friend where you are going and",
+   "start": 14.5,
+   "end": 17.5,
+   "box": [
+    0.08,
+    0.28,
+    0.7,
+    0.02
+   ]
+  },
+  {
+   "text": "when you'll be back.",
+   "start": 14.5,
+   "end": 17.5,
+   "box": [
+    0.08,
+    0.25,
+    0.39,
+    0.02
+   ]
+  }
+ ]
+}

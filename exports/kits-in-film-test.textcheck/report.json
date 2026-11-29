@@ -1,0 +1,135 @@
+{
+ "video": "../exports/kits-in-film-test.mp4",
+ "samples": 53,
+ "every": 0.5,
+ "fails": 0,
+ "warns": 9,
+ "issues": [
+  {
+   "sev": "WARN",
+   "kind": "SAFE",
+   "text": "Here are three things every young",
+   "start": 12.75,
+   "end": 13.75,
+   "box": [
+    0.036,
+    0.494,
+    0.931,
+    0.089
+   ],
+   "why": "outside the 4 % title-safe margin"
+  },
+  {
+   "sev": "WARN",
+   "kind": "CUT",
+   "text": "om",
+   "start": 18.25,
+   "end": 18.25,
+   "box": [
+    0.0,
+    0.364,
+    0.063,
+    0.05
+   ],
+   "why": "text touches the frame edge (under 1 s: probably an entrance/exit; look)"
+  },
+  {
+   "sev": "WARN",
+   "kind": "CUT",
+   "text": "often spread wider than the branches.",
+   "start": 18.25,
+   "end": 18.25,
+   "box": [
+    0.0,
+    0.292,
+    0.384,
+    0.039
+   ],
+   "why": "text touches the frame edge (under 1 s: probably an entrance/exit; look)"
+  },
+  {
+   "sev": "WARN",
+   "kind": "SAFE",
+   "text": "•#2",
+   "start": 19.75,
+   "end": 19.75,
+   "box": [
+    0.038,
+    0.589,
+    0.23,
+    0.281
+   ],
+   "why": "outside the 4 % title-safe margin"
+  },
+  {
+   "sev": "WARN",
+   "kind": "SAFE",
+   "text": "•#2",
+   "start": 20.75,
+   "end": 20.75,
+   "box": [
+    0.033,
+    0.592,
+    0.23,
+    0.289
+   ],
+   "why": "outside the 4 % title-safe margin"
+  },
+  {
+   "sev": "WARN",
+   "kind": "SAFE",
+   "text": "#•",
+   "start": 22.25,
+   "end": 22.25,
+   "box": [
+    0.03,
+    0.706,
+    0.139,
+    0.164
+   ],
+   "why": "outside the 4 % title-safe margin"
+  },
+  {
+   "sev": "WARN",
+   "kind": "SAFE",
+   "text": "• #",
+   "start": 23.75,
+   "end": 23.75,
+   "box": [
+    0.031,
+    0.708,
+    0.137,
+    0.169
+   ],
+   "why": "outside the 4 % title-safe margin"
+  },
+  {
+   "sev": "WARN",
+   "kind": "SAFE",
+   "text": "• #",
+   "start": 24.75,
+   "end": 24.75,
+   "box": [
+    0.027,
+    0.722,
+    0.131,
+    0.161
+   ],
+   "why": "outside the 4 % title-safe margin"
+  },
+  {
+   "sev": "WARN",
+   "kind": "SAFE",
+   "text": "• #",
+   "start": 26.25,
+   "end": 26.25,
+   "box": [
+    0.028,
+    0.722,
+    0.134,
+    0.164
+   ],
+   "why": "outside the 4 % title-safe margin"
+  }
+ ]
+}

@@ -1,0 +1,12 @@
+{
+ "video": "../exports/media-beats-test.mp4",
+ "duration": 18.97,
+ "fps": 30.0,
+ "cuts": [
+  3.3,
+  8.13,
+  15.47
+ ],
+ "cuts_per_min": 9.5,
+ "shot_median_s": 4.17
+}

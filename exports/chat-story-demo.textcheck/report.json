@@ -1,0 +1,121 @@
+{
+ "video": "../exports/chat-story-demo.mp4",
+ "samples": 102,
+ "every": 0.5,
+ "fails": 0,
+ "warns": 8,
+ "issues": [
+  {
+   "sev": "WARN",
+   "kind": "SAFE",
+   "text": "what came back.",
+   "start": 0.25,
+   "end": 1.75,
+   "box": [
+    0.142,
+    0.394,
+    0.721,
+    0.045
+   ],
+   "why": "under the phone UI (bottom 18 % / right 14 %)"
+  },
+  {
+   "sev": "WARN",
+   "kind": "SAFE",
+   "text": "No problem. Did the gutter",
+   "start": 9.75,
+   "end": 14.25,
+   "box": [
+    0.266,
+    0.731,
+    0.594,
+    0.029
+   ],
+   "why": "under the phone UI (bottom 18 % / right 14 %)"
+  },
+  {
+   "sev": "WARN",
+   "kind": "SAFE",
+   "text": "Read",
+   "start": 14.75,
+   "end": 25.75,
+   "box": [
+    0.809,
+    0.672,
+    0.065,
+    0.013
+   ],
+   "why": "under the phone UI (bottom 18 % / right 14 %)"
+  },
+  {
+   "sev": "WARN",
+   "kind": "SAFE",
+   "text": "No problem. Did the gutter",
+   "start": 21.75,
+   "end": 25.75,
+   "box": [
+    0.266,
+    0.731,
+    0.594,
+    0.029
+   ],
+   "why": "under the phone UI (bottom 18 % / right 14 %)"
+  },
+  {
+   "sev": "WARN",
+   "kind": "CONTRAST",
+   "text": "Today 18:42",
+   "start": 27.75,
+   "end": 27.75,
+   "box": [
+    0.382,
+    0.41,
+    0.197,
+    0.021
+   ],
+   "why": "contrast 1.9:1 (needs 3:1, ideally 4.5:1) (under 1 s: probably an entrance/exit; look)"
+  },
+  {
+   "sev": "WARN",
+   "kind": "SAFE",
+   "text": "No problem. Did the gutter",
+   "start": 28.75,
+   "end": 44.75,
+   "box": [
+    0.266,
+    0.731,
+    0.594,
+    0.029
+   ],
+   "why": "under the phone UI (bottom 18 % / right 14 %)"
+  },
+  {
+   "sev": "WARN",
+   "kind": "SAFE",
+   "text": "Read",
+   "start": 28.75,
+   "end": 41.25,
+   "box": [
+    0.809,
+    0.427,
+    0.065,
+    0.013
+   ],
+   "why": "under the phone UI (bottom 18 % / right 14 %)"
+  },
+  {
+   "sev": "WARN",
+   "kind": "SAFE",
+   "text": "Read",
+   "start": 45.25,
+   "end": 50.75,
+   "box": [
+    0.809,
+    0.296,
+    0.065,
+    0.014
+   ],
+   "why": "under the phone UI (bottom 18 % / right 14 %)"
+  }
+ ]
+}

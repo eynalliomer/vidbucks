@@ -1,0 +1,225 @@
+{
+ "file": "../exports/logo-reveal-demo.mp4",
+ "checks": [
+  {
+   "severity": "WARN",
+   "check": "repeats",
+   "t": 9.0,
+   "msg": "shots at 0:04.9 and 0:09.0 share the same framing (corr 1.00)",
+   "fix": "change size, angle or lens at the cut (or join them into one take)"
+  },
+  {
+   "severity": "WARN",
+   "check": "repeats",
+   "t": 0.021,
+   "msg": "frozen picture 0:00.0-0:01.6 (1.5 s)",
+   "fix": "a frozen end frame reads as a stall; trim or animate"
+  },
+  {
+   "severity": "WARN",
+   "check": "repeats",
+   "t": 7.321,
+   "msg": "frozen picture 0:07.3-0:09.0 (1.7 s)",
+   "fix": "a frozen end frame reads as a stall; trim or animate"
+  },
+  {
+   "severity": "WARN",
+   "check": "dead air",
+   "t": 3.171312,
+   "msg": "silence 0:03.2-0:05.0 (1.8 s)",
+   "fix": "fill with a line, ambience or a cut; dead air loses viewers"
+  },
+  {
+   "severity": "WARN",
+   "check": "dead air",
+   "t": 7.271312,
+   "msg": "silence 0:07.3-0:09.4 (2.1 s)",
+   "fix": "fill with a line, ambience or a cut; dead air loses viewers"
+  },
+  {
+   "severity": "WARN",
+   "check": "dead air",
+   "t": 11.671312,
+   "msg": "silence 0:11.7-0:13.5 (1.9 s)",
+   "fix": "fill with a line, ambience or a cut; dead air loses viewers"
+  },
+  {
+   "severity": "WARN",
+   "check": "audio",
+   "t": null,
+   "msg": "loudness -14.4 LUFS (target -16.0)",
+   "fix": "ffmpeg loudnorm=I=-16.0:TP=-1.5"
+  },
+  {
+   "severity": "INFO",
+   "check": "text",
+   "t": 2.5,
+   "msg": "text in the picture 0:02.5-0:04.5: \"Vidbucks\"",
+   "fix": "blur it (ffmpeg delogo on the box) or regenerate with 'no writing or letters anywhere'"
+  },
+  {
+   "severity": "INFO",
+   "check": "text",
+   "t": 2.5,
+   "msg": "text in the picture 0:02.5-0:04.5: \"reference in, original out\"",
+   "fix": "blur it (ffmpeg delogo on the box) or regenerate with 'no writing or letters anywhere'"
+  },
+  {
+   "severity": "INFO",
+   "check": "text",
+   "t": 6.5,
+   "msg": "text in the picture 0:06.5-0:08.5: \"Vidbucks\"",
+   "fix": "blur it (ffmpeg delogo on the box) or regenerate with 'no writing or letters anywhere'"
+  },
+  {
+   "severity": "INFO",
+   "check": "text",
+   "t": 6.5,
+   "msg": "text in the picture 0:06.5-0:06.5: \"rererence in, onginal oug\"",
+   "fix": "blur it (ffmpeg delogo on the box) or regenerate with 'no writing or letters anywhere'"
+  },
+  {
+   "severity": "INFO",
+   "check": "text",
+   "t": 7.5,
+   "msg": "text in the picture 0:07.5-0:08.5: \"reference in, original out\"",
+   "fix": "blur it (ffmpeg delogo on the box) or regenerate with 'no writing or letters anywhere'"
+  },
+  {
+   "severity": "INFO",
+   "check": "text",
+   "t": 11.5,
+   "msg": "text in the picture 0:11.5-0:13.5: \"Vidbucks\"",
+   "fix": "blur it (ffmpeg delogo on the box) or regenerate with 'no writing or letters anywhere'"
+  },
+  {
+   "severity": "INFO",
+   "check": "text",
+   "t": 11.5,
+   "msg": "text in the picture 0:11.5-0:13.5: \"reference in, original out\"",
+   "fix": "blur it (ffmpeg delogo on the box) or regenerate with 'no writing or letters anywhere'"
+  }
+ ],
+ "human_must_check": [
+  "voice tone and timing (the gate cannot hear)",
+  "lip sync on talking shots",
+  "does each joke land (watch, do not read)",
+  "character consistency between shots (face, costume)"
+ ],
+ "streams": {
+  "format": 13.521333,
+  "video": 13.5,
+  "audio": 13.521333,
+  "w": 1920,
+  "h": 1080,
+  "fps": 30.0,
+  "has_audio": true
+ },
+ "life": {
+  "mean_change": 2.2,
+  "still_share": 0.81
+ },
+ "hook": 2.1,
+ "shots": 5,
+ "cuts_per_min": 17.7,
+ "silences": [
+  [
+   3.2,
+   5.0
+  ],
+  [
+   7.3,
+   9.4
+  ],
+  [
+   11.7,
+   13.5
+  ]
+ ],
+ "longest_silence": 2.1,
+ "loudness": {
+  "lufs": -14.4,
+  "true_peak_db": -1.3,
+  "lra": 11.3
+ },
+ "ocr": "Apple Vision",
+ "burned_text": [
+  {
+   "text": "Vidbucks",
+   "start": 2.5,
+   "end": 4.5,
+   "box": [
+    0.38,
+    0.27,
+    0.25,
+    0.08
+   ]
+  },
+  {
+   "text": "reference in, original out",
+   "start": 2.5,
+   "end": 4.5,
+   "box": [
+    0.37,
+    0.19,
+    0.25,
+    0.05
+   ]
+  },
+  {
+   "text": "Vidbucks",
+   "start": 6.5,
+   "end": 8.5,
+   "box": [
+    0.38,
+    0.26,
+    0.25,
+    0.08
+   ]
+  },
+  {
+   "text": "rererence in, onginal oug",
+   "start": 6.5,
+   "end": 6.5,
+   "box": [
+    0.37,
+    0.19,
+    0.25,
+    0.03
+   ]
+  },
+  {
+   "text": "reference in, original out",
+   "start": 7.5,
+   "end": 8.5,
+   "box": [
+    0.38,
+    0.19,
+    0.25,
+    0.05
+   ]
+  },
+  {
+   "text": "Vidbucks",
+   "start": 11.5,
+   "end": 13.5,
+   "box": [
+    0.38,
+    0.27,
+    0.25,
+    0.08
+   ]
+  },
+  {
+   "text": "reference in, original out",
+   "start": 11.5,
+   "end": 13.5,
+   "box": [
+    0.38,
+    0.19,
+    0.25,
+    0.05
+   ]
+  }
+ ]
+}

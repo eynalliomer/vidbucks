@@ -1,0 +1,62 @@
+[
+  {
+    "file": "credit-cards-1.jpg",
+    "query": "credit cards",
+    "type": "image",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/4/4f/Credit-cards.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "title": "Credit-cards.jpg",
+    "creator": "Lotus Head from Johannesburg, Gauteng, South Africa",
+    "license": "CC BY-SA 2.5",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.5",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:Credit-cards.jpg",
+    "ext": ".jpg",
+    "source": "wikimedia",
+    "attribution": true,
+    "fetchedAt": "2026-11-17"
+  },
+  {
+    "file": "credit-cards-2.jpg",
+    "query": "credit cards",
+    "type": "image",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/44/Bunch_of_credit_cards_%2849860171753%29.jpg/1920px-Bunch_of_credit_cards_%2849860171753%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "title": "Bunch of credit cards (49860171753).jpg",
+    "creator": "Yuri Samoilov",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:Bunch_of_credit_cards_(49860171753).jpg",
+    "ext": ".jpg",
+    "source": "wikimedia",
+    "attribution": true,
+    "fetchedAt": "2026-11-17"
+  },
+  {
+    "file": "credit-cards-3.jpg",
+    "query": "credit cards",
+    "type": "image",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d4/Carte_bancaire_Visa.jpg/1920px-Carte_bancaire_Visa.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "title": "Carte bancaire Visa.jpg",
+    "creator": "Bpierreb",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:Carte_bancaire_Visa.jpg",
+    "ext": ".jpg",
+    "source": "wikimedia",
+    "attribution": true,
+    "fetchedAt": "2026-11-17"
+  },
+  {
+    "file": "credit-cards-4.jpg",
+    "query": "credit cards",
+    "type": "image",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8c/Switch_to_Only_Using_Cash_and_Checks_for_a_Year.jpg/1920px-Switch_to_Only_Using_Cash_and_Checks_for_a_Year.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "title": "Switch to Only Using Cash and Checks for a Year.jpg",
+    "creator": "trenttsd",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:Switch_to_Only_Using_Cash_and_Checks_for_a_Year.jpg",
+    "ext": ".jpg",
+    "source": "wikimedia",
+    "attribution": true,
+    "fetchedAt": "2026-11-17"
+  }
+]

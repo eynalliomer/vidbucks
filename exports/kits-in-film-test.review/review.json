@@ -1,0 +1,13 @@
+{
+ "video": "../exports/kits-in-film-test.mp4",
+ "duration": 26.5,
+ "fps": 30.0,
+ "cuts": [
+  11.27,
+  13.87,
+  18.23,
+  21.9
+ ],
+ "cuts_per_min": 9.1,
+ "shot_median_s": 4.37
+}

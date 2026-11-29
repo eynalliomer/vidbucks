@@ -1,0 +1,793 @@
+{
+ "video": "../exports/vidbucks-promo-9x16.mp4",
+ "samples": 60,
+ "every": 0.5,
+ "fails": 0,
+ "warns": 11,
+ "issues": [
+  {
+   "sev": "WARN",
+   "kind": "SAFE",
+   "text": "VIDBUCKS",
+   "start": 1.25,
+   "end": 1.25,
+   "box": [
+    0.129,
+    0.499,
+    0.742,
+    0.058
+   ],
+   "why": "under the phone UI (bottom 18 % / right 14 %)"
+  },
+  {
+   "sev": "WARN",
+   "kind": "SAFE",
+   "text": "VIDBUCKS-",
+   "start": 1.75,
+   "end": 1.75,
+   "box": [
+    0.124,
+    0.496,
+    0.786,
+    0.065
+   ],
+   "why": "under the phone UI (bottom 18 % / right 14 %)"
+  },
+  {
+   "sev": "WARN",
+   "kind": "SAFE",
+   "text": "VIDBUCKS",
+   "start": 2.25,
+   "end": 2.75,
+   "box": [
+    0.129,
+    0.499,
+    0.742,
+    0.058
+   ],
+   "why": "under the phone UI (bottom 18 % / right 14 %)"
+  },
+  {
+   "sev": "WARN",
+   "kind": "SAFE",
+   "text": "RUCKS",
+   "start": 3.25,
+   "end": 3.25,
+   "box": [
+    0.395,
+    0.499,
+    0.475,
+    0.06
+   ],
+   "why": "under the phone UI (bottom 18 % / right 14 %)"
+  },
+  {
+   "sev": "WARN",
+   "kind": "SAFE",
+   "text": "AN ORIGINAL",
+   "start": 6.25,
+   "end": 6.75,
+   "box": [
+    0.089,
+    0.475,
+    0.822,
+    0.054
+   ],
+   "why": "under the phone UI (bottom 18 % / right 14 %)"
+  },
+  {
+   "sev": "OK",
+   "kind": "CONTRAST",
+   "text": "Every city starts with a single house.",
+   "start": 11.75,
+   "end": 12.25,
+   "box": [
+    0.313,
+    0.69,
+    0.145,
+    0.007
+   ],
+   "why": "contrast 2.9:1 (needs 3:1, ideally 4.5:1) (allowed: --ignore)"
+  },
+  {
+   "sev": "OK",
+   "kind": "CONTRAST",
+   "text": "Chat story",
+   "start": 12.25,
+   "end": 12.25,
+   "box": [
+    0.535,
+    0.651,
+    0.098,
+    0.012
+   ],
+   "why": "contrast 2.0:1 (needs 3:1, ideally 4.5:1) (allowed: --ignore)"
+  },
+  {
+   "sev": "OK",
+   "kind": "CONTRAST",
+   "text": "3,227",
+   "start": 12.75,
+   "end": 12.75,
+   "box": [
+    0.32,
+    0.758,
+    0.14,
+    0.037
+   ],
+   "why": "contrast 3.0:1 (needs 3:1, ideally 4.5:1) (allowed: --ignore)"
+  },
+  {
+   "sev": "OK",
+   "kind": "CONTRAST",
+   "text": "By 1900 it had grown to 4.500 homes.",
+   "start": 12.75,
+   "end": 12.75,
+   "box": [
+    0.313,
+    0.69,
+    0.145,
+    0.007
+   ],
+   "why": "contrast 2.7:1 (needs 3:1, ideally 4.5:1) (allowed: --ignore)"
+  },
+  {
+   "sev": "OK",
+   "kind": "CONTRAST",
+   "text": "Moss & Stone",
+   "start": 12.75,
+   "end": 14.75,
+   "box": [
+    0.3,
+    0.561,
+    0.057,
+    0.006
+   ],
+   "why": "contrast 2.1:1 (needs 3:1, ideally 4.5:1) (allowed: --ignore)"
+  },
+  {
+   "sev": "OK",
+   "kind": "CONTRAST",
+   "text": "Night Trains",
+   "start": 12.75,
+   "end": 12.75,
+   "box": [
+    0.297,
+    0.545,
+    0.054,
+    0.006
+   ],
+   "why": "contrast 1.9:1 (needs 3:1, ideally 4.5:1) (allowed: --ignore)"
+  },
+  {
+   "sev": "OK",
+   "kind": "GARBLED",
+   "text": "Giass Orcnard 20",
+   "start": 12.75,
+   "end": 12.75,
+   "box": [
+    0.326,
+    0.499,
+    0.067,
+    0.003
+   ],
+   "why": "reads as non-words: overlapping or broken text? (allowed: --ignore)"
+  },
+  {
+   "sev": "OK",
+   "kind": "CONTRAST",
+   "text": "Data race",
+   "start": 12.75,
+   "end": 12.75,
+   "box": [
+    0.307,
+    0.432,
+    0.088,
+    0.01
+   ],
+   "why": "contrast 2.4:1 (needs 3:1, ideally 4.5:1) (allowed: --ignore)"
+  },
+  {
+   "sev": "OK",
+   "kind": "CONTRAST",
+   "text": "homes by 1900",
+   "start": 13.25,
+   "end": 15.75,
+   "box": [
+    0.357,
+    0.753,
+    0.067,
+    0.007
+   ],
+   "why": "contrast 2.4:1 (needs 3:1, ideally 4.5:1) (allowed: --ignore)"
+  },
+  {
+   "sev": "OK",
+   "kind": "CONTRAST",
+   "text": "By 1900 it had grown to 4.500 homes",
+   "start": 13.25,
+   "end": 13.25,
+   "box": [
+    0.315,
+    0.69,
+    0.14,
+    0.007
+   ],
+   "why": "contrast 2.8:1 (needs 3:1, ideally 4.5:1) (allowed: --ignore)"
+  },
+  {
+   "sev": "OK",
+   "kind": "GARBLED",
+   "text": "Giass Orcuard32",
+   "start": 13.25,
+   "end": 13.25,
+   "box": [
+    0.328,
+    0.499,
+    0.067,
+    0.003
+   ],
+   "why": "reads as non-words: overlapping or broken text? (allowed: --ignore)"
+  },
+  {
+   "sev": "OK",
+   "kind": "CONTRAST",
+   "text": "Countdown",
+   "start": 13.25,
+   "end": 13.25,
+   "box": [
+    0.535,
+    0.43,
+    0.109,
+    0.012
+   ],
+   "why": "contrast 1.9:1 (needs 3:1, ideally 4.5:1) (allowed: --ignore)"
+  },
+  {
+   "sev": "OK",
+   "kind": "CONTRAST",
+   "text": "By 1900 it had grown to 4.500 homes.",
+   "start": 13.75,
+   "end": 14.25,
+   "box": [
+    0.315,
+    0.69,
+    0.142,
+    0.007
+   ],
+   "why": "contrast 2.8:1 (needs 3:1, ideally 4.5:1) (allowed: --ignore)"
+  },
+  {
+   "sev": "OK",
+   "kind": "CONTRAST",
+   "text": "onsrains",
+   "start": 13.75,
+   "end": 14.25,
+   "box": [
+    0.297,
+    0.547,
+    0.052,
+    0.003
+   ],
+   "why": "contrast 1.8:1 (needs 3:1, ideally 4.5:1) (allowed: --ignore)"
+  },
+  {
+   "sev": "OK",
+   "kind": "CONTRAST",
+   "text": "Whiteboard",
+   "start": 13.75,
+   "end": 13.75,
+   "box": [
+    0.307,
+    0.212,
+    0.106,
+    0.009
+   ],
+   "why": "contrast 2.2:1 (needs 3:1, ideally 4.5:1) (allowed: --ignore)"
+  },
+  {
+   "sev": "OK",
+   "kind": "CONTRAST",
+   "text": "The Lighthouse Code",
+   "start": 14.25,
+   "end": 15.75,
+   "box": [
+    0.297,
+    0.561,
+    0.09,
+    0.006
+   ],
+   "why": "contrast 2.4:1 (needs 3:1, ideally 4.5:1) (allowed: --ignore)"
+  },
+  {
+   "sev": "OK",
+   "kind": "CONTRAST",
+   "text": "\"Riso print",
+   "start": 14.25,
+   "end": 14.25,
+   "box": [
+    0.532,
+    0.209,
+    0.093,
+    0.013
+   ],
+   "why": "contrast 1.7:1 (needs 3:1, ideally 4.5:1) (allowed: --ignore)"
+  },
+  {
+   "sev": "OK",
+   "kind": "CONTRAST",
+   "text": "By 1900 it had grown to 4500 homes",
+   "start": 14.75,
+   "end": 14.75,
+   "box": [
+    0.315,
+    0.69,
+    0.14,
+    0.009
+   ],
+   "why": "contrast 2.9:1 (needs 3:1, ideally 4.5:1) (allowed: --ignore)"
+  },
+  {
+   "sev": "OK",
+   "kind": "CONTRAST",
+   "text": "169",
+   "start": 14.75,
+   "end": 14.75,
+   "box": [
+    0.411,
+    0.563,
+    0.021,
+    0.003
+   ],
+   "why": "contrast 2.9:1 (needs 3:1, ideally 4.5:1) (allowed: --ignore)"
+  },
+  {
+   "sev": "OK",
+   "kind": "CONTRAST",
+   "text": "By 1900 It had grown to 4,500",
+   "start": 14.75,
+   "end": 14.75,
+   "box": [
+    0.54,
+    0.254,
+    0.155,
+    0.007
+   ],
+   "why": "contrast 2.3:1 (needs 3:1, ideally 4.5:1) (allowed: --ignore)"
+  },
+  {
+   "sev": "OK",
+   "kind": "CONTRAST",
+   "text": "пошев.",
+   "start": 14.75,
+   "end": 14.75,
+   "box": [
+    0.594,
+    0.25,
+    0.041,
+    0.003
+   ],
+   "why": "contrast 2.4:1 (needs 3:1, ideally 4.5:1) (allowed: --ignore)"
+  },
+  {
+   "sev": "OK",
+   "kind": "CONTRAST",
+   "text": "By 1900 it had grown to 4,500 homes.",
+   "start": 15.25,
+   "end": 15.25,
+   "box": [
+    0.315,
+    0.69,
+    0.142,
+    0.009
+   ],
+   "why": "contrast 2.9:1 (needs 3:1, ideally 4.5:1) (allowed: --ignore)"
+  },
+  {
+   "sev": "OK",
+   "kind": "CONTRAST",
+   "text": "homes.",
+   "start": 15.25,
+   "end": 15.25,
+   "box": [
+    0.594,
+    0.249,
+    0.044,
+    0.007
+   ],
+   "why": "contrast 2.5:1 (needs 3:1, ideally 4.5:1) (allowed: --ignore)"
+  },
+  {
+   "sev": "OK",
+   "kind": "CONTRAST",
+   "text": "Then the money came.",
+   "start": 15.75,
+   "end": 15.75,
+   "box": [
+    0.341,
+    0.692,
+    0.09,
+    0.007
+   ],
+   "why": "contrast 2.4:1 (needs 3:1, ideally 4.5:1) (allowed: --ignore)"
+  },
+  {
+   "sev": "OK",
+   "kind": "CONTRAST",
+   "text": "Messags",
+   "start": 15.75,
+   "end": 15.75,
+   "box": [
+    0.532,
+    0.686,
+    0.036,
+    0.004
+   ],
+   "why": "contrast 2.9:1 (needs 3:1, ideally 4.5:1) (allowed: --ignore)"
+  },
+  {
+   "sev": "OK",
+   "kind": "CONTRAST",
+   "text": "Moss & Stona",
+   "start": 15.75,
+   "end": 15.75,
+   "box": [
+    0.297,
+    0.578,
+    0.057,
+    0.005
+   ],
+   "why": "contrast 2.0:1 (needs 3:1, ideally 4.5:1) (allowed: --ignore)"
+  },
+  {
+   "sev": "OK",
+   "kind": "CONTRAST",
+   "text": "Night Trains",
+   "start": 15.75,
+   "end": 15.75,
+   "box": [
+    0.297,
+    0.56,
+    0.054,
+    0.007
+   ],
+   "why": "contrast 1.9:1 (needs 3:1, ideally 4.5:1) (allowed: --ignore)"
+  },
+  {
+   "sev": "OK",
+   "kind": "CONTRAST",
+   "text": "Glass orchard",
+   "start": 15.75,
+   "end": 15.75,
+   "box": [
+    0.297,
+    0.514,
+    0.059,
+    0.003
+   ],
+   "why": "contrast 2.1:1 (needs 3:1, ideally 4.5:1) (allowed: --ignore)"
+  },
+  {
+   "sev": "OK",
+   "kind": "CONTRAST",
+   "text": "homes",
+   "start": 16.25,
+   "end": 17.75,
+   "box": [
+    0.367,
+    0.827,
+    0.034,
+    0.007
+   ],
+   "why": "contrast 2.2:1 (needs 3:1, ideally 4.5:1) (allowed: --ignore)"
+  },
+  {
+   "sev": "OK",
+   "kind": "CONTRAST",
+   "text": "Barely. What happened?",
+   "start": 16.25,
+   "end": 17.75,
+   "box": [
+    0.576,
+    0.798,
+    0.116,
+    0.009
+   ],
+   "why": "contrast 2.3:1 (needs 3:1, ideally 4.5:1) (allowed: --ignore)"
+  },
+  {
+   "sev": "OK",
+   "kind": "CONTRAST",
+   "text": "By 1900 It had grown to 4,500",
+   "start": 16.25,
+   "end": 17.25,
+   "box": [
+    0.54,
+    0.254,
+    0.152,
+    0.007
+   ],
+   "why": "contrast 1.8:1 (needs 3:1, ideally 4.5:1) (allowed: --ignore)"
+  },
+  {
+   "sev": "OK",
+   "kind": "CONTRAST",
+   "text": "Riso print",
+   "start": 16.25,
+   "end": 17.75,
+   "box": [
+    0.535,
+    0.211,
+    0.091,
+    0.01
+   ],
+   "why": "contrast 1.9:1 (needs 3:1, ideally 4.5:1) (allowed: --ignore)"
+  },
+  {
+   "sev": "OK",
+   "kind": "CONTRAST",
+   "text": "money",
+   "start": 16.75,
+   "end": 16.75,
+   "box": [
+    0.37,
+    0.765,
+    0.031,
+    0.007
+   ],
+   "why": "contrast 2.2:1 (needs 3:1, ideally 4.5:1) (allowed: --ignore)"
+  },
+  {
+   "sev": "OK",
+   "kind": "CONTRAST",
+   "text": "Then the money came.",
+   "start": 17.75,
+   "end": 17.75,
+   "box": [
+    0.344,
+    0.69,
+    0.088,
+    0.009
+   ],
+   "why": "contrast 2.5:1 (needs 3:1, ideally 4.5:1) (allowed: --ignore)"
+  },
+  {
+   "sev": "OK",
+   "kind": "CONTRAST",
+   "text": "IDEA -X",
+   "start": 17.75,
+   "end": 17.75,
+   "box": [
+    0.403,
+    0.312,
+    0.065,
+    0.009
+   ],
+   "why": "contrast 3.0:1 (needs 3:1, ideally 4.5:1) (allowed: --ignore)"
+  },
+  {
+   "sev": "OK",
+   "kind": "CONTRAST",
+   "text": "Then the money cum",
+   "start": 17.75,
+   "end": 17.75,
+   "box": [
+    0.558,
+    0.249,
+    0.106,
+    0.009
+   ],
+   "why": "contrast 2.7:1 (needs 3:1, ideally 4.5:1) (allowed: --ignore)"
+  },
+  {
+   "sev": "OK",
+   "kind": "CONTRAST",
+   "text": "And time ran out.",
+   "start": 18.25,
+   "end": 18.75,
+   "box": [
+    0.351,
+    0.69,
+    0.072,
+    0.009
+   ],
+   "why": "contrast 2.6:1 (needs 3:1, ideally 4.5:1) (allowed: --ignore)"
+  },
+  {
+   "sev": "OK",
+   "kind": "CONTRAST",
+   "text": "Night Trains",
+   "start": 18.25,
+   "end": 19.25,
+   "box": [
+    0.297,
+    0.56,
+    0.054,
+    0.007
+   ],
+   "why": "contrast 1.8:1 (needs 3:1, ideally 4.5:1) (allowed: --ignore)"
+  },
+  {
+   "sev": "OK",
+   "kind": "CONTRAST",
+   "text": "HOMES",
+   "start": 18.25,
+   "end": 19.25,
+   "box": [
+    0.594,
+    0.387,
+    0.044,
+    0.006
+   ],
+   "why": "contrast 2.8:1 (needs 3:1, ideally 4.5:1) (allowed: --ignore)"
+  },
+  {
+   "sev": "OK",
+   "kind": "CONTRAST",
+   "text": "rent",
+   "start": 18.75,
+   "end": 19.25,
+   "box": [
+    0.307,
+    0.763,
+    0.036,
+    0.007
+   ],
+   "why": "contrast 2.1:1 (needs 3:1, ideally 4.5:1) (allowed: --ignore)"
+  },
+  {
+   "sev": "OK",
+   "kind": "CONTRAST",
+   "text": "loss & Stone",
+   "start": 18.75,
+   "end": 18.75,
+   "box": [
+    0.305,
+    0.529,
+    0.052,
+    0.006
+   ],
+   "why": "contrast 2.1:1 (needs 3:1, ideally 4.5:1) (allowed: --ignore)"
+  },
+  {
+   "sev": "OK",
+   "kind": "CONTRAST",
+   "text": "MONEY",
+   "start": 18.75,
+   "end": 18.75,
+   "box": [
+    0.594,
+    0.324,
+    0.041,
+    0.006
+   ],
+   "why": "contrast 2.7:1 (needs 3:1, ideally 4.5:1) (allowed: --ignore)"
+  },
+  {
+   "sev": "OK",
+   "kind": "CONTRAST",
+   "text": "debt",
+   "start": 19.25,
+   "end": 19.25,
+   "box": [
+    0.295,
+    0.751,
+    0.034,
+    0.006
+   ],
+   "why": "contrast 2.6:1 (needs 3:1, ideally 4.5:1) (allowed: --ignore)"
+  },
+  {
+   "sev": "OK",
+   "kind": "CONTRAST",
+   "text": "Glass Orchard",
+   "start": 19.25,
+   "end": 19.25,
+   "box": [
+    0.282,
+    0.578,
+    0.059,
+    0.005
+   ],
+   "why": "contrast 2.2:1 (needs 3:1, ideally 4.5:1) (allowed: --ignore)"
+  },
+  {
+   "sev": "OK",
+   "kind": "CONTRAST",
+   "text": "Salt Roads",
+   "start": 19.25,
+   "end": 19.25,
+   "box": [
+    0.282,
+    0.514,
+    0.047,
+    0.004
+   ],
+   "why": "contrast 2.2:1 (needs 3:1, ideally 4.5:1) (allowed: --ignore)"
+  },
+  {
+   "sev": "WARN",
+   "kind": "SAFE",
+   "text": "Every",
+   "start": 19.75,
+   "end": 19.75,
+   "box": [
+    0.033,
+    0.596,
+    0.27,
+    0.05
+   ],
+   "why": "outside the 4 % title-safe margin"
+  },
+  {
+   "sev": "WARN",
+   "kind": "SAFE",
+   "text": "Every output gated.",
+   "start": 20.25,
+   "end": 24.25,
+   "box": [
+    0.03,
+    0.592,
+    0.919,
+    0.054
+   ],
+   "why": "outside the 4 % title-safe margin"
+  },
+  {
+   "sev": "WARN",
+   "kind": "CONTRAST",
+   "text": "fail 0 • -16.0 LUFS",
+   "start": 20.75,
+   "end": 20.75,
+   "box": [
+    0.096,
+    0.523,
+    0.189,
+    0.013
+   ],
+   "why": "contrast 2.3:1 (needs 3:1, ideally 4.5:1)"
+  },
+  {
+   "sev": "WARN",
+   "kind": "CONTRAST",
+   "text": "fail 0 • contrast >= 3:1",
+   "start": 21.25,
+   "end": 21.25,
+   "box": [
+    0.098,
+    0.443,
+    0.23,
+    0.012
+   ],
+   "why": "contrast 2.3:1 (needs 3:1, ideally 4.5:1)"
+  },
+  {
+   "sev": "WARN",
+   "kind": "SAFE",
+   "text": "PASS",
+   "start": 21.25,
+   "end": 23.75,
+   "box": [
+    0.747,
+    0.533,
+    0.127,
+    0.021
+   ],
+   "why": "under the phone UI (bottom 18 % / right 14 %)"
+  },
+  {
+   "sev": "WARN",
+   "kind": "CONTRAST",
+   "text": "onset +0.03 s",
+   "start": 21.75,
+   "end": 21.75,
+   "box": [
+    0.101,
+    0.362,
+    0.145,
+    0.012
+   ],
+   "why": "contrast 2.4:1 (needs 3:1, ideally 4.5:1)"
+  }
+ ]
+}

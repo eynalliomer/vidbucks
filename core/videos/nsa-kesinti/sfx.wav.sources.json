@@ -1,0 +1,2574 @@
+{
+ "license_note": "pack samples are CC0 (no attribution required); synth sounds are our own",
+ "cues": [
+  {
+   "t": 0.02,
+   "kind": "braam",
+   "sample": "opus-trailer-braam-hit",
+   "license": "CC0-1.0",
+   "source": "https://github.com/Tguntenaar/opus-sound-directory/blob/b2a5766693be325a4e608a64a5a8c10969968feb/public/assets/trailer-braam-hit/out.mp3"
+  },
+  {
+   "t": 0.5,
+   "kind": "stinger",
+   "sample": "opus-drop-whoosh-stinger",
+   "license": "CC0-1.0",
+   "source": "https://github.com/Tguntenaar/opus-sound-directory/blob/b2a5766693be325a4e608a64a5a8c10969968feb/public/assets/drop-whoosh-stinger/out.mp3"
+  },
+  {
+   "t": 2.305,
+   "kind": "whip",
+   "sample": "kit-whoosh-fast-medium",
+   "license": "CC0-1.0",
+   "source": "https://github.com/wyzowl/sfx-kit/blob/92780e7ab0cdfb557497a988089c47f46e8c7412/sounds/whooshes/whoosh-fast-medium.wav"
+  },
+  {
+   "t": 3.025,
+   "kind": "powerdown",
+   "sample": "kit-digital-power-down",
+   "license": "CC0-1.0",
+   "source": "https://github.com/wyzowl/sfx-kit/blob/92780e7ab0cdfb557497a988089c47f46e8c7412/sounds/digital/digital-power-down.wav"
+  },
+  {
+   "t": 3.225,
+   "kind": "static",
+   "sample": "kit-digital-interference",
+   "license": "CC0-1.0",
+   "source": "https://github.com/wyzowl/sfx-kit/blob/92780e7ab0cdfb557497a988089c47f46e8c7412/sounds/digital/digital-interference.wav"
+  },
+  {
+   "t": 4.729,
+   "kind": "shutter",
+   "sample": "kit-mechanical-shutter-light",
+   "license": "CC0-1.0",
+   "source": "https://github.com/wyzowl/sfx-kit/blob/92780e7ab0cdfb557497a988089c47f46e8c7412/sounds/mechanical/mechanical-shutter-light.wav"
+  },
+  {
+   "t": 5.149,
+   "kind": "tap",
+   "sample": "kit-click-tap-medium",
+   "license": "CC0-1.0",
+   "source": "https://github.com/wyzowl/sfx-kit/blob/92780e7ab0cdfb557497a988089c47f46e8c7412/sounds/interface/click-tap-medium.wav"
+  },
+  {
+   "t": 12.34,
+   "kind": "zoomin",
+   "sample": "kit-move-zoom-in",
+   "license": "CC0-1.0",
+   "source": "https://github.com/wyzowl/sfx-kit/blob/92780e7ab0cdfb557497a988089c47f46e8c7412/sounds/bounce-spin-zoom/move-zoom-in.wav"
+  },
+  {
+   "t": 12.61,
+   "kind": "pop",
+   "sample": "kit-pop-small-in",
+   "license": "CC0-1.0",
+   "source": "https://github.com/wyzowl/sfx-kit/blob/92780e7ab0cdfb557497a988089c47f46e8c7412/sounds/pops/pop-small-in.wav"
+  },
+  {
+   "t": 12.999,
+   "kind": "pop",
+   "sample": "kit-pop-medium-in",
+   "license": "CC0-1.0",
+   "source": "https://github.com/wyzowl/sfx-kit/blob/92780e7ab0cdfb557497a988089c47f46e8c7412/sounds/pops/pop-medium-in.wav"
+  },
+  {
+   "t": 13.388,
+   "kind": "pop",
+   "sample": "kit-pop-small-bubble",
+   "license": "CC0-1.0",
+   "source": "https://github.com/wyzowl/sfx-kit/blob/92780e7ab0cdfb557497a988089c47f46e8c7412/sounds/pops/pop-small-bubble.wav"
+  },
+  {
+   "t": 13.776,
+   "kind": "pop",
+   "sample": "kit-pop-small-in",
+   "license": "CC0-1.0",
+   "source": "https://github.com/wyzowl/sfx-kit/blob/92780e7ab0cdfb557497a988089c47f46e8c7412/sounds/pops/pop-small-in.wav"
+  },
+  {
+   "t": 14.165,
+   "kind": "pop",
+   "sample": "kit-pop-medium-in",
+   "license": "CC0-1.0",
+   "source": "https://github.com/wyzowl/sfx-kit/blob/92780e7ab0cdfb557497a988089c47f46e8c7412/sounds/pops/pop-medium-in.wav"
+  },
+  {
+   "t": 14.554,
+   "kind": "pop",
+   "sample": "kit-pop-small-bubble",
+   "license": "CC0-1.0",
+   "source": "https://github.com/wyzowl/sfx-kit/blob/92780e7ab0cdfb557497a988089c47f46e8c7412/sounds/pops/pop-small-bubble.wav"
+  },
+  {
+   "t": 17.005,
+   "kind": "glitch",
+   "sample": "kit-digital-glitch-clear",
+   "license": "CC0-1.0",
+   "source": "https://github.com/wyzowl/sfx-kit/blob/92780e7ab0cdfb557497a988089c47f46e8c7412/sounds/digital/digital-glitch-clear.wav"
+  },
+  {
+   "t": 17.275,
+   "kind": "thud",
+   "sample": "kit-foley-wood-touch",
+   "license": "CC0-1.0",
+   "source": "https://github.com/wyzowl/sfx-kit/blob/92780e7ab0cdfb557497a988089c47f46e8c7412/sounds/foley/foley-wood-touch.wav"
+  },
+  {
+   "t": 17.625,
+   "kind": "impact",
+   "sample": "kit-impact-medium-hard",
+   "license": "CC0-1.0",
+   "source": "https://github.com/wyzowl/sfx-kit/blob/92780e7ab0cdfb557497a988089c47f46e8c7412/sounds/impacts/impact-medium-hard.wav"
+  },
+  {
+   "t": 21.795,
+   "kind": "whip",
+   "sample": "kit-swish-medium",
+   "license": "CC0-1.0",
+   "source": "https://github.com/wyzowl/sfx-kit/blob/92780e7ab0cdfb557497a988089c47f46e8c7412/sounds/swishes-and-zips/swish-medium.wav"
+  },
+  {
+   "t": 22.065,
+   "kind": "thud",
+   "sample": "kit-impact-light-soft",
+   "license": "CC0-1.0",
+   "source": "https://github.com/wyzowl/sfx-kit/blob/92780e7ab0cdfb557497a988089c47f46e8c7412/sounds/impacts/impact-light-soft.wav"
+  },
+  {
+   "t": 22.415,
+   "kind": "impact",
+   "sample": "kit-impact-heavy-firm",
+   "license": "CC0-1.0",
+   "source": "https://github.com/wyzowl/sfx-kit/blob/92780e7ab0cdfb557497a988089c47f46e8c7412/sounds/impacts/impact-heavy-firm.wav"
+  },
+  {
+   "t": 25.06,
+   "kind": "glitch",
+   "sample": "kit-digital-glitch-subtle",
+   "license": "CC0-1.0",
+   "source": "https://github.com/wyzowl/sfx-kit/blob/92780e7ab0cdfb557497a988089c47f46e8c7412/sounds/digital/digital-glitch-subtle.wav"
+  },
+  {
+   "t": 23.78,
+   "kind": "riser",
+   "sample": "kit-riser-1s-strong",
+   "license": "CC0-1.0",
+   "source": "https://github.com/wyzowl/sfx-kit/blob/92780e7ab0cdfb557497a988089c47f46e8c7412/sounds/risers-and-fallers/riser-1s-strong.wav"
+  },
+  {
+   "t": 25.23,
+   "kind": "boom",
+   "sample": "kit-boom-hit-strong",
+   "license": "CC0-1.0",
+   "source": "https://github.com/wyzowl/sfx-kit/blob/92780e7ab0cdfb557497a988089c47f46e8c7412/sounds/booms-and-bass/boom-hit-strong.wav"
+  },
+  {
+   "t": 27.66,
+   "kind": "slide",
+   "sample": "kit-foley-paper-slide",
+   "license": "CC0-1.0",
+   "source": "https://github.com/wyzowl/sfx-kit/blob/92780e7ab0cdfb557497a988089c47f46e8c7412/sounds/foley/foley-paper-slide.wav"
+  },
+  {
+   "t": 27.83,
+   "kind": "paper",
+   "sample": "kit-foley-paper-touch",
+   "license": "CC0-1.0",
+   "source": "https://github.com/wyzowl/sfx-kit/blob/92780e7ab0cdfb557497a988089c47f46e8c7412/sounds/foley/foley-paper-touch.wav"
+  },
+  {
+   "t": 33.101,
+   "kind": "whoosh",
+   "sample": "kit-whoosh-medium-medium",
+   "license": "CC0-1.0",
+   "source": "https://github.com/wyzowl/sfx-kit/blob/92780e7ab0cdfb557497a988089c47f46e8c7412/sounds/whooshes/whoosh-medium-medium.wav"
+  },
+  {
+   "t": 33.421,
+   "kind": "ticks",
+   "sample": "kit-data-countup-medium",
+   "license": "CC0-1.0",
+   "source": "https://github.com/wyzowl/sfx-kit/blob/92780e7ab0cdfb557497a988089c47f46e8c7412/sounds/data/data-countup-medium.wav"
+  },
+  {
+   "t": 34.671,
+   "kind": "thunk",
+   "sample": "kit-data-number-land",
+   "license": "CC0-1.0",
+   "source": "https://github.com/wyzowl/sfx-kit/blob/92780e7ab0cdfb557497a988089c47f46e8c7412/sounds/data/data-number-land.wav"
+  },
+  {
+   "t": 36.693,
+   "kind": "swell",
+   "sample": "kit-shimmer-medium-soft",
+   "license": "CC0-1.0",
+   "source": "https://github.com/wyzowl/sfx-kit/blob/92780e7ab0cdfb557497a988089c47f46e8c7412/sounds/shimmers/shimmer-medium-soft.wav"
+  },
+  {
+   "t": 36.863,
+   "kind": "paper",
+   "sample": "kit-props-page-turn",
+   "license": "CC0-1.0",
+   "source": "https://github.com/wyzowl/sfx-kit/blob/92780e7ab0cdfb557497a988089c47f46e8c7412/sounds/everyday-props/props-page-turn.wav"
+  },
+  {
+   "t": 40.104,
+   "kind": "zoomin",
+   "sample": "kit-move-zoom-in",
+   "license": "CC0-1.0",
+   "source": "https://github.com/wyzowl/sfx-kit/blob/92780e7ab0cdfb557497a988089c47f46e8c7412/sounds/bounce-spin-zoom/move-zoom-in.wav"
+  },
+  {
+   "t": 40.524,
+   "kind": "tap",
+   "sample": "kit-click-tap-soft",
+   "license": "CC0-1.0",
+   "source": "https://github.com/wyzowl/sfx-kit/blob/92780e7ab0cdfb557497a988089c47f46e8c7412/sounds/interface/click-tap-soft.wav"
+  },
+  {
+   "t": 47.367,
+   "kind": "slide",
+   "sample": "kit-foley-card-slide",
+   "license": "CC0-1.0",
+   "source": "https://github.com/wyzowl/sfx-kit/blob/92780e7ab0cdfb557497a988089c47f46e8c7412/sounds/foley/foley-card-slide.wav"
+  },
+  {
+   "t": 47.637,
+   "kind": "thud",
+   "sample": "ui-minimal-drop",
+   "license": "CC0-1.0",
+   "source": "https://github.com/romainsimon/uisfx/blob/9950fe66f993a6660dab9c2651dcbcd899ffd83b/packages/uisfx/sounds/minimal/drop.mp3"
+  },
+  {
+   "t": 47.987,
+   "kind": "impact",
+   "sample": "kit-impact-medium-firm",
+   "license": "CC0-1.0",
+   "source": "https://github.com/wyzowl/sfx-kit/blob/92780e7ab0cdfb557497a988089c47f46e8c7412/sounds/impacts/impact-medium-firm.wav"
+  },
+  {
+   "t": 52.851,
+   "kind": "whoosh",
+   "sample": "kit-whoosh-medium-soft",
+   "license": "CC0-1.0",
+   "source": "https://github.com/wyzowl/sfx-kit/blob/92780e7ab0cdfb557497a988089c47f46e8c7412/sounds/whooshes/whoosh-medium-soft.wav"
+  },
+  {
+   "t": 53.271,
+   "kind": "tap",
+   "sample": "ui-minimal-press",
+   "license": "CC0-1.0",
+   "source": "https://github.com/romainsimon/uisfx/blob/9950fe66f993a6660dab9c2651dcbcd899ffd83b/packages/uisfx/sounds/minimal/press.mp3"
+  },
+  {
+   "t": 55.341,
+   "kind": "swell",
+   "sample": "kit-shimmer-long-soft",
+   "license": "CC0-1.0",
+   "source": "https://github.com/wyzowl/sfx-kit/blob/92780e7ab0cdfb557497a988089c47f46e8c7412/sounds/shimmers/shimmer-long-soft.wav"
+  },
+  {
+   "t": 55.511,
+   "kind": "paper",
+   "sample": "kit-foley-paper-touch",
+   "license": "CC0-1.0",
+   "source": "https://github.com/wyzowl/sfx-kit/blob/92780e7ab0cdfb557497a988089c47f46e8c7412/sounds/foley/foley-paper-touch.wav"
+  },
+  {
+   "t": 57.99,
+   "kind": "highlight",
+   "sample": "kit-writing-highlighter",
+   "license": "CC0-1.0",
+   "source": "https://github.com/wyzowl/sfx-kit/blob/92780e7ab0cdfb557497a988089c47f46e8c7412/sounds/writing-and-drawing/writing-highlighter.wav"
+  },
+  {
+   "t": 57.09,
+   "kind": "zoomin",
+   "sample": "kit-move-zoom-in",
+   "license": "CC0-1.0",
+   "source": "https://github.com/wyzowl/sfx-kit/blob/92780e7ab0cdfb557497a988089c47f46e8c7412/sounds/bounce-spin-zoom/move-zoom-in.wav"
+  },
+  {
+   "t": 61.16,
+   "kind": "zoomin",
+   "sample": "kit-move-zoom-in",
+   "license": "CC0-1.0",
+   "source": "https://github.com/wyzowl/sfx-kit/blob/92780e7ab0cdfb557497a988089c47f46e8c7412/sounds/bounce-spin-zoom/move-zoom-in.wav"
+  },
+  {
+   "t": 61.68,
+   "kind": "scan",
+   "sample": "kit-digital-scan-clear",
+   "license": "CC0-1.0",
+   "source": "https://github.com/wyzowl/sfx-kit/blob/92780e7ab0cdfb557497a988089c47f46e8c7412/sounds/digital/digital-scan-clear.wav"
+  },
+  {
+   "t": 65.29,
+   "kind": "slide",
+   "sample": "kit-foley-wood-slide",
+   "license": "CC0-1.0",
+   "source": "https://github.com/wyzowl/sfx-kit/blob/92780e7ab0cdfb557497a988089c47f46e8c7412/sounds/foley/foley-wood-slide.wav"
+  },
+  {
+   "t": 65.56,
+   "kind": "thud",
+   "sample": "kit-foley-wood-touch",
+   "license": "CC0-1.0",
+   "source": "https://github.com/wyzowl/sfx-kit/blob/92780e7ab0cdfb557497a988089c47f46e8c7412/sounds/foley/foley-wood-touch.wav"
+  },
+  {
+   "t": 65.91,
+   "kind": "impact",
+   "sample": "kit-impact-medium-hard",
+   "license": "CC0-1.0",
+   "source": "https://github.com/wyzowl/sfx-kit/blob/92780e7ab0cdfb557497a988089c47f46e8c7412/sounds/impacts/impact-medium-hard.wav"
+  },
+  {
+   "t": 69.332,
+   "kind": "whoosh",
+   "sample": "kit-whoosh-slow-medium",
+   "license": "CC0-1.0",
+   "source": "https://github.com/wyzowl/sfx-kit/blob/92780e7ab0cdfb557497a988089c47f46e8c7412/sounds/whooshes/whoosh-slow-medium.wav"
+  },
+  {
+   "t": 69.752,
+   "kind": "tap",
+   "sample": "kit-click-tap-medium",
+   "license": "CC0-1.0",
+   "source": "https://github.com/wyzowl/sfx-kit/blob/92780e7ab0cdfb557497a988089c47f46e8c7412/sounds/interface/click-tap-medium.wav"
+  },
+  {
+   "t": 77.227,
+   "kind": "swell",
+   "sample": "kit-shimmer-medium-soft",
+   "license": "CC0-1.0",
+   "source": "https://github.com/wyzowl/sfx-kit/blob/92780e7ab0cdfb557497a988089c47f46e8c7412/sounds/shimmers/shimmer-medium-soft.wav"
+  },
+  {
+   "t": 77.397,
+   "kind": "paper",
+   "sample": "kit-props-page-turn",
+   "license": "CC0-1.0",
+   "source": "https://github.com/wyzowl/sfx-kit/blob/92780e7ab0cdfb557497a988089c47f46e8c7412/sounds/everyday-props/props-page-turn.wav"
+  },
+  {
+   "t": 80.996,
+   "kind": "highlight",
+   "sample": "kit-writing-highlighter",
+   "license": "CC0-1.0",
+   "source": "https://github.com/wyzowl/sfx-kit/blob/92780e7ab0cdfb557497a988089c47f46e8c7412/sounds/writing-and-drawing/writing-highlighter.wav"
+  },
+  {
+   "t": 80.096,
+   "kind": "zoomin",
+   "sample": "kit-move-zoom-in",
+   "license": "CC0-1.0",
+   "source": "https://github.com/wyzowl/sfx-kit/blob/92780e7ab0cdfb557497a988089c47f46e8c7412/sounds/bounce-spin-zoom/move-zoom-in.wav"
+  },
+  {
+   "t": 87.045,
+   "kind": "zoomin",
+   "sample": "kit-move-zoom-in",
+   "license": "CC0-1.0",
+   "source": "https://github.com/wyzowl/sfx-kit/blob/92780e7ab0cdfb557497a988089c47f46e8c7412/sounds/bounce-spin-zoom/move-zoom-in.wav"
+  },
+  {
+   "t": 87.315,
+   "kind": "thud",
+   "sample": "kit-impact-light-soft",
+   "license": "CC0-1.0",
+   "source": "https://github.com/wyzowl/sfx-kit/blob/92780e7ab0cdfb557497a988089c47f46e8c7412/sounds/impacts/impact-light-soft.wav"
+  },
+  {
+   "t": 87.665,
+   "kind": "impact",
+   "sample": "kit-impact-heavy-firm",
+   "license": "CC0-1.0",
+   "source": "https://github.com/wyzowl/sfx-kit/blob/92780e7ab0cdfb557497a988089c47f46e8c7412/sounds/impacts/impact-heavy-firm.wav"
+  },
+  {
+   "t": 93.724,
+   "kind": "slide",
+   "sample": "kit-foley-paper-slide",
+   "license": "CC0-1.0",
+   "source": "https://github.com/wyzowl/sfx-kit/blob/92780e7ab0cdfb557497a988089c47f46e8c7412/sounds/foley/foley-paper-slide.wav"
+  },
+  {
+   "t": 94.144,
+   "kind": "tap",
+   "sample": "kit-click-tap-soft",
+   "license": "CC0-1.0",
+   "source": "https://github.com/wyzowl/sfx-kit/blob/92780e7ab0cdfb557497a988089c47f46e8c7412/sounds/interface/click-tap-soft.wav"
+  },
+  {
+   "t": 98.046,
+   "kind": "whoosh",
+   "sample": "kit-whoosh-medium-medium",
+   "license": "CC0-1.0",
+   "source": "https://github.com/wyzowl/sfx-kit/blob/92780e7ab0cdfb557497a988089c47f46e8c7412/sounds/whooshes/whoosh-medium-medium.wav"
+  },
+  {
+   "t": 98.466,
+   "kind": "tap",
+   "sample": "ui-minimal-press",
+   "license": "CC0-1.0",
+   "source": "https://github.com/romainsimon/uisfx/blob/9950fe66f993a6660dab9c2651dcbcd899ffd83b/packages/uisfx/sounds/minimal/press.mp3"
+  },
+  {
+   "t": 106.549,
+   "kind": "glitch",
+   "sample": "kit-digital-scramble",
+   "license": "CC0-1.0",
+   "source": "https://github.com/wyzowl/sfx-kit/blob/92780e7ab0cdfb557497a988089c47f46e8c7412/sounds/digital/digital-scramble.wav"
+  },
+  {
+   "t": 105.269,
+   "kind": "riser",
+   "sample": "kit-riser-1s-soft",
+   "license": "CC0-1.0",
+   "source": "https://github.com/wyzowl/sfx-kit/blob/92780e7ab0cdfb557497a988089c47f46e8c7412/sounds/risers-and-fallers/riser-1s-soft.wav"
+  },
+  {
+   "t": 106.719,
+   "kind": "braam",
+   "sample": "opus-trailer-braam-hit",
+   "license": "CC0-1.0",
+   "source": "https://github.com/Tguntenaar/opus-sound-directory/blob/b2a5766693be325a4e608a64a5a8c10969968feb/public/assets/trailer-braam-hit/out.mp3"
+  },
+  {
+   "t": 109.149,
+   "kind": "swell",
+   "sample": "kit-shimmer-long-soft",
+   "license": "CC0-1.0",
+   "source": "https://github.com/wyzowl/sfx-kit/blob/92780e7ab0cdfb557497a988089c47f46e8c7412/sounds/shimmers/shimmer-long-soft.wav"
+  },
+  {
+   "t": 109.419,
+   "kind": "thud",
+   "sample": "ui-minimal-drop",
+   "license": "CC0-1.0",
+   "source": "https://github.com/romainsimon/uisfx/blob/9950fe66f993a6660dab9c2651dcbcd899ffd83b/packages/uisfx/sounds/minimal/drop.mp3"
+  },
+  {
+   "t": 109.769,
+   "kind": "impact",
+   "sample": "kit-impact-medium-firm",
+   "license": "CC0-1.0",
+   "source": "https://github.com/wyzowl/sfx-kit/blob/92780e7ab0cdfb557497a988089c47f46e8c7412/sounds/impacts/impact-medium-firm.wav"
+  },
+  {
+   "t": 112.34,
+   "kind": "swipe",
+   "sample": "kit-swipe-medium-soft",
+   "license": "CC0-1.0",
+   "source": "https://github.com/wyzowl/sfx-kit/blob/92780e7ab0cdfb557497a988089c47f46e8c7412/sounds/swipes/swipe-medium-soft.wav"
+  },
+  {
+   "t": 112.51,
+   "kind": "paper",
+   "sample": "kit-foley-paper-touch",
+   "license": "CC0-1.0",
+   "source": "https://github.com/wyzowl/sfx-kit/blob/92780e7ab0cdfb557497a988089c47f46e8c7412/sounds/foley/foley-paper-touch.wav"
+  },
+  {
+   "t": 114.171,
+   "kind": "highlight",
+   "sample": "kit-writing-highlighter",
+   "license": "CC0-1.0",
+   "source": "https://github.com/wyzowl/sfx-kit/blob/92780e7ab0cdfb557497a988089c47f46e8c7412/sounds/writing-and-drawing/writing-highlighter.wav"
+  },
+  {
+   "t": 113.271,
+   "kind": "zoomin",
+   "sample": "kit-move-zoom-in",
+   "license": "CC0-1.0",
+   "source": "https://github.com/wyzowl/sfx-kit/blob/92780e7ab0cdfb557497a988089c47f46e8c7412/sounds/bounce-spin-zoom/move-zoom-in.wav"
+  },
+  {
+   "t": 115.236,
+   "kind": "swipe",
+   "sample": "kit-swipe-fast-soft",
+   "license": "CC0-1.0",
+   "source": "https://github.com/wyzowl/sfx-kit/blob/92780e7ab0cdfb557497a988089c47f46e8c7412/sounds/swipes/swipe-fast-soft.wav"
+  },
+  {
+   "t": 115.656,
+   "kind": "tap",
+   "sample": "kit-click-tap-medium",
+   "license": "CC0-1.0",
+   "source": "https://github.com/wyzowl/sfx-kit/blob/92780e7ab0cdfb557497a988089c47f46e8c7412/sounds/interface/click-tap-medium.wav"
+  },
+  {
+   "t": 120.766,
+   "kind": "whoosh",
+   "sample": "kit-whoosh-medium-soft",
+   "license": "CC0-1.0",
+   "source": "https://github.com/wyzowl/sfx-kit/blob/92780e7ab0cdfb557497a988089c47f46e8c7412/sounds/whooshes/whoosh-medium-soft.wav"
+  },
+  {
+   "t": 120.986,
+   "kind": "notify",
+   "sample": "kit-notification-alert-soft",
+   "license": "CC0-1.0",
+   "source": "https://github.com/wyzowl/sfx-kit/blob/92780e7ab0cdfb557497a988089c47f46e8c7412/sounds/notifications/notification-alert-soft.wav"
+  },
+  {
+   "t": 126.983,
+   "kind": "swell",
+   "sample": "kit-shimmer-medium-soft",
+   "license": "CC0-1.0",
+   "source": "https://github.com/wyzowl/sfx-kit/blob/92780e7ab0cdfb557497a988089c47f46e8c7412/sounds/shimmers/shimmer-medium-soft.wav"
+  },
+  {
+   "t": 127.153,
+   "kind": "paper",
+   "sample": "kit-props-page-turn",
+   "license": "CC0-1.0",
+   "source": "https://github.com/wyzowl/sfx-kit/blob/92780e7ab0cdfb557497a988089c47f46e8c7412/sounds/everyday-props/props-page-turn.wav"
+  },
+  {
+   "t": 130.505,
+   "kind": "swipe",
+   "sample": "kit-swipe-medium-firm",
+   "license": "CC0-1.0",
+   "source": "https://github.com/wyzowl/sfx-kit/blob/92780e7ab0cdfb557497a988089c47f46e8c7412/sounds/swipes/swipe-medium-firm.wav"
+  },
+  {
+   "t": 130.925,
+   "kind": "tap",
+   "sample": "kit-click-tap-soft",
+   "license": "CC0-1.0",
+   "source": "https://github.com/wyzowl/sfx-kit/blob/92780e7ab0cdfb557497a988089c47f46e8c7412/sounds/interface/click-tap-soft.wav"
+  },
+  {
+   "t": 137.47,
+   "kind": "swipe",
+   "sample": "kit-swipe-medium-soft",
+   "license": "CC0-1.0",
+   "source": "https://github.com/wyzowl/sfx-kit/blob/92780e7ab0cdfb557497a988089c47f46e8c7412/sounds/swipes/swipe-medium-soft.wav"
+  },
+  {
+   "t": 137.64,
+   "kind": "paper",
+   "sample": "kit-foley-paper-touch",
+   "license": "CC0-1.0",
+   "source": "https://github.com/wyzowl/sfx-kit/blob/92780e7ab0cdfb557497a988089c47f46e8c7412/sounds/foley/foley-paper-touch.wav"
+  },
+  {
+   "t": 139.404,
+   "kind": "highlight",
+   "sample": "kit-writing-highlighter",
+   "license": "CC0-1.0",
+   "source": "https://github.com/wyzowl/sfx-kit/blob/92780e7ab0cdfb557497a988089c47f46e8c7412/sounds/writing-and-drawing/writing-highlighter.wav"
+  },
+  {
+   "t": 138.504,
+   "kind": "zoomin",
+   "sample": "kit-move-zoom-in",
+   "license": "CC0-1.0",
+   "source": "https://github.com/wyzowl/sfx-kit/blob/92780e7ab0cdfb557497a988089c47f46e8c7412/sounds/bounce-spin-zoom/move-zoom-in.wav"
+  },
+  {
+   "t": 140.735,
+   "kind": "whoosh",
+   "sample": "kit-whoosh-slow-medium",
+   "license": "CC0-1.0",
+   "source": "https://github.com/wyzowl/sfx-kit/blob/92780e7ab0cdfb557497a988089c47f46e8c7412/sounds/whooshes/whoosh-slow-medium.wav"
+  },
+  {
+   "t": 140.905,
+   "kind": "paper",
+   "sample": "kit-props-page-turn",
+   "license": "CC0-1.0",
+   "source": "https://github.com/wyzowl/sfx-kit/blob/92780e7ab0cdfb557497a988089c47f46e8c7412/sounds/everyday-props/props-page-turn.wav"
+  },
+  {
+   "t": 143.88,
+   "kind": "highlight",
+   "sample": "kit-writing-highlighter",
+   "license": "CC0-1.0",
+   "source": "https://github.com/wyzowl/sfx-kit/blob/92780e7ab0cdfb557497a988089c47f46e8c7412/sounds/writing-and-drawing/writing-highlighter.wav"
+  },
+  {
+   "t": 142.98,
+   "kind": "zoomin",
+   "sample": "kit-move-zoom-in",
+   "license": "CC0-1.0",
+   "source": "https://github.com/wyzowl/sfx-kit/blob/92780e7ab0cdfb557497a988089c47f46e8c7412/sounds/bounce-spin-zoom/move-zoom-in.wav"
+  },
+  {
+   "t": 148.323,
+   "kind": "swell",
+   "sample": "kit-shimmer-long-soft",
+   "license": "CC0-1.0",
+   "source": "https://github.com/wyzowl/sfx-kit/blob/92780e7ab0cdfb557497a988089c47f46e8c7412/sounds/shimmers/shimmer-long-soft.wav"
+  },
+  {
+   "t": 148.593,
+   "kind": "thud",
+   "sample": "kit-foley-wood-touch",
+   "license": "CC0-1.0",
+   "source": "https://github.com/wyzowl/sfx-kit/blob/92780e7ab0cdfb557497a988089c47f46e8c7412/sounds/foley/foley-wood-touch.wav"
+  },
+  {
+   "t": 148.943,
+   "kind": "impact",
+   "sample": "kit-impact-medium-hard",
+   "license": "CC0-1.0",
+   "source": "https://github.com/wyzowl/sfx-kit/blob/92780e7ab0cdfb557497a988089c47f46e8c7412/sounds/impacts/impact-medium-hard.wav"
+  },
+  {
+   "t": 154.905,
+   "kind": "swipe",
+   "sample": "kit-swipe-fast-soft",
+   "license": "CC0-1.0",
+   "source": "https://github.com/wyzowl/sfx-kit/blob/92780e7ab0cdfb557497a988089c47f46e8c7412/sounds/swipes/swipe-fast-soft.wav"
+  },
+  {
+   "t": 155.325,
+   "kind": "tap",
+   "sample": "ui-minimal-press",
+   "license": "CC0-1.0",
+   "source": "https://github.com/romainsimon/uisfx/blob/9950fe66f993a6660dab9c2651dcbcd899ffd83b/packages/uisfx/sounds/minimal/press.mp3"
+  },
+  {
+   "t": 162.314,
+   "kind": "swipe",
+   "sample": "kit-swipe-medium-firm",
+   "license": "CC0-1.0",
+   "source": "https://github.com/wyzowl/sfx-kit/blob/92780e7ab0cdfb557497a988089c47f46e8c7412/sounds/swipes/swipe-medium-firm.wav"
+  },
+  {
+   "t": 162.734,
+   "kind": "sparkle",
+   "sample": "kit-shimmer-short-sparkle",
+   "license": "CC0-1.0",
+   "source": "https://github.com/wyzowl/sfx-kit/blob/92780e7ab0cdfb557497a988089c47f46e8c7412/sounds/shimmers/shimmer-short-sparkle.wav"
+  },
+  {
+   "t": 165.977,
+   "kind": "whoosh",
+   "sample": "kit-whoosh-medium-medium",
+   "license": "CC0-1.0",
+   "source": "https://github.com/wyzowl/sfx-kit/blob/92780e7ab0cdfb557497a988089c47f46e8c7412/sounds/whooshes/whoosh-medium-medium.wav"
+  },
+  {
+   "t": 166.397,
+   "kind": "tap",
+   "sample": "kit-click-tap-medium",
+   "license": "CC0-1.0",
+   "source": "https://github.com/wyzowl/sfx-kit/blob/92780e7ab0cdfb557497a988089c47f46e8c7412/sounds/interface/click-tap-medium.wav"
+  },
+  {
+   "t": 172.404,
+   "kind": "swell",
+   "sample": "kit-shimmer-medium-soft",
+   "license": "CC0-1.0",
+   "source": "https://github.com/wyzowl/sfx-kit/blob/92780e7ab0cdfb557497a988089c47f46e8c7412/sounds/shimmers/shimmer-medium-soft.wav"
+  },
+  {
+   "t": 172.674,
+   "kind": "thud",
+   "sample": "kit-impact-light-soft",
+   "license": "CC0-1.0",
+   "source": "https://github.com/wyzowl/sfx-kit/blob/92780e7ab0cdfb557497a988089c47f46e8c7412/sounds/impacts/impact-light-soft.wav"
+  },
+  {
+   "t": 173.024,
+   "kind": "thud",
+   "sample": "ui-minimal-drop",
+   "license": "CC0-1.0",
+   "source": "https://github.com/romainsimon/uisfx/blob/9950fe66f993a6660dab9c2651dcbcd899ffd83b/packages/uisfx/sounds/minimal/drop.mp3"
+  },
+  {
+   "t": 173.374,
+   "kind": "impact",
+   "sample": "kit-impact-heavy-firm",
+   "license": "CC0-1.0",
+   "source": "https://github.com/wyzowl/sfx-kit/blob/92780e7ab0cdfb557497a988089c47f46e8c7412/sounds/impacts/impact-heavy-firm.wav"
+  },
+  {
+   "t": 178.872,
+   "kind": "glitch",
+   "sample": "kit-digital-glitch-clear",
+   "license": "CC0-1.0",
+   "source": "https://github.com/wyzowl/sfx-kit/blob/92780e7ab0cdfb557497a988089c47f46e8c7412/sounds/digital/digital-glitch-clear.wav"
+  },
+  {
+   "t": 177.592,
+   "kind": "riser",
+   "sample": "kit-riser-1s-strong",
+   "license": "CC0-1.0",
+   "source": "https://github.com/wyzowl/sfx-kit/blob/92780e7ab0cdfb557497a988089c47f46e8c7412/sounds/risers-and-fallers/riser-1s-strong.wav"
+  },
+  {
+   "t": 179.042,
+   "kind": "braam",
+   "sample": "opus-trailer-braam-hit",
+   "license": "CC0-1.0",
+   "source": "https://github.com/Tguntenaar/opus-sound-directory/blob/b2a5766693be325a4e608a64a5a8c10969968feb/public/assets/trailer-braam-hit/out.mp3"
+  },
+  {
+   "t": 181.472,
+   "kind": "whoosh",
+   "sample": "kit-whoosh-medium-soft",
+   "license": "CC0-1.0",
+   "source": "https://github.com/wyzowl/sfx-kit/blob/92780e7ab0cdfb557497a988089c47f46e8c7412/sounds/whooshes/whoosh-medium-soft.wav"
+  },
+  {
+   "t": 189.219,
+   "kind": "zoomin",
+   "sample": "kit-move-zoom-in",
+   "license": "CC0-1.0",
+   "source": "https://github.com/wyzowl/sfx-kit/blob/92780e7ab0cdfb557497a988089c47f46e8c7412/sounds/bounce-spin-zoom/move-zoom-in.wav"
+  },
+  {
+   "t": 189.539,
+   "kind": "blip",
+   "sample": "kit-digital-blip-clear",
+   "license": "CC0-1.0",
+   "source": "https://github.com/wyzowl/sfx-kit/blob/92780e7ab0cdfb557497a988089c47f46e8c7412/sounds/digital/digital-blip-clear.wav"
+  },
+  {
+   "t": 190.539,
+   "kind": "highlight",
+   "sample": "kit-writing-highlighter",
+   "license": "CC0-1.0",
+   "source": "https://github.com/wyzowl/sfx-kit/blob/92780e7ab0cdfb557497a988089c47f46e8c7412/sounds/writing-and-drawing/writing-highlighter.wav"
+  },
+  {
+   "t": 194.919,
+   "kind": "shutter",
+   "sample": "kit-mechanical-shutter-heavy",
+   "license": "CC0-1.0",
+   "source": "https://github.com/wyzowl/sfx-kit/blob/92780e7ab0cdfb557497a988089c47f46e8c7412/sounds/mechanical/mechanical-shutter-heavy.wav"
+  },
+  {
+   "t": 195.089,
+   "kind": "paper",
+   "sample": "kit-foley-paper-touch",
+   "license": "CC0-1.0",
+   "source": "https://github.com/wyzowl/sfx-kit/blob/92780e7ab0cdfb557497a988089c47f46e8c7412/sounds/foley/foley-paper-touch.wav"
+  },
+  {
+   "t": 200.619,
+   "kind": "slide",
+   "sample": "kit-foley-card-slide",
+   "license": "CC0-1.0",
+   "source": "https://github.com/wyzowl/sfx-kit/blob/92780e7ab0cdfb557497a988089c47f46e8c7412/sounds/foley/foley-card-slide.wav"
+  },
+  {
+   "t": 200.939,
+   "kind": "ticks",
+   "sample": "kit-data-countup-long",
+   "license": "CC0-1.0",
+   "source": "https://github.com/wyzowl/sfx-kit/blob/92780e7ab0cdfb557497a988089c47f46e8c7412/sounds/data/data-countup-long.wav"
+  },
+  {
+   "t": 202.189,
+   "kind": "thunk",
+   "sample": "kit-impact-light-firm",
+   "license": "CC0-1.0",
+   "source": "https://github.com/wyzowl/sfx-kit/blob/92780e7ab0cdfb557497a988089c47f46e8c7412/sounds/impacts/impact-light-firm.wav"
+  },
+  {
+   "t": 206.365,
+   "kind": "whip",
+   "sample": "kit-whoosh-fast-hard",
+   "license": "CC0-1.0",
+   "source": "https://github.com/wyzowl/sfx-kit/blob/92780e7ab0cdfb557497a988089c47f46e8c7412/sounds/whooshes/whoosh-fast-hard.wav"
+  },
+  {
+   "t": 206.785,
+   "kind": "tap",
+   "sample": "kit-click-tap-soft",
+   "license": "CC0-1.0",
+   "source": "https://github.com/wyzowl/sfx-kit/blob/92780e7ab0cdfb557497a988089c47f46e8c7412/sounds/interface/click-tap-soft.wav"
+  },
+  {
+   "t": 212.111,
+   "kind": "whoosh",
+   "sample": "kit-whoosh-slow-medium",
+   "license": "CC0-1.0",
+   "source": "https://github.com/wyzowl/sfx-kit/blob/92780e7ab0cdfb557497a988089c47f46e8c7412/sounds/whooshes/whoosh-slow-medium.wav"
+  },
+  {
+   "t": 212.531,
+   "kind": "tap",
+   "sample": "ui-minimal-press",
+   "license": "CC0-1.0",
+   "source": "https://github.com/romainsimon/uisfx/blob/9950fe66f993a6660dab9c2651dcbcd899ffd83b/packages/uisfx/sounds/minimal/press.mp3"
+  },
+  {
+   "t": 218.249,
+   "kind": "zoomin",
+   "sample": "kit-move-zoom-in",
+   "license": "CC0-1.0",
+   "source": "https://github.com/wyzowl/sfx-kit/blob/92780e7ab0cdfb557497a988089c47f46e8c7412/sounds/bounce-spin-zoom/move-zoom-in.wav"
+  },
+  {
+   "t": 218.569,
+   "kind": "blip",
+   "sample": "kit-digital-blip-subtle",
+   "license": "CC0-1.0",
+   "source": "https://github.com/wyzowl/sfx-kit/blob/92780e7ab0cdfb557497a988089c47f46e8c7412/sounds/digital/digital-blip-subtle.wav"
+  },
+  {
+   "t": 218.749,
+   "kind": "blip",
+   "sample": "ui-minimal-focus",
+   "license": "CC0-1.0",
+   "source": "https://github.com/romainsimon/uisfx/blob/9950fe66f993a6660dab9c2651dcbcd899ffd83b/packages/uisfx/sounds/minimal/focus.mp3"
+  },
+  {
+   "t": 219.569,
+   "kind": "highlight",
+   "sample": "kit-writing-highlighter",
+   "license": "CC0-1.0",
+   "source": "https://github.com/wyzowl/sfx-kit/blob/92780e7ab0cdfb557497a988089c47f46e8c7412/sounds/writing-and-drawing/writing-highlighter.wav"
+  },
+  {
+   "t": 221.659,
+   "kind": "shutter",
+   "sample": "opus-ui-camera-shutter",
+   "license": "CC0-1.0",
+   "source": "https://github.com/Tguntenaar/opus-sound-directory/blob/b2a5766693be325a4e608a64a5a8c10969968feb/public/assets/ui-camera-shutter/out.mp3"
+  },
+  {
+   "t": 221.879,
+   "kind": "notify",
+   "sample": "kit-notification-attention-soft",
+   "license": "CC0-1.0",
+   "source": "https://github.com/wyzowl/sfx-kit/blob/92780e7ab0cdfb557497a988089c47f46e8c7412/sounds/notifications/notification-attention-soft.wav"
+  },
+  {
+   "t": 225.069,
+   "kind": "slide",
+   "sample": "kit-foley-wood-slide",
+   "license": "CC0-1.0",
+   "source": "https://github.com/wyzowl/sfx-kit/blob/92780e7ab0cdfb557497a988089c47f46e8c7412/sounds/foley/foley-wood-slide.wav"
+  },
+  {
+   "t": 225.239,
+   "kind": "switch",
+   "sample": "kit-mechanical-switch-light",
+   "license": "CC0-1.0",
+   "source": "https://github.com/wyzowl/sfx-kit/blob/92780e7ab0cdfb557497a988089c47f46e8c7412/sounds/mechanical/mechanical-switch-light.wav"
+  },
+  {
+   "t": 225.289,
+   "kind": "tape",
+   "sample": "kit-props-tape",
+   "license": "CC0-1.0",
+   "source": "https://github.com/wyzowl/sfx-kit/blob/92780e7ab0cdfb557497a988089c47f46e8c7412/sounds/everyday-props/props-tape.wav"
+  },
+  {
+   "t": 228.479,
+   "kind": "whip",
+   "sample": "kit-whoosh-fast-medium",
+   "license": "CC0-1.0",
+   "source": "https://github.com/wyzowl/sfx-kit/blob/92780e7ab0cdfb557497a988089c47f46e8c7412/sounds/whooshes/whoosh-fast-medium.wav"
+  },
+  {
+   "t": 228.699,
+   "kind": "notify",
+   "sample": "ui-minimal-info",
+   "license": "CC0-1.0",
+   "source": "https://github.com/romainsimon/uisfx/blob/9950fe66f993a6660dab9c2651dcbcd899ffd83b/packages/uisfx/sounds/minimal/info.mp3"
+  },
+  {
+   "t": 231.048,
+   "kind": "whoosh",
+   "sample": "kit-whoosh-medium-medium",
+   "license": "CC0-1.0",
+   "source": "https://github.com/wyzowl/sfx-kit/blob/92780e7ab0cdfb557497a988089c47f46e8c7412/sounds/whooshes/whoosh-medium-medium.wav"
+  },
+  {
+   "t": 231.368,
+   "kind": "ticks",
+   "sample": "kit-data-countup-medium",
+   "license": "CC0-1.0",
+   "source": "https://github.com/wyzowl/sfx-kit/blob/92780e7ab0cdfb557497a988089c47f46e8c7412/sounds/data/data-countup-medium.wav"
+  },
+  {
+   "t": 232.618,
+   "kind": "thunk",
+   "sample": "kit-data-number-land",
+   "license": "CC0-1.0",
+   "source": "https://github.com/wyzowl/sfx-kit/blob/92780e7ab0cdfb557497a988089c47f46e8c7412/sounds/data/data-number-land.wav"
+  },
+  {
+   "t": 234.532,
+   "kind": "zoomin",
+   "sample": "kit-move-zoom-in",
+   "license": "CC0-1.0",
+   "source": "https://github.com/wyzowl/sfx-kit/blob/92780e7ab0cdfb557497a988089c47f46e8c7412/sounds/bounce-spin-zoom/move-zoom-in.wav"
+  },
+  {
+   "t": 234.852,
+   "kind": "ticks",
+   "sample": "kit-data-countup-long",
+   "license": "CC0-1.0",
+   "source": "https://github.com/wyzowl/sfx-kit/blob/92780e7ab0cdfb557497a988089c47f46e8c7412/sounds/data/data-countup-long.wav"
+  },
+  {
+   "t": 236.102,
+   "kind": "thunk",
+   "sample": "kit-impact-light-firm",
+   "license": "CC0-1.0",
+   "source": "https://github.com/wyzowl/sfx-kit/blob/92780e7ab0cdfb557497a988089c47f46e8c7412/sounds/impacts/impact-light-firm.wav"
+  },
+  {
+   "t": 240.229,
+   "kind": "shutter",
+   "sample": "kit-mechanical-shutter-light",
+   "license": "CC0-1.0",
+   "source": "https://github.com/wyzowl/sfx-kit/blob/92780e7ab0cdfb557497a988089c47f46e8c7412/sounds/mechanical/mechanical-shutter-light.wav"
+  },
+  {
+   "t": 240.449,
+   "kind": "notify",
+   "sample": "kit-notification-alert-soft",
+   "license": "CC0-1.0",
+   "source": "https://github.com/wyzowl/sfx-kit/blob/92780e7ab0cdfb557497a988089c47f46e8c7412/sounds/notifications/notification-alert-soft.wav"
+  },
+  {
+   "t": 243.195,
+   "kind": "slide",
+   "sample": "kit-foley-paper-slide",
+   "license": "CC0-1.0",
+   "source": "https://github.com/wyzowl/sfx-kit/blob/92780e7ab0cdfb557497a988089c47f46e8c7412/sounds/foley/foley-paper-slide.wav"
+  },
+  {
+   "t": 243.615,
+   "kind": "tap",
+   "sample": "kit-click-tap-medium",
+   "license": "CC0-1.0",
+   "source": "https://github.com/wyzowl/sfx-kit/blob/92780e7ab0cdfb557497a988089c47f46e8c7412/sounds/interface/click-tap-medium.wav"
+  },
+  {
+   "t": 249.465,
+   "kind": "whip",
+   "sample": "kit-swish-medium",
+   "license": "CC0-1.0",
+   "source": "https://github.com/wyzowl/sfx-kit/blob/92780e7ab0cdfb557497a988089c47f46e8c7412/sounds/swishes-and-zips/swish-medium.wav"
+  },
+  {
+   "t": 250.185,
+   "kind": "tick",
+   "sample": "kit-data-tick",
+   "license": "CC0-1.0",
+   "source": "https://github.com/wyzowl/sfx-kit/blob/92780e7ab0cdfb557497a988089c47f46e8c7412/sounds/data/data-tick.wav"
+  },
+  {
+   "t": 250.255,
+   "kind": "tick",
+   "sample": "kit-click-tap-soft",
+   "license": "CC0-1.0",
+   "source": "https://github.com/wyzowl/sfx-kit/blob/92780e7ab0cdfb557497a988089c47f46e8c7412/sounds/interface/click-tap-soft.wav"
+  },
+  {
+   "t": 250.325,
+   "kind": "tick",
+   "sample": "kit-data-tick",
+   "license": "CC0-1.0",
+   "source": "https://github.com/wyzowl/sfx-kit/blob/92780e7ab0cdfb557497a988089c47f46e8c7412/sounds/data/data-tick.wav"
+  },
+  {
+   "t": 250.395,
+   "kind": "tick",
+   "sample": "kit-click-tap-soft",
+   "license": "CC0-1.0",
+   "source": "https://github.com/wyzowl/sfx-kit/blob/92780e7ab0cdfb557497a988089c47f46e8c7412/sounds/interface/click-tap-soft.wav"
+  },
+  {
+   "t": 250.465,
+   "kind": "tick",
+   "sample": "kit-data-tick",
+   "license": "CC0-1.0",
+   "source": "https://github.com/wyzowl/sfx-kit/blob/92780e7ab0cdfb557497a988089c47f46e8c7412/sounds/data/data-tick.wav"
+  },
+  {
+   "t": 250.535,
+   "kind": "tick",
+   "sample": "kit-click-tap-soft",
+   "license": "CC0-1.0",
+   "source": "https://github.com/wyzowl/sfx-kit/blob/92780e7ab0cdfb557497a988089c47f46e8c7412/sounds/interface/click-tap-soft.wav"
+  },
+  {
+   "t": 250.605,
+   "kind": "tick",
+   "sample": "kit-data-tick",
+   "license": "CC0-1.0",
+   "source": "https://github.com/wyzowl/sfx-kit/blob/92780e7ab0cdfb557497a988089c47f46e8c7412/sounds/data/data-tick.wav"
+  },
+  {
+   "t": 250.675,
+   "kind": "tick",
+   "sample": "kit-click-tap-soft",
+   "license": "CC0-1.0",
+   "source": "https://github.com/wyzowl/sfx-kit/blob/92780e7ab0cdfb557497a988089c47f46e8c7412/sounds/interface/click-tap-soft.wav"
+  },
+  {
+   "t": 250.745,
+   "kind": "tick",
+   "sample": "kit-data-tick",
+   "license": "CC0-1.0",
+   "source": "https://github.com/wyzowl/sfx-kit/blob/92780e7ab0cdfb557497a988089c47f46e8c7412/sounds/data/data-tick.wav"
+  },
+  {
+   "t": 250.815,
+   "kind": "tick",
+   "sample": "kit-click-tap-soft",
+   "license": "CC0-1.0",
+   "source": "https://github.com/wyzowl/sfx-kit/blob/92780e7ab0cdfb557497a988089c47f46e8c7412/sounds/interface/click-tap-soft.wav"
+  },
+  {
+   "t": 250.885,
+   "kind": "tick",
+   "sample": "kit-data-tick",
+   "license": "CC0-1.0",
+   "source": "https://github.com/wyzowl/sfx-kit/blob/92780e7ab0cdfb557497a988089c47f46e8c7412/sounds/data/data-tick.wav"
+  },
+  {
+   "t": 250.955,
+   "kind": "tick",
+   "sample": "kit-click-tap-soft",
+   "license": "CC0-1.0",
+   "source": "https://github.com/wyzowl/sfx-kit/blob/92780e7ab0cdfb557497a988089c47f46e8c7412/sounds/interface/click-tap-soft.wav"
+  },
+  {
+   "t": 251.025,
+   "kind": "tick",
+   "sample": "kit-data-tick",
+   "license": "CC0-1.0",
+   "source": "https://github.com/wyzowl/sfx-kit/blob/92780e7ab0cdfb557497a988089c47f46e8c7412/sounds/data/data-tick.wav"
+  },
+  {
+   "t": 251.095,
+   "kind": "tick",
+   "sample": "kit-click-tap-soft",
+   "license": "CC0-1.0",
+   "source": "https://github.com/wyzowl/sfx-kit/blob/92780e7ab0cdfb557497a988089c47f46e8c7412/sounds/interface/click-tap-soft.wav"
+  },
+  {
+   "t": 251.165,
+   "kind": "tick",
+   "sample": "kit-data-tick",
+   "license": "CC0-1.0",
+   "source": "https://github.com/wyzowl/sfx-kit/blob/92780e7ab0cdfb557497a988089c47f46e8c7412/sounds/data/data-tick.wav"
+  },
+  {
+   "t": 251.235,
+   "kind": "tick",
+   "sample": "kit-click-tap-soft",
+   "license": "CC0-1.0",
+   "source": "https://github.com/wyzowl/sfx-kit/blob/92780e7ab0cdfb557497a988089c47f46e8c7412/sounds/interface/click-tap-soft.wav"
+  },
+  {
+   "t": 251.305,
+   "kind": "tick",
+   "sample": "kit-data-tick",
+   "license": "CC0-1.0",
+   "source": "https://github.com/wyzowl/sfx-kit/blob/92780e7ab0cdfb557497a988089c47f46e8c7412/sounds/data/data-tick.wav"
+  },
+  {
+   "t": 251.475,
+   "kind": "stinger",
+   "sample": "opus-drop-whoosh-stinger",
+   "license": "CC0-1.0",
+   "source": "https://github.com/Tguntenaar/opus-sound-directory/blob/b2a5766693be325a4e608a64a5a8c10969968feb/public/assets/drop-whoosh-stinger/out.mp3"
+  },
+  {
+   "t": 254.083,
+   "kind": "whoosh",
+   "sample": "kit-whoosh-medium-soft",
+   "license": "CC0-1.0",
+   "source": "https://github.com/wyzowl/sfx-kit/blob/92780e7ab0cdfb557497a988089c47f46e8c7412/sounds/whooshes/whoosh-medium-soft.wav"
+  },
+  {
+   "t": 254.303,
+   "kind": "whoosh",
+   "sample": "kit-whoosh-slow-medium",
+   "license": "CC0-1.0",
+   "source": "https://github.com/wyzowl/sfx-kit/blob/92780e7ab0cdfb557497a988089c47f46e8c7412/sounds/whooshes/whoosh-slow-medium.wav"
+  },
+  {
+   "t": 255.053,
+   "kind": "snap",
+   "sample": "kit-click-snap-firm",
+   "license": "CC0-1.0",
+   "source": "https://github.com/wyzowl/sfx-kit/blob/92780e7ab0cdfb557497a988089c47f46e8c7412/sounds/interface/click-snap-firm.wav"
+  },
+  {
+   "t": 259.613,
+   "kind": "zoomin",
+   "sample": "kit-move-zoom-in",
+   "license": "CC0-1.0",
+   "source": "https://github.com/wyzowl/sfx-kit/blob/92780e7ab0cdfb557497a988089c47f46e8c7412/sounds/bounce-spin-zoom/move-zoom-in.wav"
+  },
+  {
+   "t": 259.933,
+   "kind": "ticks",
+   "sample": "kit-data-countup-medium",
+   "license": "CC0-1.0",
+   "source": "https://github.com/wyzowl/sfx-kit/blob/92780e7ab0cdfb557497a988089c47f46e8c7412/sounds/data/data-countup-medium.wav"
+  },
+  {
+   "t": 261.183,
+   "kind": "thunk",
+   "sample": "kit-data-number-land",
+   "license": "CC0-1.0",
+   "source": "https://github.com/wyzowl/sfx-kit/blob/92780e7ab0cdfb557497a988089c47f46e8c7412/sounds/data/data-number-land.wav"
+  },
+  {
+   "t": 263.349,
+   "kind": "shutter",
+   "sample": "kit-mechanical-shutter-heavy",
+   "license": "CC0-1.0",
+   "source": "https://github.com/wyzowl/sfx-kit/blob/92780e7ab0cdfb557497a988089c47f46e8c7412/sounds/mechanical/mechanical-shutter-heavy.wav"
+  },
+  {
+   "t": 263.519,
+   "kind": "switch",
+   "sample": "kit-mechanical-switch-heavy",
+   "license": "CC0-1.0",
+   "source": "https://github.com/wyzowl/sfx-kit/blob/92780e7ab0cdfb557497a988089c47f46e8c7412/sounds/mechanical/mechanical-switch-heavy.wav"
+  },
+  {
+   "t": 263.569,
+   "kind": "tape",
+   "sample": "kit-props-tape",
+   "license": "CC0-1.0",
+   "source": "https://github.com/wyzowl/sfx-kit/blob/92780e7ab0cdfb557497a988089c47f46e8c7412/sounds/everyday-props/props-tape.wav"
+  },
+  {
+   "t": 267.084,
+   "kind": "slide",
+   "sample": "kit-foley-card-slide",
+   "license": "CC0-1.0",
+   "source": "https://github.com/wyzowl/sfx-kit/blob/92780e7ab0cdfb557497a988089c47f46e8c7412/sounds/foley/foley-card-slide.wav"
+  },
+  {
+   "t": 267.254,
+   "kind": "paper",
+   "sample": "kit-props-page-turn",
+   "license": "CC0-1.0",
+   "source": "https://github.com/wyzowl/sfx-kit/blob/92780e7ab0cdfb557497a988089c47f46e8c7412/sounds/everyday-props/props-page-turn.wav"
+  },
+  {
+   "t": 269.692,
+   "kind": "highlight",
+   "sample": "kit-writing-highlighter",
+   "license": "CC0-1.0",
+   "source": "https://github.com/wyzowl/sfx-kit/blob/92780e7ab0cdfb557497a988089c47f46e8c7412/sounds/writing-and-drawing/writing-highlighter.wav"
+  },
+  {
+   "t": 268.792,
+   "kind": "zoomin",
+   "sample": "kit-move-zoom-in",
+   "license": "CC0-1.0",
+   "source": "https://github.com/wyzowl/sfx-kit/blob/92780e7ab0cdfb557497a988089c47f46e8c7412/sounds/bounce-spin-zoom/move-zoom-in.wav"
+  },
+  {
+   "t": 272.755,
+   "kind": "whip",
+   "sample": "kit-whoosh-fast-hard",
+   "license": "CC0-1.0",
+   "source": "https://github.com/wyzowl/sfx-kit/blob/92780e7ab0cdfb557497a988089c47f46e8c7412/sounds/whooshes/whoosh-fast-hard.wav"
+  },
+  {
+   "t": 273.025,
+   "kind": "impact",
+   "sample": "kit-impact-medium-firm",
+   "license": "CC0-1.0",
+   "source": "https://github.com/wyzowl/sfx-kit/blob/92780e7ab0cdfb557497a988089c47f46e8c7412/sounds/impacts/impact-medium-firm.wav"
+  },
+  {
+   "t": 273.375,
+   "kind": "thud",
+   "sample": "kit-foley-wood-touch",
+   "license": "CC0-1.0",
+   "source": "https://github.com/wyzowl/sfx-kit/blob/92780e7ab0cdfb557497a988089c47f46e8c7412/sounds/foley/foley-wood-touch.wav"
+  },
+  {
+   "t": 280.833,
+   "kind": "whoosh",
+   "sample": "kit-whoosh-medium-medium",
+   "license": "CC0-1.0",
+   "source": "https://github.com/wyzowl/sfx-kit/blob/92780e7ab0cdfb557497a988089c47f46e8c7412/sounds/whooshes/whoosh-medium-medium.wav"
+  },
+  {
+   "t": 281.103,
+   "kind": "thud",
+   "sample": "kit-impact-light-soft",
+   "license": "CC0-1.0",
+   "source": "https://github.com/wyzowl/sfx-kit/blob/92780e7ab0cdfb557497a988089c47f46e8c7412/sounds/impacts/impact-light-soft.wav"
+  },
+  {
+   "t": 281.453,
+   "kind": "impact",
+   "sample": "kit-impact-medium-hard",
+   "license": "CC0-1.0",
+   "source": "https://github.com/wyzowl/sfx-kit/blob/92780e7ab0cdfb557497a988089c47f46e8c7412/sounds/impacts/impact-medium-hard.wav"
+  },
+  {
+   "t": 290.066,
+   "kind": "zoomin",
+   "sample": "kit-move-zoom-in",
+   "license": "CC0-1.0",
+   "source": "https://github.com/wyzowl/sfx-kit/blob/92780e7ab0cdfb557497a988089c47f46e8c7412/sounds/bounce-spin-zoom/move-zoom-in.wav"
+  },
+  {
+   "t": 290.236,
+   "kind": "paper",
+   "sample": "kit-foley-paper-touch",
+   "license": "CC0-1.0",
+   "source": "https://github.com/wyzowl/sfx-kit/blob/92780e7ab0cdfb557497a988089c47f46e8c7412/sounds/foley/foley-paper-touch.wav"
+  },
+  {
+   "t": 294.126,
+   "kind": "shutter",
+   "sample": "opus-ui-camera-shutter",
+   "license": "CC0-1.0",
+   "source": "https://github.com/Tguntenaar/opus-sound-directory/blob/b2a5766693be325a4e608a64a5a8c10969968feb/public/assets/ui-camera-shutter/out.mp3"
+  },
+  {
+   "t": 294.296,
+   "kind": "paper",
+   "sample": "kit-props-page-turn",
+   "license": "CC0-1.0",
+   "source": "https://github.com/wyzowl/sfx-kit/blob/92780e7ab0cdfb557497a988089c47f46e8c7412/sounds/everyday-props/props-page-turn.wav"
+  },
+  {
+   "t": 299.922,
+   "kind": "slide",
+   "sample": "kit-foley-wood-slide",
+   "license": "CC0-1.0",
+   "source": "https://github.com/wyzowl/sfx-kit/blob/92780e7ab0cdfb557497a988089c47f46e8c7412/sounds/foley/foley-wood-slide.wav"
+  },
+  {
+   "t": 300.092,
+   "kind": "switch",
+   "sample": "kit-mechanical-switch-light",
+   "license": "CC0-1.0",
+   "source": "https://github.com/wyzowl/sfx-kit/blob/92780e7ab0cdfb557497a988089c47f46e8c7412/sounds/mechanical/mechanical-switch-light.wav"
+  },
+  {
+   "t": 300.142,
+   "kind": "tape",
+   "sample": "kit-props-tape",
+   "license": "CC0-1.0",
+   "source": "https://github.com/wyzowl/sfx-kit/blob/92780e7ab0cdfb557497a988089c47f46e8c7412/sounds/everyday-props/props-tape.wav"
+  },
+  {
+   "t": 305.292,
+   "kind": "whip",
+   "sample": "kit-whoosh-fast-medium",
+   "license": "CC0-1.0",
+   "source": "https://github.com/wyzowl/sfx-kit/blob/92780e7ab0cdfb557497a988089c47f46e8c7412/sounds/whooshes/whoosh-fast-medium.wav"
+  },
+  {
+   "t": 305.612,
+   "kind": "blip",
+   "sample": "kit-digital-blip-clear",
+   "license": "CC0-1.0",
+   "source": "https://github.com/wyzowl/sfx-kit/blob/92780e7ab0cdfb557497a988089c47f46e8c7412/sounds/digital/digital-blip-clear.wav"
+  },
+  {
+   "t": 305.792,
+   "kind": "blip",
+   "sample": "kit-digital-blip-subtle",
+   "license": "CC0-1.0",
+   "source": "https://github.com/wyzowl/sfx-kit/blob/92780e7ab0cdfb557497a988089c47f46e8c7412/sounds/digital/digital-blip-subtle.wav"
+  },
+  {
+   "t": 305.972,
+   "kind": "blip",
+   "sample": "ui-minimal-focus",
+   "license": "CC0-1.0",
+   "source": "https://github.com/romainsimon/uisfx/blob/9950fe66f993a6660dab9c2651dcbcd899ffd83b/packages/uisfx/sounds/minimal/focus.mp3"
+  },
+  {
+   "t": 306.612,
+   "kind": "highlight",
+   "sample": "kit-writing-highlighter",
+   "license": "CC0-1.0",
+   "source": "https://github.com/wyzowl/sfx-kit/blob/92780e7ab0cdfb557497a988089c47f46e8c7412/sounds/writing-and-drawing/writing-highlighter.wav"
+  },
+  {
+   "t": 313.145,
+   "kind": "whoosh",
+   "sample": "kit-whoosh-medium-soft",
+   "license": "CC0-1.0",
+   "source": "https://github.com/wyzowl/sfx-kit/blob/92780e7ab0cdfb557497a988089c47f46e8c7412/sounds/whooshes/whoosh-medium-soft.wav"
+  },
+  {
+   "t": 313.565,
+   "kind": "tap",
+   "sample": "kit-click-tap-soft",
+   "license": "CC0-1.0",
+   "source": "https://github.com/wyzowl/sfx-kit/blob/92780e7ab0cdfb557497a988089c47f46e8c7412/sounds/interface/click-tap-soft.wav"
+  },
+  {
+   "t": 319.286,
+   "kind": "zoomin",
+   "sample": "kit-move-zoom-in",
+   "license": "CC0-1.0",
+   "source": "https://github.com/wyzowl/sfx-kit/blob/92780e7ab0cdfb557497a988089c47f46e8c7412/sounds/bounce-spin-zoom/move-zoom-in.wav"
+  },
+  {
+   "t": 319.706,
+   "kind": "tap",
+   "sample": "ui-minimal-press",
+   "license": "CC0-1.0",
+   "source": "https://github.com/romainsimon/uisfx/blob/9950fe66f993a6660dab9c2651dcbcd899ffd83b/packages/uisfx/sounds/minimal/press.mp3"
+  },
+  {
+   "t": 322.744,
+   "kind": "shutter",
+   "sample": "kit-mechanical-shutter-light",
+   "license": "CC0-1.0",
+   "source": "https://github.com/wyzowl/sfx-kit/blob/92780e7ab0cdfb557497a988089c47f46e8c7412/sounds/mechanical/mechanical-shutter-light.wav"
+  },
+  {
+   "t": 323.164,
+   "kind": "tap",
+   "sample": "kit-click-tap-medium",
+   "license": "CC0-1.0",
+   "source": "https://github.com/wyzowl/sfx-kit/blob/92780e7ab0cdfb557497a988089c47f46e8c7412/sounds/interface/click-tap-medium.wav"
+  },
+  {
+   "t": 327.576,
+   "kind": "slide",
+   "sample": "kit-foley-paper-slide",
+   "license": "CC0-1.0",
+   "source": "https://github.com/wyzowl/sfx-kit/blob/92780e7ab0cdfb557497a988089c47f46e8c7412/sounds/foley/foley-paper-slide.wav"
+  },
+  {
+   "t": 327.896,
+   "kind": "blip",
+   "sample": "kit-digital-blip-clear",
+   "license": "CC0-1.0",
+   "source": "https://github.com/wyzowl/sfx-kit/blob/92780e7ab0cdfb557497a988089c47f46e8c7412/sounds/digital/digital-blip-clear.wav"
+  },
+  {
+   "t": 328.076,
+   "kind": "blip",
+   "sample": "kit-digital-blip-subtle",
+   "license": "CC0-1.0",
+   "source": "https://github.com/wyzowl/sfx-kit/blob/92780e7ab0cdfb557497a988089c47f46e8c7412/sounds/digital/digital-blip-subtle.wav"
+  },
+  {
+   "t": 328.256,
+   "kind": "blip",
+   "sample": "ui-minimal-focus",
+   "license": "CC0-1.0",
+   "source": "https://github.com/romainsimon/uisfx/blob/9950fe66f993a6660dab9c2651dcbcd899ffd83b/packages/uisfx/sounds/minimal/focus.mp3"
+  },
+  {
+   "t": 328.436,
+   "kind": "blip",
+   "sample": "kit-digital-blip-clear",
+   "license": "CC0-1.0",
+   "source": "https://github.com/wyzowl/sfx-kit/blob/92780e7ab0cdfb557497a988089c47f46e8c7412/sounds/digital/digital-blip-clear.wav"
+  },
+  {
+   "t": 328.616,
+   "kind": "blip",
+   "sample": "kit-digital-blip-subtle",
+   "license": "CC0-1.0",
+   "source": "https://github.com/wyzowl/sfx-kit/blob/92780e7ab0cdfb557497a988089c47f46e8c7412/sounds/digital/digital-blip-subtle.wav"
+  },
+  {
+   "t": 328.896,
+   "kind": "highlight",
+   "sample": "kit-writing-highlighter",
+   "license": "CC0-1.0",
+   "source": "https://github.com/wyzowl/sfx-kit/blob/92780e7ab0cdfb557497a988089c47f46e8c7412/sounds/writing-and-drawing/writing-highlighter.wav"
+  },
+  {
+   "t": 333.979,
+   "kind": "whip",
+   "sample": "kit-swish-medium",
+   "license": "CC0-1.0",
+   "source": "https://github.com/wyzowl/sfx-kit/blob/92780e7ab0cdfb557497a988089c47f46e8c7412/sounds/swishes-and-zips/swish-medium.wav"
+  },
+  {
+   "t": 334.599,
+   "kind": "stamp",
+   "sample": "kit-impact-medium-firm",
+   "license": "CC0-1.0",
+   "source": "https://github.com/wyzowl/sfx-kit/blob/92780e7ab0cdfb557497a988089c47f46e8c7412/sounds/impacts/impact-medium-firm.wav"
+  },
+  {
+   "t": 335.505,
+   "kind": "stamp",
+   "sample": "kit-mechanical-latch-heavy",
+   "license": "CC0-1.0",
+   "source": "https://github.com/wyzowl/sfx-kit/blob/92780e7ab0cdfb557497a988089c47f46e8c7412/sounds/mechanical/mechanical-latch-heavy.wav"
+  },
+  {
+   "t": 336.41,
+   "kind": "stamp",
+   "sample": "kit-impact-medium-firm",
+   "license": "CC0-1.0",
+   "source": "https://github.com/wyzowl/sfx-kit/blob/92780e7ab0cdfb557497a988089c47f46e8c7412/sounds/impacts/impact-medium-firm.wav"
+  },
+  {
+   "t": 337.315,
+   "kind": "stamp",
+   "sample": "kit-mechanical-latch-heavy",
+   "license": "CC0-1.0",
+   "source": "https://github.com/wyzowl/sfx-kit/blob/92780e7ab0cdfb557497a988089c47f46e8c7412/sounds/mechanical/mechanical-latch-heavy.wav"
+  },
+  {
+   "t": 338.601,
+   "kind": "whoosh",
+   "sample": "kit-whoosh-slow-medium",
+   "license": "CC0-1.0",
+   "source": "https://github.com/wyzowl/sfx-kit/blob/92780e7ab0cdfb557497a988089c47f46e8c7412/sounds/whooshes/whoosh-slow-medium.wav"
+  },
+  {
+   "t": 338.871,
+   "kind": "pop",
+   "sample": "kit-pop-small-in",
+   "license": "CC0-1.0",
+   "source": "https://github.com/wyzowl/sfx-kit/blob/92780e7ab0cdfb557497a988089c47f46e8c7412/sounds/pops/pop-small-in.wav"
+  },
+  {
+   "t": 339.091,
+   "kind": "pop",
+   "sample": "kit-pop-medium-in",
+   "license": "CC0-1.0",
+   "source": "https://github.com/wyzowl/sfx-kit/blob/92780e7ab0cdfb557497a988089c47f46e8c7412/sounds/pops/pop-medium-in.wav"
+  },
+  {
+   "t": 339.311,
+   "kind": "pop",
+   "sample": "kit-pop-small-bubble",
+   "license": "CC0-1.0",
+   "source": "https://github.com/wyzowl/sfx-kit/blob/92780e7ab0cdfb557497a988089c47f46e8c7412/sounds/pops/pop-small-bubble.wav"
+  },
+  {
+   "t": 339.53,
+   "kind": "pop",
+   "sample": "kit-pop-small-in",
+   "license": "CC0-1.0",
+   "source": "https://github.com/wyzowl/sfx-kit/blob/92780e7ab0cdfb557497a988089c47f46e8c7412/sounds/pops/pop-small-in.wav"
+  },
+  {
+   "t": 339.75,
+   "kind": "pop",
+   "sample": "kit-pop-medium-in",
+   "license": "CC0-1.0",
+   "source": "https://github.com/wyzowl/sfx-kit/blob/92780e7ab0cdfb557497a988089c47f46e8c7412/sounds/pops/pop-medium-in.wav"
+  },
+  {
+   "t": 339.97,
+   "kind": "pop",
+   "sample": "kit-pop-small-bubble",
+   "license": "CC0-1.0",
+   "source": "https://github.com/wyzowl/sfx-kit/blob/92780e7ab0cdfb557497a988089c47f46e8c7412/sounds/pops/pop-small-bubble.wav"
+  },
+  {
+   "t": 341.239,
+   "kind": "zoomin",
+   "sample": "kit-move-zoom-in",
+   "license": "CC0-1.0",
+   "source": "https://github.com/wyzowl/sfx-kit/blob/92780e7ab0cdfb557497a988089c47f46e8c7412/sounds/bounce-spin-zoom/move-zoom-in.wav"
+  },
+  {
+   "t": 341.509,
+   "kind": "thud",
+   "sample": "ui-minimal-drop",
+   "license": "CC0-1.0",
+   "source": "https://github.com/romainsimon/uisfx/blob/9950fe66f993a6660dab9c2651dcbcd899ffd83b/packages/uisfx/sounds/minimal/drop.mp3"
+  },
+  {
+   "t": 341.859,
+   "kind": "impact",
+   "sample": "kit-impact-heavy-firm",
+   "license": "CC0-1.0",
+   "source": "https://github.com/wyzowl/sfx-kit/blob/92780e7ab0cdfb557497a988089c47f46e8c7412/sounds/impacts/impact-heavy-firm.wav"
+  },
+  {
+   "t": 344.949,
+   "kind": "shutter",
+   "sample": "kit-mechanical-shutter-heavy",
+   "license": "CC0-1.0",
+   "source": "https://github.com/wyzowl/sfx-kit/blob/92780e7ab0cdfb557497a988089c47f46e8c7412/sounds/mechanical/mechanical-shutter-heavy.wav"
+  },
+  {
+   "t": 345.219,
+   "kind": "thud",
+   "sample": "kit-foley-wood-touch",
+   "license": "CC0-1.0",
+   "source": "https://github.com/wyzowl/sfx-kit/blob/92780e7ab0cdfb557497a988089c47f46e8c7412/sounds/foley/foley-wood-touch.wav"
+  },
+  {
+   "t": 345.569,
+   "kind": "impact",
+   "sample": "kit-impact-medium-firm",
+   "license": "CC0-1.0",
+   "source": "https://github.com/wyzowl/sfx-kit/blob/92780e7ab0cdfb557497a988089c47f46e8c7412/sounds/impacts/impact-medium-firm.wav"
+  },
+  {
+   "t": 350.245,
+   "kind": "slide",
+   "sample": "kit-foley-card-slide",
+   "license": "CC0-1.0",
+   "source": "https://github.com/wyzowl/sfx-kit/blob/92780e7ab0cdfb557497a988089c47f46e8c7412/sounds/foley/foley-card-slide.wav"
+  },
+  {
+   "t": 350.565,
+   "kind": "ticks",
+   "sample": "kit-data-countup-long",
+   "license": "CC0-1.0",
+   "source": "https://github.com/wyzowl/sfx-kit/blob/92780e7ab0cdfb557497a988089c47f46e8c7412/sounds/data/data-countup-long.wav"
+  },
+  {
+   "t": 351.815,
+   "kind": "thunk",
+   "sample": "kit-impact-light-firm",
+   "license": "CC0-1.0",
+   "source": "https://github.com/wyzowl/sfx-kit/blob/92780e7ab0cdfb557497a988089c47f46e8c7412/sounds/impacts/impact-light-firm.wav"
+  },
+  {
+   "t": 359.633,
+   "kind": "whip",
+   "sample": "kit-whoosh-fast-hard",
+   "license": "CC0-1.0",
+   "source": "https://github.com/wyzowl/sfx-kit/blob/92780e7ab0cdfb557497a988089c47f46e8c7412/sounds/whooshes/whoosh-fast-hard.wav"
+  },
+  {
+   "t": 360.053,
+   "kind": "tap",
+   "sample": "kit-click-tap-soft",
+   "license": "CC0-1.0",
+   "source": "https://github.com/wyzowl/sfx-kit/blob/92780e7ab0cdfb557497a988089c47f46e8c7412/sounds/interface/click-tap-soft.wav"
+  },
+  {
+   "t": 364.953,
+   "kind": "glitch",
+   "sample": "kit-digital-glitch-subtle",
+   "license": "CC0-1.0",
+   "source": "https://github.com/wyzowl/sfx-kit/blob/92780e7ab0cdfb557497a988089c47f46e8c7412/sounds/digital/digital-glitch-subtle.wav"
+  },
+  {
+   "t": 363.673,
+   "kind": "riser",
+   "sample": "kit-riser-1s-soft",
+   "license": "CC0-1.0",
+   "source": "https://github.com/wyzowl/sfx-kit/blob/92780e7ab0cdfb557497a988089c47f46e8c7412/sounds/risers-and-fallers/riser-1s-soft.wav"
+  },
+  {
+   "t": 365.123,
+   "kind": "braam",
+   "sample": "opus-trailer-braam-hit",
+   "license": "CC0-1.0",
+   "source": "https://github.com/Tguntenaar/opus-sound-directory/blob/b2a5766693be325a4e608a64a5a8c10969968feb/public/assets/trailer-braam-hit/out.mp3"
+  },
+  {
+   "t": 367.553,
+   "kind": "glitch",
+   "sample": "kit-digital-scramble",
+   "license": "CC0-1.0",
+   "source": "https://github.com/wyzowl/sfx-kit/blob/92780e7ab0cdfb557497a988089c47f46e8c7412/sounds/digital/digital-scramble.wav"
+  },
+  {
+   "t": 367.973,
+   "kind": "tap",
+   "sample": "ui-minimal-press",
+   "license": "CC0-1.0",
+   "source": "https://github.com/romainsimon/uisfx/blob/9950fe66f993a6660dab9c2651dcbcd899ffd83b/packages/uisfx/sounds/minimal/press.mp3"
+  },
+  {
+   "t": 369.337,
+   "kind": "shutter",
+   "sample": "opus-ui-camera-shutter",
+   "license": "CC0-1.0",
+   "source": "https://github.com/Tguntenaar/opus-sound-directory/blob/b2a5766693be325a4e608a64a5a8c10969968feb/public/assets/ui-camera-shutter/out.mp3"
+  },
+  {
+   "t": 369.507,
+   "kind": "paper",
+   "sample": "kit-foley-paper-touch",
+   "license": "CC0-1.0",
+   "source": "https://github.com/wyzowl/sfx-kit/blob/92780e7ab0cdfb557497a988089c47f46e8c7412/sounds/foley/foley-paper-touch.wav"
+  },
+  {
+   "t": 375.832,
+   "kind": "whip",
+   "sample": "kit-whoosh-fast-medium",
+   "license": "CC0-1.0",
+   "source": "https://github.com/wyzowl/sfx-kit/blob/92780e7ab0cdfb557497a988089c47f46e8c7412/sounds/whooshes/whoosh-fast-medium.wav"
+  },
+  {
+   "t": 376.102,
+   "kind": "thud",
+   "sample": "kit-impact-light-soft",
+   "license": "CC0-1.0",
+   "source": "https://github.com/wyzowl/sfx-kit/blob/92780e7ab0cdfb557497a988089c47f46e8c7412/sounds/impacts/impact-light-soft.wav"
+  },
+  {
+   "t": 376.452,
+   "kind": "impact",
+   "sample": "kit-impact-medium-hard",
+   "license": "CC0-1.0",
+   "source": "https://github.com/wyzowl/sfx-kit/blob/92780e7ab0cdfb557497a988089c47f46e8c7412/sounds/impacts/impact-medium-hard.wav"
+  },
+  {
+   "t": 382.327,
+   "kind": "glitch",
+   "sample": "kit-digital-glitch-clear",
+   "license": "CC0-1.0",
+   "source": "https://github.com/wyzowl/sfx-kit/blob/92780e7ab0cdfb557497a988089c47f46e8c7412/sounds/digital/digital-glitch-clear.wav"
+  },
+  {
+   "t": 382.747,
+   "kind": "tap",
+   "sample": "kit-click-tap-medium",
+   "license": "CC0-1.0",
+   "source": "https://github.com/wyzowl/sfx-kit/blob/92780e7ab0cdfb557497a988089c47f46e8c7412/sounds/interface/click-tap-medium.wav"
+  },
+  {
+   "t": 391.302,
+   "kind": "glitch",
+   "sample": "kit-digital-glitch-subtle",
+   "license": "CC0-1.0",
+   "source": "https://github.com/wyzowl/sfx-kit/blob/92780e7ab0cdfb557497a988089c47f46e8c7412/sounds/digital/digital-glitch-subtle.wav"
+  },
+  {
+   "t": 391.572,
+   "kind": "thud",
+   "sample": "ui-minimal-drop",
+   "license": "CC0-1.0",
+   "source": "https://github.com/romainsimon/uisfx/blob/9950fe66f993a6660dab9c2651dcbcd899ffd83b/packages/uisfx/sounds/minimal/drop.mp3"
+  },
+  {
+   "t": 391.922,
+   "kind": "impact",
+   "sample": "kit-impact-heavy-firm",
+   "license": "CC0-1.0",
+   "source": "https://github.com/wyzowl/sfx-kit/blob/92780e7ab0cdfb557497a988089c47f46e8c7412/sounds/impacts/impact-heavy-firm.wav"
+  },
+  {
+   "t": 395.012,
+   "kind": "shutter",
+   "sample": "kit-mechanical-shutter-light",
+   "license": "CC0-1.0",
+   "source": "https://github.com/wyzowl/sfx-kit/blob/92780e7ab0cdfb557497a988089c47f46e8c7412/sounds/mechanical/mechanical-shutter-light.wav"
+  },
+  {
+   "t": 395.182,
+   "kind": "paper",
+   "sample": "kit-props-page-turn",
+   "license": "CC0-1.0",
+   "source": "https://github.com/wyzowl/sfx-kit/blob/92780e7ab0cdfb557497a988089c47f46e8c7412/sounds/everyday-props/props-page-turn.wav"
+  },
+  {
+   "t": 398.962,
+   "kind": "highlight",
+   "sample": "kit-writing-highlighter",
+   "license": "CC0-1.0",
+   "source": "https://github.com/wyzowl/sfx-kit/blob/92780e7ab0cdfb557497a988089c47f46e8c7412/sounds/writing-and-drawing/writing-highlighter.wav"
+  },
+  {
+   "t": 398.062,
+   "kind": "zoomin",
+   "sample": "kit-move-zoom-in",
+   "license": "CC0-1.0",
+   "source": "https://github.com/wyzowl/sfx-kit/blob/92780e7ab0cdfb557497a988089c47f46e8c7412/sounds/bounce-spin-zoom/move-zoom-in.wav"
+  },
+  {
+   "t": 405.476,
+   "kind": "whip",
+   "sample": "kit-swish-medium",
+   "license": "CC0-1.0",
+   "source": "https://github.com/wyzowl/sfx-kit/blob/92780e7ab0cdfb557497a988089c47f46e8c7412/sounds/swishes-and-zips/swish-medium.wav"
+  },
+  {
+   "t": 405.896,
+   "kind": "tap",
+   "sample": "kit-click-tap-soft",
+   "license": "CC0-1.0",
+   "source": "https://github.com/wyzowl/sfx-kit/blob/92780e7ab0cdfb557497a988089c47f46e8c7412/sounds/interface/click-tap-soft.wav"
+  },
+  {
+   "t": 411.707,
+   "kind": "glitch",
+   "sample": "kit-digital-scramble",
+   "license": "CC0-1.0",
+   "source": "https://github.com/wyzowl/sfx-kit/blob/92780e7ab0cdfb557497a988089c47f46e8c7412/sounds/digital/digital-scramble.wav"
+  },
+  {
+   "t": 411.977,
+   "kind": "thud",
+   "sample": "kit-foley-wood-touch",
+   "license": "CC0-1.0",
+   "source": "https://github.com/wyzowl/sfx-kit/blob/92780e7ab0cdfb557497a988089c47f46e8c7412/sounds/foley/foley-wood-touch.wav"
+  },
+  {
+   "t": 412.327,
+   "kind": "impact",
+   "sample": "kit-impact-medium-firm",
+   "license": "CC0-1.0",
+   "source": "https://github.com/wyzowl/sfx-kit/blob/92780e7ab0cdfb557497a988089c47f46e8c7412/sounds/impacts/impact-medium-firm.wav"
+  },
+  {
+   "t": 415.866,
+   "kind": "glitch",
+   "sample": "kit-digital-glitch-clear",
+   "license": "CC0-1.0",
+   "source": "https://github.com/wyzowl/sfx-kit/blob/92780e7ab0cdfb557497a988089c47f46e8c7412/sounds/digital/digital-glitch-clear.wav"
+  },
+  {
+   "t": 416.286,
+   "kind": "sparkle",
+   "sample": "kit-shimmer-medium-sparkle",
+   "license": "CC0-1.0",
+   "source": "https://github.com/wyzowl/sfx-kit/blob/92780e7ab0cdfb557497a988089c47f46e8c7412/sounds/shimmers/shimmer-medium-sparkle.wav"
+  },
+  {
+   "t": 421.399,
+   "kind": "glitch",
+   "sample": "kit-digital-glitch-subtle",
+   "license": "CC0-1.0",
+   "source": "https://github.com/wyzowl/sfx-kit/blob/92780e7ab0cdfb557497a988089c47f46e8c7412/sounds/digital/digital-glitch-subtle.wav"
+  },
+  {
+   "t": 420.119,
+   "kind": "riser",
+   "sample": "kit-riser-1s-strong",
+   "license": "CC0-1.0",
+   "source": "https://github.com/wyzowl/sfx-kit/blob/92780e7ab0cdfb557497a988089c47f46e8c7412/sounds/risers-and-fallers/riser-1s-strong.wav"
+  },
+  {
+   "t": 421.569,
+   "kind": "braam",
+   "sample": "opus-trailer-braam-hit",
+   "license": "CC0-1.0",
+   "source": "https://github.com/Tguntenaar/opus-sound-directory/blob/b2a5766693be325a4e608a64a5a8c10969968feb/public/assets/trailer-braam-hit/out.mp3"
+  },
+  {
+   "t": 423.999,
+   "kind": "swipe",
+   "sample": "kit-swipe-medium-soft",
+   "license": "CC0-1.0",
+   "source": "https://github.com/wyzowl/sfx-kit/blob/92780e7ab0cdfb557497a988089c47f46e8c7412/sounds/swipes/swipe-medium-soft.wav"
+  },
+  {
+   "t": 424.169,
+   "kind": "paper",
+   "sample": "kit-foley-paper-touch",
+   "license": "CC0-1.0",
+   "source": "https://github.com/wyzowl/sfx-kit/blob/92780e7ab0cdfb557497a988089c47f46e8c7412/sounds/foley/foley-paper-touch.wav"
+  },
+  {
+   "t": 427.254,
+   "kind": "highlight",
+   "sample": "kit-writing-highlighter",
+   "license": "CC0-1.0",
+   "source": "https://github.com/wyzowl/sfx-kit/blob/92780e7ab0cdfb557497a988089c47f46e8c7412/sounds/writing-and-drawing/writing-highlighter.wav"
+  },
+  {
+   "t": 426.354,
+   "kind": "zoomin",
+   "sample": "kit-move-zoom-in",
+   "license": "CC0-1.0",
+   "source": "https://github.com/wyzowl/sfx-kit/blob/92780e7ab0cdfb557497a988089c47f46e8c7412/sounds/bounce-spin-zoom/move-zoom-in.wav"
+  },
+  {
+   "t": 431.98,
+   "kind": "whoosh",
+   "sample": "kit-whoosh-medium-medium",
+   "license": "CC0-1.0",
+   "source": "https://github.com/wyzowl/sfx-kit/blob/92780e7ab0cdfb557497a988089c47f46e8c7412/sounds/whooshes/whoosh-medium-medium.wav"
+  },
+  {
+   "t": 432.15,
+   "kind": "paper",
+   "sample": "kit-props-page-turn",
+   "license": "CC0-1.0",
+   "source": "https://github.com/wyzowl/sfx-kit/blob/92780e7ab0cdfb557497a988089c47f46e8c7412/sounds/everyday-props/props-page-turn.wav"
+  },
+  {
+   "t": 434.78,
+   "kind": "highlight",
+   "sample": "kit-writing-highlighter",
+   "license": "CC0-1.0",
+   "source": "https://github.com/wyzowl/sfx-kit/blob/92780e7ab0cdfb557497a988089c47f46e8c7412/sounds/writing-and-drawing/writing-highlighter.wav"
+  },
+  {
+   "t": 433.88,
+   "kind": "zoomin",
+   "sample": "kit-move-zoom-in",
+   "license": "CC0-1.0",
+   "source": "https://github.com/wyzowl/sfx-kit/blob/92780e7ab0cdfb557497a988089c47f46e8c7412/sounds/bounce-spin-zoom/move-zoom-in.wav"
+  },
+  {
+   "t": 438.337,
+   "kind": "swell",
+   "sample": "kit-shimmer-long-soft",
+   "license": "CC0-1.0",
+   "source": "https://github.com/wyzowl/sfx-kit/blob/92780e7ab0cdfb557497a988089c47f46e8c7412/sounds/shimmers/shimmer-long-soft.wav"
+  },
+  {
+   "t": 438.657,
+   "kind": "slide",
+   "sample": "kit-foley-wood-slide",
+   "license": "CC0-1.0",
+   "source": "https://github.com/wyzowl/sfx-kit/blob/92780e7ab0cdfb557497a988089c47f46e8c7412/sounds/foley/foley-wood-slide.wav"
+  },
+  {
+   "t": 439.257,
+   "kind": "slide",
+   "sample": "kit-foley-paper-slide",
+   "license": "CC0-1.0",
+   "source": "https://github.com/wyzowl/sfx-kit/blob/92780e7ab0cdfb557497a988089c47f46e8c7412/sounds/foley/foley-paper-slide.wav"
+  },
+  {
+   "t": 443.098,
+   "kind": "swipe",
+   "sample": "kit-swipe-fast-soft",
+   "license": "CC0-1.0",
+   "source": "https://github.com/wyzowl/sfx-kit/blob/92780e7ab0cdfb557497a988089c47f46e8c7412/sounds/swipes/swipe-fast-soft.wav"
+  },
+  {
+   "t": 443.368,
+   "kind": "thud",
+   "sample": "kit-impact-light-soft",
+   "license": "CC0-1.0",
+   "source": "https://github.com/wyzowl/sfx-kit/blob/92780e7ab0cdfb557497a988089c47f46e8c7412/sounds/impacts/impact-light-soft.wav"
+  },
+  {
+   "t": 443.718,
+   "kind": "impact",
+   "sample": "kit-impact-medium-hard",
+   "license": "CC0-1.0",
+   "source": "https://github.com/wyzowl/sfx-kit/blob/92780e7ab0cdfb557497a988089c47f46e8c7412/sounds/impacts/impact-medium-hard.wav"
+  },
+  {
+   "t": 448.512,
+   "kind": "whoosh",
+   "sample": "kit-whoosh-medium-soft",
+   "license": "CC0-1.0",
+   "source": "https://github.com/wyzowl/sfx-kit/blob/92780e7ab0cdfb557497a988089c47f46e8c7412/sounds/whooshes/whoosh-medium-soft.wav"
+  },
+  {
+   "t": 448.682,
+   "kind": "paper",
+   "sample": "kit-foley-paper-touch",
+   "license": "CC0-1.0",
+   "source": "https://github.com/wyzowl/sfx-kit/blob/92780e7ab0cdfb557497a988089c47f46e8c7412/sounds/foley/foley-paper-touch.wav"
+  },
+  {
+   "t": 451.65,
+   "kind": "highlight",
+   "sample": "kit-writing-highlighter",
+   "license": "CC0-1.0",
+   "source": "https://github.com/wyzowl/sfx-kit/blob/92780e7ab0cdfb557497a988089c47f46e8c7412/sounds/writing-and-drawing/writing-highlighter.wav"
+  },
+  {
+   "t": 450.75,
+   "kind": "zoomin",
+   "sample": "kit-move-zoom-in",
+   "license": "CC0-1.0",
+   "source": "https://github.com/wyzowl/sfx-kit/blob/92780e7ab0cdfb557497a988089c47f46e8c7412/sounds/bounce-spin-zoom/move-zoom-in.wav"
+  },
+  {
+   "t": 456.076,
+   "kind": "swell",
+   "sample": "kit-shimmer-medium-soft",
+   "license": "CC0-1.0",
+   "source": "https://github.com/wyzowl/sfx-kit/blob/92780e7ab0cdfb557497a988089c47f46e8c7412/sounds/shimmers/shimmer-medium-soft.wav"
+  },
+  {
+   "t": 456.346,
+   "kind": "thud",
+   "sample": "ui-minimal-drop",
+   "license": "CC0-1.0",
+   "source": "https://github.com/romainsimon/uisfx/blob/9950fe66f993a6660dab9c2651dcbcd899ffd83b/packages/uisfx/sounds/minimal/drop.mp3"
+  },
+  {
+   "t": 456.696,
+   "kind": "impact",
+   "sample": "kit-impact-heavy-firm",
+   "license": "CC0-1.0",
+   "source": "https://github.com/wyzowl/sfx-kit/blob/92780e7ab0cdfb557497a988089c47f46e8c7412/sounds/impacts/impact-heavy-firm.wav"
+  },
+  {
+   "t": 461.474,
+   "kind": "swipe",
+   "sample": "kit-swipe-medium-firm",
+   "license": "CC0-1.0",
+   "source": "https://github.com/wyzowl/sfx-kit/blob/92780e7ab0cdfb557497a988089c47f46e8c7412/sounds/swipes/swipe-medium-firm.wav"
+  },
+  {
+   "t": 461.644,
+   "kind": "switch",
+   "sample": "kit-mechanical-switch-heavy",
+   "license": "CC0-1.0",
+   "source": "https://github.com/wyzowl/sfx-kit/blob/92780e7ab0cdfb557497a988089c47f46e8c7412/sounds/mechanical/mechanical-switch-heavy.wav"
+  },
+  {
+   "t": 461.694,
+   "kind": "tape",
+   "sample": "kit-props-tape",
+   "license": "CC0-1.0",
+   "source": "https://github.com/wyzowl/sfx-kit/blob/92780e7ab0cdfb557497a988089c47f46e8c7412/sounds/everyday-props/props-tape.wav"
+  },
+  {
+   "t": 465.16,
+   "kind": "glitch",
+   "sample": "kit-digital-scramble",
+   "license": "CC0-1.0",
+   "source": "https://github.com/wyzowl/sfx-kit/blob/92780e7ab0cdfb557497a988089c47f46e8c7412/sounds/digital/digital-scramble.wav"
+  },
+  {
+   "t": 463.88,
+   "kind": "riser",
+   "sample": "kit-riser-1s-soft",
+   "license": "CC0-1.0",
+   "source": "https://github.com/wyzowl/sfx-kit/blob/92780e7ab0cdfb557497a988089c47f46e8c7412/sounds/risers-and-fallers/riser-1s-soft.wav"
+  },
+  {
+   "t": 465.33,
+   "kind": "braam",
+   "sample": "opus-trailer-braam-hit",
+   "license": "CC0-1.0",
+   "source": "https://github.com/Tguntenaar/opus-sound-directory/blob/b2a5766693be325a4e608a64a5a8c10969968feb/public/assets/trailer-braam-hit/out.mp3"
+  },
+  {
+   "t": 467.76,
+   "kind": "zoomin",
+   "sample": "kit-move-zoom-in",
+   "license": "CC0-1.0",
+   "source": "https://github.com/wyzowl/sfx-kit/blob/92780e7ab0cdfb557497a988089c47f46e8c7412/sounds/bounce-spin-zoom/move-zoom-in.wav"
+  },
+  {
+   "t": 468.38,
+   "kind": "stamp",
+   "sample": "kit-impact-medium-firm",
+   "license": "CC0-1.0",
+   "source": "https://github.com/wyzowl/sfx-kit/blob/92780e7ab0cdfb557497a988089c47f46e8c7412/sounds/impacts/impact-medium-firm.wav"
+  },
+  {
+   "t": 469.58,
+   "kind": "stamp",
+   "sample": "kit-mechanical-latch-heavy",
+   "license": "CC0-1.0",
+   "source": "https://github.com/wyzowl/sfx-kit/blob/92780e7ab0cdfb557497a988089c47f46e8c7412/sounds/mechanical/mechanical-latch-heavy.wav"
+  },
+  {
+   "t": 470.78,
+   "kind": "stamp",
+   "sample": "kit-impact-medium-firm",
+   "license": "CC0-1.0",
+   "source": "https://github.com/wyzowl/sfx-kit/blob/92780e7ab0cdfb557497a988089c47f46e8c7412/sounds/impacts/impact-medium-firm.wav"
+  },
+  {
+   "t": 471.98,
+   "kind": "stamp",
+   "sample": "kit-mechanical-latch-heavy",
+   "license": "CC0-1.0",
+   "source": "https://github.com/wyzowl/sfx-kit/blob/92780e7ab0cdfb557497a988089c47f46e8c7412/sounds/mechanical/mechanical-latch-heavy.wav"
+  },
+  {
+   "t": 478.22,
+   "kind": "swell",
+   "sample": "kit-shimmer-long-soft",
+   "license": "CC0-1.0",
+   "source": "https://github.com/wyzowl/sfx-kit/blob/92780e7ab0cdfb557497a988089c47f46e8c7412/sounds/shimmers/shimmer-long-soft.wav"
+  },
+  {
+   "t": 478.64,
+   "kind": "tap",
+   "sample": "ui-minimal-press",
+   "license": "CC0-1.0",
+   "source": "https://github.com/romainsimon/uisfx/blob/9950fe66f993a6660dab9c2651dcbcd899ffd83b/packages/uisfx/sounds/minimal/press.mp3"
+  },
+  {
+   "t": 484.389,
+   "kind": "whoosh",
+   "sample": "kit-whoosh-slow-medium",
+   "license": "CC0-1.0",
+   "source": "https://github.com/wyzowl/sfx-kit/blob/92780e7ab0cdfb557497a988089c47f46e8c7412/sounds/whooshes/whoosh-slow-medium.wav"
+  },
+  {
+   "t": 484.659,
+   "kind": "thud",
+   "sample": "kit-foley-wood-touch",
+   "license": "CC0-1.0",
+   "source": "https://github.com/wyzowl/sfx-kit/blob/92780e7ab0cdfb557497a988089c47f46e8c7412/sounds/foley/foley-wood-touch.wav"
+  },
+  {
+   "t": 485.009,
+   "kind": "impact",
+   "sample": "kit-impact-medium-firm",
+   "license": "CC0-1.0",
+   "source": "https://github.com/wyzowl/sfx-kit/blob/92780e7ab0cdfb557497a988089c47f46e8c7412/sounds/impacts/impact-medium-firm.wav"
+  },
+  {
+   "t": 489.43,
+   "kind": "swipe",
+   "sample": "kit-swipe-medium-soft",
+   "license": "CC0-1.0",
+   "source": "https://github.com/wyzowl/sfx-kit/blob/92780e7ab0cdfb557497a988089c47f46e8c7412/sounds/swipes/swipe-medium-soft.wav"
+  },
+  {
+   "t": 489.85,
+   "kind": "tap",
+   "sample": "kit-click-tap-medium",
+   "license": "CC0-1.0",
+   "source": "https://github.com/wyzowl/sfx-kit/blob/92780e7ab0cdfb557497a988089c47f46e8c7412/sounds/interface/click-tap-medium.wav"
+  },
+  {
+   "t": 493.715,
+   "kind": "zoomin",
+   "sample": "kit-move-zoom-in",
+   "license": "CC0-1.0",
+   "source": "https://github.com/wyzowl/sfx-kit/blob/92780e7ab0cdfb557497a988089c47f46e8c7412/sounds/bounce-spin-zoom/move-zoom-in.wav"
+  },
+  {
+   "t": 494.135,
+   "kind": "tap",
+   "sample": "kit-click-tap-soft",
+   "license": "CC0-1.0",
+   "source": "https://github.com/wyzowl/sfx-kit/blob/92780e7ab0cdfb557497a988089c47f46e8c7412/sounds/interface/click-tap-soft.wav"
+  },
+  {
+   "t": 498.0,
+   "kind": "swell",
+   "sample": "kit-shimmer-medium-soft",
+   "license": "CC0-1.0",
+   "source": "https://github.com/wyzowl/sfx-kit/blob/92780e7ab0cdfb557497a988089c47f46e8c7412/sounds/shimmers/shimmer-medium-soft.wav"
+  },
+  {
+   "t": 498.27,
+   "kind": "thud",
+   "sample": "kit-impact-light-soft",
+   "license": "CC0-1.0",
+   "source": "https://github.com/wyzowl/sfx-kit/blob/92780e7ab0cdfb557497a988089c47f46e8c7412/sounds/impacts/impact-light-soft.wav"
+  },
+  {
+   "t": 498.62,
+   "kind": "impact",
+   "sample": "kit-impact-medium-hard",
+   "license": "CC0-1.0",
+   "source": "https://github.com/wyzowl/sfx-kit/blob/92780e7ab0cdfb557497a988089c47f46e8c7412/sounds/impacts/impact-medium-hard.wav"
+  },
+  {
+   "t": 504.841,
+   "kind": "whoosh",
+   "sample": "kit-whoosh-medium-medium",
+   "license": "CC0-1.0",
+   "source": "https://github.com/wyzowl/sfx-kit/blob/92780e7ab0cdfb557497a988089c47f46e8c7412/sounds/whooshes/whoosh-medium-medium.wav"
+  },
+  {
+   "t": 505.061,
+   "kind": "whoosh",
+   "sample": "kit-whoosh-medium-soft",
+   "license": "CC0-1.0",
+   "source": "https://github.com/wyzowl/sfx-kit/blob/92780e7ab0cdfb557497a988089c47f46e8c7412/sounds/whooshes/whoosh-medium-soft.wav"
+  },
+  {
+   "t": 505.811,
+   "kind": "snap",
+   "sample": "kit-click-snap-medium",
+   "license": "CC0-1.0",
+   "source": "https://github.com/wyzowl/sfx-kit/blob/92780e7ab0cdfb557497a988089c47f46e8c7412/sounds/interface/click-snap-medium.wav"
+  },
+  {
+   "t": 514.089,
+   "kind": "swipe",
+   "sample": "kit-swipe-fast-soft",
+   "license": "CC0-1.0",
+   "source": "https://github.com/wyzowl/sfx-kit/blob/92780e7ab0cdfb557497a988089c47f46e8c7412/sounds/swipes/swipe-fast-soft.wav"
+  },
+  {
+   "t": 514.259,
+   "kind": "switch",
+   "sample": "kit-mechanical-switch-light",
+   "license": "CC0-1.0",
+   "source": "https://github.com/wyzowl/sfx-kit/blob/92780e7ab0cdfb557497a988089c47f46e8c7412/sounds/mechanical/mechanical-switch-light.wav"
+  },
+  {
+   "t": 514.309,
+   "kind": "tape",
+   "sample": "kit-props-tape",
+   "license": "CC0-1.0",
+   "source": "https://github.com/wyzowl/sfx-kit/blob/92780e7ab0cdfb557497a988089c47f46e8c7412/sounds/everyday-props/props-tape.wav"
+  },
+  {
+   "t": 516.246,
+   "kind": "zoomin",
+   "sample": "kit-move-zoom-in",
+   "license": "CC0-1.0",
+   "source": "https://github.com/wyzowl/sfx-kit/blob/92780e7ab0cdfb557497a988089c47f46e8c7412/sounds/bounce-spin-zoom/move-zoom-in.wav"
+  },
+  {
+   "t": 516.666,
+   "kind": "tap",
+   "sample": "ui-minimal-press",
+   "license": "CC0-1.0",
+   "source": "https://github.com/romainsimon/uisfx/blob/9950fe66f993a6660dab9c2651dcbcd899ffd83b/packages/uisfx/sounds/minimal/press.mp3"
+  },
+  {
+   "t": 518.403,
+   "kind": "swell",
+   "sample": "kit-shimmer-long-soft",
+   "license": "CC0-1.0",
+   "source": "https://github.com/wyzowl/sfx-kit/blob/92780e7ab0cdfb557497a988089c47f46e8c7412/sounds/shimmers/shimmer-long-soft.wav"
+  },
+  {
+   "t": 518.723,
+   "kind": "ticks",
+   "sample": "kit-data-countup-medium",
+   "license": "CC0-1.0",
+   "source": "https://github.com/wyzowl/sfx-kit/blob/92780e7ab0cdfb557497a988089c47f46e8c7412/sounds/data/data-countup-medium.wav"
+  },
+  {
+   "t": 519.973,
+   "kind": "thunk",
+   "sample": "kit-data-number-land",
+   "license": "CC0-1.0",
+   "source": "https://github.com/wyzowl/sfx-kit/blob/92780e7ab0cdfb557497a988089c47f46e8c7412/sounds/data/data-number-land.wav"
+  },
+  {
+   "t": 524.69,
+   "kind": "whoosh",
+   "sample": "kit-whoosh-slow-medium",
+   "license": "CC0-1.0",
+   "source": "https://github.com/wyzowl/sfx-kit/blob/92780e7ab0cdfb557497a988089c47f46e8c7412/sounds/whooshes/whoosh-slow-medium.wav"
+  },
+  {
+   "t": 525.01,
+   "kind": "ticks",
+   "sample": "kit-data-countup-long",
+   "license": "CC0-1.0",
+   "source": "https://github.com/wyzowl/sfx-kit/blob/92780e7ab0cdfb557497a988089c47f46e8c7412/sounds/data/data-countup-long.wav"
+  },
+  {
+   "t": 526.26,
+   "kind": "thunk",
+   "sample": "kit-impact-light-firm",
+   "license": "CC0-1.0",
+   "source": "https://github.com/wyzowl/sfx-kit/blob/92780e7ab0cdfb557497a988089c47f46e8c7412/sounds/impacts/impact-light-firm.wav"
+  },
+  {
+   "t": 529.777,
+   "kind": "swipe",
+   "sample": "kit-swipe-medium-firm",
+   "license": "CC0-1.0",
+   "source": "https://github.com/wyzowl/sfx-kit/blob/92780e7ab0cdfb557497a988089c47f46e8c7412/sounds/swipes/swipe-medium-firm.wav"
+  },
+  {
+   "t": 530.197,
+   "kind": "tap",
+   "sample": "kit-click-tap-medium",
+   "license": "CC0-1.0",
+   "source": "https://github.com/wyzowl/sfx-kit/blob/92780e7ab0cdfb557497a988089c47f46e8c7412/sounds/interface/click-tap-medium.wav"
+  },
+  {
+   "t": 536.809,
+   "kind": "zoomin",
+   "sample": "kit-move-zoom-in",
+   "license": "CC0-1.0",
+   "source": "https://github.com/wyzowl/sfx-kit/blob/92780e7ab0cdfb557497a988089c47f46e8c7412/sounds/bounce-spin-zoom/move-zoom-in.wav"
+  },
+  {
+   "t": 537.129,
+   "kind": "ticks",
+   "sample": "kit-data-countup-medium",
+   "license": "CC0-1.0",
+   "source": "https://github.com/wyzowl/sfx-kit/blob/92780e7ab0cdfb557497a988089c47f46e8c7412/sounds/data/data-countup-medium.wav"
+  },
+  {
+   "t": 538.379,
+   "kind": "thunk",
+   "sample": "kit-data-number-land",
+   "license": "CC0-1.0",
+   "source": "https://github.com/wyzowl/sfx-kit/blob/92780e7ab0cdfb557497a988089c47f46e8c7412/sounds/data/data-number-land.wav"
+  },
+  {
+   "t": 543.842,
+   "kind": "swell",
+   "sample": "kit-shimmer-medium-soft",
+   "license": "CC0-1.0",
+   "source": "https://github.com/wyzowl/sfx-kit/blob/92780e7ab0cdfb557497a988089c47f46e8c7412/sounds/shimmers/shimmer-medium-soft.wav"
+  },
+  {
+   "t": 544.112,
+   "kind": "thud",
+   "sample": "ui-minimal-drop",
+   "license": "CC0-1.0",
+   "source": "https://github.com/romainsimon/uisfx/blob/9950fe66f993a6660dab9c2651dcbcd899ffd83b/packages/uisfx/sounds/minimal/drop.mp3"
+  },
+  {
+   "t": 544.462,
+   "kind": "impact",
+   "sample": "kit-impact-heavy-firm",
+   "license": "CC0-1.0",
+   "source": "https://github.com/wyzowl/sfx-kit/blob/92780e7ab0cdfb557497a988089c47f46e8c7412/sounds/impacts/impact-heavy-firm.wav"
+  },
+  {
+   "t": 544.812,
+   "kind": "thud",
+   "sample": "kit-foley-wood-touch",
+   "license": "CC0-1.0",
+   "source": "https://github.com/wyzowl/sfx-kit/blob/92780e7ab0cdfb557497a988089c47f46e8c7412/sounds/foley/foley-wood-touch.wav"
+  },
+  {
+   "t": 546.8,
+   "kind": "whoosh",
+   "sample": "kit-whoosh-medium-medium",
+   "license": "CC0-1.0",
+   "source": "https://github.com/wyzowl/sfx-kit/blob/92780e7ab0cdfb557497a988089c47f46e8c7412/sounds/whooshes/whoosh-medium-medium.wav"
+  },
+  {
+   "t": 547.12,
+   "kind": "ticks",
+   "sample": "kit-data-countup-long",
+   "license": "CC0-1.0",
+   "source": "https://github.com/wyzowl/sfx-kit/blob/92780e7ab0cdfb557497a988089c47f46e8c7412/sounds/data/data-countup-long.wav"
+  },
+  {
+   "t": 548.37,
+   "kind": "thunk",
+   "sample": "kit-impact-light-firm",
+   "license": "CC0-1.0",
+   "source": "https://github.com/wyzowl/sfx-kit/blob/92780e7ab0cdfb557497a988089c47f46e8c7412/sounds/impacts/impact-light-firm.wav"
+  },
+  {
+   "t": 551.372,
+   "kind": "swipe",
+   "sample": "kit-swipe-medium-soft",
+   "license": "CC0-1.0",
+   "source": "https://github.com/wyzowl/sfx-kit/blob/92780e7ab0cdfb557497a988089c47f46e8c7412/sounds/swipes/swipe-medium-soft.wav"
+  },
+  {
+   "t": 551.792,
+   "kind": "tap",
+   "sample": "kit-click-tap-soft",
+   "license": "CC0-1.0",
+   "source": "https://github.com/wyzowl/sfx-kit/blob/92780e7ab0cdfb557497a988089c47f46e8c7412/sounds/interface/click-tap-soft.wav"
+  },
+  {
+   "t": 555.575,
+   "kind": "zoomin",
+   "sample": "kit-move-zoom-in",
+   "license": "CC0-1.0",
+   "source": "https://github.com/wyzowl/sfx-kit/blob/92780e7ab0cdfb557497a988089c47f46e8c7412/sounds/bounce-spin-zoom/move-zoom-in.wav"
+  },
+  {
+   "t": 555.995,
+   "kind": "tap",
+   "sample": "ui-minimal-press",
+   "license": "CC0-1.0",
+   "source": "https://github.com/romainsimon/uisfx/blob/9950fe66f993a6660dab9c2651dcbcd899ffd83b/packages/uisfx/sounds/minimal/press.mp3"
+  },
+  {
+   "t": 559.778,
+   "kind": "glitch",
+   "sample": "kit-digital-glitch-clear",
+   "license": "CC0-1.0",
+   "source": "https://github.com/wyzowl/sfx-kit/blob/92780e7ab0cdfb557497a988089c47f46e8c7412/sounds/digital/digital-glitch-clear.wav"
+  },
+  {
+   "t": 558.498,
+   "kind": "riser",
+   "sample": "kit-riser-1s-strong",
+   "license": "CC0-1.0",
+   "source": "https://github.com/wyzowl/sfx-kit/blob/92780e7ab0cdfb557497a988089c47f46e8c7412/sounds/risers-and-fallers/riser-1s-strong.wav"
+  },
+  {
+   "t": 559.948,
+   "kind": "braam",
+   "sample": "opus-trailer-braam-hit",
+   "license": "CC0-1.0",
+   "source": "https://github.com/Tguntenaar/opus-sound-directory/blob/b2a5766693be325a4e608a64a5a8c10969968feb/public/assets/trailer-braam-hit/out.mp3"
+  },
+  {
+   "t": 564.863,
+   "kind": "swell",
+   "sample": "kit-shimmer-long-soft",
+   "license": "CC0-1.0",
+   "source": "https://github.com/wyzowl/sfx-kit/blob/92780e7ab0cdfb557497a988089c47f46e8c7412/sounds/shimmers/shimmer-long-soft.wav"
+  },
+  {
+   "t": 565.583,
+   "kind": "pop",
+   "sample": "kit-pop-small-in",
+   "license": "CC0-1.0",
+   "source": "https://github.com/wyzowl/sfx-kit/blob/92780e7ab0cdfb557497a988089c47f46e8c7412/sounds/pops/pop-small-in.wav"
+  },
+  {
+   "t": 566.983,
+   "kind": "pop",
+   "sample": "kit-pop-medium-in",
+   "license": "CC0-1.0",
+   "source": "https://github.com/wyzowl/sfx-kit/blob/92780e7ab0cdfb557497a988089c47f46e8c7412/sounds/pops/pop-medium-in.wav"
+  },
+  {
+   "t": 568.383,
+   "kind": "pop",
+   "sample": "kit-pop-small-bubble",
+   "license": "CC0-1.0",
+   "source": "https://github.com/wyzowl/sfx-kit/blob/92780e7ab0cdfb557497a988089c47f46e8c7412/sounds/pops/pop-small-bubble.wav"
+  },
+  {
+   "t": 577.245,
+   "kind": "slide",
+   "sample": "kit-foley-card-slide",
+   "license": "CC0-1.0",
+   "source": "https://github.com/wyzowl/sfx-kit/blob/92780e7ab0cdfb557497a988089c47f46e8c7412/sounds/foley/foley-card-slide.wav"
+  },
+  {
+   "t": 577.515,
+   "kind": "pop",
+   "sample": "kit-pop-small-in",
+   "license": "CC0-1.0",
+   "source": "https://github.com/wyzowl/sfx-kit/blob/92780e7ab0cdfb557497a988089c47f46e8c7412/sounds/pops/pop-small-in.wav"
+  },
+  {
+   "t": 577.965,
+   "kind": "pop",
+   "sample": "kit-pop-medium-in",
+   "license": "CC0-1.0",
+   "source": "https://github.com/wyzowl/sfx-kit/blob/92780e7ab0cdfb557497a988089c47f46e8c7412/sounds/pops/pop-medium-in.wav"
+  },
+  {
+   "t": 578.415,
+   "kind": "pop",
+   "sample": "kit-pop-small-bubble",
+   "license": "CC0-1.0",
+   "source": "https://github.com/wyzowl/sfx-kit/blob/92780e7ab0cdfb557497a988089c47f46e8c7412/sounds/pops/pop-small-bubble.wav"
+  },
+  {
+   "t": 581.707,
+   "kind": "whoosh",
+   "sample": "kit-whoosh-medium-soft",
+   "license": "CC0-1.0",
+   "source": "https://github.com/wyzowl/sfx-kit/blob/92780e7ab0cdfb557497a988089c47f46e8c7412/sounds/whooshes/whoosh-medium-soft.wav"
+  },
+  {
+   "t": 582.427,
+   "kind": "pop",
+   "sample": "kit-pop-small-in",
+   "license": "CC0-1.0",
+   "source": "https://github.com/wyzowl/sfx-kit/blob/92780e7ab0cdfb557497a988089c47f46e8c7412/sounds/pops/pop-small-in.wav"
+  },
+  {
+   "t": 583.782,
+   "kind": "pop",
+   "sample": "kit-pop-medium-in",
+   "license": "CC0-1.0",
+   "source": "https://github.com/wyzowl/sfx-kit/blob/92780e7ab0cdfb557497a988089c47f46e8c7412/sounds/pops/pop-medium-in.wav"
+  },
+  {
+   "t": 585.138,
+   "kind": "pop",
+   "sample": "kit-pop-small-bubble",
+   "license": "CC0-1.0",
+   "source": "https://github.com/wyzowl/sfx-kit/blob/92780e7ab0cdfb557497a988089c47f46e8c7412/sounds/pops/pop-small-bubble.wav"
+  },
+  {
+   "t": 586.773,
+   "kind": "swell",
+   "sample": "kit-shimmer-medium-soft",
+   "license": "CC0-1.0",
+   "source": "https://github.com/wyzowl/sfx-kit/blob/92780e7ab0cdfb557497a988089c47f46e8c7412/sounds/shimmers/shimmer-medium-soft.wav"
+  },
+  {
+   "t": 587.493,
+   "kind": "pop",
+   "sample": "kit-pop-small-in",
+   "license": "CC0-1.0",
+   "source": "https://github.com/wyzowl/sfx-kit/blob/92780e7ab0cdfb557497a988089c47f46e8c7412/sounds/pops/pop-small-in.wav"
+  },
+  {
+   "t": 588.893,
+   "kind": "pop",
+   "sample": "kit-pop-medium-in",
+   "license": "CC0-1.0",
+   "source": "https://github.com/wyzowl/sfx-kit/blob/92780e7ab0cdfb557497a988089c47f46e8c7412/sounds/pops/pop-medium-in.wav"
+  },
+  {
+   "t": 590.293,
+   "kind": "pop",
+   "sample": "kit-pop-small-bubble",
+   "license": "CC0-1.0",
+   "source": "https://github.com/wyzowl/sfx-kit/blob/92780e7ab0cdfb557497a988089c47f46e8c7412/sounds/pops/pop-small-bubble.wav"
+  },
+  {
+   "t": 591.693,
+   "kind": "pop",
+   "sample": "kit-pop-small-in",
+   "license": "CC0-1.0",
+   "source": "https://github.com/wyzowl/sfx-kit/blob/92780e7ab0cdfb557497a988089c47f46e8c7412/sounds/pops/pop-small-in.wav"
+  },
+  {
+   "t": 596.582,
+   "kind": "slide",
+   "sample": "kit-foley-wood-slide",
+   "license": "CC0-1.0",
+   "source": "https://github.com/wyzowl/sfx-kit/blob/92780e7ab0cdfb557497a988089c47f46e8c7412/sounds/foley/foley-wood-slide.wav"
+  },
+  {
+   "t": 597.302,
+   "kind": "pop",
+   "sample": "kit-pop-medium-in",
+   "license": "CC0-1.0",
+   "source": "https://github.com/wyzowl/sfx-kit/blob/92780e7ab0cdfb557497a988089c47f46e8c7412/sounds/pops/pop-medium-in.wav"
+  },
+  {
+   "t": 598.702,
+   "kind": "pop",
+   "sample": "kit-pop-small-bubble",
+   "license": "CC0-1.0",
+   "source": "https://github.com/wyzowl/sfx-kit/blob/92780e7ab0cdfb557497a988089c47f46e8c7412/sounds/pops/pop-small-bubble.wav"
+  },
+  {
+   "t": 600.102,
+   "kind": "pop",
+   "sample": "kit-pop-small-in",
+   "license": "CC0-1.0",
+   "source": "https://github.com/wyzowl/sfx-kit/blob/92780e7ab0cdfb557497a988089c47f46e8c7412/sounds/pops/pop-small-in.wav"
+  },
+  {
+   "t": 601.502,
+   "kind": "pop",
+   "sample": "kit-pop-medium-in",
+   "license": "CC0-1.0",
+   "source": "https://github.com/wyzowl/sfx-kit/blob/92780e7ab0cdfb557497a988089c47f46e8c7412/sounds/pops/pop-medium-in.wav"
+  },
+  {
+   "t": 608.122,
+   "kind": "whoosh",
+   "sample": "kit-whoosh-slow-medium",
+   "license": "CC0-1.0",
+   "source": "https://github.com/wyzowl/sfx-kit/blob/92780e7ab0cdfb557497a988089c47f46e8c7412/sounds/whooshes/whoosh-slow-medium.wav"
+  },
+  {
+   "t": 608.542,
+   "kind": "tap",
+   "sample": "kit-click-tap-medium",
+   "license": "CC0-1.0",
+   "source": "https://github.com/wyzowl/sfx-kit/blob/92780e7ab0cdfb557497a988089c47f46e8c7412/sounds/interface/click-tap-medium.wav"
+  },
+  {
+   "t": 613.342,
+   "kind": "swell",
+   "sample": "kit-shimmer-long-soft",
+   "license": "CC0-1.0",
+   "source": "https://github.com/wyzowl/sfx-kit/blob/92780e7ab0cdfb557497a988089c47f46e8c7412/sounds/shimmers/shimmer-long-soft.wav"
+  },
+  {
+   "t": 613.512,
+   "kind": "paper",
+   "sample": "kit-props-page-turn",
+   "license": "CC0-1.0",
+   "source": "https://github.com/wyzowl/sfx-kit/blob/92780e7ab0cdfb557497a988089c47f46e8c7412/sounds/everyday-props/props-page-turn.wav"
+  },
+  {
+   "t": 618.562,
+   "kind": "slide",
+   "sample": "kit-foley-paper-slide",
+   "license": "CC0-1.0",
+   "source": "https://github.com/wyzowl/sfx-kit/blob/92780e7ab0cdfb557497a988089c47f46e8c7412/sounds/foley/foley-paper-slide.wav"
+  },
+  {
+   "t": 618.982,
+   "kind": "tap",
+   "sample": "kit-click-tap-soft",
+   "license": "CC0-1.0",
+   "source": "https://github.com/wyzowl/sfx-kit/blob/92780e7ab0cdfb557497a988089c47f46e8c7412/sounds/interface/click-tap-soft.wav"
+  },
+  {
+   "t": 623.609,
+   "kind": "whoosh",
+   "sample": "kit-whoosh-medium-medium",
+   "license": "CC0-1.0",
+   "source": "https://github.com/wyzowl/sfx-kit/blob/92780e7ab0cdfb557497a988089c47f46e8c7412/sounds/whooshes/whoosh-medium-medium.wav"
+  },
+  {
+   "t": 627.81,
+   "kind": "swell",
+   "sample": "kit-shimmer-medium-soft",
+   "license": "CC0-1.0",
+   "source": "https://github.com/wyzowl/sfx-kit/blob/92780e7ab0cdfb557497a988089c47f46e8c7412/sounds/shimmers/shimmer-medium-soft.wav"
+  },
+  {
+   "t": 628.08,
+   "kind": "thud",
+   "sample": "kit-impact-light-soft",
+   "license": "CC0-1.0",
+   "source": "https://github.com/wyzowl/sfx-kit/blob/92780e7ab0cdfb557497a988089c47f46e8c7412/sounds/impacts/impact-light-soft.wav"
+  },
+  {
+   "t": 628.43,
+   "kind": "impact",
+   "sample": "kit-impact-medium-firm",
+   "license": "CC0-1.0",
+   "source": "https://github.com/wyzowl/sfx-kit/blob/92780e7ab0cdfb557497a988089c47f46e8c7412/sounds/impacts/impact-medium-firm.wav"
+  },
+  {
+   "t": 631.399,
+   "kind": "slide",
+   "sample": "kit-foley-card-slide",
+   "license": "CC0-1.0",
+   "source": "https://github.com/wyzowl/sfx-kit/blob/92780e7ab0cdfb557497a988089c47f46e8c7412/sounds/foley/foley-card-slide.wav"
+  },
+  {
+   "t": 632.719,
+   "kind": "powerdown",
+   "sample": "ui-minimal-disconnect",
+   "license": "CC0-1.0",
+   "source": "https://github.com/romainsimon/uisfx/blob/9950fe66f993a6660dab9c2651dcbcd899ffd83b/packages/uisfx/sounds/minimal/disconnect.mp3"
+  },
+  {
+   "t": 632.919,
+   "kind": "static",
+   "sample": "kit-digital-static",
+   "license": "CC0-1.0",
+   "source": "https://github.com/wyzowl/sfx-kit/blob/92780e7ab0cdfb557497a988089c47f46e8c7412/sounds/digital/digital-static.wav"
+  },
+  {
+   "t": 639.899,
+   "kind": "whoosh",
+   "sample": "kit-whoosh-medium-soft",
+   "license": "CC0-1.0",
+   "source": "https://github.com/wyzowl/sfx-kit/blob/92780e7ab0cdfb557497a988089c47f46e8c7412/sounds/whooshes/whoosh-medium-soft.wav"
+  },
+  {
+   "t": 640.169,
+   "kind": "thud",
+   "sample": "ui-minimal-drop",
+   "license": "CC0-1.0",
+   "source": "https://github.com/romainsimon/uisfx/blob/9950fe66f993a6660dab9c2651dcbcd899ffd83b/packages/uisfx/sounds/minimal/drop.mp3"
+  },
+  {
+   "t": 640.519,
+   "kind": "impact",
+   "sample": "kit-impact-medium-hard",
+   "license": "CC0-1.0",
+   "source": "https://github.com/wyzowl/sfx-kit/blob/92780e7ab0cdfb557497a988089c47f46e8c7412/sounds/impacts/impact-medium-hard.wav"
+  },
+  {
+   "t": 644.798,
+   "kind": "swell",
+   "sample": "kit-shimmer-long-soft",
+   "license": "CC0-1.0",
+   "source": "https://github.com/wyzowl/sfx-kit/blob/92780e7ab0cdfb557497a988089c47f46e8c7412/sounds/shimmers/shimmer-long-soft.wav"
+  },
+  {
+   "t": 645.218,
+   "kind": "tap",
+   "sample": "ui-minimal-press",
+   "license": "CC0-1.0",
+   "source": "https://github.com/romainsimon/uisfx/blob/9950fe66f993a6660dab9c2651dcbcd899ffd83b/packages/uisfx/sounds/minimal/press.mp3"
+  }
+ ]
+}

@@ -1,0 +1,47 @@
+[
+  {
+    "file": "j-edgar-hoover-building-1.jpg",
+    "query": "J. Edgar Hoover Building",
+    "type": "image",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f7/Fbi_headquarters.jpg/1920px-Fbi_headquarters.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "title": "Fbi headquarters.jpg",
+    "creator": "User:Aude",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:Fbi_headquarters.jpg",
+    "ext": ".jpg",
+    "source": "wikimedia",
+    "attribution": true,
+    "fetchedAt": "2026-11-17"
+  },
+  {
+    "file": "j-edgar-hoover-building-2.jpg",
+    "query": "J. Edgar Hoover Building",
+    "type": "image",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/72/FBI_Headquarters_-_J._Edgar_Hoover_Building_%2853840035941%29.jpg/1920px-FBI_Headquarters_-_J._Edgar_Hoover_Building_%2853840035941%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "title": "FBI Headquarters - J. Edgar Hoover Building (53840035941).jpg",
+    "creator": "ajay_suresh",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:FBI_Headquarters_-_J._Edgar_Hoover_Building_(53840035941).jpg",
+    "ext": ".jpg",
+    "source": "wikimedia",
+    "attribution": true,
+    "fetchedAt": "2026-11-17"
+  },
+  {
+    "file": "j-edgar-hoover-building-3.jpg",
+    "query": "J. Edgar Hoover Building",
+    "type": "image",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/10/FBI_Headquarters_-_J._Edgar_Hoover_Building_%2853840035941%29_b.jpg/1920px-FBI_Headquarters_-_J._Edgar_Hoover_Building_%2853840035941%29_b.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "title": "FBI Headquarters - J. Edgar Hoover Building (53840035941) b.jpg",
+    "creator": "File:FBI Headquarters - J. Edgar Hoover Building (53840035941).jpg: ajay_suresh derivative work: Georgfotoart",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:FBI_Headquarters_-_J._Edgar_Hoover_Building_(53840035941)_b.jpg",
+    "ext": ".jpg",
+    "source": "wikimedia",
+    "attribution": true,
+    "fetchedAt": "2026-11-17"
+  }
+]

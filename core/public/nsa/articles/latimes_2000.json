@@ -1,0 +1,20 @@
+{
+ "url": "https://www.globalsecurity.org/intell/library/news/2000/03/e20000313nsa.htm",
+ "w": 780,
+ "h": 760,
+ "scale": 1.5,
+ "headline": "Intelligence",
+ "marks": [
+  {
+   "phrase": "anomaly",
+   "rects": [
+    [
+     872.578125,
+     776.6875,
+     62.046875,
+     24
+    ]
+   ]
+  }
+ ]
+}

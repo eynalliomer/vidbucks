@@ -1,0 +1,65 @@
+{
+ "video": "../exports/countdown-demo.mp4",
+ "samples": 36,
+ "every": 0.5,
+ "fails": 0,
+ "warns": 4,
+ "issues": [
+  {
+   "sev": "WARN",
+   "kind": "SAFE",
+   "text": "5 things to pack",
+   "start": 0.25,
+   "end": 1.25,
+   "box": [
+    0.109,
+    0.523,
+    0.788,
+    0.052
+   ],
+   "why": "under the phone UI (bottom 18 % / right 14 %)"
+  },
+  {
+   "sev": "WARN",
+   "kind": "CUT",
+   "text": "*4",
+   "start": 4.75,
+   "end": 4.75,
+   "box": [
+    -0.009,
+    0.734,
+    0.39,
+    0.176
+   ],
+   "why": "text touches the frame edge (under 1 s: probably an entrance/exit; look)"
+  },
+  {
+   "sev": "WARN",
+   "kind": "SAFE",
+   "text": "*З",
+   "start": 8.25,
+   "end": 10.25,
+   "box": [
+    0.036,
+    0.762,
+    0.282,
+    0.137
+   ],
+   "why": "outside the 4 % title-safe margin"
+  },
+  {
+   "sev": "WARN",
+   "kind": "CUT",
+   "text": "#2",
+   "start": 10.75,
+   "end": 10.75,
+   "box": [
+    -0.007,
+    0.741,
+    0.374,
+    0.171
+   ],
+   "why": "text touches the frame edge (under 1 s: probably an entrance/exit; look)"
+  }
+ ]
+}

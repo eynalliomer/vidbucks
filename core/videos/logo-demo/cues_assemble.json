@@ -1,0 +1,1 @@
+[{"kind": "riser", "t": 0.30000000000000004, "gain": 0.35, "dur": 1.2}, {"kind": "impact", "t": 1.5, "gain": 0.6}, {"kind": "chime", "t": 1.55, "gain": 0.4}, {"kind": "tap", "t": 2.0, "gain": 0.25}]

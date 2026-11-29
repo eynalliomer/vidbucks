@@ -1,0 +1,122 @@
+{
+ "cfg": {
+  "duration": 30.44,
+  "shots": [
+   {
+    "kind": "art",
+    "src": "myth/albasti/village.jpg",
+    "caption": "Kapadokya giysileri, Charles Texier (1882)",
+    "push": [
+     1.1,
+     0.55,
+     0.5
+    ],
+    "pullFrom": 1.45,
+    "tint": "warm",
+    "at": 0,
+    "dur": 3.527
+   },
+   {
+    "kind": "art",
+    "src": "myth/albasti/cradle2.jpg",
+    "caption": "Beşik başında, Alman ressam (19. yüzyıl)",
+    "push": [
+     1.16,
+     0.55,
+     0.6
+    ],
+    "at": 3.527,
+    "dur": 2.9
+   },
+   {
+    "kind": "art",
+    "src": "myth/albasti/dagger.png",
+    "caption": "Kınlı hançer, Metropolitan Müzesi",
+    "push": [
+     1.24,
+     0.5,
+     0.3
+    ],
+    "at": 6.427,
+    "dur": 5.537
+   },
+   {
+    "kind": "art",
+    "src": "myth/albasti/night.jpg",
+    "caption": "Ay ışığında ağıl, Jean-François Millet",
+    "push": [
+     1.18,
+     0.3,
+     0.55
+    ],
+    "keyword": "Kırk gün",
+    "at": 11.964,
+    "dur": 2.672,
+    "keywordAt": 0.56
+   },
+   {
+    "kind": "title",
+    "title": "AL KARISI",
+    "sub": "ALBASTI",
+    "bg": "myth/albasti/nightmare.jpg",
+    "at": 14.636,
+    "dur": 2.837
+   },
+   {
+    "kind": "art",
+    "src": "myth/albasti/nightmare.jpg",
+    "caption": "Kâbus, Henry Fuseli (1781)",
+    "push": [
+     1.16,
+     0.45,
+     0.35
+    ],
+    "at": 17.473,
+    "dur": 3.827
+   },
+   {
+    "kind": "art",
+    "src": "myth/albasti/river.jpg",
+    "caption": "Ay ışığında nehir, Petrus van Schendel",
+    "push": [
+     1.08,
+     0.5,
+     0.6
+    ],
+    "tint": "bw",
+    "at": 21.3,
+    "dur": 1.345
+   },
+   {
+    "kind": "art",
+    "src": "myth/albasti/nightmare_engraving.jpg",
+    "caption": "Kâbus, Thomas Burke'ün gravürü (1783)",
+    "push": [
+     1.14,
+     0.5,
+     0.4
+    ],
+    "tint": "bw",
+    "at": 22.645,
+    "dur": 3.2
+   },
+   {
+    "kind": "art",
+    "src": "myth/albasti/empty_cradle.png",
+    "caption": "Beşik, Jacob Maris",
+    "push": [
+     1.14,
+     0.5,
+     0.5
+    ],
+    "tint": "bw",
+    "keyword": "Lohusa humması",
+    "at": 25.845,
+    "dur": 4.595,
+    "keywordAt": 1.39
+   }
+  ],
+  "audio": "videos/albasti-demo/mix.m4a",
+  "trans": 0.3
+ }
+}

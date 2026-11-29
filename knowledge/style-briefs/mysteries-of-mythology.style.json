@@ -1,0 +1,95 @@
+{
+  "source": "Mysteries of Mythology (UK mythology/folklore documentary channel), measured on 'Why Vikings Feared Their Own Dead | The Draugr'",
+  "analysed_by": "analyze_reference.py --link + ffmpeg frame sheets (25 s and 1 s) + ebur128 + scene-change count + channel lists",
+  "palette": [
+    {
+      "role": "ground",
+      "hex": "#0B0B0C",
+      "note": "black letterbox ground behind every image"
+    },
+    {
+      "role": "bone",
+      "hex": "#E9E4DA",
+      "note": "ink-drawing paper, caption text"
+    },
+    {
+      "role": "grey",
+      "hex": "#6F767C",
+      "note": "desaturated photo look (thumbnail k-means)"
+    },
+    {
+      "role": "accent",
+      "hex": "#B3121B",
+      "note": "one blood-red accent: blood, a hand, chapter cards, logo dot"
+    },
+    {
+      "role": "thumb-cold",
+      "hex": "#C9DCEA",
+      "note": "cold misty highlight on thumbnails (k-means)"
+    }
+  ],
+  "palette_note": "thumbnail colours measured by k-means; the rest read from frame sheets",
+  "fonts_guess": [
+    {
+      "use": "chapter cards / title card",
+      "guess": "high-contrast serif caps (Cinzel / Trajan class)"
+    },
+    {
+      "use": "museum-label captions",
+      "guess": "small serif, title line + artist, year"
+    }
+  ],
+  "pace": {
+    "avg_shot_sec": 2.7,
+    "hook_shot_sec": 5.0,
+    "cuts_per_min": 22,
+    "wpm": 154,
+    "length_band": "12-20 min core, 35-55 min guides",
+    "loudness_lufs": -16.6,
+    "note": "cut rate counts fades as changes"
+  },
+  "devices": [
+    "second-person cold open story (~40 s) ending on a twist line",
+    "branded title card: channel name + topic word at ~0:40",
+    "museum-label caption top-right on every image (title, artist/source, year)",
+    "letterboxed public-domain art, manuscripts and museum objects with slow push-ins",
+    "own ink illustrations: black/white with one red accent",
+    "red chapter cards with serif caps",
+    "one practical chapter ('how do you stop it')",
+    "closing reframe that softens or flips the monster",
+    "film/TV stills as commentary (NOT transferable by default)"
+  ],
+  "vidbucks_route": "ArchiveDoc kit (tools/archive_build.py) for the dark archival look with public-domain images; BoardFilm/LayerScene for own ink illustrations; Kokoro/Chatterbox voice at ~150 wpm; mix_film.py to -16 LUFS",
+  "thumbnail": "one creature/figure, close, desaturated old-photo look, no words, small red brand dot",
+  "transfer": "structure, angle, captions and palette logic; never the reference's titles, art, logo or footage",
+  "measured_top_video": {
+    "title_skeleton": "{Thing} Weren't What You Think | The Dark Truth Behind {Region} Folklore",
+    "length": "50:55",
+    "master": "3840x2160@24",
+    "cuts_per_min": 7.6,
+    "median_shot_s": 3.1,
+    "mean_shot_s": 7.9,
+    "brightness": 0.33,
+    "dark_frames_pct": 35,
+    "lufs": -16.4,
+    "lra": 2.9,
+    "wpm": 159,
+    "voice_f0_hz": 101,
+    "energy_below_800hz_pct": 87,
+    "side_vs_mid_db": -27,
+    "bed_below_voice_db": 28
+  },
+  "frame": {
+    "letterbox": "2.35:1 bars inside 16:9",
+    "art": "public-domain paintings shown whole, small on black",
+    "caption": "black box, white serif 'Title, by Artist (year)'",
+    "keyword": "big black serif word in quotes over the image for definitions",
+    "logo": "ghost logo 20% top-left"
+  },
+  "audio_target": {
+    "lufs": -16,
+    "true_peak_dbtp": -1.5,
+    "voice": "low baritone, warm low shelf, de-essed, mono centre",
+    "bed": "ambient pad ~28 dB under the voice, no beat"
+  }
+}

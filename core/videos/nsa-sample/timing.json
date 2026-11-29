@@ -1,0 +1,204 @@
+{
+ "duration": 10.76,
+ "paras": [
+  {
+   "start": 0.0,
+   "end": 3.8,
+   "text": "On Tuesday morning, the network America's spy agency uses to talk to itself went quiet."
+  },
+  {
+   "start": 4.25,
+   "end": 10.31,
+   "text": "The National Security Agency's classified internal network stopped working. For a while, nobody outside Fort Meade could say why."
+  }
+ ],
+ "sentences": [
+  {
+   "text": "On Tuesday morning, the network America spy agency uses to talk to itself went quiet.",
+   "start": 0.0,
+   "end": 3.44
+  },
+  {
+   "text": "The National Security Agency's classified internal network stopped working.",
+   "start": 4.25,
+   "end": 7.25
+  },
+  {
+   "text": "For a while, nobody outside Fort Me could say why.",
+   "start": 7.71,
+   "end": 10.03
+  }
+ ],
+ "words": [
+  {
+   "w": "On",
+   "s": 0.0,
+   "e": 0.08
+  },
+  {
+   "w": "Tuesday",
+   "s": 0.08,
+   "e": 0.26
+  },
+  {
+   "w": "morning,",
+   "s": 0.26,
+   "e": 0.6
+  },
+  {
+   "w": "the",
+   "s": 0.86,
+   "e": 0.92
+  },
+  {
+   "w": "network",
+   "s": 0.92,
+   "e": 1.08
+  },
+  {
+   "w": "America",
+   "s": 1.08,
+   "e": 1.4
+  },
+  {
+   "w": "spy",
+   "s": 1.4,
+   "e": 1.66
+  },
+  {
+   "w": "agency",
+   "s": 1.66,
+   "e": 1.94
+  },
+  {
+   "w": "uses",
+   "s": 1.94,
+   "e": 2.32
+  },
+  {
+   "w": "to",
+   "s": 2.32,
+   "e": 2.5
+  },
+  {
+   "w": "talk",
+   "s": 2.5,
+   "e": 2.66
+  },
+  {
+   "w": "to",
+   "s": 2.66,
+   "e": 2.78
+  },
+  {
+   "w": "itself",
+   "s": 2.78,
+   "e": 3.0
+  },
+  {
+   "w": "went",
+   "s": 3.0,
+   "e": 3.18
+  },
+  {
+   "w": "quiet.",
+   "s": 3.18,
+   "e": 3.44
+  },
+  {
+   "w": "The",
+   "s": 4.25,
+   "e": 4.37
+  },
+  {
+   "w": "National",
+   "s": 4.37,
+   "e": 4.51
+  },
+  {
+   "w": "Security",
+   "s": 4.51,
+   "e": 4.93
+  },
+  {
+   "w": "Agency's",
+   "s": 4.93,
+   "e": 5.53
+  },
+  {
+   "w": "classified",
+   "s": 5.53,
+   "e": 5.89
+  },
+  {
+   "w": "internal",
+   "s": 5.89,
+   "e": 6.19
+  },
+  {
+   "w": "network",
+   "s": 6.19,
+   "e": 6.61
+  },
+  {
+   "w": "stopped",
+   "s": 6.61,
+   "e": 6.87
+  },
+  {
+   "w": "working.",
+   "s": 6.87,
+   "e": 7.25
+  },
+  {
+   "w": "For",
+   "s": 7.71,
+   "e": 7.79
+  },
+  {
+   "w": "a",
+   "s": 7.79,
+   "e": 7.87
+  },
+  {
+   "w": "while,",
+   "s": 7.87,
+   "e": 8.13
+  },
+  {
+   "w": "nobody",
+   "s": 8.47,
+   "e": 8.65
+  },
+  {
+   "w": "outside",
+   "s": 8.65,
+   "e": 8.89
+  },
+  {
+   "w": "Fort",
+   "s": 8.89,
+   "e": 9.23
+  },
+  {
+   "w": "Me",
+   "s": 9.23,
+   "e": 9.41
+  },
+  {
+   "w": "could",
+   "s": 9.41,
+   "e": 9.59
+  },
+  {
+   "w": "say",
+   "s": 9.59,
+   "e": 9.73
+  },
+  {
+   "w": "why.",
+   "s": 9.73,
+   "e": 10.03
+  }
+ ]
+}

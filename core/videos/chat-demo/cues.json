@@ -1,0 +1,80 @@
+[
+{
+"kind": "glock",
+"t": 3.8,
+"gain": 0.4
+},
+{
+"kind": "ticks",
+"t": 7.67,
+"gain": 0.22,
+"dur": 1.8
+},
+{
+"kind": "pop",
+"t": 9.47,
+"gain": 0.5
+},
+{
+"kind": "glock",
+"t": 15.824,
+"gain": 0.4
+},
+{
+"kind": "glock",
+"t": 21.614,
+"gain": 0.4
+},
+{
+"kind": "ticks",
+"t": 25.414,
+"gain": 0.22,
+"dur": 0.5
+},
+{
+"kind": "pop",
+"t": 25.914,
+"gain": 0.5
+},
+{
+"kind": "tap",
+"t": 27.689,
+"gain": 0.3
+},
+{
+"kind": "glock",
+"t": 29.652,
+"gain": 0.4
+},
+{
+"kind": "glock",
+"t": 35.172,
+"gain": 0.4
+},
+{
+"kind": "chime",
+"t": 35.772,
+"gain": 0.3
+},
+{
+"kind": "ticks",
+"t": 39.782,
+"gain": 0.22,
+"dur": 1.8
+},
+{
+"kind": "pop",
+"t": 41.582,
+"gain": 0.5
+},
+{
+"kind": "glock",
+"t": 46.556,
+"gain": 0.4
+},
+{
+"kind": "chime",
+"t": 47.156,
+"gain": 0.3
+}
+]

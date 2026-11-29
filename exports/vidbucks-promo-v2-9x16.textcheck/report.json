@@ -1,0 +1,1703 @@
+{
+ "video": "../exports/vidbucks-promo-v2-9x16.mp4",
+ "samples": 60,
+ "every": 0.5,
+ "fails": 0,
+ "warns": 25,
+ "issues": [
+  {
+   "sev": "OK",
+   "kind": "CUT",
+   "text": "ON*T LOOK BACK!",
+   "start": 0.25,
+   "end": 0.25,
+   "box": [
+    -0.003,
+    0.793,
+    0.998,
+    0.139
+   ],
+   "why": "text touches the frame edge (allowed: --ignore)"
+  },
+  {
+   "sev": "OK",
+   "kind": "SAFE",
+   "text": "ON*T LOOK BACK!",
+   "start": 0.25,
+   "end": 0.25,
+   "box": [
+    -0.003,
+    0.793,
+    0.998,
+    0.139
+   ],
+   "why": "under the phone UI (bottom 18 % / right 14 %) (allowed: --ignore)"
+  },
+  {
+   "sev": "OK",
+   "kind": "CONTRAST",
+   "text": "ON*T LOOK BACK!",
+   "start": 0.25,
+   "end": 0.25,
+   "box": [
+    -0.003,
+    0.793,
+    0.998,
+    0.139
+   ],
+   "why": "contrast 2.3:1 (needs 3:1, ideally 4.5:1) (allowed: --ignore)"
+  },
+  {
+   "sev": "OK",
+   "kind": "SAFE",
+   "text": "01 08",
+   "start": 0.25,
+   "end": 0.25,
+   "box": [
+    0.039,
+    0.023,
+    0.114,
+    0.013
+   ],
+   "why": "outside the 4 % title-safe margin (allowed: --ignore)"
+  },
+  {
+   "sev": "OK",
+   "kind": "SAFE",
+   "text": "• films made with this package",
+   "start": 0.25,
+   "end": 0.25,
+   "box": [
+    0.147,
+    0.02,
+    0.439,
+    0.016
+   ],
+   "why": "outside the 4 % title-safe margin (allowed: --ignore)"
+  },
+  {
+   "sev": "OK",
+   "kind": "SAFE",
+   "text": "03 / 08• films made with this package",
+   "start": 0.75,
+   "end": 0.75,
+   "box": [
+    0.036,
+    0.02,
+    0.55,
+    0.016
+   ],
+   "why": "outside the 4 % title-safe margin (allowed: --ignore)"
+  },
+  {
+   "sev": "OK",
+   "kind": "SAFE",
+   "text": "BUGÜN",
+   "start": 1.25,
+   "end": 1.25,
+   "box": [
+    0.63,
+    0.922,
+    0.347,
+    0.059
+   ],
+   "why": "outside the 4 % title-safe margin (allowed: --ignore)"
+  },
+  {
+   "sev": "OK",
+   "kind": "SAFE",
+   "text": "05",
+   "start": 1.25,
+   "end": 1.25,
+   "box": [
+    0.036,
+    0.022,
+    0.031,
+    0.013
+   ],
+   "why": "outside the 4 % title-safe margin (allowed: --ignore)"
+  },
+  {
+   "sev": "OK",
+   "kind": "SAFE",
+   "text": "BUGÜN SARAYDA G",
+   "start": 1.25,
+   "end": 1.25,
+   "box": [
+    0.127,
+    0.067,
+    0.693,
+    0.041
+   ],
+   "why": "under the phone UI (bottom 18 % / right 14 %) (allowed: --ignore)"
+  },
+  {
+   "sev": "OK",
+   "kind": "SAFE",
+   "text": "08",
+   "start": 1.25,
+   "end": 1.25,
+   "box": [
+    0.096,
+    0.025,
+    0.057,
+    0.01
+   ],
+   "why": "outside the 4 % title-safe margin (allowed: --ignore)"
+  },
+  {
+   "sev": "OK",
+   "kind": "SAFE",
+   "text": "• films made with this package",
+   "start": 1.25,
+   "end": 1.25,
+   "box": [
+    0.15,
+    0.02,
+    0.437,
+    0.016
+   ],
+   "why": "outside the 4 % title-safe margin (allowed: --ignore)"
+  },
+  {
+   "sev": "OK",
+   "kind": "SAFE",
+   "text": "07 /",
+   "start": 1.75,
+   "end": 1.75,
+   "box": [
+    0.036,
+    0.022,
+    0.059,
+    0.015
+   ],
+   "why": "outside the 4 % title-safe margin (allowed: --ignore)"
+  },
+  {
+   "sev": "OK",
+   "kind": "SAFE",
+   "text": "08• films made with this package",
+   "start": 1.75,
+   "end": 1.75,
+   "box": [
+    0.093,
+    0.02,
+    0.494,
+    0.016
+   ],
+   "why": "outside the 4 % title-safe margin (allowed: --ignore)"
+  },
+  {
+   "sev": "WARN",
+   "kind": "SAFE",
+   "text": "• VIDBUCKS.",
+   "start": 2.25,
+   "end": 2.25,
+   "box": [
+    0.047,
+    0.478,
+    0.904,
+    0.064
+   ],
+   "why": "under the phone UI (bottom 18 % / right 14 %)"
+  },
+  {
+   "sev": "WARN",
+   "kind": "SAFE",
+   "text": "VIDBUCKS",
+   "start": 2.75,
+   "end": 3.75,
+   "box": [
+    0.124,
+    0.496,
+    0.752,
+    0.06
+   ],
+   "why": "under the phone UI (bottom 18 % / right 14 %)"
+  },
+  {
+   "sev": "WARN",
+   "kind": "SAFE",
+   "text": "01",
+   "start": 4.25,
+   "end": 4.25,
+   "box": [
+    0.044,
+    0.956,
+    0.034,
+    0.013
+   ],
+   "why": "outside the 4 % title-safe margin"
+  },
+  {
+   "sev": "WARN",
+   "kind": "CONTRAST",
+   "text": "01",
+   "start": 4.25,
+   "end": 4.25,
+   "box": [
+    0.044,
+    0.956,
+    0.034,
+    0.013
+   ],
+   "why": "contrast 2.3:1 (needs 3:1, ideally 4.5:1)"
+  },
+  {
+   "sev": "WARN",
+   "kind": "SAFE",
+   "text": "MEASURE",
+   "start": 4.25,
+   "end": 4.25,
+   "box": [
+    0.072,
+    0.464,
+    0.86,
+    0.073
+   ],
+   "why": "under the phone UI (bottom 18 % / right 14 %)"
+  },
+  {
+   "sev": "WARN",
+   "kind": "SAFE",
+   "text": "02",
+   "start": 4.75,
+   "end": 4.75,
+   "box": [
+    0.044,
+    0.956,
+    0.036,
+    0.015
+   ],
+   "why": "outside the 4 % title-safe margin"
+  },
+  {
+   "sev": "WARN",
+   "kind": "SAFE",
+   "text": "03",
+   "start": 5.25,
+   "end": 5.25,
+   "box": [
+    0.041,
+    0.956,
+    0.039,
+    0.016
+   ],
+   "why": "outside the 4 % title-safe margin"
+  },
+  {
+   "sev": "WARN",
+   "kind": "SAFE",
+   "text": "VIDEO",
+   "start": 5.25,
+   "end": 5.25,
+   "box": [
+    0.128,
+    0.452,
+    0.746,
+    0.099
+   ],
+   "why": "under the phone UI (bottom 18 % / right 14 %)"
+  },
+  {
+   "sev": "WARN",
+   "kind": "SAFE",
+   "text": "BUILD",
+   "start": 5.75,
+   "end": 5.75,
+   "box": [
+    0.121,
+    0.451,
+    0.745,
+    0.102
+   ],
+   "why": "under the phone UI (bottom 18 % / right 14 %)"
+  },
+  {
+   "sev": "WARN",
+   "kind": "CONTRAST",
+   "text": "BUILD",
+   "start": 5.75,
+   "end": 5.75,
+   "box": [
+    0.121,
+    0.451,
+    0.745,
+    0.102
+   ],
+   "why": "contrast 2.4:1 (needs 3:1, ideally 4.5:1)"
+  },
+  {
+   "sev": "WARN",
+   "kind": "SAFE",
+   "text": "06",
+   "start": 6.25,
+   "end": 6.25,
+   "box": [
+    0.041,
+    0.956,
+    0.039,
+    0.015
+   ],
+   "why": "outside the 4 % title-safe margin"
+  },
+  {
+   "sev": "WARN",
+   "kind": "SAFE",
+   "text": "ORIGINAL",
+   "start": 6.25,
+   "end": 6.25,
+   "box": [
+    0.119,
+    0.467,
+    0.762,
+    0.065
+   ],
+   "why": "under the phone UI (bottom 18 % / right 14 %)"
+  },
+  {
+   "sev": "WARN",
+   "kind": "SAFE",
+   "text": "07",
+   "start": 6.75,
+   "end": 6.75,
+   "box": [
+    0.039,
+    0.956,
+    0.041,
+    0.017
+   ],
+   "why": "outside the 4 % title-safe margin"
+  },
+  {
+   "sev": "WARN",
+   "kind": "SAFE",
+   "text": "ONE.",
+   "start": 6.75,
+   "end": 6.75,
+   "box": [
+    0.126,
+    0.413,
+    0.785,
+    0.15
+   ],
+   "why": "under the phone UI (bottom 18 % / right 14 %)"
+  },
+  {
+   "sev": "WARN",
+   "kind": "SAFE",
+   "text": "MEASURED, NOT GUESSED",
+   "start": 7.25,
+   "end": 9.75,
+   "box": [
+    0.018,
+    0.833,
+    0.966,
+    0.044
+   ],
+   "why": "outside the 4 % title-safe margin"
+  },
+  {
+   "sev": "WARN",
+   "kind": "SAFE",
+   "text": "$ analyze_reference.py --file reference.mp4",
+   "start": 8.75,
+   "end": 8.75,
+   "box": [
+    0.031,
+    0.738,
+    0.695,
+    0.019
+   ],
+   "why": "outside the 4 % title-safe margin"
+  },
+  {
+   "sev": "WARN",
+   "kind": "SAFE",
+   "text": "117.5",
+   "start": 8.75,
+   "end": 8.75,
+   "box": [
+    0.034,
+    0.246,
+    0.129,
+    0.025
+   ],
+   "why": "outside the 4 % title-safe margin"
+  },
+  {
+   "sev": "WARN",
+   "kind": "CUT",
+   "text": "MEASURED, NOT GUESSED",
+   "start": 9.25,
+   "end": 9.25,
+   "box": [
+    -0.0,
+    0.834,
+    0.984,
+    0.042
+   ],
+   "why": "text touches the frame edge (under 1 s: probably an entrance/exit; look)"
+  },
+  {
+   "sev": "WARN",
+   "kind": "CUT",
+   "text": "HIEC",
+   "start": 9.25,
+   "end": 9.25,
+   "box": [
+    0.189,
+    0.001,
+    0.106,
+    0.013
+   ],
+   "why": "text touches the frame edge (under 1 s: probably an entrance/exit; look)"
+  },
+  {
+   "sev": "WARN",
+   "kind": "SAFE",
+   "text": "HIEC",
+   "start": 9.25,
+   "end": 9.25,
+   "box": [
+    0.189,
+    0.001,
+    0.106,
+    0.013
+   ],
+   "why": "under the phone UI (bottom 18 % / right 14 %)"
+  },
+  {
+   "sev": "WARN",
+   "kind": "CUT",
+   "text": "col f-+oc+",
+   "start": 9.25,
+   "end": 9.25,
+   "box": [
+    0.618,
+    0.001,
+    0.212,
+    0.012
+   ],
+   "why": "text touches the frame edge (under 1 s: probably an entrance/exit; look)"
+  },
+  {
+   "sev": "WARN",
+   "kind": "SAFE",
+   "text": "col f-+oc+",
+   "start": 9.25,
+   "end": 9.25,
+   "box": [
+    0.618,
+    0.001,
+    0.212,
+    0.012
+   ],
+   "why": "under the phone UI (bottom 18 % / right 14 %)"
+  },
+  {
+   "sev": "OK",
+   "kind": "SAFE",
+   "text": "MERIDIAN LINE • NIGHT SERVICE",
+   "start": 10.25,
+   "end": 10.25,
+   "box": [
+    0.207,
+    0.946,
+    0.605,
+    0.026
+   ],
+   "why": "outside the 4 % title-safe margin (allowed: --ignore)"
+  },
+  {
+   "sev": "OK",
+   "kind": "CONTRAST",
+   "text": "MERIDIAN LINE • NIGHT SERVICE",
+   "start": 10.25,
+   "end": 10.25,
+   "box": [
+    0.207,
+    0.946,
+    0.605,
+    0.026
+   ],
+   "why": "contrast 2.6:1 (needs 3:1, ideally 4.5:1) (allowed: --ignore)"
+  },
+  {
+   "sev": "OK",
+   "kind": "SAFE",
+   "text": "REAL RENDERS • NO STOCK",
+   "start": 10.25,
+   "end": 12.75,
+   "box": [
+    0.618,
+    0.872,
+    0.339,
+    0.015
+   ],
+   "why": "under the phone UI (bottom 18 % / right 14 %) (allowed: --ignore)"
+  },
+  {
+   "sev": "OK",
+   "kind": "CUT",
+   "text": "‹İLOMETRE, TEK SEFERDE",
+   "start": 10.75,
+   "end": 10.75,
+   "box": [
+    0.0,
+    0.388,
+    0.993,
+    0.042
+   ],
+   "why": "text touches the frame edge (allowed: --ignore)"
+  },
+  {
+   "sev": "OK",
+   "kind": "SAFE",
+   "text": "‹İLOMETRE, TEK SEFERDE",
+   "start": 10.75,
+   "end": 10.75,
+   "box": [
+    0.0,
+    0.388,
+    0.993,
+    0.042
+   ],
+   "why": "under the phone UI (bottom 18 % / right 14 %) (allowed: --ignore)"
+  },
+  {
+   "sev": "OK",
+   "kind": "GARBLED",
+   "text": "‹İLOMETRE, TEK SEFERDE",
+   "start": 10.75,
+   "end": 10.75,
+   "box": [
+    0.0,
+    0.388,
+    0.993,
+    0.042
+   ],
+   "why": "reads as non-words: overlapping or broken text? (allowed: --ignore)"
+  },
+  {
+   "sev": "OK",
+   "kind": "CUT",
+   "text": "n kilometreden fazla, tek",
+   "start": 10.75,
+   "end": 10.75,
+   "box": [
+    0.0,
+    0.061,
+    0.974,
+    0.047
+   ],
+   "why": "text touches the frame edge (allowed: --ignore)"
+  },
+  {
+   "sev": "OK",
+   "kind": "SAFE",
+   "text": "n kilometreden fazla, tek",
+   "start": 10.75,
+   "end": 10.75,
+   "box": [
+    0.0,
+    0.061,
+    0.974,
+    0.047
+   ],
+   "why": "under the phone UI (bottom 18 % / right 14 %) (allowed: --ignore)"
+  },
+  {
+   "sev": "OK",
+   "kind": "GARBLED",
+   "text": "n kilometreden fazla, tek",
+   "start": 10.75,
+   "end": 10.75,
+   "box": [
+    0.0,
+    0.061,
+    0.974,
+    0.047
+   ],
+   "why": "reads as non-words: overlapping or broken text? (allowed: --ignore)"
+  },
+  {
+   "sev": "OK",
+   "kind": "CONTRAST",
+   "text": "Photo story",
+   "start": 11.75,
+   "end": 11.75,
+   "box": [
+    0.116,
+    0.897,
+    0.321,
+    0.033
+   ],
+   "why": "contrast 1.4:1 (needs 3:1, ideally 4.5:1) (allowed: --ignore)"
+  },
+  {
+   "sev": "OK",
+   "kind": "CUT",
+   "text": "CECI",
+   "start": 12.25,
+   "end": 12.25,
+   "box": [
+    0.0,
+    0.674,
+    0.99,
+    0.186
+   ],
+   "why": "text touches the frame edge (allowed: --ignore)"
+  },
+  {
+   "sev": "OK",
+   "kind": "SAFE",
+   "text": "CECI",
+   "start": 12.25,
+   "end": 12.25,
+   "box": [
+    0.0,
+    0.674,
+    0.99,
+    0.186
+   ],
+   "why": "under the phone UI (bottom 18 % / right 14 %) (allowed: --ignore)"
+  },
+  {
+   "sev": "OK",
+   "kind": "SAFE",
+   "text": "орик",
+   "start": 12.25,
+   "end": 12.25,
+   "box": [
+    0.788,
+    0.644,
+    0.16,
+    0.025
+   ],
+   "why": "under the phone UI (bottom 18 % / right 14 %) (allowed: --ignore)"
+  },
+  {
+   "sev": "OK",
+   "kind": "CONTRAST",
+   "text": "орик",
+   "start": 12.25,
+   "end": 12.25,
+   "box": [
+    0.788,
+    0.644,
+    0.16,
+    0.025
+   ],
+   "why": "contrast 1.0:1 (needs 3:1, ideally 4.5:1) (allowed: --ignore)"
+  },
+  {
+   "sev": "OK",
+   "kind": "CUT",
+   "text": "03:00",
+   "start": 12.25,
+   "end": 12.25,
+   "box": [
+    0.0,
+    0.41,
+    0.997,
+    0.182
+   ],
+   "why": "text touches the frame edge (allowed: --ignore)"
+  },
+  {
+   "sev": "OK",
+   "kind": "SAFE",
+   "text": "03:00",
+   "start": 12.25,
+   "end": 12.25,
+   "box": [
+    0.0,
+    0.41,
+    0.997,
+    0.182
+   ],
+   "why": "under the phone UI (bottom 18 % / right 14 %) (allowed: --ignore)"
+  },
+  {
+   "sev": "OK",
+   "kind": "CUT",
+   "text": "ARIŞ",
+   "start": 12.25,
+   "end": 12.25,
+   "box": [
+    0.0,
+    0.121,
+    0.997,
+    0.228
+   ],
+   "why": "text touches the frame edge (allowed: --ignore)"
+  },
+  {
+   "sev": "OK",
+   "kind": "SAFE",
+   "text": "ARIŞ",
+   "start": 12.25,
+   "end": 12.25,
+   "box": [
+    0.0,
+    0.121,
+    0.997,
+    0.228
+   ],
+   "why": "under the phone UI (bottom 18 % / right 14 %) (allowed: --ignore)"
+  },
+  {
+   "sev": "OK",
+   "kind": "CUT",
+   "text": "üçte koridorda nedensiz bir",
+   "start": 12.25,
+   "end": 12.25,
+   "box": [
+    -0.0,
+    0.036,
+    0.99,
+    0.044
+   ],
+   "why": "text touches the frame edge (allowed: --ignore)"
+  },
+  {
+   "sev": "OK",
+   "kind": "SAFE",
+   "text": "üçte koridorda nedensiz bir",
+   "start": 12.25,
+   "end": 12.25,
+   "box": [
+    -0.0,
+    0.036,
+    0.99,
+    0.044
+   ],
+   "why": "under the phone UI (bottom 18 % / right 14 %) (allowed: --ignore)"
+  },
+  {
+   "sev": "OK",
+   "kind": "GARBLED",
+   "text": "üçte koridorda nedensiz bir",
+   "start": 12.25,
+   "end": 12.25,
+   "box": [
+    -0.0,
+    0.036,
+    0.99,
+    0.044
+   ],
+   "why": "reads as non-words: overlapping or broken text? (allowed: --ignore)"
+  },
+  {
+   "sev": "OK",
+   "kind": "SAFE",
+   "text": "bpm",
+   "start": 12.75,
+   "end": 12.75,
+   "box": [
+    0.005,
+    0.491,
+    0.116,
+    0.028
+   ],
+   "why": "outside the 4 % title-safe margin (allowed: --ignore)"
+  },
+  {
+   "sev": "OK",
+   "kind": "CUT",
+   "text": "1 7s 40d",
+   "start": 12.75,
+   "end": 12.75,
+   "box": [
+    -0.0,
+    0.455,
+    0.148,
+    0.023
+   ],
+   "why": "text touches the frame edge (allowed: --ignore)"
+  },
+  {
+   "sev": "OK",
+   "kind": "CUT",
+   "text": "•, %98",
+   "start": 12.75,
+   "end": 12.75,
+   "box": [
+    -0.0,
+    0.413,
+    0.127,
+    0.031
+   ],
+   "why": "text touches the frame edge (allowed: --ignore)"
+  },
+  {
+   "sev": "OK",
+   "kind": "CUT",
+   "text": "itmi, uyku ve oksijen",
+   "start": 12.75,
+   "end": 12.75,
+   "box": [
+    0.0,
+    0.036,
+    0.734,
+    0.051
+   ],
+   "why": "text touches the frame edge (allowed: --ignore)"
+  },
+  {
+   "sev": "OK",
+   "kind": "SAFE",
+   "text": "itmi, uyku ve oksijen",
+   "start": 12.75,
+   "end": 12.75,
+   "box": [
+    0.0,
+    0.036,
+    0.734,
+    0.051
+   ],
+   "why": "under the phone UI (bottom 18 % / right 14 %) (allowed: --ignore)"
+  },
+  {
+   "sev": "OK",
+   "kind": "SAFE",
+   "text": "Hey! Thanks again for the",
+   "start": 13.25,
+   "end": 13.75,
+   "box": [
+    0.033,
+    0.589,
+    0.172,
+    0.016
+   ],
+   "why": "outside the 4 % title-safe margin (allowed: --ignore)"
+  },
+  {
+   "sev": "OK",
+   "kind": "SAFE",
+   "text": "ladder.",
+   "start": 13.25,
+   "end": 13.75,
+   "box": [
+    0.034,
+    0.581,
+    0.049,
+    0.009
+   ],
+   "why": "outside the 4 % title-safe margin (allowed: --ignore)"
+  },
+  {
+   "sev": "OK",
+   "kind": "CONTRAST",
+   "text": "get sorted?",
+   "start": 13.25,
+   "end": 13.75,
+   "box": [
+    0.084,
+    0.553,
+    0.08,
+    0.014
+   ],
+   "why": "contrast 2.9:1 (needs 3:1, ideally 4.5:1) (allowed: --ignore)"
+  },
+  {
+   "sev": "OK",
+   "kind": "SAFE",
+   "text": "Your desk",
+   "start": 13.75,
+   "end": 13.75,
+   "box": [
+    0.714,
+    0.534,
+    0.197,
+    0.026
+   ],
+   "why": "under the phone UI (bottom 18 % / right 14 %) (allowed: --ignore)"
+  },
+  {
+   "sev": "OK",
+   "kind": "CONTRAST",
+   "text": "early.",
+   "start": 13.75,
+   "end": 13.75,
+   "box": [
+    0.377,
+    0.439,
+    0.034,
+    0.009
+   ],
+   "why": "contrast 3.0:1 (needs 3:1, ideally 4.5:1) (allowed: --ignore)"
+  },
+  {
+   "sev": "OK",
+   "kind": "CUT",
+   "text": "ALTIGE",
+   "start": 14.25,
+   "end": 14.25,
+   "box": [
+    0.63,
+    0.911,
+    0.369,
+    0.052
+   ],
+   "why": "text touches the frame edge (allowed: --ignore)"
+  },
+  {
+   "sev": "OK",
+   "kind": "SAFE",
+   "text": "ALTIGE",
+   "start": 14.25,
+   "end": 14.25,
+   "box": [
+    0.63,
+    0.911,
+    0.369,
+    0.052
+   ],
+   "why": "under the phone UI (bottom 18 % / right 14 %) (allowed: --ignore)"
+  },
+  {
+   "sev": "OK",
+   "kind": "SAFE",
+   "text": "REAL RENDERS • NO STOCK",
+   "start": 14.25,
+   "end": 14.25,
+   "box": [
+    0.62,
+    0.873,
+    0.336,
+    0.013
+   ],
+   "why": "under the phone UI (bottom 18 % / right 14 %) (allowed: --ignore)"
+  },
+  {
+   "sev": "OK",
+   "kind": "CUT",
+   "text": "YANA GELİNCE ARALARINDA",
+   "start": 14.25,
+   "end": 14.25,
+   "box": [
+    0.0,
+    0.058,
+    0.982,
+    0.041
+   ],
+   "why": "text touches the frame edge (allowed: --ignore)"
+  },
+  {
+   "sev": "OK",
+   "kind": "SAFE",
+   "text": "YANA GELİNCE ARALARINDA",
+   "start": 14.25,
+   "end": 14.25,
+   "box": [
+    0.0,
+    0.058,
+    0.982,
+    0.041
+   ],
+   "why": "under the phone UI (bottom 18 % / right 14 %) (allowed: --ignore)"
+  },
+  {
+   "sev": "OK",
+   "kind": "SAFE",
+   "text": "REAL RENDERS• NO STOCK",
+   "start": 14.75,
+   "end": 14.75,
+   "box": [
+    0.618,
+    0.873,
+    0.336,
+    0.013
+   ],
+   "why": "under the phone UI (bottom 18 % / right 14 %) (allowed: --ignore)"
+  },
+  {
+   "sev": "OK",
+   "kind": "CONTRAST",
+   "text": "REAL RENDERS• NO STOCK",
+   "start": 14.75,
+   "end": 14.75,
+   "box": [
+    0.618,
+    0.873,
+    0.336,
+    0.013
+   ],
+   "why": "contrast 1.8:1 (needs 3:1, ideally 4.5:1) (allowed: --ignore)"
+  },
+  {
+   "sev": "OK",
+   "kind": "CUT",
+   "text": "ÜNLÜK SU OLSUN.",
+   "start": 14.75,
+   "end": 14.75,
+   "box": [
+    -0.003,
+    0.023,
+    0.701,
+    0.064
+   ],
+   "why": "text touches the frame edge (allowed: --ignore)"
+  },
+  {
+   "sev": "OK",
+   "kind": "SAFE",
+   "text": "ÜNLÜK SU OLSUN.",
+   "start": 14.75,
+   "end": 14.75,
+   "box": [
+    -0.003,
+    0.023,
+    0.701,
+    0.064
+   ],
+   "why": "under the phone UI (bottom 18 % / right 14 %) (allowed: --ignore)"
+  },
+  {
+   "sev": "OK",
+   "kind": "CONTRAST",
+   "text": "ÜNLÜK SU OLSUN.",
+   "start": 14.75,
+   "end": 14.75,
+   "box": [
+    -0.003,
+    0.023,
+    0.701,
+    0.064
+   ],
+   "why": "contrast 1.5:1 (needs 3:1, ideally 4.5:1) (allowed: --ignore)"
+  },
+  {
+   "sev": "OK",
+   "kind": "SAFE",
+   "text": "REAL RENDERS • NO STOCK",
+   "start": 15.25,
+   "end": 15.25,
+   "box": [
+    0.618,
+    0.873,
+    0.341,
+    0.013
+   ],
+   "why": "under the phone UI (bottom 18 % / right 14 %) (allowed: --ignore)"
+  },
+  {
+   "sev": "OK",
+   "kind": "CUT",
+   "text": "лАК içİN",
+   "start": 15.25,
+   "end": 15.25,
+   "box": [
+    -0.0,
+    0.037,
+    0.334,
+    0.063
+   ],
+   "why": "text touches the frame edge (allowed: --ignore)"
+  },
+  {
+   "sev": "OK",
+   "kind": "SAFE",
+   "text": "лАК içİN",
+   "start": 15.25,
+   "end": 15.25,
+   "box": [
+    -0.0,
+    0.037,
+    0.334,
+    0.063
+   ],
+   "why": "under the phone UI (bottom 18 % / right 14 %) (allowed: --ignore)"
+  },
+  {
+   "sev": "OK",
+   "kind": "CONTRAST",
+   "text": "Explainer",
+   "start": 15.75,
+   "end": 15.75,
+   "box": [
+    0.119,
+    0.895,
+    0.266,
+    0.029
+   ],
+   "why": "contrast 1.2:1 (needs 3:1, ideally 4.5:1) (allowed: --ignore)"
+  },
+  {
+   "sev": "OK",
+   "kind": "SAFE",
+   "text": "REAL RENDERS • NO",
+   "start": 15.75,
+   "end": 15.75,
+   "box": [
+    0.618,
+    0.873,
+    0.264,
+    0.013
+   ],
+   "why": "under the phone UI (bottom 18 % / right 14 %) (allowed: --ignore)"
+  },
+  {
+   "sev": "OK",
+   "kind": "SAFE",
+   "text": "STOCK",
+   "start": 15.75,
+   "end": 15.75,
+   "box": [
+    0.876,
+    0.873,
+    0.08,
+    0.013
+   ],
+   "why": "under the phone UI (bottom 18 % / right 14 %) (allowed: --ignore)"
+  },
+  {
+   "sev": "OK",
+   "kind": "SAFE",
+   "text": "EMY ALERT",
+   "start": 15.75,
+   "end": 15.75,
+   "box": [
+    0.258,
+    0.446,
+    0.633,
+    0.115
+   ],
+   "why": "under the phone UI (bottom 18 % / right 14 %) (allowed: --ignore)"
+  },
+  {
+   "sev": "OK",
+   "kind": "SAFE",
+   "text": "TAKE SHELTER NOW",
+   "start": 15.75,
+   "end": 15.75,
+   "box": [
+    0.242,
+    0.323,
+    0.723,
+    0.094
+   ],
+   "why": "outside the 4 % title-safe margin (allowed: --ignore)"
+  },
+  {
+   "sev": "OK",
+   "kind": "SAFE",
+   "text": "KUTU",
+   "start": 16.25,
+   "end": 16.25,
+   "box": [
+    0.668,
+    0.904,
+    0.309,
+    0.053
+   ],
+   "why": "outside the 4 % title-safe margin (allowed: --ignore)"
+  },
+  {
+   "sev": "OK",
+   "kind": "SAFE",
+   "text": "REAL RENDERS• NO STOCK",
+   "start": 16.25,
+   "end": 16.25,
+   "box": [
+    0.618,
+    0.873,
+    0.339,
+    0.013
+   ],
+   "why": "under the phone UI (bottom 18 % / right 14 %) (allowed: --ignore)"
+  },
+  {
+   "sev": "OK",
+   "kind": "CONTRAST",
+   "text": "REAL RENDERS• NO STOCK",
+   "start": 16.25,
+   "end": 16.25,
+   "box": [
+    0.618,
+    0.873,
+    0.339,
+    0.013
+   ],
+   "why": "contrast 2.0:1 (needs 3:1, ideally 4.5:1) (allowed: --ignore)"
+  },
+  {
+   "sev": "OK",
+   "kind": "CUT",
+   "text": "jm pahalı yatak",
+   "start": 16.25,
+   "end": 16.25,
+   "box": [
+    -0.006,
+    0.029,
+    0.565,
+    0.076
+   ],
+   "why": "text touches the frame edge (allowed: --ignore)"
+  },
+  {
+   "sev": "OK",
+   "kind": "SAFE",
+   "text": "jm pahalı yatak",
+   "start": 16.25,
+   "end": 16.25,
+   "box": [
+    -0.006,
+    0.029,
+    0.565,
+    0.076
+   ],
+   "why": "under the phone UI (bottom 18 % / right 14 %) (allowed: --ignore)"
+  },
+  {
+   "sev": "OK",
+   "kind": "GARBLED",
+   "text": "jm pahalı yatak",
+   "start": 16.25,
+   "end": 16.25,
+   "box": [
+    -0.006,
+    0.029,
+    0.565,
+    0.076
+   ],
+   "why": "reads as non-words: overlapping or broken text? (allowed: --ignore)"
+  },
+  {
+   "sev": "OK",
+   "kind": "SAFE",
+   "text": "REAL RENDERS • NO STOCK",
+   "start": 16.75,
+   "end": 16.75,
+   "box": [
+    0.618,
+    0.873,
+    0.336,
+    0.013
+   ],
+   "why": "under the phone UI (bottom 18 % / right 14 %) (allowed: --ignore)"
+  },
+  {
+   "sev": "OK",
+   "kind": "CONTRAST",
+   "text": "REAL RENDERS • NO STOCK",
+   "start": 16.75,
+   "end": 16.75,
+   "box": [
+    0.618,
+    0.873,
+    0.336,
+    0.013
+   ],
+   "why": "contrast 2.9:1 (needs 3:1, ideally 4.5:1) (allowed: --ignore)"
+  },
+  {
+   "sev": "OK",
+   "kind": "CUT",
+   "text": "67 M",
+   "start": 16.75,
+   "end": 16.75,
+   "box": [
+    0.0,
+    0.56,
+    0.992,
+    0.24
+   ],
+   "why": "text touches the frame edge (allowed: --ignore)"
+  },
+  {
+   "sev": "OK",
+   "kind": "SAFE",
+   "text": "67 M",
+   "start": 16.75,
+   "end": 16.75,
+   "box": [
+    0.0,
+    0.56,
+    0.992,
+    0.24
+   ],
+   "why": "under the phone UI (bottom 18 % / right 14 %) (allowed: --ignore)"
+  },
+  {
+   "sev": "OK",
+   "kind": "CONTRAST",
+   "text": "67 M",
+   "start": 16.75,
+   "end": 16.75,
+   "box": [
+    0.0,
+    0.56,
+    0.992,
+    0.24
+   ],
+   "why": "contrast 2.1:1 (needs 3:1, ideally 4.5:1) (allowed: --ignore)"
+  },
+  {
+   "sev": "OK",
+   "kind": "SAFE",
+   "text": "One package. Every format.",
+   "start": 17.25,
+   "end": 19.25,
+   "box": [
+    0.09,
+    0.914,
+    0.822,
+    0.032
+   ],
+   "why": "under the phone UI (bottom 18 % / right 14 %) (allowed: --ignore)"
+  },
+  {
+   "sev": "OK",
+   "kind": "CONTRAST",
+   "text": "The Lighthouse Code",
+   "start": 17.75,
+   "end": 20.75,
+   "box": [
+    0.302,
+    0.586,
+    0.09,
+    0.007
+   ],
+   "why": "contrast 2.5:1 (needs 3:1, ideally 4.5:1) (allowed: --ignore)"
+  },
+  {
+   "sev": "OK",
+   "kind": "CONTRAST",
+   "text": "Moss & Stone",
+   "start": 17.75,
+   "end": 18.25,
+   "box": [
+    0.302,
+    0.57,
+    0.059,
+    0.007
+   ],
+   "why": "contrast 2.0:1 (needs 3:1, ideally 4.5:1) (allowed: --ignore)"
+  },
+  {
+   "sev": "OK",
+   "kind": "CONTRAST",
+   "text": "Night Trains",
+   "start": 17.75,
+   "end": 19.75,
+   "box": [
+    0.3,
+    0.552,
+    0.054,
+    0.007
+   ],
+   "why": "contrast 1.8:1 (needs 3:1, ideally 4.5:1) (allowed: --ignore)"
+  },
+  {
+   "sev": "OK",
+   "kind": "CONTRAST",
+   "text": "By 1900 it had grown to 4.500 homes.",
+   "start": 18.25,
+   "end": 18.25,
+   "box": [
+    0.333,
+    0.699,
+    0.148,
+    0.011
+   ],
+   "why": "contrast 2.9:1 (needs 3:1, ideally 4.5:1) (allowed: --ignore)"
+  },
+  {
+   "sev": "OK",
+   "kind": "CONTRAST",
+   "text": "A warm layer",
+   "start": 18.25,
+   "end": 18.25,
+   "box": [
+    0.532,
+    0.494,
+    0.111,
+    0.012
+   ],
+   "why": "contrast 1.5:1 (needs 3:1, ideally 4.5:1) (allowed: --ignore)"
+  },
+  {
+   "sev": "OK",
+   "kind": "CONTRAST",
+   "text": "1,179",
+   "start": 18.25,
+   "end": 18.25,
+   "box": [
+    0.522,
+    0.315,
+    0.181,
+    0.039
+   ],
+   "why": "contrast 2.1:1 (needs 3:1, ideally 4.5:1) (allowed: --ignore)"
+  },
+  {
+   "sev": "OK",
+   "kind": "CONTRAST",
+   "text": "homes.",
+   "start": 18.25,
+   "end": 18.25,
+   "box": [
+    0.581,
+    0.247,
+    0.041,
+    0.007
+   ],
+   "why": "contrast 2.0:1 (needs 3:1, ideally 4.5:1) (allowed: --ignore)"
+  },
+  {
+   "sev": "OK",
+   "kind": "CONTRAST",
+   "text": "homes by 1900",
+   "start": 18.75,
+   "end": 20.75,
+   "box": [
+    0.375,
+    0.763,
+    0.07,
+    0.009
+   ],
+   "why": "contrast 3.0:1 (needs 3:1, ideally 4.5:1) (allowed: --ignore)"
+  },
+  {
+   "sev": "OK",
+   "kind": "CONTRAST",
+   "text": "Paper Kitas",
+   "start": 19.25,
+   "end": 19.25,
+   "box": [
+    0.501,
+    0.712,
+    0.057,
+    0.003
+   ],
+   "why": "contrast 1.4:1 (needs 3:1, ideally 4.5:1) (allowed: --ignore)"
+  },
+  {
+   "sev": "OK",
+   "kind": "CONTRAST",
+   "text": "By 1900 it had grown to 4,500 homes",
+   "start": 19.25,
+   "end": 19.25,
+   "box": [
+    0.315,
+    0.494,
+    0.142,
+    0.009
+   ],
+   "why": "contrast 2.5:1 (needs 3:1, ideally 4.5:1) (allowed: --ignore)"
+  },
+  {
+   "sev": "OK",
+   "kind": "CONTRAST",
+   "text": "By 1800 it had grown to 4,500",
+   "start": 19.25,
+   "end": 19.75,
+   "box": [
+    0.543,
+    0.459,
+    0.152,
+    0.007
+   ],
+   "why": "contrast 2.8:1 (needs 3:1, ideally 4.5:1) (allowed: --ignore)"
+  },
+  {
+   "sev": "OK",
+   "kind": "CONTRAST",
+   "text": "homes.",
+   "start": 19.25,
+   "end": 19.25,
+   "box": [
+    0.599,
+    0.453,
+    0.039,
+    0.007
+   ],
+   "why": "contrast 2.4:1 (needs 3:1, ideally 4.5:1) (allowed: --ignore)"
+  },
+  {
+   "sev": "OK",
+   "kind": "SAFE",
+   "text": "One package, Every format.",
+   "start": 19.75,
+   "end": 19.75,
+   "box": [
+    0.09,
+    0.914,
+    0.822,
+    0.032
+   ],
+   "why": "under the phone UI (bottom 18 % / right 14 %) (allowed: --ignore)"
+  },
+  {
+   "sev": "OK",
+   "kind": "CONTRAST",
+   "text": "Moss & Stone",
+   "start": 19.75,
+   "end": 19.75,
+   "box": [
+    0.525,
+    0.807,
+    0.059,
+    0.007
+   ],
+   "why": "contrast 2.0:1 (needs 3:1, ideally 4.5:1) (allowed: --ignore)"
+  },
+  {
+   "sev": "OK",
+   "kind": "CONTRAST",
+   "text": "By 1900 it had grown to 4,500 homes.",
+   "start": 19.75,
+   "end": 20.75,
+   "box": [
+    0.313,
+    0.472,
+    0.145,
+    0.009
+   ],
+   "why": "contrast 2.9:1 (needs 3:1, ideally 4.5:1) (allowed: --ignore)"
+  },
+  {
+   "sev": "OK",
+   "kind": "SAFE",
+   "text": "One package. Every format.",
+   "start": 20.25,
+   "end": 20.75,
+   "box": [
+    0.09,
+    0.914,
+    0.822,
+    0.032
+   ],
+   "why": "under the phone UI (bottom 18 % / right 14 %) (allowed: --ignore)"
+  },
+  {
+   "sev": "OK",
+   "kind": "CONTRAST",
+   "text": "Gless Orchard",
+   "start": 20.25,
+   "end": 20.25,
+   "box": [
+    0.512,
+    0.743,
+    0.065,
+    0.007
+   ],
+   "why": "contrast 2.2:1 (needs 3:1, ideally 4.5:1) (allowed: --ignore)"
+  },
+  {
+   "sev": "OK",
+   "kind": "CONTRAST",
+   "text": "Messace",
+   "start": 20.25,
+   "end": 20.25,
+   "box": [
+    0.545,
+    0.247,
+    0.034,
+    0.003
+   ],
+   "why": "contrast 2.9:1 (needs 3:1, ideally 4.5:1) (allowed: --ignore)"
+  },
+  {
+   "sev": "OK",
+   "kind": "CONTRAST",
+   "text": "Moss & Stone",
+   "start": 20.75,
+   "end": 20.75,
+   "box": [
+    0.501,
+    0.852,
+    0.067,
+    0.007
+   ],
+   "why": "contrast 2.1:1 (needs 3:1, ideally 4.5:1) (allowed: --ignore)"
+  },
+  {
+   "sev": "OK",
+   "kind": "CONTRAST",
+   "text": "Night Trains",
+   "start": 20.75,
+   "end": 20.75,
+   "box": [
+    0.501,
+    0.839,
+    0.062,
+    0.007
+   ],
+   "why": "contrast 1.9:1 (needs 3:1, ideally 4.5:1) (allowed: --ignore)"
+  },
+  {
+   "sev": "OK",
+   "kind": "CONTRAST",
+   "text": "Glass Orchard",
+   "start": 20.75,
+   "end": 20.75,
+   "box": [
+    0.506,
+    0.792,
+    0.07,
+    0.007
+   ],
+   "why": "contrast 2.3:1 (needs 3:1, ideally 4.5:1) (allowed: --ignore)"
+  },
+  {
+   "sev": "OK",
+   "kind": "SAFE",
+   "text": "Countdown",
+   "start": 20.75,
+   "end": 20.75,
+   "box": [
+    0.292,
+    0.174,
+    0.124,
+    0.013
+   ],
+   "why": "under the phone UI (bottom 18 % / right 14 %) (allowed: --ignore)"
+  },
+  {
+   "sev": "WARN",
+   "kind": "SAFE",
+   "text": "PASS",
+   "start": 22.25,
+   "end": 24.25,
+   "box": [
+    0.752,
+    0.511,
+    0.129,
+    0.022
+   ],
+   "why": "under the phone UI (bottom 18 % / right 14 %)"
+  },
+  {
+   "sev": "WARN",
+   "kind": "CONTRAST",
+   "text": "Vidbucks",
+   "start": 26.25,
+   "end": 26.25,
+   "box": [
+    0.245,
+    0.388,
+    0.507,
+    0.052
+   ],
+   "why": "contrast 1.7:1 (needs 3:1, ideally 4.5:1) (under 1 s: probably an entrance/exit; look)"
+  },
+  {
+   "sev": "WARN",
+   "kind": "CONTRAST",
+   "text": "reference in, original out",
+   "start": 26.75,
+   "end": 26.75,
+   "box": [
+    0.279,
+    0.346,
+    0.444,
+    0.028
+   ],
+   "why": "contrast 2.9:1 (needs 3:1, ideally 4.5:1)"
+  }
+ ]
+}

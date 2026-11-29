@@ -1,0 +1,331 @@
+{
+ "video": "../exports/archivedoc-demo.mp4",
+ "samples": 100,
+ "every": 0.5,
+ "fails": 0,
+ "warns": 23,
+ "issues": [
+  {
+   "sev": "WARN",
+   "kind": "CONTRAST",
+   "text": "[U.S. Navy]",
+   "start": 4.25,
+   "end": 4.25,
+   "box": [
+    0.897,
+    0.931,
+    0.05,
+    0.017
+   ],
+   "why": "contrast 2.4:1 (needs 3:1, ideally 4.5:1)"
+  },
+  {
+   "sev": "WARN",
+   "kind": "CONTRAST",
+   "text": "a fictional place card",
+   "start": 5.25,
+   "end": 5.25,
+   "box": [
+    0.445,
+    0.367,
+    0.109,
+    0.025
+   ],
+   "why": "contrast 1.7:1 (needs 3:1, ideally 4.5:1) (under 1 s: probably an entrance/exit; look)"
+  },
+  {
+   "sev": "WARN",
+   "kind": "CONTRAST",
+   "text": "RETE]",
+   "start": 19.75,
+   "end": 19.75,
+   "box": [
+    0.359,
+    0.392,
+    0.017,
+    0.022
+   ],
+   "why": "contrast 1.9:1 (needs 3:1, ideally 4.5:1) (under 1 s: probably an entrance/exit; look)"
+  },
+  {
+   "sev": "WARN",
+   "kind": "GARBLED",
+   "text": "ILEUSTRATIVE FIQURE",
+   "start": 19.75,
+   "end": 19.75,
+   "box": [
+    0.425,
+    0.381,
+    0.147,
+    0.036
+   ],
+   "why": "reads as non-words: overlapping or broken text?"
+  },
+  {
+   "sev": "WARN",
+   "kind": "CONTRAST",
+   "text": "MEMORANDUM • NOT FOR RELEASE",
+   "start": 29.25,
+   "end": 29.25,
+   "box": [
+    0.395,
+    0.769,
+    0.206,
+    0.019
+   ],
+   "why": "contrast 1.9:1 (needs 3:1, ideally 4.5:1) (under 1 s: probably an entrance/exit; look)"
+  },
+  {
+   "sev": "WARN",
+   "kind": "CONTRAST",
+   "text": "Day 23: the guns fall silent (illustrative)",
+   "start": 42.25,
+   "end": 42.25,
+   "box": [
+    0.387,
+    0.3,
+    0.225,
+    0.031
+   ],
+   "why": "contrast 1.6:1 (needs 3:1, ideally 4.5:1) (under 1 s: probably an entrance/exit; look)"
+  },
+  {
+   "sev": "WARN",
+   "kind": "CONTRAST",
+   "text": "1945",
+   "start": 43.25,
+   "end": 43.25,
+   "box": [
+    0.275,
+    0.214,
+    0.03,
+    0.022
+   ],
+   "why": "contrast 2.2:1 (needs 3:1, ideally 4.5:1)"
+  },
+  {
+   "sev": "WARN",
+   "kind": "CONTRAST",
+   "text": "OF WAND",
+   "start": 47.25,
+   "end": 47.25,
+   "box": [
+    0.75,
+    0.508,
+    0.036,
+    0.014
+   ],
+   "why": "contrast 1.7:1 (needs 3:1, ideally 4.5:1) (under 1 s: probably an entrance/exit; look)"
+  },
+  {
+   "sev": "WARN",
+   "kind": "CONTRAST",
+   "text": "Th61 080 c3 -- 030 1",
+   "start": 47.25,
+   "end": 47.25,
+   "box": [
+    0.727,
+    0.489,
+    0.081,
+    0.017
+   ],
+   "why": "contrast 1.7:1 (needs 3:1, ideally 4.5:1) (under 1 s: probably an entrance/exit; look)"
+  },
+  {
+   "sev": "WARN",
+   "kind": "CONTRAST",
+   "text": "OPWANE",
+   "start": 47.75,
+   "end": 47.75,
+   "box": [
+    0.753,
+    0.508,
+    0.038,
+    0.014
+   ],
+   "why": "contrast 1.7:1 (needs 3:1, ideally 4.5:1) (under 1 s: probably an entrance/exit; look)"
+  },
+  {
+   "sev": "WARN",
+   "kind": "GARBLED",
+   "text": "BLFUACION IN OOUBTY",
+   "start": 47.75,
+   "end": 47.75,
+   "box": [
+    0.733,
+    0.458,
+    0.077,
+    0.014
+   ],
+   "why": "reads as non-words: overlapping or broken text?"
+  },
+  {
+   "sev": "WARN",
+   "kind": "CONTRAST",
+   "text": "BLFUACION IN OOUBTY",
+   "start": 47.75,
+   "end": 47.75,
+   "box": [
+    0.733,
+    0.458,
+    0.077,
+    0.014
+   ],
+   "why": "contrast 1.9:1 (needs 3:1, ideally 4.5:1) (under 1 s: probably an entrance/exit; look)"
+  },
+  {
+   "sev": "WARN",
+   "kind": "CONTRAST",
+   "text": "GALLANT OSEGROSRE",
+   "start": 48.25,
+   "end": 48.25,
+   "box": [
+    0.741,
+    0.525,
+    0.084,
+    0.014
+   ],
+   "why": "contrast 1.8:1 (needs 3:1, ideally 4.5:1) (under 1 s: probably an entrance/exit; look)"
+  },
+  {
+   "sev": "WARN",
+   "kind": "CONTRAST",
+   "text": "OF WANG",
+   "start": 48.25,
+   "end": 48.25,
+   "box": [
+    0.762,
+    0.505,
+    0.038,
+    0.017
+   ],
+   "why": "contrast 1.5:1 (needs 3:1, ideally 4.5:1) (under 1 s: probably an entrance/exit; look)"
+  },
+  {
+   "sev": "WARN",
+   "kind": "CONTRAST",
+   "text": "168) 090 C3 -- 080",
+   "start": 48.25,
+   "end": 48.25,
+   "box": [
+    0.739,
+    0.489,
+    0.086,
+    0.017
+   ],
+   "why": "contrast 1.7:1 (needs 3:1, ideally 4.5:1) (under 1 s: probably an entrance/exit; look)"
+  },
+  {
+   "sev": "WARN",
+   "kind": "CONTRAST",
+   "text": "CAELANT",
+   "start": 48.75,
+   "end": 48.75,
+   "box": [
+    0.752,
+    0.525,
+    0.037,
+    0.014
+   ],
+   "why": "contrast 2.0:1 (needs 3:1, ideally 4.5:1) (under 1 s: probably an entrance/exit; look)"
+  },
+  {
+   "sev": "WARN",
+   "kind": "CONTRAST",
+   "text": "OSESIOБKE",
+   "start": 48.75,
+   "end": 48.75,
+   "box": [
+    0.787,
+    0.522,
+    0.049,
+    0.018
+   ],
+   "why": "contrast 1.7:1 (needs 3:1, ideally 4.5:1) (under 1 s: probably an entrance/exit; look)"
+  },
+  {
+   "sev": "WARN",
+   "kind": "CONTRAST",
+   "text": "OF WANE",
+   "start": 48.75,
+   "end": 49.25,
+   "box": [
+    0.773,
+    0.506,
+    0.039,
+    0.017
+   ],
+   "why": "contrast 1.6:1 (needs 3:1, ideally 4.5:1) (under 1 s: probably an entrance/exit; look)"
+  },
+  {
+   "sev": "WARN",
+   "kind": "CONTRAST",
+   "text": "BT 050 - 27 060 1941",
+   "start": 48.75,
+   "end": 48.75,
+   "box": [
+    0.748,
+    0.485,
+    0.088,
+    0.021
+   ],
+   "why": "contrast 1.7:1 (needs 3:1, ideally 4.5:1) (under 1 s: probably an entrance/exit; look)"
+  },
+  {
+   "sev": "WARN",
+   "kind": "CONTRAST",
+   "text": "OHELANT",
+   "start": 49.25,
+   "end": 49.25,
+   "box": [
+    0.755,
+    0.525,
+    0.036,
+    0.014
+   ],
+   "why": "contrast 1.9:1 (needs 3:1, ideally 4.5:1) (under 1 s: probably an entrance/exit; look)"
+  },
+  {
+   "sev": "WARN",
+   "kind": "CONTRAST",
+   "text": "B 0501 - 93 060(951",
+   "start": 49.25,
+   "end": 49.25,
+   "box": [
+    0.753,
+    0.489,
+    0.089,
+    0.014
+   ],
+   "why": "contrast 1.9:1 (needs 3:1, ideally 4.5:1) (under 1 s: probably an entrance/exit; look)"
+  },
+  {
+   "sev": "WARN",
+   "kind": "CONTRAST",
+   "text": "OE WANG",
+   "start": 49.75,
+   "end": 49.75,
+   "box": [
+    0.778,
+    0.506,
+    0.039,
+    0.017
+   ],
+   "why": "contrast 2.1:1 (needs 3:1, ideally 4.5:1)"
+  },
+  {
+   "sev": "WARN",
+   "kind": "CONTRAST",
+   "text": "SIFUATION TN 00U8T",
+   "start": 49.75,
+   "end": 49.75,
+   "box": [
+    0.755,
+    0.45,
+    0.086,
+    0.017
+   ],
+   "why": "contrast 1.9:1 (needs 3:1, ideally 4.5:1) (under 1 s: probably an entrance/exit; look)"
+  }
+ ]
+}

@@ -1,0 +1,937 @@
+{
+ "file": "../exports/chat-story-demo.mp4",
+ "checks": [
+  {
+   "severity": "WARN",
+   "check": "hook",
+   "t": 0,
+   "msg": "opens dark/black",
+   "fix": "no fade from black; start on the picture"
+  },
+  {
+   "severity": "WARN",
+   "check": "life",
+   "t": null,
+   "msg": "96% of the video is near-still",
+   "fix": "add movement or cut the held moments"
+  },
+  {
+   "severity": "WARN",
+   "check": "life",
+   "t": 9.533333333333333,
+   "msg": "static shot 0:09.5-0:21.7 (12.2 s): nothing changes",
+   "fix": "give it an action or a camera move, or cut it shorter"
+  },
+  {
+   "severity": "WARN",
+   "check": "repeats",
+   "t": 1.9,
+   "msg": "frozen picture 0:01.9-0:03.9 (2.0 s)",
+   "fix": "a frozen end frame reads as a stall; trim or animate"
+  },
+  {
+   "severity": "WARN",
+   "check": "repeats",
+   "t": 3.9,
+   "msg": "frozen picture 0:03.9-0:07.7 (3.8 s)",
+   "fix": "a frozen end frame reads as a stall; trim or animate"
+  },
+  {
+   "severity": "WARN",
+   "check": "repeats",
+   "t": 7.7,
+   "msg": "frozen picture 0:07.7-0:09.5 (1.8 s)",
+   "fix": "a frozen end frame reads as a stall; trim or animate"
+  },
+  {
+   "severity": "WARN",
+   "check": "repeats",
+   "t": 9.6,
+   "msg": "frozen picture 0:09.6-0:15.9 (6.3 s)",
+   "fix": "a frozen end frame reads as a stall; trim or animate"
+  },
+  {
+   "severity": "WARN",
+   "check": "repeats",
+   "t": 15.966667,
+   "msg": "frozen picture 0:16.0-0:21.7 (5.7 s)",
+   "fix": "a frozen end frame reads as a stall; trim or animate"
+  },
+  {
+   "severity": "WARN",
+   "check": "repeats",
+   "t": 21.766667,
+   "msg": "frozen picture 0:21.8-0:26.0 (4.2 s)",
+   "fix": "a frozen end frame reads as a stall; trim or animate"
+  },
+  {
+   "severity": "WARN",
+   "check": "repeats",
+   "t": 26.0,
+   "msg": "frozen picture 0:26.0-0:29.7 (3.7 s)",
+   "fix": "a frozen end frame reads as a stall; trim or animate"
+  },
+  {
+   "severity": "WARN",
+   "check": "repeats",
+   "t": 29.733333,
+   "msg": "frozen picture 0:29.7-0:35.2 (5.5 s)",
+   "fix": "a frozen end frame reads as a stall; trim or animate"
+  },
+  {
+   "severity": "WARN",
+   "check": "repeats",
+   "t": 35.433333,
+   "msg": "frozen picture 0:35.4-0:41.6 (6.2 s)",
+   "fix": "a frozen end frame reads as a stall; trim or animate"
+  },
+  {
+   "severity": "WARN",
+   "check": "repeats",
+   "t": 41.833333,
+   "msg": "frozen picture 0:41.8-0:45.2 (3.3 s)",
+   "fix": "a frozen end frame reads as a stall; trim or animate"
+  },
+  {
+   "severity": "INFO",
+   "check": "text",
+   "t": 0.5,
+   "msg": "text in the picture 0:00.5-0:01.5: \"Ilent my\"",
+   "fix": "blur it (ffmpeg delogo on the box) or regenerate with 'no writing or letters anywhere'"
+  },
+  {
+   "severity": "INFO",
+   "check": "text",
+   "t": 0.5,
+   "msg": "text in the picture 0:00.5-0:01.5: \"neighbour a\"",
+   "fix": "blur it (ffmpeg delogo on the box) or regenerate with 'no writing or letters anywhere'"
+  },
+  {
+   "severity": "INFO",
+   "check": "text",
+   "t": 0.5,
+   "msg": "text in the picture 0:00.5-0:01.5: \"ladder. This is\"",
+   "fix": "blur it (ffmpeg delogo on the box) or regenerate with 'no writing or letters anywhere'"
+  },
+  {
+   "severity": "INFO",
+   "check": "text",
+   "t": 0.5,
+   "msg": "text in the picture 0:00.5-0:01.5: \"what came back.\"",
+   "fix": "blur it (ffmpeg delogo on the box) or regenerate with 'no writing or letters anywhere'"
+  },
+  {
+   "severity": "INFO",
+   "check": "text",
+   "t": 2.5,
+   "msg": "text in the picture 0:02.5-0:50.5: \"Neighbour (Flat 4)\"",
+   "fix": "blur it (ffmpeg delogo on the box) or regenerate with 'no writing or letters anywhere'"
+  },
+  {
+   "severity": "INFO",
+   "check": "text",
+   "t": 2.5,
+   "msg": "text in the picture 0:02.5-0:03.5: \"typing...\"",
+   "fix": "blur it (ffmpeg delogo on the box) or regenerate with 'no writing or letters anywhere'"
+  },
+  {
+   "severity": "INFO",
+   "check": "text",
+   "t": 2.5,
+   "msg": "text in the picture 0:02.5-0:07.5: \"Message\"",
+   "fix": "blur it (ffmpeg delogo on the box) or regenerate with 'no writing or letters anywhere'"
+  },
+  {
+   "severity": "INFO",
+   "check": "text",
+   "t": 4.5,
+   "msg": "text in the picture 0:04.5-0:13.5: \"online\"",
+   "fix": "blur it (ffmpeg delogo on the box) or regenerate with 'no writing or letters anywhere'"
+  },
+  {
+   "severity": "INFO",
+   "check": "text",
+   "t": 4.5,
+   "msg": "text in the picture 0:04.5-0:41.5: \"Hey! Thanks again for the\"",
+   "fix": "blur it (ffmpeg delogo on the box) or regenerate with 'no writing or letters anywhere'"
+  },
+  {
+   "severity": "INFO",
+   "check": "text",
+   "t": 4.5,
+   "msg": "text in the picture 0:04.5-0:41.5: \"ladder.\"",
+   "fix": "blur it (ffmpeg delogo on the box) or regenerate with 'no writing or letters anywhere'"
+  },
+  {
+   "severity": "INFO",
+   "check": "text",
+   "t": 8.5,
+   "msg": "text in the picture 0:08.5-0:08.5: \"No problem. Did t\"",
+   "fix": "blur it (ffmpeg delogo on the box) or regenerate with 'no writing or letters anywhere'"
+  },
+  {
+   "severity": "INFO",
+   "check": "text",
+   "t": 9.5,
+   "msg": "text in the picture 0:09.5-0:09.5: \"...em. Did the gutter get sorted?|\"",
+   "fix": "blur it (ffmpeg delogo on the box) or regenerate with 'no writing or letters anywhere'"
+  },
+  {
+   "severity": "INFO",
+   "check": "text",
+   "t": 10.5,
+   "msg": "text in the picture 0:10.5-0:44.5: \"No problem. Did the gutter\"",
+   "fix": "blur it (ffmpeg delogo on the box) or regenerate with 'no writing or letters anywhere'"
+  },
+  {
+   "severity": "INFO",
+   "check": "text",
+   "t": 10.5,
+   "msg": "text in the picture 0:10.5-0:44.5: \"get sorted?\"",
+   "fix": "blur it (ffmpeg delogo on the box) or regenerate with 'no writing or letters anywhere'"
+  },
+  {
+   "severity": "INFO",
+   "check": "text",
+   "t": 10.5,
+   "msg": "text in the picture 0:10.5-0:24.5: \"Message\"",
+   "fix": "blur it (ffmpeg delogo on the box) or regenerate with 'no writing or letters anywhere'"
+  },
+  {
+   "severity": "INFO",
+   "check": "text",
+   "t": 14.5,
+   "msg": "text in the picture 0:14.5-0:15.5: \"typing...\"",
+   "fix": "blur it (ffmpeg delogo on the box) or regenerate with 'no writing or letters anywhere'"
+  },
+  {
+   "severity": "INFO",
+   "check": "text",
+   "t": 14.5,
+   "msg": "text in the picture 0:14.5-0:25.5: \"Read\"",
+   "fix": "blur it (ffmpeg delogo on the box) or regenerate with 'no writing or letters anywhere'"
+  },
+  {
+   "severity": "INFO",
+   "check": "text",
+   "t": 16.5,
+   "msg": "text in the picture 0:16.5-0:18.5: \"online\"",
+   "fix": "blur it (ffmpeg delogo on the box) or regenerate with 'no writing or letters anywhere'"
+  },
+  {
+   "severity": "INFO",
+   "check": "text",
+   "t": 16.5,
+   "msg": "text in the picture 0:16.5-0:50.5: \"Sort of. Quick question\"",
+   "fix": "blur it (ffmpeg delogo on the box) or regenerate with 'no writing or letters anywhere'"
+  },
+  {
+   "severity": "INFO",
+   "check": "text",
+   "t": 16.5,
+   "msg": "text in the picture 0:16.5-0:50.5: \"though.\"",
+   "fix": "blur it (ffmpeg delogo on the box) or regenerate with 'no writing or letters anywhere'"
+  },
+  {
+   "severity": "INFO",
+   "check": "text",
+   "t": 19.5,
+   "msg": "text in the picture 0:19.5-0:21.5: \"typing...\"",
+   "fix": "blur it (ffmpeg delogo on the box) or regenerate with 'no writing or letters anywhere'"
+  },
+  {
+   "severity": "INFO",
+   "check": "text",
+   "t": 22.5,
+   "msg": "text in the picture 0:22.5-0:27.5: \"online\"",
+   "fix": "blur it (ffmpeg delogo on the box) or regenerate with 'no writing or letters anywhere'"
+  },
+  {
+   "severity": "INFO",
+   "check": "text",
+   "t": 22.5,
+   "msg": "text in the picture 0:22.5-0:50.5: \"How attached are you to\"",
+   "fix": "blur it (ffmpeg delogo on the box) or regenerate with 'no writing or letters anywhere'"
+  },
+  {
+   "severity": "INFO",
+   "check": "text",
+   "t": 22.5,
+   "msg": "text in the picture 0:22.5-0:50.5: \"the ladder?\"",
+   "fix": "blur it (ffmpeg delogo on the box) or regenerate with 'no writing or letters anywhere'"
+  },
+  {
+   "severity": "INFO",
+   "check": "text",
+   "t": 26.5,
+   "msg": "text in the picture 0:26.5-0:50.5: \"...why?\"",
+   "fix": "blur it (ffmpeg delogo on the box) or regenerate with 'no writing or letters anywhere'"
+  },
+  {
+   "severity": "INFO",
+   "check": "text",
+   "t": 26.5,
+   "msg": "text in the picture 0:26.5-0:39.5: \"Message\"",
+   "fix": "blur it (ffmpeg delogo on the box) or regenerate with 'no writing or letters anywhere'"
+  },
+  {
+   "severity": "INFO",
+   "check": "text",
+   "t": 28.5,
+   "msg": "text in the picture 0:28.5-0:29.5: \"typing...\"",
+   "fix": "blur it (ffmpeg delogo on the box) or regenerate with 'no writing or letters anywhere'"
+  },
+  {
+   "severity": "INFO",
+   "check": "text",
+   "t": 28.5,
+   "msg": "text in the picture 0:28.5-0:41.5: \"Read\"",
+   "fix": "blur it (ffmpeg delogo on the box) or regenerate with 'no writing or letters anywhere'"
+  },
+  {
+   "severity": "INFO",
+   "check": "text",
+   "t": 28.5,
+   "msg": "text in the picture 0:28.5-0:50.5: \"Today 18:42\"",
+   "fix": "blur it (ffmpeg delogo on the box) or regenerate with 'no writing or letters anywhere'"
+  },
+  {
+   "severity": "INFO",
+   "check": "text",
+   "t": 30.5,
+   "msg": "text in the picture 0:30.5-0:32.5: \"online\"",
+   "fix": "blur it (ffmpeg delogo on the box) or regenerate with 'no writing or letters anywhere'"
+  },
+  {
+   "severity": "INFO",
+   "check": "text",
+   "t": 30.5,
+   "msg": "text in the picture 0:30.5-0:50.5: \"It's fine. It's mostly fine.\"",
+   "fix": "blur it (ffmpeg delogo on the box) or regenerate with 'no writing or letters anywhere'"
+  },
+  {
+   "severity": "INFO",
+   "check": "text",
+   "t": 33.5,
+   "msg": "text in the picture 0:33.5-0:34.5: \"typing...\"",
+   "fix": "blur it (ffmpeg delogo on the box) or regenerate with 'no writing or letters anywhere'"
+  },
+  {
+   "severity": "INFO",
+   "check": "text",
+   "t": 35.5,
+   "msg": "text in the picture 0:35.5-0:44.5: \"online\"",
+   "fix": "blur it (ffmpeg delogo on the box) or regenerate with 'no writing or letters anywhere'"
+  },
+  {
+   "severity": "INFO",
+   "check": "text",
+   "t": 35.5,
+   "msg": "text in the picture 0:35.5-0:50.5: \"It is now two slightly\"",
+   "fix": "blur it (ffmpeg delogo on the box) or regenerate with 'no writing or letters anywhere'"
+  },
+  {
+   "severity": "INFO",
+   "check": "text",
+   "t": 35.5,
+   "msg": "text in the picture 0:35.5-0:50.5: \"shorter ladders.\"",
+   "fix": "blur it (ffmpeg delogo on the box) or regenerate with 'no writing or letters anywhere'"
+  },
+  {
+   "severity": "INFO",
+   "check": "text",
+   "t": 40.5,
+   "msg": "text in the picture 0:40.5-0:40.5: \"You cutmy\"",
+   "fix": "blur it (ffmpeg delogo on the box) or regenerate with 'no writing or letters anywhere'"
+  },
+  {
+   "severity": "INFO",
+   "check": "text",
+   "t": 41.5,
+   "msg": "text in the picture 0:41.5-0:41.5: \"You cut my ladder in HAL\"",
+   "fix": "blur it (ffmpeg delogo on the box) or regenerate with 'no writing or letters anywhere'"
+  },
+  {
+   "severity": "INFO",
+   "check": "text",
+   "t": 42.5,
+   "msg": "text in the picture 0:42.5-0:50.5: \"You cut my ladder in\"",
+   "fix": "blur it (ffmpeg delogo on the box) or regenerate with 'no writing or letters anywhere'"
+  },
+  {
+   "severity": "INFO",
+   "check": "text",
+   "t": 42.5,
+   "msg": "text in the picture 0:42.5-0:50.5: \"HALF?\"",
+   "fix": "blur it (ffmpeg delogo on the box) or regenerate with 'no writing or letters anywhere'"
+  },
+  {
+   "severity": "INFO",
+   "check": "text",
+   "t": 42.5,
+   "msg": "text in the picture 0:42.5-0:50.5: \"Message\"",
+   "fix": "blur it (ffmpeg delogo on the box) or regenerate with 'no writing or letters anywhere'"
+  },
+  {
+   "severity": "INFO",
+   "check": "text",
+   "t": 45.5,
+   "msg": "text in the picture 0:45.5-0:46.5: \"typing...\"",
+   "fix": "blur it (ffmpeg delogo on the box) or regenerate with 'no writing or letters anywhere'"
+  },
+  {
+   "severity": "INFO",
+   "check": "text",
+   "t": 45.5,
+   "msg": "text in the picture 0:45.5-0:50.5: \"Read\"",
+   "fix": "blur it (ffmpeg delogo on the box) or regenerate with 'no writing or letters anywhere'"
+  },
+  {
+   "severity": "INFO",
+   "check": "text",
+   "t": 47.5,
+   "msg": "text in the picture 0:47.5-0:50.5: \"online\"",
+   "fix": "blur it (ffmpeg delogo on the box) or regenerate with 'no writing or letters anywhere'"
+  },
+  {
+   "severity": "INFO",
+   "check": "text",
+   "t": 47.5,
+   "msg": "text in the picture 0:47.5-0:50.5: \"I prefer to think I doublea\"",
+   "fix": "blur it (ffmpeg delogo on the box) or regenerate with 'no writing or letters anywhere'"
+  },
+  {
+   "severity": "INFO",
+   "check": "text",
+   "t": 47.5,
+   "msg": "text in the picture 0:47.5-0:50.5: \"it.\"",
+   "fix": "blur it (ffmpeg delogo on the box) or regenerate with 'no writing or letters anywhere'"
+  }
+ ],
+ "human_must_check": [
+  "voice tone and timing (the gate cannot hear)",
+  "lip sync on talking shots",
+  "does each joke land (watch, do not read)",
+  "character consistency between shots (face, costume)"
+ ],
+ "streams": {
+  "format": 51.066667,
+  "video": 51.066667,
+  "audio": 51.059,
+  "w": 1080,
+  "h": 1920,
+  "fps": 30.0,
+  "has_audio": true
+ },
+ "life": {
+  "mean_change": 0.6,
+  "still_share": 0.96
+ },
+ "hook": 2.8,
+ "shots": 8,
+ "cuts_per_min": 9.4,
+ "silences": [],
+ "loudness": {
+  "lufs": -16.2,
+  "true_peak_db": -1.4,
+  "lra": 9.5
+ },
+ "ocr": "Apple Vision",
+ "burned_text": [
+  {
+   "text": "Ilent my",
+   "start": 0.5,
+   "end": 1.5,
+   "box": [
+    0.31,
+    0.55,
+    0.37,
+    0.05
+   ]
+  },
+  {
+   "text": "neighbour a",
+   "start": 0.5,
+   "end": 1.5,
+   "box": [
+    0.24,
+    0.49,
+    0.51,
+    0.06
+   ]
+  },
+  {
+   "text": "ladder. This is",
+   "start": 0.5,
+   "end": 1.5,
+   "box": [
+    0.2,
+    0.44,
+    0.59,
+    0.06
+   ]
+  },
+  {
+   "text": "what came back.",
+   "start": 0.5,
+   "end": 1.5,
+   "box": [
+    0.14,
+    0.4,
+    0.72,
+    0.04
+   ]
+  },
+  {
+   "text": "Neighbour (Flat 4)",
+   "start": 2.5,
+   "end": 50.5,
+   "box": [
+    0.17,
+    0.91,
+    0.3,
+    0.02
+   ]
+  },
+  {
+   "text": "typing...",
+   "start": 2.5,
+   "end": 3.5,
+   "box": [
+    0.17,
+    0.89,
+    0.1,
+    0.01
+   ]
+  },
+  {
+   "text": "Message",
+   "start": 2.5,
+   "end": 7.5,
+   "box": [
+    0.11,
+    0.22,
+    0.16,
+    0.02
+   ]
+  },
+  {
+   "text": "online",
+   "start": 4.5,
+   "end": 13.5,
+   "box": [
+    0.17,
+    0.89,
+    0.07,
+    0.01
+   ]
+  },
+  {
+   "text": "Hey! Thanks again for the",
+   "start": 4.5,
+   "end": 41.5,
+   "box": [
+    0.1,
+    0.83,
+    0.57,
+    0.03
+   ]
+  },
+  {
+   "text": "ladder.",
+   "start": 4.5,
+   "end": 41.5,
+   "box": [
+    0.1,
+    0.8,
+    0.16,
+    0.02
+   ]
+  },
+  {
+   "text": "No problem. Did t",
+   "start": 8.5,
+   "end": 8.5,
+   "box": [
+    0.11,
+    0.22,
+    0.32,
+    0.02
+   ]
+  },
+  {
+   "text": "...em. Did the gutter get sorted?|",
+   "start": 9.5,
+   "end": 9.5,
+   "box": [
+    0.1,
+    0.22,
+    0.59,
+    0.03
+   ]
+  },
+  {
+   "text": "No problem. Did the gutter",
+   "start": 10.5,
+   "end": 44.5,
+   "box": [
+    0.27,
+    0.73,
+    0.59,
+    0.03
+   ]
+  },
+  {
+   "text": "get sorted?",
+   "start": 10.5,
+   "end": 44.5,
+   "box": [
+    0.26,
+    0.7,
+    0.26,
+    0.03
+   ]
+  },
+  {
+   "text": "Message",
+   "start": 10.5,
+   "end": 24.5,
+   "box": [
+    0.11,
+    0.22,
+    0.16,
+    0.02
+   ]
+  },
+  {
+   "text": "typing...",
+   "start": 14.5,
+   "end": 15.5,
+   "box": [
+    0.17,
+    0.89,
+    0.1,
+    0.01
+   ]
+  },
+  {
+   "text": "Read",
+   "start": 14.5,
+   "end": 25.5,
+   "box": [
+    0.81,
+    0.67,
+    0.06,
+    0.01
+   ]
+  },
+  {
+   "text": "online",
+   "start": 16.5,
+   "end": 18.5,
+   "box": [
+    0.17,
+    0.89,
+    0.07,
+    0.01
+   ]
+  },
+  {
+   "text": "Sort of. Quick question",
+   "start": 16.5,
+   "end": 50.5,
+   "box": [
+    0.1,
+    0.64,
+    0.52,
+    0.03
+   ]
+  },
+  {
+   "text": "though.",
+   "start": 16.5,
+   "end": 50.5,
+   "box": [
+    0.1,
+    0.6,
+    0.18,
+    0.03
+   ]
+  },
+  {
+   "text": "typing...",
+   "start": 19.5,
+   "end": 21.5,
+   "box": [
+    0.17,
+    0.89,
+    0.1,
+    0.01
+   ]
+  },
+  {
+   "text": "online",
+   "start": 22.5,
+   "end": 27.5,
+   "box": [
+    0.17,
+    0.89,
+    0.07,
+    0.01
+   ]
+  },
+  {
+   "text": "How attached are you to",
+   "start": 22.5,
+   "end": 50.5,
+   "box": [
+    0.1,
+    0.55,
+    0.55,
+    0.03
+   ]
+  },
+  {
+   "text": "the ladder?",
+   "start": 22.5,
+   "end": 50.5,
+   "box": [
+    0.1,
+    0.52,
+    0.25,
+    0.03
+   ]
+  },
+  {
+   "text": "...why?",
+   "start": 26.5,
+   "end": 50.5,
+   "box": [
+    0.69,
+    0.45,
+    0.16,
+    0.03
+   ]
+  },
+  {
+   "text": "Message",
+   "start": 26.5,
+   "end": 39.5,
+   "box": [
+    0.11,
+    0.22,
+    0.16,
+    0.02
+   ]
+  },
+  {
+   "text": "typing...",
+   "start": 28.5,
+   "end": 29.5,
+   "box": [
+    0.17,
+    0.89,
+    0.1,
+    0.02
+   ]
+  },
+  {
+   "text": "Read",
+   "start": 28.5,
+   "end": 41.5,
+   "box": [
+    0.81,
+    0.43,
+    0.06,
+    0.01
+   ]
+  },
+  {
+   "text": "Today 18:42",
+   "start": 28.5,
+   "end": 50.5,
+   "box": [
+    0.38,
+    0.41,
+    0.2,
+    0.02
+   ]
+  },
+  {
+   "text": "online",
+   "start": 30.5,
+   "end": 32.5,
+   "box": [
+    0.17,
+    0.89,
+    0.07,
+    0.01
+   ]
+  },
+  {
+   "text": "It's fine. It's mostly fine.",
+   "start": 30.5,
+   "end": 50.5,
+   "box": [
+    0.1,
+    0.34,
+    0.54,
+    0.03
+   ]
+  },
+  {
+   "text": "typing...",
+   "start": 33.5,
+   "end": 34.5,
+   "box": [
+    0.17,
+    0.89,
+    0.1,
+    0.02
+   ]
+  },
+  {
+   "text": "online",
+   "start": 35.5,
+   "end": 44.5,
+   "box": [
+    0.17,
+    0.89,
+    0.07,
+    0.01
+   ]
+  },
+  {
+   "text": "It is now two slightly",
+   "start": 35.5,
+   "end": 50.5,
+   "box": [
+    0.1,
+    0.3,
+    0.46,
+    0.03
+   ]
+  },
+  {
+   "text": "shorter ladders.",
+   "start": 35.5,
+   "end": 50.5,
+   "box": [
+    0.1,
+    0.27,
+    0.36,
+    0.03
+   ]
+  },
+  {
+   "text": "You cutmy",
+   "start": 40.5,
+   "end": 40.5,
+   "box": [
+    0.11,
+    0.22,
+    0.2,
+    0.02
+   ]
+  },
+  {
+   "text": "You cut my ladder in HAL",
+   "start": 41.5,
+   "end": 41.5,
+   "box": [
+    0.11,
+    0.22,
+    0.47,
+    0.03
+   ]
+  },
+  {
+   "text": "You cut my ladder in",
+   "start": 42.5,
+   "end": 50.5,
+   "box": [
+    0.4,
+    0.3,
+    0.46,
+    0.03
+   ]
+  },
+  {
+   "text": "HALF?",
+   "start": 42.5,
+   "end": 50.5,
+   "box": [
+    0.4,
+    0.27,
+    0.16,
+    0.03
+   ]
+  },
+  {
+   "text": "Message",
+   "start": 42.5,
+   "end": 50.5,
+   "box": [
+    0.11,
+    0.22,
+    0.16,
+    0.02
+   ]
+  },
+  {
+   "text": "typing...",
+   "start": 45.5,
+   "end": 46.5,
+   "box": [
+    0.17,
+    0.89,
+    0.1,
+    0.01
+   ]
+  },
+  {
+   "text": "Read",
+   "start": 45.5,
+   "end": 50.5,
+   "box": [
+    0.81,
+    0.31,
+    0.07,
+    0.01
+   ]
+  },
+  {
+   "text": "online",
+   "start": 47.5,
+   "end": 50.5,
+   "box": [
+    0.17,
+    0.89,
+    0.07,
+    0.01
+   ]
+  },
+  {
+   "text": "I prefer to think I doublea",
+   "start": 47.5,
+   "end": 50.5,
+   "box": [
+    0.1,
+    0.3,
+    0.57,
+    0.03
+   ]
+  },
+  {
+   "text": "it.",
+   "start": 47.5,
+   "end": 50.5,
+   "box": [
+    0.1,
+    0.27,
+    0.05,
+    0.02
+   ]
+  }
+ ]
+}

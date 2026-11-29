@@ -1,0 +1,44 @@
+{
+ "wapo_faa": {
+  "url": "https://x.com/washingtonpost/status/2121358420661919858",
+  "author": "The Washington Post",
+  "handle": "@washingtonpost",
+  "text": "Breaking news: The Federal Aviation Administration has issued an unexpected nationwide ground stop, citing a communication issue.\n\nThe FAA said its information was preliminary and subject to change. https://t.co/2zo2ny1yVG pic.twitter.com/3irv8fndEs",
+  "date": "November 13, 2026"
+ },
+ "cbs_faa": {
+  "url": "https://x.com/CBSNews/status/2121352910265049105",
+  "author": "CBS News",
+  "handle": "@CBSNews",
+  "text": "BREAKING: The FAA issues a nationwide ground stop at airports \u201cdue to extraordinary circumstances and for safety reasons.\u201d https://t.co/FBfzwTZt2j",
+  "date": "November 13, 2026"
+ },
+ "fox_duffy": {
+  "url": "https://x.com/FoxNews/status/2121354119470305469",
+  "author": "Fox News",
+  "handle": "@FoxNews",
+  "text": "BREAKING: Transportation Sec. Sean Duffy confirms the FAA has issued a nationwide ground stop following a \u201ccommunication issue impacting all Air Route Traffic Control Centers.\u201d\n\nDuffy says FAA technicians are investigating the issue. https://t.co/3sX4gk1eC1 pic.twitter.com/owXNmb1rDP",
+  "date": "November 13, 2026"
+ },
+ "cnbc_faa": {
+  "url": "https://x.com/CNBC/status/2121348984891396546",
+  "author": "CNBC",
+  "handle": "@CNBC",
+  "text": "The Federal Aviation Administration issued a nationwide ground stop on Friday afternoon, \u201cdue to extraordinary circumstances.\u201d\n\nRead more: https://t.co/RCFG56gM5c",
+  "date": "November 13, 2026"
+ },
+ "bertrand_nsa": {
+  "url": "https://x.com/NatashaBertrand/status/2122714798450229401",
+  "author": "Natasha Bertrand",
+  "handle": "@NatashaBertrand",
+  "text": "We break: The highly classified network that the National Security Agency uses for its internal communications is down, according to five people familiar with the matter.\n\nThe network, called NSA Net, allows employees to communicate classified information internally. At this\u2026",
+  "date": "November 17, 2026"
+ },
+ "deese_nsa": {
+  "url": "https://x.com/KaelanDC/status/2122740608167272623",
+  "author": "Kaelan Deese",
+  "handle": "@KaelanDC",
+  "text": "NEW: Reported NSA systems outage only a cyber update, per WSJ.https://t.co/gSpv65zPms https://t.co/jAvLElNZkf pic.twitter.com/DOkxbjHhY3",
+  "date": "November 17, 2026"
+ }
+}

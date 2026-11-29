@@ -1,0 +1,47 @@
+[
+  {
+    "file": "padlock-1.jpg",
+    "query": "padlock",
+    "type": "image",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/4/48/Padlock_kl%C3%B3dka_ubt.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "title": "Padlock klódka ubt.JPG",
+    "creator": "Tomasz Sienicki [user: tsca, mail: tomasz.sienicki at gmail.com]",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:Padlock_kl%C3%B3dka_ubt.JPG",
+    "ext": ".JPG",
+    "source": "wikimedia",
+    "attribution": true,
+    "fetchedAt": "2026-11-17"
+  },
+  {
+    "file": "padlock-2.jpg",
+    "query": "padlock",
+    "type": "image",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b4/Love_padlocks_Paris_pont_archev%C3%AAch%C3%A9.jpg/1920px-Love_padlocks_Paris_pont_archev%C3%AAch%C3%A9.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "title": "Love padlocks Paris pont archevêché.jpg",
+    "creator": "Jebulon",
+    "license": "CC0",
+    "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:Love_padlocks_Paris_pont_archev%C3%AAch%C3%A9.jpg",
+    "ext": ".jpg",
+    "source": "wikimedia",
+    "attribution": false,
+    "fetchedAt": "2026-11-17"
+  },
+  {
+    "file": "padlock-3.jpg",
+    "query": "padlock",
+    "type": "image",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a9/Liebesschloss.jpg/1920px-Liebesschloss.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "title": "Liebesschloss.jpg",
+    "creator": "Schlurcher",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:Liebesschloss.jpg",
+    "ext": ".jpg",
+    "source": "wikimedia",
+    "attribution": true,
+    "fetchedAt": "2026-11-17"
+  }
+]

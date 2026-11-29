@@ -1,0 +1,31 @@
+{
+ "url": "https://www.globalsecurity.org/intell/library/news/2000/03/e20000313nsa.htm",
+ "w": 900,
+ "h": 700,
+ "scale": 1.5,
+ "headline": "Intelligence",
+ "marks": [
+  {
+   "phrase": "anomaly",
+   "rects": [
+    [
+     743.640625,
+     300,
+     62.046875,
+     24
+    ]
+   ]
+  },
+  {
+   "phrase": "crashed for the first time ever",
+   "rects": [
+    [
+     260,
+     127.765625,
+     206.140625,
+     24
+    ]
+   ]
+  }
+ ]
+}

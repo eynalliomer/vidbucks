@@ -1,0 +1,65 @@
+[
+ {
+  "kind": "swell",
+  "t": 0.0,
+  "gain": 0.25,
+  "dur": 2.5
+ },
+ {
+  "kind": "whoosh",
+  "t": 3.28,
+  "gain": 0.16,
+  "dur": 0.6
+ },
+ {
+  "kind": "whoosh",
+  "t": 6.18,
+  "gain": 0.16,
+  "dur": 0.6
+ },
+ {
+  "kind": "whoosh",
+  "t": 11.71,
+  "gain": 0.16,
+  "dur": 0.6
+ },
+ {
+  "kind": "thud",
+  "sample": "kit-foley-wood-touch",
+  "t": 13.59,
+  "gain": 0.45
+ },
+ {
+  "kind": "thud",
+  "sample": "kit-foley-wood-touch",
+  "t": 13.89,
+  "gain": 0.4
+ },
+ {
+  "kind": "reverse",
+  "t": 13.74,
+  "gain": 0.35,
+  "dur": 0.9
+ },
+ {
+  "kind": "braam",
+  "t": 14.636,
+  "gain": 0.6
+ },
+ {
+  "kind": "whoosh",
+  "t": 17.22,
+  "gain": 0.15,
+  "dur": 0.6
+ },
+ {
+  "kind": "splash",
+  "t": 21.65,
+  "gain": 0.25
+ },
+ {
+  "kind": "heartbeat",
+  "t": 26.14,
+  "gain": 0.3
+ }
+]

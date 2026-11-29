@@ -29,7 +29,7 @@ ap.add_argument("--kokoro-lang", default="a", help="a=US English b=UK e=Spanish 
 ap.add_argument("--speed", type=float, default=1.0, help="kokoro speaking speed")
 ap.add_argument("--gap", type=float, default=0.45, help="seconds of silence between paragraphs")
 ap.add_argument("--steps", type=int, default=32)
-ap.add_argument("--whisper", default="base.en")
+ap.add_argument("--whisper", default=None, help="Whisper model; default base.en for English, small (multilingual) otherwise")
 ap.add_argument("--villain-voice", default="bm_george")
 ap.add_argument("--villain-speed", type=float, default=0.82)
 ap.add_argument("--piper-model", default=os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), "models", "piper", "tr_TR-dfki-medium.onnx"))
@@ -46,6 +46,8 @@ ap.add_argument("--cb-cfg", type=float, default=0.5)
 ap.add_argument("--villain-pitch", type=float, default=-3.0, help="semitones for the whisper voice (piper: same model, pitched)")
 ap.add_argument("--lang", default="en")
 a = ap.parse_args()
+if a.whisper is None:   # an English-only model cannot hear Turkish: it scored every take near zero and burned retries
+    a.whisper = "base.en" if (a.cb_lang if a.engine == "chatterbox" else a.lang).startswith("en") else "small"
 
 VID = os.path.join(ROOT, "videos", a.video)
 PUB = os.path.join(ROOT, "public", "videos", a.video)

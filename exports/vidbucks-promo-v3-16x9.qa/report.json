@@ -1,0 +1,2692 @@
+{
+ "file": "../exports/vidbucks-promo-v3-16x9.mp4",
+ "checks": [
+  {
+   "severity": "WARN",
+   "check": "repeats",
+   "t": 18.533333333333335,
+   "msg": "shots at 0:17.7 and 0:18.5 share the same framing (corr 0.91)",
+   "fix": "change size, angle or lens at the cut (or join them into one take)"
+  },
+  {
+   "severity": "WARN",
+   "check": "repeats",
+   "t": 20.533333333333335,
+   "msg": "shots at 0:20.1 and 0:20.5 share the same framing (corr 0.92)",
+   "fix": "change size, angle or lens at the cut (or join them into one take)"
+  },
+  {
+   "severity": "WARN",
+   "check": "repeats",
+   "t": 22.0,
+   "msg": "shots at 0:21.1 and 0:22.0 share the same framing (corr 0.92)",
+   "fix": "change size, angle or lens at the cut (or join them into one take)"
+  },
+  {
+   "severity": "WARN",
+   "check": "repeats",
+   "t": 23.0,
+   "msg": "shots at 0:22.3 and 0:23.0 share the same framing (corr 0.92)",
+   "fix": "change size, angle or lens at the cut (or join them into one take)"
+  },
+  {
+   "severity": "INFO",
+   "check": "text",
+   "t": 0.5,
+   "msg": "text in the picture 0:00.5-0:00.5: \"UÇUŞIA\"",
+   "fix": "blur it (ffmpeg delogo on the box) or regenerate with 'no writing or letters anywhere'"
+  },
+  {
+   "severity": "INFO",
+   "check": "text",
+   "t": 0.5,
+   "msg": "text in the picture 0:00.5-0:00.5: \"VS\"",
+   "fix": "blur it (ffmpeg delogo on the box) or regenerate with 'no writing or letters anywhere'"
+  },
+  {
+   "severity": "INFO",
+   "check": "text",
+   "t": 0.5,
+   "msg": "text in the picture 0:00.5-0:00.5: \"/ 08 • films made with\"",
+   "fix": "blur it (ffmpeg delogo on the box) or regenerate with 'no writing or letters anywhere'"
+  },
+  {
+   "severity": "INFO",
+   "check": "text",
+   "t": 0.5,
+   "msg": "text in the picture 0:00.5-0:00.5: \"this\"",
+   "fix": "blur it (ffmpeg delogo on the box) or regenerate with 'no writing or letters anywhere'"
+  },
+  {
+   "severity": "INFO",
+   "check": "text",
+   "t": 0.5,
+   "msg": "text in the picture 0:00.5-0:00.5: \"package\"",
+   "fix": "blur it (ffmpeg delogo on the box) or regenerate with 'no writing or letters anywhere'"
+  },
+  {
+   "severity": "INFO",
+   "check": "text",
+   "t": 0.5,
+   "msg": "text in the picture 0:00.5-0:00.5: \"SİNDİRİI\"",
+   "fix": "blur it (ffmpeg delogo on the box) or regenerate with 'no writing or letters anywhere'"
+  },
+  {
+   "severity": "INFO",
+   "check": "text",
+   "t": 1.5,
+   "msg": "text in the picture 0:01.5-0:01.5: \"MAvN C\"",
+   "fix": "blur it (ffmpeg delogo on the box) or regenerate with 'no writing or letters anywhere'"
+  },
+  {
+   "severity": "INFO",
+   "check": "text",
+   "t": 1.5,
+   "msg": "text in the picture 0:01.5-0:01.5: \"MADE\"",
+   "fix": "blur it (ffmpeg delogo on the box) or regenerate with 'no writing or letters anywhere'"
+  },
+  {
+   "severity": "INFO",
+   "check": "text",
+   "t": 1.5,
+   "msg": "text in the picture 0:01.5-0:01.5: \"Ön\"",
+   "fix": "blur it (ffmpeg delogo on the box) or regenerate with 'no writing or letters anywhere'"
+  },
+  {
+   "severity": "INFO",
+   "check": "text",
+   "t": 1.5,
+   "msg": "text in the picture 0:01.5-0:01.5: \"06/ 08\"",
+   "fix": "blur it (ffmpeg delogo on the box) or regenerate with 'no writing or letters anywhere'"
+  },
+  {
+   "severity": "INFO",
+   "check": "text",
+   "t": 1.5,
+   "msg": "text in the picture 0:01.5-0:01.5: \"films\"",
+   "fix": "blur it (ffmpeg delogo on the box) or regenerate with 'no writing or letters anywhere'"
+  },
+  {
+   "severity": "INFO",
+   "check": "text",
+   "t": 1.5,
+   "msg": "text in the picture 0:01.5-0:01.5: \"made with this package\"",
+   "fix": "blur it (ffmpeg delogo on the box) or regenerate with 'no writing or letters anywhere'"
+  },
+  {
+   "severity": "INFO",
+   "check": "text",
+   "t": 2.5,
+   "msg": "text in the picture 0:02.5-0:02.5: \"•VIDBUCKS\"",
+   "fix": "blur it (ffmpeg delogo on the box) or regenerate with 'no writing or letters anywhere'"
+  },
+  {
+   "severity": "INFO",
+   "check": "text",
+   "t": 2.5,
+   "msg": "text in the picture 0:02.5-0:02.5: \"refe\"",
+   "fix": "blur it (ffmpeg delogo on the box) or regenerate with 'no writing or letters anywhere'"
+  },
+  {
+   "severity": "INFO",
+   "check": "text",
+   "t": 3.5,
+   "msg": "text in the picture 0:03.5-0:03.5: \"VIDBUCKS\"",
+   "fix": "blur it (ffmpeg delogo on the box) or regenerate with 'no writing or letters anywhere'"
+  },
+  {
+   "severity": "INFO",
+   "check": "text",
+   "t": 3.5,
+   "msg": "text in the picture 0:03.5-0:03.5: \"reference in. original out.\"",
+   "fix": "blur it (ffmpeg delogo on the box) or regenerate with 'no writing or letters anywhere'"
+  },
+  {
+   "severity": "INFO",
+   "check": "text",
+   "t": 4.5,
+   "msg": "text in the picture 0:04.5-0:04.5: \"IEASURE\"",
+   "fix": "blur it (ffmpeg delogo on the box) or regenerate with 'no writing or letters anywhere'"
+  },
+  {
+   "severity": "INFO",
+   "check": "text",
+   "t": 5.5,
+   "msg": "text in the picture 0:05.5-0:05.5: \"04\"",
+   "fix": "blur it (ffmpeg delogo on the box) or regenerate with 'no writing or letters anywhere'"
+  },
+  {
+   "severity": "INFO",
+   "check": "text",
+   "t": 5.5,
+   "msg": "text in the picture 0:05.5-0:05.5: \"BU LD\"",
+   "fix": "blur it (ffmpeg delogo on the box) or regenerate with 'no writing or letters anywhere'"
+  },
+  {
+   "severity": "INFO",
+   "check": "text",
+   "t": 6.5,
+   "msg": "text in the picture 0:06.5-0:06.5: \"06\"",
+   "fix": "blur it (ffmpeg delogo on the box) or regenerate with 'no writing or letters anywhere'"
+  },
+  {
+   "severity": "INFO",
+   "check": "text",
+   "t": 6.5,
+   "msg": "text in the picture 0:06.5-0:06.5: \"ORIGINAL\"",
+   "fix": "blur it (ffmpeg delogo on the box) or regenerate with 'no writing or letters anywhere'"
+  },
+  {
+   "severity": "INFO",
+   "check": "text",
+   "t": 7.5,
+   "msg": "text in the picture 0:07.5-0:08.5: \"MEASURED, NOT GUESSED\"",
+   "fix": "blur it (ffmpeg delogo on the box) or regenerate with 'no writing or letters anywhere'"
+  },
+  {
+   "severity": "INFO",
+   "check": "text",
+   "t": 7.5,
+   "msg": "text in the picture 0:07.5-0:07.5: \"$ analyze_reference.py --file\"",
+   "fix": "blur it (ffmpeg delogo on the box) or regenerate with 'no writing or letters anywhere'"
+  },
+  {
+   "severity": "INFO",
+   "check": "text",
+   "t": 7.5,
+   "msg": "text in the picture 0:07.5-0:07.5: \"reference.mp4\"",
+   "fix": "blur it (ffmpeg delogo on the box) or regenerate with 'no writing or letters anywhere'"
+  },
+  {
+   "severity": "INFO",
+   "check": "text",
+   "t": 7.5,
+   "msg": "text in the picture 0:07.5-0:07.5: \"82.6\"",
+   "fix": "blur it (ffmpeg delogo on the box) or regenerate with 'no writing or letters anywhere'"
+  },
+  {
+   "severity": "INFO",
+   "check": "text",
+   "t": 7.5,
+   "msg": "text in the picture 0:07.5-0:07.5: \"BPM\"",
+   "fix": "blur it (ffmpeg delogo on the box) or regenerate with 'no writing or letters anywhere'"
+  },
+  {
+   "severity": "INFO",
+   "check": "text",
+   "t": 7.5,
+   "msg": "text in the picture 0:07.5-0:07.5: \"-40.0 LUFS\"",
+   "fix": "blur it (ffmpeg delogo on the box) or regenerate with 'no writing or letters anywhere'"
+  },
+  {
+   "severity": "INFO",
+   "check": "text",
+   "t": 7.5,
+   "msg": "text in the picture 0:07.5-0:07.5: \"0/12\"",
+   "fix": "blur it (ffmpeg delogo on the box) or regenerate with 'no writing or letters anywhere'"
+  },
+  {
+   "severity": "INFO",
+   "check": "text",
+   "t": 7.5,
+   "msg": "text in the picture 0:07.5-0:08.5: \"self-test\"",
+   "fix": "blur it (ffmpeg delogo on the box) or regenerate with 'no writing or letters anywhere'"
+  },
+  {
+   "severity": "INFO",
+   "check": "text",
+   "t": 8.5,
+   "msg": "text in the picture 0:08.5-0:08.5: \"$ analyze_reference.py -file reference.mp4\"",
+   "fix": "blur it (ffmpeg delogo on the box) or regenerate with 'no writing or letters anywhere'"
+  },
+  {
+   "severity": "INFO",
+   "check": "text",
+   "t": 8.5,
+   "msg": "text in the picture 0:08.5-0:08.5: \"117.5 вPн -15.9 LUFS 12/12\"",
+   "fix": "blur it (ffmpeg delogo on the box) or regenerate with 'no writing or letters anywhere'"
+  },
+  {
+   "severity": "INFO",
+   "check": "text",
+   "t": 10.5,
+   "msg": "text in the picture 0:10.5-0:10.5: \"13.000 k\"",
+   "fix": "blur it (ffmpeg delogo on the box) or regenerate with 'no writing or letters anywhere'"
+  },
+  {
+   "severity": "INFO",
+   "check": "text",
+   "t": 11.5,
+   "msg": "text in the picture 0:11.5-0:11.5: \"Cork-board documentary\"",
+   "fix": "blur it (ffmpeg delogo on the box) or regenerate with 'no writing or letters anywhere'"
+  },
+  {
+   "severity": "INFO",
+   "check": "text",
+   "t": 11.5,
+   "msg": "text in the picture 0:11.5-0:11.5: \"yangın\"",
+   "fix": "blur it (ffmpeg delogo on the box) or regenerate with 'no writing or letters anywhere'"
+  },
+  {
+   "severity": "INFO",
+   "check": "text",
+   "t": 11.5,
+   "msg": "text in the picture 0:11.5-0:11.5: \"KULE, YÜZYILLAR İÇİ\"",
+   "fix": "blur it (ffmpeg delogo on the box) or regenerate with 'no writing or letters anywhere'"
+  },
+  {
+   "severity": "INFO",
+   "check": "text",
+   "t": 11.5,
+   "msg": "text in the picture 0:11.5-0:11.5: \"REAL RENDERS • NO\"",
+   "fix": "blur it (ffmpeg delogo on the box) or regenerate with 'no writing or letters anywhere'"
+  },
+  {
+   "severity": "INFO",
+   "check": "text",
+   "t": 11.5,
+   "msg": "text in the picture 0:11.5-0:11.5: \"STOCK\"",
+   "fix": "blur it (ffmpeg delogo on the box) or regenerate with 'no writing or letters anywhere'"
+  },
+  {
+   "severity": "INFO",
+   "check": "text",
+   "t": 11.5,
+   "msg": "text in the picture 0:11.5-0:11.5: \"deprem\"",
+   "fix": "blur it (ffmpeg delogo on the box) or regenerate with 'no writing or letters anywhere'"
+  },
+  {
+   "severity": "INFO",
+   "check": "text",
+   "t": 12.5,
+   "msg": "text in the picture 0:12.5-0:12.5: \"06\"",
+   "fix": "blur it (ffmpeg delogo on the box) or regenerate with 'no writing or letters anywhere'"
+  },
+  {
+   "severity": "INFO",
+   "check": "text",
+   "t": 12.5,
+   "msg": "text in the picture 0:12.5-0:12.5: \"Kinetic type\"",
+   "fix": "blur it (ffmpeg delogo on the box) or regenerate with 'no writing or letters anywhere'"
+  },
+  {
+   "severity": "INFO",
+   "check": "text",
+   "t": 12.5,
+   "msg": "text in the picture 0:12.5-0:12.5: \"REAL RENDERS • NO STOCK\"",
+   "fix": "blur it (ffmpeg delogo on the box) or regenerate with 'no writing or letters anywhere'"
+  },
+  {
+   "severity": "INFO",
+   "check": "text",
+   "t": 12.5,
+   "msg": "text in the picture 0:12.5-0:12.5: \"CECE\"",
+   "fix": "blur it (ffmpeg delogo on the box) or regenerate with 'no writing or letters anywhere'"
+  },
+  {
+   "severity": "INFO",
+   "check": "text",
+   "t": 12.5,
+   "msg": "text in the picture 0:12.5-0:12.5: \"03:00\"",
+   "fix": "blur it (ffmpeg delogo on the box) or regenerate with 'no writing or letters anywhere'"
+  },
+  {
+   "severity": "INFO",
+   "check": "text",
+   "t": 12.5,
+   "msg": "text in the picture 0:12.5-0:12.5: \"YARIŞ!\"",
+   "fix": "blur it (ffmpeg delogo on the box) or regenerate with 'no writing or letters anywhere'"
+  },
+  {
+   "severity": "INFO",
+   "check": "text",
+   "t": 12.5,
+   "msg": "text in the picture 0:12.5-0:12.5: \"Gece üçte koridorda nedensiz bir yarış.\"",
+   "fix": "blur it (ffmpeg delogo on the box) or regenerate with 'no writing or letters anywhere'"
+  },
+  {
+   "severity": "INFO",
+   "check": "text",
+   "t": 13.5,
+   "msg": "text in the picture 0:13.5-0:13.5: \"Neighbour (Flat 4)\"",
+   "fix": "blur it (ffmpeg delogo on the box) or regenerate with 'no writing or letters anywhere'"
+  },
+  {
+   "severity": "INFO",
+   "check": "text",
+   "t": 13.5,
+   "msg": "text in the picture 0:13.5-0:13.5: \"Hey! Thanks again for the\"",
+   "fix": "blur it (ffmpeg delogo on the box) or regenerate with 'no writing or letters anywhere'"
+  },
+  {
+   "severity": "INFO",
+   "check": "text",
+   "t": 13.5,
+   "msg": "text in the picture 0:13.5-0:13.5: \"ladder.\"",
+   "fix": "blur it (ffmpeg delogo on the box) or regenerate with 'no writing or letters anywhere'"
+  },
+  {
+   "severity": "INFO",
+   "check": "text",
+   "t": 13.5,
+   "msg": "text in the picture 0:13.5-0:13.5: \"No problem. Did the gutter\"",
+   "fix": "blur it (ffmpeg delogo on the box) or regenerate with 'no writing or letters anywhere'"
+  },
+  {
+   "severity": "INFO",
+   "check": "text",
+   "t": 13.5,
+   "msg": "text in the picture 0:13.5-0:13.5: \"get sorted?\"",
+   "fix": "blur it (ffmpeg delogo on the box) or regenerate with 'no writing or letters anywhere'"
+  },
+  {
+   "severity": "INFO",
+   "check": "text",
+   "t": 13.5,
+   "msg": "text in the picture 0:13.5-0:13.5: \"Sort of. Quick question\"",
+   "fix": "blur it (ffmpeg delogo on the box) or regenerate with 'no writing or letters anywhere'"
+  },
+  {
+   "severity": "INFO",
+   "check": "text",
+   "t": 13.5,
+   "msg": "text in the picture 0:13.5-0:13.5: \"though.\"",
+   "fix": "blur it (ffmpeg delogo on the box) or regenerate with 'no writing or letters anywhere'"
+  },
+  {
+   "severity": "INFO",
+   "check": "text",
+   "t": 13.5,
+   "msg": "text in the picture 0:13.5-0:13.5: \"Message\"",
+   "fix": "blur it (ffmpeg delogo on the box) or regenerate with 'no writing or letters anywhere'"
+  },
+  {
+   "severity": "INFO",
+   "check": "text",
+   "t": 13.5,
+   "msg": "text in the picture 0:13.5-0:13.5: \"9:16 too.\"",
+   "fix": "blur it (ffmpeg delogo on the box) or regenerate with 'no writing or letters anywhere'"
+  },
+  {
+   "severity": "INFO",
+   "check": "text",
+   "t": 13.5,
+   "msg": "text in the picture 0:13.5-0:13.5: \"Your desk\"",
+   "fix": "blur it (ffmpeg delogo on the box) or regenerate with 'no writing or letters anywhere'"
+  },
+  {
+   "severity": "INFO",
+   "check": "text",
+   "t": 13.5,
+   "msg": "text in the picture 0:13.5-0:13.5: \"lamp is\"",
+   "fix": "blur it (ffmpeg delogo on the box) or regenerate with 'no writing or letters anywhere'"
+  },
+  {
+   "severity": "INFO",
+   "check": "text",
+   "t": 13.5,
+   "msg": "text in the picture 0:13.5-0:13.5: \"lying to\"",
+   "fix": "blur it (ffmpeg delogo on the box) or regenerate with 'no writing or letters anywhere'"
+  },
+  {
+   "severity": "INFO",
+   "check": "text",
+   "t": 13.5,
+   "msg": "text in the picture 0:13.5-0:13.5: \"you.\"",
+   "fix": "blur it (ffmpeg delogo on the box) or regenerate with 'no writing or letters anywhere'"
+  },
+  {
+   "severity": "INFO",
+   "check": "text",
+   "t": 13.5,
+   "msg": "text in the picture 0:13.5-0:13.5: \"A headlamp\"",
+   "fix": "blur it (ffmpeg delogo on the box) or regenerate with 'no writing or letters anywhere'"
+  },
+  {
+   "severity": "INFO",
+   "check": "text",
+   "t": 14.5,
+   "msg": "text in the picture 0:14.5-0:14.5: \"ocence snort\"",
+   "fix": "blur it (ffmpeg delogo on the box) or regenerate with 'no writing or letters anywhere'"
+  },
+  {
+   "severity": "INFO",
+   "check": "text",
+   "t": 14.5,
+   "msg": "text in the picture 0:14.5-0:14.5: \"KEAL\"",
+   "fix": "blur it (ffmpeg delogo on the box) or regenerate with 'no writing or letters anywhere'"
+  },
+  {
+   "severity": "INFO",
+   "check": "text",
+   "t": 14.5,
+   "msg": "text in the picture 0:14.5-0:14.5: \"KENUERS\"",
+   "fix": "blur it (ffmpeg delogo on the box) or regenerate with 'no writing or letters anywhere'"
+  },
+  {
+   "severity": "INFO",
+   "check": "text",
+   "t": 14.5,
+   "msg": "text in the picture 0:14.5-0:14.5: \"ÇANTANIZDA EN AZ ÜÇ GÜNLÜK SU OLSUN.\"",
+   "fix": "blur it (ffmpeg delogo on the box) or regenerate with 'no writing or letters anywhere'"
+  },
+  {
+   "severity": "INFO",
+   "check": "text",
+   "t": 15.5,
+   "msg": "text in the picture 0:15.5-0:15.5: \"11\"",
+   "fix": "blur it (ffmpeg delogo on the box) or regenerate with 'no writing or letters anywhere'"
+  },
+  {
+   "severity": "INFO",
+   "check": "text",
+   "t": 15.5,
+   "msg": "text in the picture 0:15.5-0:15.5: \"Character scene\"",
+   "fix": "blur it (ffmpeg delogo on the box) or regenerate with 'no writing or letters anywhere'"
+  },
+  {
+   "severity": "INFO",
+   "check": "text",
+   "t": 15.5,
+   "msg": "text in the picture 0:15.5-0:15.5: \"BZZZT\"",
+   "fix": "blur it (ffmpeg delogo on the box) or regenerate with 'no writing or letters anywhere'"
+  },
+  {
+   "severity": "INFO",
+   "check": "text",
+   "t": 15.5,
+   "msg": "text in the picture 0:15.5-0:16.5: \"REAL RENDERS • NO\"",
+   "fix": "blur it (ffmpeg delogo on the box) or regenerate with 'no writing or letters anywhere'"
+  },
+  {
+   "severity": "INFO",
+   "check": "text",
+   "t": 15.5,
+   "msg": "text in the picture 0:15.5-0:16.5: \"STOCK\"",
+   "fix": "blur it (ffmpeg delogo on the box) or regenerate with 'no writing or letters anywhere'"
+  },
+  {
+   "severity": "INFO",
+   "check": "text",
+   "t": 15.5,
+   "msg": "text in the picture 0:15.5-0:15.5: \"EMERGENCY ALERT\"",
+   "fix": "blur it (ffmpeg delogo on the box) or regenerate with 'no writing or letters anywhere'"
+  },
+  {
+   "severity": "INFO",
+   "check": "text",
+   "t": 15.5,
+   "msg": "text in the picture 0:15.5-0:15.5: \"TAKE SHELTER NOW\"",
+   "fix": "blur it (ffmpeg delogo on the box) or regenerate with 'no writing or letters anywhere'"
+  },
+  {
+   "severity": "INFO",
+   "check": "text",
+   "t": 16.5,
+   "msg": "text in the picture 0:16.5-0:16.5: \"13\"",
+   "fix": "blur it (ffmpeg delogo on the box) or regenerate with 'no writing or letters anywhere'"
+  },
+  {
+   "severity": "INFO",
+   "check": "text",
+   "t": 16.5,
+   "msg": "text in the picture 0:16.5-0:16.5: \"Versus cardí\"",
+   "fix": "blur it (ffmpeg delogo on the box) or regenerate with 'no writing or letters anywhere'"
+  },
+  {
+   "severity": "INFO",
+   "check": "text",
+   "t": 16.5,
+   "msg": "text in the picture 0:16.5-0:16.5: \"KUTU\"",
+   "fix": "blur it (ffmpeg delogo on the box) or regenerate with 'no writing or letters anywhere'"
+  },
+  {
+   "severity": "INFO",
+   "check": "text",
+   "t": 16.5,
+   "msg": "text in the picture 0:16.5-0:16.5: \"Akşam: ona aldığım pahalı yatak yerine\"",
+   "fix": "blur it (ffmpeg delogo on the box) or regenerate with 'no writing or letters anywhere'"
+  },
+  {
+   "severity": "INFO",
+   "check": "text",
+   "t": 17.5,
+   "msg": "text in the picture 0:17.5-0:19.5: \"One package. Every format.\"",
+   "fix": "blur it (ffmpeg delogo on the box) or regenerate with 'no writing or letters anywhere'"
+  },
+  {
+   "severity": "INFO",
+   "check": "text",
+   "t": 17.5,
+   "msg": "text in the picture 0:17.5-0:17.5: \"one house\"",
+   "fix": "blur it (ffmpeg delogo on the box) or regenerate with 'no writing or letters anywhere'"
+  },
+  {
+   "severity": "INFO",
+   "check": "text",
+   "t": 17.5,
+   "msg": "text in the picture 0:17.5-0:17.5: \"ALEX\"",
+   "fix": "blur it (ffmpeg delogo on the box) or regenerate with 'no writing or letters anywhere'"
+  },
+  {
+   "severity": "INFO",
+   "check": "text",
+   "t": 17.5,
+   "msg": "text in the picture 0:17.5-0:17.5: \"You up?\"",
+   "fix": "blur it (ffmpeg delogo on the box) or regenerate with 'no writing or letters anywhere'"
+  },
+  {
+   "severity": "INFO",
+   "check": "text",
+   "t": 17.5,
+   "msg": "text in the picture 0:17.5-0:20.5: \"Most borrowed books at a fictional town library\"",
+   "fix": "blur it (ffmpeg delogo on the box) or regenerate with 'no writing or letters anywhere'"
+  },
+  {
+   "severity": "INFO",
+   "check": "text",
+   "t": 17.5,
+   "msg": "text in the picture 0:17.5-0:17.5: \"The Ughtheuse Cede\"",
+   "fix": "blur it (ffmpeg delogo on the box) or regenerate with 'no writing or letters anywhere'"
+  },
+  {
+   "severity": "INFO",
+   "check": "text",
+   "t": 17.5,
+   "msg": "text in the picture 0:17.5-0:17.5: \"Night Trains\"",
+   "fix": "blur it (ffmpeg delogo on the box) or regenerate with 'no writing or letters anywhere'"
+  },
+  {
+   "severity": "INFO",
+   "check": "text",
+   "t": 17.5,
+   "msg": "text in the picture 0:17.5-0:17.5: \"130\"",
+   "fix": "blur it (ffmpeg delogo on the box) or regenerate with 'no writing or letters anywhere'"
+  },
+  {
+   "severity": "INFO",
+   "check": "text",
+   "t": 17.5,
+   "msg": "text in the picture 0:17.5-0:20.5: \"Cut paper\"",
+   "fix": "blur it (ffmpeg delogo on the box) or regenerate with 'no writing or letters anywhere'"
+  },
+  {
+   "severity": "INFO",
+   "check": "text",
+   "t": 17.5,
+   "msg": "text in the picture 0:17.5-0:17.5: \"Every city starts with e single house.\"",
+   "fix": "blur it (ffmpeg delogo on the box) or regenerate with 'no writing or letters anywhere'"
+  },
+  {
+   "severity": "INFO",
+   "check": "text",
+   "t": 17.5,
+   "msg": "text in the picture 0:17.5-0:17.5: \"Chat story.\"",
+   "fix": "blur it (ffmpeg delogo on the box) or regenerate with 'no writing or letters anywhere'"
+  },
+  {
+   "severity": "INFO",
+   "check": "text",
+   "t": 17.5,
+   "msg": "text in the picture 0:17.5-0:17.5: \"Olass Orchard\"",
+   "fix": "blur it (ffmpeg delogo on the box) or regenerate with 'no writing or letters anywhere'"
+  },
+  {
+   "severity": "INFO",
+   "check": "text",
+   "t": 17.5,
+   "msg": "text in the picture 0:17.5-0:20.5: \"Data race\"",
+   "fix": "blur it (ffmpeg delogo on the box) or regenerate with 'no writing or letters anywhere'"
+  },
+  {
+   "severity": "INFO",
+   "check": "text",
+   "t": 17.5,
+   "msg": "text in the picture 0:17.5-0:17.5: \"2016\"",
+   "fix": "blur it (ffmpeg delogo on the box) or regenerate with 'no writing or letters anywhere'"
+  },
+  {
+   "severity": "INFO",
+   "check": "text",
+   "t": 18.5,
+   "msg": "text in the picture 0:18.5-0:18.5: \"You uot\"",
+   "fix": "blur it (ffmpeg delogo on the box) or regenerate with 'no writing or letters anywhere'"
+  },
+  {
+   "severity": "INFO",
+   "check": "text",
+   "t": 18.5,
+   "msg": "text in the picture 0:18.5-0:18.5: \"4,056\"",
+   "fix": "blur it (ffmpeg delogo on the box) or regenerate with 'no writing or letters anywhere'"
+  },
+  {
+   "severity": "INFO",
+   "check": "text",
+   "t": 18.5,
+   "msg": "text in the picture 0:18.5-0:20.5: \"homes by 1900\"",
+   "fix": "blur it (ffmpeg delogo on the box) or regenerate with 'no writing or letters anywhere'"
+  },
+  {
+   "severity": "INFO",
+   "check": "text",
+   "t": 18.5,
+   "msg": "text in the picture 0:18.5-0:18.5: \"Barely. What\"",
+   "fix": "blur it (ffmpeg delogo on the box) or regenerate with 'no writing or letters anywhere'"
+  },
+  {
+   "severity": "INFO",
+   "check": "text",
+   "t": 18.5,
+   "msg": "text in the picture 0:18.5-0:18.5: \"happened?\"",
+   "fix": "blur it (ffmpeg delogo on the box) or regenerate with 'no writing or letters anywhere'"
+  },
+  {
+   "severity": "INFO",
+   "check": "text",
+   "t": 18.5,
+   "msg": "text in the picture 0:18.5-0:18.5: \"By t900 it had grown to 4,500 homes.\"",
+   "fix": "blur it (ffmpeg delogo on the box) or regenerate with 'no writing or letters anywhere'"
+  },
+  {
+   "severity": "INFO",
+   "check": "text",
+   "t": 18.5,
+   "msg": "text in the picture 0:18.5-0:20.5: \"Chat story\"",
+   "fix": "blur it (ffmpeg delogo on the box) or regenerate with 'no writing or letters anywhere'"
+  },
+  {
+   "severity": "INFO",
+   "check": "text",
+   "t": 18.5,
+   "msg": "text in the picture 0:18.5-0:20.5: \"The Lighthouse Code\"",
+   "fix": "blur it (ffmpeg delogo on the box) or regenerate with 'no writing or letters anywhere'"
+  },
+  {
+   "severity": "INFO",
+   "check": "text",
+   "t": 18.5,
+   "msg": "text in the picture 0:18.5-0:18.5: \"Moss & Stone\"",
+   "fix": "blur it (ffmpeg delogo on the box) or regenerate with 'no writing or letters anywhere'"
+  },
+  {
+   "severity": "INFO",
+   "check": "text",
+   "t": 18.5,
+   "msg": "text in the picture 0:18.5-0:18.5: \"Night Treins\"",
+   "fix": "blur it (ffmpeg delogo on the box) or regenerate with 'no writing or letters anywhere'"
+  },
+  {
+   "severity": "INFO",
+   "check": "text",
+   "t": 18.5,
+   "msg": "text in the picture 0:18.5-0:18.5: \"Peper Khes\"",
+   "fix": "blur it (ffmpeg delogo on the box) or regenerate with 'no writing or letters anywhere'"
+  },
+  {
+   "severity": "INFO",
+   "check": "text",
+   "t": 18.5,
+   "msg": "text in the picture 0:18.5-0:19.5: \"Salt Roads\"",
+   "fix": "blur it (ffmpeg delogo on the box) or regenerate with 'no writing or letters anywhere'"
+  },
+  {
+   "severity": "INFO",
+   "check": "text",
+   "t": 18.5,
+   "msg": "text in the picture 0:18.5-0:20.5: \"Glass Orchard\"",
+   "fix": "blur it (ffmpeg delogo on the box) or regenerate with 'no writing or letters anywhere'"
+  },
+  {
+   "severity": "INFO",
+   "check": "text",
+   "t": 18.5,
+   "msg": "text in the picture 0:18.5-0:18.5: \"2017\"",
+   "fix": "blur it (ffmpeg delogo on the box) or regenerate with 'no writing or letters anywhere'"
+  },
+  {
+   "severity": "INFO",
+   "check": "text",
+   "t": 18.5,
+   "msg": "text in the picture 0:18.5-0:20.5: \"A warm layer\"",
+   "fix": "blur it (ffmpeg delogo on the box) or regenerate with 'no writing or letters anywhere'"
+  },
+  {
+   "severity": "INFO",
+   "check": "text",
+   "t": 18.5,
+   "msg": "text in the picture 0:18.5-0:18.5: \"3,076\"",
+   "fix": "blur it (ffmpeg delogo on the box) or regenerate with 'no writing or letters anywhere'"
+  },
+  {
+   "severity": "INFO",
+   "check": "text",
+   "t": 18.5,
+   "msg": "text in the picture 0:18.5-0:20.5: \"Countdown\"",
+   "fix": "blur it (ffmpeg delogo on the box) or regenerate with 'no writing or letters anywhere'"
+  },
+  {
+   "severity": "INFO",
+   "check": "text",
+   "t": 18.5,
+   "msg": "text in the picture 0:18.5-0:19.5: \"Whiteboard\"",
+   "fix": "blur it (ffmpeg delogo on the box) or regenerate with 'no writing or letters anywhere'"
+  },
+  {
+   "severity": "INFO",
+   "check": "text",
+   "t": 18.5,
+   "msg": "text in the picture 0:18.5-0:19.5: \"Riso print\"",
+   "fix": "blur it (ffmpeg delogo on the box) or regenerate with 'no writing or letters anywhere'"
+  },
+  {
+   "severity": "INFO",
+   "check": "text",
+   "t": 18.5,
+   "msg": "text in the picture 0:18.5-0:18.5: \"By 1000 lt had grown to 4,500 homes.\"",
+   "fix": "blur it (ffmpeg delogo on the box) or regenerate with 'no writing or letters anywhere'"
+  },
+  {
+   "severity": "INFO",
+   "check": "text",
+   "t": 19.5,
+   "msg": "text in the picture 0:19.5-0:20.5: \"Night Trains\"",
+   "fix": "blur it (ffmpeg delogo on the box) or regenerate with 'no writing or letters anywhere'"
+  },
+  {
+   "severity": "INFO",
+   "check": "text",
+   "t": 19.5,
+   "msg": "text in the picture 0:19.5-0:20.5: \"Paper Kites\"",
+   "fix": "blur it (ffmpeg delogo on the box) or regenerate with 'no writing or letters anywhere'"
+  },
+  {
+   "severity": "INFO",
+   "check": "text",
+   "t": 19.5,
+   "msg": "text in the picture 0:19.5-0:20.5: \"4,500\"",
+   "fix": "blur it (ffmpeg delogo on the box) or regenerate with 'no writing or letters anywhere'"
+  },
+  {
+   "severity": "INFO",
+   "check": "text",
+   "t": 19.5,
+   "msg": "text in the picture 0:19.5-0:19.5: \"2018\"",
+   "fix": "blur it (ffmpeg delogo on the box) or regenerate with 'no writing or letters anywhere'"
+  },
+  {
+   "severity": "INFO",
+   "check": "text",
+   "t": 19.5,
+   "msg": "text in the picture 0:19.5-0:19.5: \"By 1900 it hod grown to 4500 homes.\"",
+   "fix": "blur it (ffmpeg delogo on the box) or regenerate with 'no writing or letters anywhere'"
+  },
+  {
+   "severity": "INFO",
+   "check": "text",
+   "t": 19.5,
+   "msg": "text in the picture 0:19.5-0:19.5: \"Hiltops are colder than the car oark\"",
+   "fix": "blur it (ffmpeg delogo on the box) or regenerate with 'no writing or letters anywhere'"
+  },
+  {
+   "severity": "INFO",
+   "check": "text",
+   "t": 19.5,
+   "msg": "text in the picture 0:19.5-0:20.5: \"ALEX\"",
+   "fix": "blur it (ffmpeg delogo on the box) or regenerate with 'no writing or letters anywhere'"
+  },
+  {
+   "severity": "INFO",
+   "check": "text",
+   "t": 19.5,
+   "msg": "text in the picture 0:19.5-0:20.5: \"Look outside. Now.\"",
+   "fix": "blur it (ffmpeg delogo on the box) or regenerate with 'no writing or letters anywhere'"
+  },
+  {
+   "severity": "INFO",
+   "check": "text",
+   "t": 19.5,
+   "msg": "text in the picture 0:19.5-0:20.5: \"By 1900 it had grown to 4,500 homes.\"",
+   "fix": "blur it (ffmpeg delogo on the box) or regenerate with 'no writing or letters anywhere'"
+  },
+  {
+   "severity": "INFO",
+   "check": "text",
+   "t": 20.5,
+   "msg": "text in the picture 0:20.5-0:20.5: \"One packaźe. Everv format\"",
+   "fix": "blur it (ffmpeg delogo on the box) or regenerate with 'no writing or letters anywhere'"
+  },
+  {
+   "severity": "INFO",
+   "check": "text",
+   "t": 20.5,
+   "msg": "text in the picture 0:20.5-0:20.5: \"Leana per yzar fictonal nuntensd\"",
+   "fix": "blur it (ffmpeg delogo on the box) or regenerate with 'no writing or letters anywhere'"
+  },
+  {
+   "severity": "INFO",
+   "check": "text",
+   "t": 20.5,
+   "msg": "text in the picture 0:20.5-0:20.5: \"Moss & Stooe\"",
+   "fix": "blur it (ffmpeg delogo on the box) or regenerate with 'no writing or letters anywhere'"
+  },
+  {
+   "severity": "INFO",
+   "check": "text",
+   "t": 20.5,
+   "msg": "text in the picture 0:20.5-0:20.5: \"136\"",
+   "fix": "blur it (ffmpeg delogo on the box) or regenerate with 'no writing or letters anywhere'"
+  },
+  {
+   "severity": "INFO",
+   "check": "text",
+   "t": 20.5,
+   "msg": "text in the picture 0:20.5-0:20.5: \"210\"",
+   "fix": "blur it (ffmpeg delogo on the box) or regenerate with 'no writing or letters anywhere'"
+  },
+  {
+   "severity": "INFO",
+   "check": "text",
+   "t": 20.5,
+   "msg": "text in the picture 0:20.5-0:20.5: \"208\"",
+   "fix": "blur it (ffmpeg delogo on the box) or regenerate with 'no writing or letters anywhere'"
+  },
+  {
+   "severity": "INFO",
+   "check": "text",
+   "t": 20.5,
+   "msg": "text in the picture 0:20.5-0:20.5: \"2019\"",
+   "fix": "blur it (ffmpeg delogo on the box) or regenerate with 'no writing or letters anywhere'"
+  },
+  {
+   "severity": "INFO",
+   "check": "text",
+   "t": 20.5,
+   "msg": "text in the picture 0:20.5-0:20.5: \"By 1900 it had groun to 4.500 homes.\"",
+   "fix": "blur it (ffmpeg delogo on the box) or regenerate with 'no writing or letters anywhere'"
+  },
+  {
+   "severity": "INFO",
+   "check": "text",
+   "t": 20.5,
+   "msg": "text in the picture 0:20.5-0:20.5: \"teboard\"",
+   "fix": "blur it (ffmpeg delogo on the box) or regenerate with 'no writing or letters anywhere'"
+  },
+  {
+   "severity": "INFO",
+   "check": "text",
+   "t": 20.5,
+   "msg": "text in the picture 0:20.5-0:20.5: \"Yeu upT\"",
+   "fix": "blur it (ffmpeg delogo on the box) or regenerate with 'no writing or letters anywhere'"
+  },
+  {
+   "severity": "INFO",
+   "check": "text",
+   "t": 20.5,
+   "msg": "text in the picture 0:20.5-0:20.5: \"Hiltops are colder than the car park.\"",
+   "fix": "blur it (ffmpeg delogo on the box) or regenerate with 'no writing or letters anywhere'"
+  },
+  {
+   "severity": "INFO",
+   "check": "text",
+   "t": 20.5,
+   "msg": "text in the picture 0:20.5-0:20.5: \"eny. What hippened?\"",
+   "fix": "blur it (ffmpeg delogo on the box) or regenerate with 'no writing or letters anywhere'"
+  },
+  {
+   "severity": "INFO",
+   "check": "text",
+   "t": 20.5,
+   "msg": "text in the picture 0:20.5-0:20.5: \"o print\"",
+   "fix": "blur it (ffmpeg delogo on the box) or regenerate with 'no writing or letters anywhere'"
+  },
+  {
+   "severity": "INFO",
+   "check": "text",
+   "t": 21.5,
+   "msg": "text in the picture 0:21.5-0:23.5: \"EVERY OUTPUT GATED.\"",
+   "fix": "blur it (ffmpeg delogo on the box) or regenerate with 'no writing or letters anywhere'"
+  },
+  {
+   "severity": "INFO",
+   "check": "text",
+   "t": 21.5,
+   "msg": "text in the picture 0:21.5-0:23.5: \"quality_gate.py\"",
+   "fix": "blur it (ffmpeg delogo on the box) or regenerate with 'no writing or letters anywhere'"
+  },
+  {
+   "severity": "INFO",
+   "check": "text",
+   "t": 21.5,
+   "msg": "text in the picture 0:21.5-0:23.5: \"fail 0 • -16.0 LUFS\"",
+   "fix": "blur it (ffmpeg delogo on the box) or regenerate with 'no writing or letters anywhere'"
+  },
+  {
+   "severity": "INFO",
+   "check": "text",
+   "t": 22.5,
+   "msg": "text in the picture 0:22.5-0:23.5: \"text_check.py\"",
+   "fix": "blur it (ffmpeg delogo on the box) or regenerate with 'no writing or letters anywhere'"
+  },
+  {
+   "severity": "INFO",
+   "check": "text",
+   "t": 22.5,
+   "msg": "text in the picture 0:22.5-0:22.5: \"fail 0 • contrast ok\"",
+   "fix": "blur it (ffmpeg delogo on the box) or regenerate with 'no writing or letters anywhere'"
+  },
+  {
+   "severity": "INFO",
+   "check": "text",
+   "t": 22.5,
+   "msg": "text in the picture 0:22.5-0:23.5: \"sync_check.py\"",
+   "fix": "blur it (ffmpeg delogo on the box) or regenerate with 'no writing or letters anywhere'"
+  },
+  {
+   "severity": "INFO",
+   "check": "text",
+   "t": 22.5,
+   "msg": "text in the picture 0:22.5-0:23.5: \"onset +0.03 s\"",
+   "fix": "blur it (ffmpeg delogo on the box) or regenerate with 'no writing or letters anywhere'"
+  },
+  {
+   "severity": "INFO",
+   "check": "text",
+   "t": 22.5,
+   "msg": "text in the picture 0:22.5-0:23.5: \"PASS\"",
+   "fix": "blur it (ffmpeg delogo on the box) or regenerate with 'no writing or letters anywhere'"
+  },
+  {
+   "severity": "INFO",
+   "check": "text",
+   "t": 23.5,
+   "msg": "text in the picture 0:23.5-0:23.5: \"fail 0 - contrast ok\"",
+   "fix": "blur it (ffmpeg delogo on the box) or regenerate with 'no writing or letters anywhere'"
+  },
+  {
+   "severity": "INFO",
+   "check": "text",
+   "t": 26.5,
+   "msg": "text in the picture 0:26.5-0:29.5: \"Vidbucks\"",
+   "fix": "blur it (ffmpeg delogo on the box) or regenerate with 'no writing or letters anywhere'"
+  },
+  {
+   "severity": "INFO",
+   "check": "text",
+   "t": 26.5,
+   "msg": "text in the picture 0:26.5-0:26.5: \"reterence in, original ouy\"",
+   "fix": "blur it (ffmpeg delogo on the box) or regenerate with 'no writing or letters anywhere'"
+  },
+  {
+   "severity": "INFO",
+   "check": "text",
+   "t": 27.5,
+   "msg": "text in the picture 0:27.5-0:29.5: \"reference in, original out\"",
+   "fix": "blur it (ffmpeg delogo on the box) or regenerate with 'no writing or letters anywhere'"
+  },
+  {
+   "severity": "INFO",
+   "check": "text",
+   "t": 27.5,
+   "msg": "text in the picture 0:27.5-0:29.5: \"open\"",
+   "fix": "blur it (ffmpeg delogo on the box) or regenerate with 'no writing or letters anywhere'"
+  },
+  {
+   "severity": "INFO",
+   "check": "text",
+   "t": 27.5,
+   "msg": "text in the picture 0:27.5-0:29.5: \"source MIT • runs\"",
+   "fix": "blur it (ffmpeg delogo on the box) or regenerate with 'no writing or letters anywhere'"
+  },
+  {
+   "severity": "INFO",
+   "check": "text",
+   "t": 27.5,
+   "msg": "text in the picture 0:27.5-0:29.5: \"on your\"",
+   "fix": "blur it (ffmpeg delogo on the box) or regenerate with 'no writing or letters anywhere'"
+  },
+  {
+   "severity": "INFO",
+   "check": "text",
+   "t": 27.5,
+   "msg": "text in the picture 0:27.5-0:29.5: \"machine\"",
+   "fix": "blur it (ffmpeg delogo on the box) or regenerate with 'no writing or letters anywhere'"
+  }
+ ],
+ "human_must_check": [
+  "voice tone and timing (the gate cannot hear)",
+  "lip sync on talking shots",
+  "does each joke land (watch, do not read)",
+  "character consistency between shots (face, costume)"
+ ],
+ "streams": {
+  "format": 30.0,
+  "video": 30.0,
+  "audio": 30.0,
+  "w": 1920,
+  "h": 1080,
+  "fps": 30.0,
+  "has_audio": true
+ },
+ "life": {
+  "mean_change": 38.8,
+  "still_share": 0.27
+ },
+ "hook": 91.0,
+ "shots": 50,
+ "cuts_per_min": 104.0,
+ "silences": [],
+ "loudness": {
+  "lufs": -15.3,
+  "true_peak_db": -1.5,
+  "lra": 6.0
+ },
+ "ocr": "Apple Vision",
+ "burned_text": [
+  {
+   "text": "UÇUŞIA",
+   "start": 0.5,
+   "end": 0.5,
+   "box": [
+    0.54,
+    0.95,
+    0.15,
+    0.05
+   ]
+  },
+  {
+   "text": "VS",
+   "start": 0.5,
+   "end": 0.5,
+   "box": [
+    0.48,
+    0.55,
+    0.03,
+    0.04
+   ]
+  },
+  {
+   "text": "/ 08 • films made with",
+   "start": 0.5,
+   "end": 0.5,
+   "box": [
+    0.02,
+    0.03,
+    0.19,
+    0.04
+   ]
+  },
+  {
+   "text": "this",
+   "start": 0.5,
+   "end": 0.5,
+   "box": [
+    0.21,
+    0.03,
+    0.04,
+    0.02
+   ]
+  },
+  {
+   "text": "package",
+   "start": 0.5,
+   "end": 0.5,
+   "box": [
+    0.26,
+    0.03,
+    0.06,
+    0.03
+   ]
+  },
+  {
+   "text": "SİNDİRİI",
+   "start": 0.5,
+   "end": 0.5,
+   "box": [
+    0.41,
+    0.0,
+    0.13,
+    0.05
+   ]
+  },
+  {
+   "text": "MAvN C",
+   "start": 1.5,
+   "end": 1.5,
+   "box": [
+    0.05,
+    0.56,
+    0.82,
+    0.19
+   ]
+  },
+  {
+   "text": "MADE",
+   "start": 1.5,
+   "end": 1.5,
+   "box": [
+    0.39,
+    0.45,
+    0.22,
+    0.1
+   ]
+  },
+  {
+   "text": "Ön",
+   "start": 1.5,
+   "end": 1.5,
+   "box": [
+    0.23,
+    0.2,
+    0.05,
+    0.07
+   ]
+  },
+  {
+   "text": "06/ 08",
+   "start": 1.5,
+   "end": 1.5,
+   "box": [
+    -0.0,
+    0.02,
+    0.06,
+    0.02
+   ]
+  },
+  {
+   "text": "films",
+   "start": 1.5,
+   "end": 1.5,
+   "box": [
+    0.08,
+    0.02,
+    0.05,
+    0.02
+   ]
+  },
+  {
+   "text": "made with this package",
+   "start": 1.5,
+   "end": 1.5,
+   "box": [
+    0.14,
+    0.02,
+    0.19,
+    0.03
+   ]
+  },
+  {
+   "text": "•VIDBUCKS",
+   "start": 2.5,
+   "end": 2.5,
+   "box": [
+    0.09,
+    0.45,
+    0.77,
+    0.18
+   ]
+  },
+  {
+   "text": "refe",
+   "start": 2.5,
+   "end": 2.5,
+   "box": [
+    0.46,
+    0.35,
+    0.06,
+    0.03
+   ]
+  },
+  {
+   "text": "VIDBUCKS",
+   "start": 3.5,
+   "end": 3.5,
+   "box": [
+    0.12,
+    0.46,
+    0.74,
+    0.18
+   ]
+  },
+  {
+   "text": "reference in. original out.",
+   "start": 3.5,
+   "end": 3.5,
+   "box": [
+    0.31,
+    0.34,
+    0.36,
+    0.04
+   ]
+  },
+  {
+   "text": "IEASURE",
+   "start": 4.5,
+   "end": 4.5,
+   "box": [
+    -0.0,
+    0.38,
+    0.77,
+    0.24
+   ]
+  },
+  {
+   "text": "04",
+   "start": 5.5,
+   "end": 5.5,
+   "box": [
+    0.02,
+    0.92,
+    0.02,
+    0.03
+   ]
+  },
+  {
+   "text": "BU LD",
+   "start": 5.5,
+   "end": 5.5,
+   "box": [
+    0.19,
+    0.38,
+    0.62,
+    0.24
+   ]
+  },
+  {
+   "text": "06",
+   "start": 6.5,
+   "end": 6.5,
+   "box": [
+    0.02,
+    0.93,
+    0.02,
+    0.03
+   ]
+  },
+  {
+   "text": "ORIGINAL",
+   "start": 6.5,
+   "end": 6.5,
+   "box": [
+    0.13,
+    0.41,
+    0.76,
+    0.2
+   ]
+  },
+  {
+   "text": "MEASURED, NOT GUESSED",
+   "start": 7.5,
+   "end": 8.5,
+   "box": [
+    0.25,
+    0.85,
+    0.5,
+    0.07
+   ]
+  },
+  {
+   "text": "$ analyze_reference.py --file",
+   "start": 7.5,
+   "end": 7.5,
+   "box": [
+    0.12,
+    0.74,
+    0.24,
+    0.03
+   ]
+  },
+  {
+   "text": "reference.mp4",
+   "start": 7.5,
+   "end": 7.5,
+   "box": [
+    0.36,
+    0.74,
+    0.11,
+    0.03
+   ]
+  },
+  {
+   "text": "82.6",
+   "start": 7.5,
+   "end": 7.5,
+   "box": [
+    0.12,
+    0.23,
+    0.07,
+    0.05
+   ]
+  },
+  {
+   "text": "BPM",
+   "start": 7.5,
+   "end": 7.5,
+   "box": [
+    0.19,
+    0.23,
+    0.03,
+    0.02
+   ]
+  },
+  {
+   "text": "-40.0 LUFS",
+   "start": 7.5,
+   "end": 7.5,
+   "box": [
+    0.22,
+    0.23,
+    0.13,
+    0.05
+   ]
+  },
+  {
+   "text": "0/12",
+   "start": 7.5,
+   "end": 7.5,
+   "box": [
+    0.34,
+    0.23,
+    0.07,
+    0.05
+   ]
+  },
+  {
+   "text": "self-test",
+   "start": 7.5,
+   "end": 8.5,
+   "box": [
+    0.42,
+    0.23,
+    0.07,
+    0.02
+   ]
+  },
+  {
+   "text": "$ analyze_reference.py -file reference.mp4",
+   "start": 8.5,
+   "end": 8.5,
+   "box": [
+    0.11,
+    0.75,
+    0.36,
+    0.03
+   ]
+  },
+  {
+   "text": "117.5 вPн -15.9 LUFS 12/12",
+   "start": 8.5,
+   "end": 8.5,
+   "box": [
+    0.11,
+    0.22,
+    0.33,
+    0.05
+   ]
+  },
+  {
+   "text": "13.000 k",
+   "start": 10.5,
+   "end": 10.5,
+   "box": [
+    0.11,
+    0.46,
+    0.88,
+    0.4
+   ]
+  },
+  {
+   "text": "Cork-board documentary",
+   "start": 11.5,
+   "end": 11.5,
+   "box": [
+    0.07,
+    0.9,
+    0.35,
+    0.05
+   ]
+  },
+  {
+   "text": "yangın",
+   "start": 11.5,
+   "end": 11.5,
+   "box": [
+    0.05,
+    0.45,
+    0.06,
+    0.03
+   ]
+  },
+  {
+   "text": "KULE, YÜZYILLAR İÇİ",
+   "start": 11.5,
+   "end": 11.5,
+   "box": [
+    0.04,
+    0.05,
+    0.28,
+    0.06
+   ]
+  },
+  {
+   "text": "REAL RENDERS • NO",
+   "start": 11.5,
+   "end": 11.5,
+   "box": [
+    0.79,
+    0.93,
+    0.14,
+    0.02
+   ]
+  },
+  {
+   "text": "STOCK",
+   "start": 11.5,
+   "end": 11.5,
+   "box": [
+    0.93,
+    0.92,
+    0.05,
+    0.03
+   ]
+  },
+  {
+   "text": "deprem",
+   "start": 11.5,
+   "end": 11.5,
+   "box": [
+    0.46,
+    0.23,
+    0.04,
+    0.03
+   ]
+  },
+  {
+   "text": "06",
+   "start": 12.5,
+   "end": 12.5,
+   "box": [
+    0.03,
+    0.92,
+    0.02,
+    0.03
+   ]
+  },
+  {
+   "text": "Kinetic type",
+   "start": 12.5,
+   "end": 12.5,
+   "box": [
+    0.07,
+    0.9,
+    0.18,
+    0.05
+   ]
+  },
+  {
+   "text": "REAL RENDERS • NO STOCK",
+   "start": 12.5,
+   "end": 12.5,
+   "box": [
+    0.79,
+    0.92,
+    0.19,
+    0.03
+   ]
+  },
+  {
+   "text": "CECE",
+   "start": 12.5,
+   "end": 12.5,
+   "box": [
+    0.31,
+    0.66,
+    0.39,
+    0.2
+   ]
+  },
+  {
+   "text": "03:00",
+   "start": 12.5,
+   "end": 12.5,
+   "box": [
+    0.29,
+    0.4,
+    0.43,
+    0.21
+   ]
+  },
+  {
+   "text": "YARIŞ!",
+   "start": 12.5,
+   "end": 12.5,
+   "box": [
+    0.26,
+    0.11,
+    0.51,
+    0.24
+   ]
+  },
+  {
+   "text": "Gece üçte koridorda nedensiz bir yarış.",
+   "start": 12.5,
+   "end": 12.5,
+   "box": [
+    0.28,
+    0.03,
+    0.45,
+    0.05
+   ]
+  },
+  {
+   "text": "Neighbour (Flat 4)",
+   "start": 13.5,
+   "end": 13.5,
+   "box": [
+    0.14,
+    0.78,
+    0.08,
+    0.04
+   ]
+  },
+  {
+   "text": "Hey! Thanks again for the",
+   "start": 13.5,
+   "end": 13.5,
+   "box": [
+    0.12,
+    0.73,
+    0.14,
+    0.04
+   ]
+  },
+  {
+   "text": "ladder.",
+   "start": 13.5,
+   "end": 13.5,
+   "box": [
+    0.13,
+    0.71,
+    0.04,
+    0.02
+   ]
+  },
+  {
+   "text": "No problem. Did the gutter",
+   "start": 13.5,
+   "end": 13.5,
+   "box": [
+    0.17,
+    0.66,
+    0.15,
+    0.04
+   ]
+  },
+  {
+   "text": "get sorted?",
+   "start": 13.5,
+   "end": 13.5,
+   "box": [
+    0.17,
+    0.64,
+    0.07,
+    0.03
+   ]
+  },
+  {
+   "text": "Sort of. Quick question",
+   "start": 13.5,
+   "end": 13.5,
+   "box": [
+    0.13,
+    0.58,
+    0.13,
+    0.04
+   ]
+  },
+  {
+   "text": "though.",
+   "start": 13.5,
+   "end": 13.5,
+   "box": [
+    0.13,
+    0.56,
+    0.04,
+    0.02
+   ]
+  },
+  {
+   "text": "Message",
+   "start": 13.5,
+   "end": 13.5,
+   "box": [
+    0.14,
+    0.27,
+    0.04,
+    0.02
+   ]
+  },
+  {
+   "text": "9:16 too.",
+   "start": 13.5,
+   "end": 13.5,
+   "box": [
+    0.43,
+    0.91,
+    0.15,
+    0.06
+   ]
+  },
+  {
+   "text": "Your desk",
+   "start": 13.5,
+   "end": 13.5,
+   "box": [
+    0.67,
+    0.59,
+    0.16,
+    0.07
+   ]
+  },
+  {
+   "text": "lamp is",
+   "start": 13.5,
+   "end": 13.5,
+   "box": [
+    0.66,
+    0.54,
+    0.12,
+    0.06
+   ]
+  },
+  {
+   "text": "lying to",
+   "start": 13.5,
+   "end": 13.5,
+   "box": [
+    0.66,
+    0.48,
+    0.12,
+    0.07
+   ]
+  },
+  {
+   "text": "you.",
+   "start": 13.5,
+   "end": 13.5,
+   "box": [
+    0.66,
+    0.43,
+    0.07,
+    0.05
+   ]
+  },
+  {
+   "text": "A headlamp",
+   "start": 13.5,
+   "end": 13.5,
+   "box": [
+    0.4,
+    0.38,
+    0.12,
+    0.04
+   ]
+  },
+  {
+   "text": "ocence snort",
+   "start": 14.5,
+   "end": 14.5,
+   "box": [
+    0.06,
+    0.97,
+    0.2,
+    0.03
+   ]
+  },
+  {
+   "text": "KEAL",
+   "start": 14.5,
+   "end": 14.5,
+   "box": [
+    0.79,
+    0.99,
+    0.04,
+    0.01
+   ]
+  },
+  {
+   "text": "KENUERS",
+   "start": 14.5,
+   "end": 14.5,
+   "box": [
+    0.82,
+    0.99,
+    0.07,
+    0.01
+   ]
+  },
+  {
+   "text": "ÇANTANIZDA EN AZ ÜÇ GÜNLÜK SU OLSUN.",
+   "start": 14.5,
+   "end": 14.5,
+   "box": [
+    0.04,
+    0.04,
+    0.53,
+    0.06
+   ]
+  },
+  {
+   "text": "11",
+   "start": 15.5,
+   "end": 15.5,
+   "box": [
+    0.03,
+    0.91,
+    0.02,
+    0.04
+   ]
+  },
+  {
+   "text": "Character scene",
+   "start": 15.5,
+   "end": 15.5,
+   "box": [
+    0.07,
+    0.91,
+    0.24,
+    0.04
+   ]
+  },
+  {
+   "text": "BZZZT",
+   "start": 15.5,
+   "end": 15.5,
+   "box": [
+    0.11,
+    0.71,
+    0.16,
+    0.15
+   ]
+  },
+  {
+   "text": "REAL RENDERS • NO",
+   "start": 15.5,
+   "end": 16.5,
+   "box": [
+    0.79,
+    0.92,
+    0.14,
+    0.03
+   ]
+  },
+  {
+   "text": "STOCK",
+   "start": 15.5,
+   "end": 16.5,
+   "box": [
+    0.93,
+    0.93,
+    0.05,
+    0.02
+   ]
+  },
+  {
+   "text": "EMERGENCY ALERT",
+   "start": 15.5,
+   "end": 15.5,
+   "box": [
+    0.42,
+    0.47,
+    0.2,
+    0.09
+   ]
+  },
+  {
+   "text": "TAKE SHELTER NOW",
+   "start": 15.5,
+   "end": 15.5,
+   "box": [
+    0.42,
+    0.32,
+    0.23,
+    0.1
+   ]
+  },
+  {
+   "text": "13",
+   "start": 16.5,
+   "end": 16.5,
+   "box": [
+    0.03,
+    0.91,
+    0.02,
+    0.04
+   ]
+  },
+  {
+   "text": "Versus cardí",
+   "start": 16.5,
+   "end": 16.5,
+   "box": [
+    0.06,
+    0.91,
+    0.19,
+    0.06
+   ]
+  },
+  {
+   "text": "KUTU",
+   "start": 16.5,
+   "end": 16.5,
+   "box": [
+    0.54,
+    0.92,
+    0.1,
+    0.06
+   ]
+  },
+  {
+   "text": "Akşam: ona aldığım pahalı yatak yerine",
+   "start": 16.5,
+   "end": 16.5,
+   "box": [
+    0.13,
+    0.03,
+    0.45,
+    0.05
+   ]
+  },
+  {
+   "text": "One package. Every format.",
+   "start": 17.5,
+   "end": 19.5,
+   "box": [
+    0.3,
+    0.91,
+    0.41,
+    0.05
+   ]
+  },
+  {
+   "text": "one house",
+   "start": 17.5,
+   "end": 17.5,
+   "box": [
+    0.17,
+    0.84,
+    0.04,
+    0.02
+   ]
+  },
+  {
+   "text": "ALEX",
+   "start": 17.5,
+   "end": 17.5,
+   "box": [
+    0.49,
+    0.73,
+    0.02,
+    0.01
+   ]
+  },
+  {
+   "text": "You up?",
+   "start": 17.5,
+   "end": 17.5,
+   "box": [
+    0.48,
+    0.7,
+    0.06,
+    0.03
+   ]
+  },
+  {
+   "text": "Most borrowed books at a fictional town library",
+   "start": 17.5,
+   "end": 20.5,
+   "box": [
+    0.69,
+    0.81,
+    0.23,
+    0.03
+   ]
+  },
+  {
+   "text": "The Ughtheuse Cede",
+   "start": 17.5,
+   "end": 17.5,
+   "box": [
+    0.69,
+    0.77,
+    0.06,
+    0.02
+   ]
+  },
+  {
+   "text": "Night Trains",
+   "start": 17.5,
+   "end": 17.5,
+   "box": [
+    0.71,
+    0.71,
+    0.04,
+    0.01
+   ]
+  },
+  {
+   "text": "130",
+   "start": 17.5,
+   "end": 17.5,
+   "box": [
+    0.91,
+    0.77,
+    0.01,
+    0.02
+   ]
+  },
+  {
+   "text": "Cut paper",
+   "start": 17.5,
+   "end": 20.5,
+   "box": [
+    0.04,
+    0.6,
+    0.06,
+    0.03
+   ]
+  },
+  {
+   "text": "Every city starts with e single house.",
+   "start": 17.5,
+   "end": 17.5,
+   "box": [
+    0.13,
+    0.59,
+    0.12,
+    0.02
+   ]
+  },
+  {
+   "text": "Chat story.",
+   "start": 17.5,
+   "end": 17.5,
+   "box": [
+    0.36,
+    0.58,
+    0.07,
+    0.03
+   ]
+  },
+  {
+   "text": "Olass Orchard",
+   "start": 17.5,
+   "end": 17.5,
+   "box": [
+    0.71,
+    0.6,
+    0.04,
+    0.01
+   ]
+  },
+  {
+   "text": "Data race",
+   "start": 17.5,
+   "end": 20.5,
+   "box": [
+    0.68,
+    0.57,
+    0.05,
+    0.02
+   ]
+  },
+  {
+   "text": "2016",
+   "start": 17.5,
+   "end": 17.5,
+   "box": [
+    0.89,
+    0.59,
+    0.07,
+    0.05
+   ]
+  },
+  {
+   "text": "You uot",
+   "start": 18.5,
+   "end": 18.5,
+   "box": [
+    0.39,
+    0.84,
+    0.02,
+    0.01
+   ]
+  },
+  {
+   "text": "4,056",
+   "start": 18.5,
+   "end": 18.5,
+   "box": [
+    0.13,
+    0.75,
+    0.1,
+    0.09
+   ]
+  },
+  {
+   "text": "homes by 1900",
+   "start": 18.5,
+   "end": 20.5,
+   "box": [
+    0.15,
+    0.73,
+    0.06,
+    0.02
+   ]
+  },
+  {
+   "text": "Barely. What",
+   "start": 18.5,
+   "end": 18.5,
+   "box": [
+    0.49,
+    0.71,
+    0.09,
+    0.03
+   ]
+  },
+  {
+   "text": "happened?",
+   "start": 18.5,
+   "end": 18.5,
+   "box": [
+    0.49,
+    0.68,
+    0.08,
+    0.03
+   ]
+  },
+  {
+   "text": "By t900 it had grown to 4,500 homes.",
+   "start": 18.5,
+   "end": 18.5,
+   "box": [
+    0.11,
+    0.61,
+    0.12,
+    0.02
+   ]
+  },
+  {
+   "text": "Chat story",
+   "start": 18.5,
+   "end": 20.5,
+   "box": [
+    0.36,
+    0.6,
+    0.06,
+    0.03
+   ]
+  },
+  {
+   "text": "The Lighthouse Code",
+   "start": 18.5,
+   "end": 20.5,
+   "box": [
+    0.7,
+    0.78,
+    0.07,
+    0.02
+   ]
+  },
+  {
+   "text": "Moss & Stone",
+   "start": 18.5,
+   "end": 18.5,
+   "box": [
+    0.73,
+    0.74,
+    0.04,
+    0.02
+   ]
+  },
+  {
+   "text": "Night Treins",
+   "start": 18.5,
+   "end": 18.5,
+   "box": [
+    0.73,
+    0.71,
+    0.04,
+    0.02
+   ]
+  },
+  {
+   "text": "Peper Khes",
+   "start": 18.5,
+   "end": 18.5,
+   "box": [
+    0.73,
+    0.67,
+    0.04,
+    0.02
+   ]
+  },
+  {
+   "text": "Salt Roads",
+   "start": 18.5,
+   "end": 19.5,
+   "box": [
+    0.73,
+    0.63,
+    0.03,
+    0.02
+   ]
+  },
+  {
+   "text": "Glass Orchard",
+   "start": 18.5,
+   "end": 20.5,
+   "box": [
+    0.72,
+    0.6,
+    0.05,
+    0.02
+   ]
+  },
+  {
+   "text": "2017",
+   "start": 18.5,
+   "end": 18.5,
+   "box": [
+    0.91,
+    0.58,
+    0.07,
+    0.05
+   ]
+  },
+  {
+   "text": "A warm layer",
+   "start": 18.5,
+   "end": 20.5,
+   "box": [
+    0.04,
+    0.36,
+    0.09,
+    0.04
+   ]
+  },
+  {
+   "text": "3,076",
+   "start": 18.5,
+   "end": 18.5,
+   "box": [
+    0.76,
+    0.34,
+    0.16,
+    0.1
+   ]
+  },
+  {
+   "text": "Countdown",
+   "start": 18.5,
+   "end": 20.5,
+   "box": [
+    0.02,
+    0.28,
+    0.07,
+    0.03
+   ]
+  },
+  {
+   "text": "Whiteboard",
+   "start": 18.5,
+   "end": 19.5,
+   "box": [
+    0.35,
+    0.25,
+    0.07,
+    0.03
+   ]
+  },
+  {
+   "text": "Riso print",
+   "start": 18.5,
+   "end": 19.5,
+   "box": [
+    0.68,
+    0.23,
+    0.06,
+    0.02
+   ]
+  },
+  {
+   "text": "By 1000 lt had grown to 4,500 homes.",
+   "start": 18.5,
+   "end": 18.5,
+   "box": [
+    0.75,
+    0.21,
+    0.16,
+    0.03
+   ]
+  },
+  {
+   "text": "Night Trains",
+   "start": 19.5,
+   "end": 20.5,
+   "box": [
+    0.39,
+    0.74,
+    0.04,
+    0.02
+   ]
+  },
+  {
+   "text": "Paper Kites",
+   "start": 19.5,
+   "end": 20.5,
+   "box": [
+    0.39,
+    0.7,
+    0.04,
+    0.01
+   ]
+  },
+  {
+   "text": "4,500",
+   "start": 19.5,
+   "end": 20.5,
+   "box": [
+    0.79,
+    0.73,
+    0.11,
+    0.09
+   ]
+  },
+  {
+   "text": "2018",
+   "start": 19.5,
+   "end": 19.5,
+   "box": [
+    0.58,
+    0.62,
+    0.08,
+    0.05
+   ]
+  },
+  {
+   "text": "By 1900 it hod grown to 4500 homes.",
+   "start": 19.5,
+   "end": 19.5,
+   "box": [
+    0.78,
+    0.58,
+    0.13,
+    0.03
+   ]
+  },
+  {
+   "text": "Hiltops are colder than the car oark",
+   "start": 19.5,
+   "end": 19.5,
+   "box": [
+    0.36,
+    0.32,
+    0.12,
+    0.01
+   ]
+  },
+  {
+   "text": "ALEX",
+   "start": 19.5,
+   "end": 20.5,
+   "box": [
+    0.83,
+    0.4,
+    0.02,
+    0.01
+   ]
+  },
+  {
+   "text": "Look outside. Now.",
+   "start": 19.5,
+   "end": 20.5,
+   "box": [
+    0.83,
+    0.37,
+    0.14,
+    0.03
+   ]
+  },
+  {
+   "text": "By 1900 it had grown to 4,500 homes.",
+   "start": 19.5,
+   "end": 20.5,
+   "box": [
+    0.07,
+    0.24,
+    0.17,
+    0.02
+   ]
+  },
+  {
+   "text": "One packaźe. Everv format",
+   "start": 20.5,
+   "end": 20.5,
+   "box": [
+    0.29,
+    0.91,
+    0.4,
+    0.05
+   ]
+  },
+  {
+   "text": "Leana per yzar fictonal nuntensd",
+   "start": 20.5,
+   "end": 20.5,
+   "box": [
+    0.34,
+    0.86,
+    0.09,
+    0.03
+   ]
+  },
+  {
+   "text": "Moss & Stooe",
+   "start": 20.5,
+   "end": 20.5,
+   "box": [
+    0.37,
+    0.83,
+    0.05,
+    0.02
+   ]
+  },
+  {
+   "text": "136",
+   "start": 20.5,
+   "end": 20.5,
+   "box": [
+    0.53,
+    0.72,
+    0.01,
+    0.01
+   ]
+  },
+  {
+   "text": "210",
+   "start": 20.5,
+   "end": 20.5,
+   "box": [
+    0.59,
+    0.84,
+    0.01,
+    0.02
+   ]
+  },
+  {
+   "text": "208",
+   "start": 20.5,
+   "end": 20.5,
+   "box": [
+    0.58,
+    0.8,
+    0.02,
+    0.02
+   ]
+  },
+  {
+   "text": "2019",
+   "start": 20.5,
+   "end": 20.5,
+   "box": [
+    0.58,
+    0.64,
+    0.08,
+    0.05
+   ]
+  },
+  {
+   "text": "By 1900 it had groun to 4.500 homes.",
+   "start": 20.5,
+   "end": 20.5,
+   "box": [
+    0.8,
+    0.62,
+    0.13,
+    0.03
+   ]
+  },
+  {
+   "text": "teboard",
+   "start": 20.5,
+   "end": 20.5,
+   "box": [
+    0.0,
+    0.57,
+    0.05,
+    0.02
+   ]
+  },
+  {
+   "text": "Yeu upT",
+   "start": 20.5,
+   "end": 20.5,
+   "box": [
+    0.73,
+    0.5,
+    0.03,
+    0.02
+   ]
+  },
+  {
+   "text": "Hiltops are colder than the car park.",
+   "start": 20.5,
+   "end": 20.5,
+   "box": [
+    0.36,
+    0.29,
+    0.13,
+    0.03
+   ]
+  },
+  {
+   "text": "eny. What hippened?",
+   "start": 20.5,
+   "end": 20.5,
+   "box": [
+    0.76,
+    0.48,
+    0.06,
+    0.02
+   ]
+  },
+  {
+   "text": "o print",
+   "start": 20.5,
+   "end": 20.5,
+   "box": [
+    0.0,
+    0.2,
+    0.04,
+    0.03
+   ]
+  },
+  {
+   "text": "EVERY OUTPUT GATED.",
+   "start": 21.5,
+   "end": 23.5,
+   "box": [
+    0.14,
+    0.66,
+    0.72,
+    0.1
+   ]
+  },
+  {
+   "text": "quality_gate.py",
+   "start": 21.5,
+   "end": 23.5,
+   "box": [
+    0.17,
+    0.55,
+    0.19,
+    0.04
+   ]
+  },
+  {
+   "text": "fail 0 • -16.0 LUFS",
+   "start": 21.5,
+   "end": 23.5,
+   "box": [
+    0.17,
+    0.53,
+    0.11,
+    0.02
+   ]
+  },
+  {
+   "text": "text_check.py",
+   "start": 22.5,
+   "end": 23.5,
+   "box": [
+    0.2,
+    0.41,
+    0.17,
+    0.04
+   ]
+  },
+  {
+   "text": "fail 0 • contrast ok",
+   "start": 22.5,
+   "end": 22.5,
+   "box": [
+    0.2,
+    0.39,
+    0.12,
+    0.02
+   ]
+  },
+  {
+   "text": "sync_check.py",
+   "start": 22.5,
+   "end": 23.5,
+   "box": [
+    0.16,
+    0.27,
+    0.17,
+    0.04
+   ]
+  },
+  {
+   "text": "onset +0.03 s",
+   "start": 22.5,
+   "end": 23.5,
+   "box": [
+    0.16,
+    0.25,
+    0.09,
+    0.02
+   ]
+  },
+  {
+   "text": "PASS",
+   "start": 22.5,
+   "end": 23.5,
+   "box": [
+    0.71,
+    0.54,
+    0.08,
+    0.04
+   ]
+  },
+  {
+   "text": "fail 0 - contrast ok",
+   "start": 23.5,
+   "end": 23.5,
+   "box": [
+    0.19,
+    0.39,
+    0.12,
+    0.02
+   ]
+  },
+  {
+   "text": "Vidbucks",
+   "start": 26.5,
+   "end": 29.5,
+   "box": [
+    0.38,
+    0.26,
+    0.25,
+    0.08
+   ]
+  },
+  {
+   "text": "reterence in, original ouy",
+   "start": 26.5,
+   "end": 26.5,
+   "box": [
+    0.38,
+    0.19,
+    0.25,
+    0.04
+   ]
+  },
+  {
+   "text": "reference in, original out",
+   "start": 27.5,
+   "end": 29.5,
+   "box": [
+    0.38,
+    0.19,
+    0.25,
+    0.05
+   ]
+  },
+  {
+   "text": "open",
+   "start": 27.5,
+   "end": 29.5,
+   "box": [
+    0.31,
+    0.08,
+    0.04,
+    0.03
+   ]
+  },
+  {
+   "text": "source MIT • runs",
+   "start": 27.5,
+   "end": 29.5,
+   "box": [
+    0.35,
+    0.08,
+    0.19,
+    0.03
+   ]
+  },
+  {
+   "text": "on your",
+   "start": 27.5,
+   "end": 29.5,
+   "box": [
+    0.54,
+    0.08,
+    0.08,
+    0.03
+   ]
+  },
+  {
+   "text": "machine",
+   "start": 27.5,
+   "end": 29.5,
+   "box": [
+    0.61,
+    0.08,
+    0.08,
+    0.03
+   ]
+  }
+ ]
+}

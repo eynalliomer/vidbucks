@@ -1,0 +1,47 @@
+[
+  {
+    "file": "air-traffic-control-tower-1.jpg",
+    "query": "air traffic control tower",
+    "type": "image",
+    "url": "https://live.staticflickr.com/5221/5789633417_6b132e446e_b.jpg",
+    "title": "air traffic control tower",
+    "creator": "Sean MacEntee",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+    "pageUrl": "https://www.flickr.com/photos/18090920@N07/5789633417",
+    "ext": ".jpg",
+    "source": "openverse/flickr",
+    "attribution": true,
+    "fetchedAt": "2026-11-17"
+  },
+  {
+    "file": "air-traffic-control-tower-2.jpg",
+    "query": "air traffic control tower",
+    "type": "image",
+    "url": "https://live.staticflickr.com/2789/4222202786_527bbf220b_b.jpg",
+    "title": "Heathrow Air Traffic Control Tower",
+    "creator": "David Jones",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+    "pageUrl": "https://www.flickr.com/photos/45457437@N00/4222202786",
+    "ext": ".jpg",
+    "source": "openverse/flickr",
+    "attribution": true,
+    "fetchedAt": "2026-11-17"
+  },
+  {
+    "file": "air-traffic-control-tower-3.jpg",
+    "query": "air traffic control tower",
+    "type": "image",
+    "url": "https://live.staticflickr.com/4075/4922200679_6a1ebd5e9f_b.jpg",
+    "title": "Gibraltar Air Traffic Control Tower - Gibraltar",
+    "creator": "tossmeanote",
+    "license": "CC BY-SA 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0/",
+    "pageUrl": "https://www.flickr.com/photos/57048464@N00/4922200679",
+    "ext": ".jpg",
+    "source": "openverse/flickr",
+    "attribution": true,
+    "fetchedAt": "2026-11-17"
+  }
+]

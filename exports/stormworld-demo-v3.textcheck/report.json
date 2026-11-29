@@ -1,0 +1,485 @@
+{
+ "video": "../exports/stormworld-demo-v3.mp4",
+ "samples": 109,
+ "every": 0.5,
+ "fails": 0,
+ "warns": 34,
+ "issues": [
+  {
+   "sev": "WARN",
+   "kind": "CONTRAST",
+   "text": "VV",
+   "start": 0.25,
+   "end": 0.25,
+   "box": [
+    0.695,
+    0.053,
+    0.033,
+    0.042
+   ],
+   "why": "contrast 2.7:1 (needs 3:1, ideally 4.5:1)"
+  },
+  {
+   "sev": "WARN",
+   "kind": "SAFE",
+   "text": "V V",
+   "start": 1.25,
+   "end": 1.75,
+   "box": [
+    0.133,
+    0.011,
+    0.038,
+    0.042
+   ],
+   "why": "outside the 4 % title-safe margin"
+  },
+  {
+   "sev": "WARN",
+   "kind": "CONTRAST",
+   "text": "V V",
+   "start": 1.25,
+   "end": 1.75,
+   "box": [
+    0.133,
+    0.011,
+    0.038,
+    0.042
+   ],
+   "why": "contrast 2.6:1 (needs 3:1, ideally 4.5:1)"
+  },
+  {
+   "sev": "WARN",
+   "kind": "CONTRAST",
+   "text": "VV",
+   "start": 2.75,
+   "end": 2.75,
+   "box": [
+    0.697,
+    0.056,
+    0.031,
+    0.036
+   ],
+   "why": "contrast 2.5:1 (needs 3:1, ideally 4.5:1)"
+  },
+  {
+   "sev": "WARN",
+   "kind": "CONTRAST",
+   "text": "FIELD OBSERVER",
+   "start": 3.75,
+   "end": 3.75,
+   "box": [
+    0.053,
+    0.072,
+    0.086,
+    0.014
+   ],
+   "why": "contrast 2.8:1 (needs 3:1, ideally 4.5:1)"
+  },
+  {
+   "sev": "WARN",
+   "kind": "CONTRAST",
+   "text": "PRAIRIE COUNTY",
+   "start": 4.25,
+   "end": 4.25,
+   "box": [
+    0.066,
+    0.928,
+    0.161,
+    0.028
+   ],
+   "why": "contrast 2.0:1 (needs 3:1, ideally 4.5:1) (under 1 s: probably an entrance/exit; look)"
+  },
+  {
+   "sev": "WARN",
+   "kind": "CONTRAST",
+   "text": "MAY 2026",
+   "start": 4.25,
+   "end": 4.25,
+   "box": [
+    0.067,
+    0.908,
+    0.052,
+    0.017
+   ],
+   "why": "contrast 1.7:1 (needs 3:1, ideally 4.5:1) (under 1 s: probably an entrance/exit; look)"
+  },
+  {
+   "sev": "WARN",
+   "kind": "CONTRAST",
+   "text": "VV",
+   "start": 6.25,
+   "end": 6.25,
+   "box": [
+    0.664,
+    0.137,
+    0.031,
+    0.036
+   ],
+   "why": "contrast 2.4:1 (needs 3:1, ideally 4.5:1)"
+  },
+  {
+   "sev": "WARN",
+   "kind": "CUT",
+   "text": "NES",
+   "start": 10.75,
+   "end": 10.75,
+   "box": [
+    -0.0,
+    0.778,
+    0.059,
+    0.036
+   ],
+   "why": "text touches the frame edge (under 1 s: probably an entrance/exit; look)"
+  },
+  {
+   "sev": "WARN",
+   "kind": "CONTRAST",
+   "text": "11",
+   "start": 14.75,
+   "end": 14.75,
+   "box": [
+    0.694,
+    0.05,
+    0.034,
+    0.044
+   ],
+   "why": "contrast 2.6:1 (needs 3:1, ideally 4.5:1)"
+  },
+  {
+   "sev": "WARN",
+   "kind": "SAFE",
+   "text": "VV",
+   "start": 16.25,
+   "end": 16.25,
+   "box": [
+    0.508,
+    0.006,
+    0.033,
+    0.042
+   ],
+   "why": "outside the 4 % title-safe margin"
+  },
+  {
+   "sev": "WARN",
+   "kind": "CONTRAST",
+   "text": "VV",
+   "start": 16.25,
+   "end": 16.75,
+   "box": [
+    0.508,
+    0.006,
+    0.033,
+    0.042
+   ],
+   "why": "contrast 2.8:1 (needs 3:1, ideally 4.5:1)"
+  },
+  {
+   "sev": "WARN",
+   "kind": "CUT",
+   "text": "V VV",
+   "start": 19.25,
+   "end": 19.25,
+   "box": [
+    0.672,
+    0.003,
+    0.084,
+    0.044
+   ],
+   "why": "text touches the frame edge (under 1 s: probably an entrance/exit; look)"
+  },
+  {
+   "sev": "WARN",
+   "kind": "CONTRAST",
+   "text": "V VV",
+   "start": 19.25,
+   "end": 19.25,
+   "box": [
+    0.672,
+    0.003,
+    0.084,
+    0.044
+   ],
+   "why": "contrast 2.6:1 (needs 3:1, ideally 4.5:1)"
+  },
+  {
+   "sev": "WARN",
+   "kind": "CONTRAST",
+   "text": "EFO",
+   "start": 21.75,
+   "end": 22.25,
+   "box": [
+    0.147,
+    0.531,
+    0.039,
+    0.028
+   ],
+   "why": "contrast 2.4:1 (needs 3:1, ideally 4.5:1)"
+  },
+  {
+   "sev": "WARN",
+   "kind": "CONTRAST",
+   "text": "weak",
+   "start": 21.75,
+   "end": 22.25,
+   "box": [
+    0.152,
+    0.483,
+    0.025,
+    0.014
+   ],
+   "why": "contrast 2.4:1 (needs 3:1, ideally 4.5:1)"
+  },
+  {
+   "sev": "WARN",
+   "kind": "CONTRAST",
+   "text": "EF1",
+   "start": 21.75,
+   "end": 22.25,
+   "box": [
+    0.278,
+    0.525,
+    0.039,
+    0.039
+   ],
+   "why": "contrast 2.7:1 (needs 3:1, ideally 4.5:1)"
+  },
+  {
+   "sev": "WARN",
+   "kind": "CONTRAST",
+   "text": "EF2",
+   "start": 21.75,
+   "end": 22.25,
+   "box": [
+    0.409,
+    0.531,
+    0.037,
+    0.028
+   ],
+   "why": "contrast 2.8:1 (needs 3:1, ideally 4.5:1)"
+  },
+  {
+   "sev": "WARN",
+   "kind": "CONTRAST",
+   "text": "EF3",
+   "start": 21.75,
+   "end": 22.25,
+   "box": [
+    0.544,
+    0.531,
+    0.033,
+    0.025
+   ],
+   "why": "contrast 2.2:1 (needs 3:1, ideally 4.5:1)"
+  },
+  {
+   "sev": "WARN",
+   "kind": "CONTRAST",
+   "text": "EF5",
+   "start": 21.75,
+   "end": 22.25,
+   "box": [
+    0.808,
+    0.531,
+    0.034,
+    0.031
+   ],
+   "why": "contrast 1.7:1 (needs 3:1, ideally 4.5:1) (under 1 s: probably an entrance/exit; look)"
+  },
+  {
+   "sev": "WARN",
+   "kind": "CONTRAST",
+   "text": "OUT OF EVERY 100 TORNADOES",
+   "start": 22.75,
+   "end": 22.75,
+   "box": [
+    0.345,
+    0.853,
+    0.305,
+    0.025
+   ],
+   "why": "contrast 2.9:1 (needs 3:1, ideally 4.5:1)"
+  },
+  {
+   "sev": "WARN",
+   "kind": "SAFE",
+   "text": "VV",
+   "start": 27.25,
+   "end": 27.25,
+   "box": [
+    0.506,
+    0.006,
+    0.034,
+    0.044
+   ],
+   "why": "outside the 4 % title-safe margin"
+  },
+  {
+   "sev": "WARN",
+   "kind": "CONTRAST",
+   "text": "VV",
+   "start": 27.25,
+   "end": 27.75,
+   "box": [
+    0.506,
+    0.006,
+    0.034,
+    0.044
+   ],
+   "why": "contrast 1.4:1 (needs 3:1, ideally 4.5:1) (under 1 s: probably an entrance/exit; look)"
+  },
+  {
+   "sev": "WARN",
+   "kind": "CUT",
+   "text": "VV",
+   "start": 27.75,
+   "end": 27.75,
+   "box": [
+    0.506,
+    0.003,
+    0.034,
+    0.039
+   ],
+   "why": "text touches the frame edge (under 1 s: probably an entrance/exit; look)"
+  },
+  {
+   "sev": "WARN",
+   "kind": "CONTRAST",
+   "text": "JUNE 2026",
+   "start": 29.25,
+   "end": 29.25,
+   "box": [
+    0.066,
+    0.906,
+    0.056,
+    0.019
+   ],
+   "why": "contrast 2.8:1 (needs 3:1, ideally 4.5:1)"
+  },
+  {
+   "sev": "WARN",
+   "kind": "CONTRAST",
+   "text": "EXTRA",
+   "start": 36.25,
+   "end": 36.25,
+   "box": [
+    0.611,
+    0.789,
+    0.027,
+    0.031
+   ],
+   "why": "contrast 1.9:1 (needs 3:1, ideally 4.5:1) (under 1 s: probably an entrance/exit; look)"
+  },
+  {
+   "sev": "WARN",
+   "kind": "CONTRAST",
+   "text": "JUNE 9",
+   "start": 39.25,
+   "end": 39.25,
+   "box": [
+    0.306,
+    0.806,
+    0.031,
+    0.017
+   ],
+   "why": "contrast 1.3:1 (needs 3:1, ideally 4.5:1) (under 1 s: probably an entrance/exit; look)"
+  },
+  {
+   "sev": "WARN",
+   "kind": "CONTRAST",
+   "text": "The Prairie Ledger",
+   "start": 39.25,
+   "end": 39.25,
+   "box": [
+    0.345,
+    0.856,
+    0.287,
+    0.061
+   ],
+   "why": "contrast 1.6:1 (needs 3:1, ideally 4.5:1) (under 1 s: probably an entrance/exit; look)"
+  },
+  {
+   "sev": "WARN",
+   "kind": "CONTRAST",
+   "text": "TWIN FUNNELS CROSS",
+   "start": 39.25,
+   "end": 39.25,
+   "box": [
+    0.337,
+    0.73,
+    0.314,
+    0.065
+   ],
+   "why": "contrast 1.6:1 (needs 3:1, ideally 4.5:1) (under 1 s: probably an entrance/exit; look)"
+  },
+  {
+   "sev": "WARN",
+   "kind": "CONTRAST",
+   "text": "COUNTY",
+   "start": 39.25,
+   "end": 39.25,
+   "box": [
+    0.436,
+    0.68,
+    0.12,
+    0.046
+   ],
+   "why": "contrast 1.6:1 (needs 3:1, ideally 4.5:1) (under 1 s: probably an entrance/exit; look)"
+  },
+  {
+   "sev": "WARN",
+   "kind": "CONTRAST",
+   "text": "EXTRA",
+   "start": 39.25,
+   "end": 39.25,
+   "box": [
+    0.648,
+    0.828,
+    0.031,
+    0.014
+   ],
+   "why": "contrast 1.3:1 (needs 3:1, ideally 4.5:1) (under 1 s: probably an entrance/exit; look)"
+  },
+  {
+   "sev": "WARN",
+   "kind": "SAFE",
+   "text": "VV",
+   "start": 40.75,
+   "end": 40.75,
+   "box": [
+    0.123,
+    0.006,
+    0.039,
+    0.042
+   ],
+   "why": "outside the 4 % title-safe margin"
+  },
+  {
+   "sev": "WARN",
+   "kind": "CONTRAST",
+   "text": "VV",
+   "start": 40.75,
+   "end": 40.75,
+   "box": [
+    0.123,
+    0.006,
+    0.039,
+    0.042
+   ],
+   "why": "contrast 2.6:1 (needs 3:1, ideally 4.5:1)"
+  },
+  {
+   "sev": "WARN",
+   "kind": "CONTRAST",
+   "text": "UP NEXT",
+   "start": 52.75,
+   "end": 54.25,
+   "box": [
+    0.475,
+    0.519,
+    0.05,
+    0.017
+   ],
+   "why": "contrast 2.1:1 (needs 3:1, ideally 4.5:1)"
+  }
+ ]
+}

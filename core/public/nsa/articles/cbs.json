@@ -1,0 +1,54 @@
+{
+ "url": "https://www.cbsnews.com/news/nsa-network-down-classified-fort-meade/",
+ "w": 780,
+ "h": 900,
+ "scale": 1.5,
+ "headline": "NSA's classified internal network goes down, sources say",
+ "marks": [
+  {
+   "phrase": "temporary degradation during scheduled routine maintenance",
+   "rects": [
+    [
+     199.296875,
+     625,
+     442.671875,
+     26
+    ],
+    [
+     60,
+     655,
+     119.46875,
+     26
+    ]
+   ]
+  },
+  {
+   "phrase": "there is no evidence the disruption was caused by a cyberattack",
+   "rects": [
+    [
+     524.234375,
+     875,
+     96.453125,
+     26
+    ],
+    [
+     60,
+     905,
+     475.46875,
+     26
+    ]
+   ]
+  },
+  {
+   "phrase": "Fort Meade, Maryland",
+   "rects": [
+    [
+     206.578125,
+     435,
+     201.390625,
+     26
+    ]
+   ]
+  }
+ ]
+}

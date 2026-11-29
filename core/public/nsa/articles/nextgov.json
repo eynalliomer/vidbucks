@@ -1,0 +1,26 @@
+{
+ "url": "https://www.nextgov.com/digital-government/2026/11/classified-nsa-communications-network-down-people-familiar-say/417277/",
+ "w": 960,
+ "h": 760,
+ "scale": 1.5,
+ "headline": "Classified NSA communications network down, people familiar say",
+ "marks": [
+  {
+   "phrase": "a series of software upgrades on the network",
+   "rects": [
+    [
+     734.671875,
+     718,
+     99.5625,
+     26
+    ],
+    [
+     250,
+     742,
+     337.28125,
+     26
+    ]
+   ]
+  }
+ ]
+}

@@ -1,0 +1,20 @@
+{
+ "url": "https://www.pbs.org/newshour/nation/faa-stops-installation-of-routers-it-linked-to-national-ground-stop",
+ "w": 809,
+ "h": 760,
+ "scale": 1.5,
+ "headline": "FAA stops installation of routers it linked to national ground stop",
+ "marks": [
+  {
+   "phrase": "Identifying the device that failed does not establish why it failed",
+   "rects": [
+    [
+     65.9375,
+     1943.09375,
+     502.859375,
+     23
+    ]
+   ]
+  }
+ ]
+}
