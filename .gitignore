@@ -96,3 +96,25 @@ core/videos/shots-piri/**/*.m4a
 # the user's own footage and edits (never committed)
 core/videos/edits/
 core/public/edits/
+
+# --- Medya GitHub'a gitmez (2026-11-30) ---------------------------------------
+# Kod, ayar (json), notlar ve raporlar gider; render, ses, görsel ve kaynak video
+# yalnız yerelde + mybrain vault'unda (60-outputs/vidbucks-media/) durur.
+*.mp4
+*.mov
+*.webm
+*.wav
+*.m4a
+*.mp3
+*.aac
+*.flac
+core/public/**/*.jpg
+core/public/**/*.jpeg
+core/public/**/*.png
+core/public/**/*.webp
+core/public/**/*.gif
+core/videos/**/*.jpg
+core/videos/**/*.png
+exports/**/*.jpg
+exports/**/*.png
+!docs/assets/**

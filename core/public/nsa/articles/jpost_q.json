@@ -1,0 +1,26 @@
+{
+ "url": "https://www.jpost.com/international/article-915216",
+ "w": 1060,
+ "h": 640,
+ "scale": 1.5,
+ "headline": "NSA's highly classified internal communications network shuts down, linked to software update - WSJ",
+ "marks": [
+  {
+   "phrase": "A cyberattack is the least likely scenario",
+   "rects": [
+    [
+     744.578125,
+     300,
+     13.8125,
+     24
+    ],
+    [
+     124,
+     336,
+     359.75,
+     24
+    ]
+   ]
+  }
+ ]
+}

@@ -1,0 +1,71 @@
+# Quality gate - chat-story-demo.mp4
+
+- Duration 51.1 s, 1080x1920 @ 30.0 fps; shots 8 (9.4/min)
+- Hook change 2.8, still share 0.96, longest silence 0 s, loudness -16.2 LUFS
+- Speech coverage -, script adherence -, OCR Apple Vision
+
+## Findings: FAIL 0 · WARN 13 · INFO 45
+- **WARN** [hook] opens dark/black -> no fade from black; start on the picture
+- **WARN** [life] 96% of the video is near-still -> add movement or cut the held moments
+- **WARN** [repeats] frozen picture 0:01.9-0:03.9 (2.0 s) -> a frozen end frame reads as a stall; trim or animate
+- **WARN** [repeats] frozen picture 0:03.9-0:07.7 (3.8 s) -> a frozen end frame reads as a stall; trim or animate
+- **WARN** [repeats] frozen picture 0:07.7-0:09.5 (1.8 s) -> a frozen end frame reads as a stall; trim or animate
+- **WARN** [life] static shot 0:09.5-0:21.7 (12.2 s): nothing changes -> give it an action or a camera move, or cut it shorter
+- **WARN** [repeats] frozen picture 0:09.6-0:15.9 (6.3 s) -> a frozen end frame reads as a stall; trim or animate
+- **WARN** [repeats] frozen picture 0:16.0-0:21.7 (5.7 s) -> a frozen end frame reads as a stall; trim or animate
+- **WARN** [repeats] frozen picture 0:21.8-0:26.0 (4.2 s) -> a frozen end frame reads as a stall; trim or animate
+- **WARN** [repeats] frozen picture 0:26.0-0:29.7 (3.7 s) -> a frozen end frame reads as a stall; trim or animate
+- **WARN** [repeats] frozen picture 0:29.7-0:35.2 (5.5 s) -> a frozen end frame reads as a stall; trim or animate
+- **WARN** [repeats] frozen picture 0:35.4-0:41.6 (6.2 s) -> a frozen end frame reads as a stall; trim or animate
+- **WARN** [repeats] frozen picture 0:41.8-0:45.2 (3.3 s) -> a frozen end frame reads as a stall; trim or animate
+- **INFO** [text] text in the picture 0:00.5-0:01.5: "Ilent my" -> blur it (ffmpeg delogo on the box) or regenerate with 'no writing or letters anywhere'
+- **INFO** [text] text in the picture 0:00.5-0:01.5: "neighbour a" -> blur it (ffmpeg delogo on the box) or regenerate with 'no writing or letters anywhere'
+- **INFO** [text] text in the picture 0:00.5-0:01.5: "ladder. This is" -> blur it (ffmpeg delogo on the box) or regenerate with 'no writing or letters anywhere'
+- **INFO** [text] text in the picture 0:00.5-0:01.5: "what came back." -> blur it (ffmpeg delogo on the box) or regenerate with 'no writing or letters anywhere'
+- **INFO** [text] text in the picture 0:02.5-0:50.5: "Neighbour (Flat 4)" -> blur it (ffmpeg delogo on the box) or regenerate with 'no writing or letters anywhere'
+- **INFO** [text] text in the picture 0:02.5-0:03.5: "typing..." -> blur it (ffmpeg delogo on the box) or regenerate with 'no writing or letters anywhere'
+- **INFO** [text] text in the picture 0:02.5-0:07.5: "Message" -> blur it (ffmpeg delogo on the box) or regenerate with 'no writing or letters anywhere'
+- **INFO** [text] text in the picture 0:04.5-0:13.5: "online" -> blur it (ffmpeg delogo on the box) or regenerate with 'no writing or letters anywhere'
+- **INFO** [text] text in the picture 0:04.5-0:41.5: "Hey! Thanks again for the" -> blur it (ffmpeg delogo on the box) or regenerate with 'no writing or letters anywhere'
+- **INFO** [text] text in the picture 0:04.5-0:41.5: "ladder." -> blur it (ffmpeg delogo on the box) or regenerate with 'no writing or letters anywhere'
+- **INFO** [text] text in the picture 0:08.5-0:08.5: "No problem. Did t" -> blur it (ffmpeg delogo on the box) or regenerate with 'no writing or letters anywhere'
+- **INFO** [text] text in the picture 0:09.5-0:09.5: "...em. Did the gutter get sorted?|" -> blur it (ffmpeg delogo on the box) or regenerate with 'no writing or letters anywhere'
+- **INFO** [text] text in the picture 0:10.5-0:44.5: "No problem. Did the gutter" -> blur it (ffmpeg delogo on the box) or regenerate with 'no writing or letters anywhere'
+- **INFO** [text] text in the picture 0:10.5-0:44.5: "get sorted?" -> blur it (ffmpeg delogo on the box) or regenerate with 'no writing or letters anywhere'
+- **INFO** [text] text in the picture 0:10.5-0:24.5: "Message" -> blur it (ffmpeg delogo on the box) or regenerate with 'no writing or letters anywhere'
+- **INFO** [text] text in the picture 0:14.5-0:15.5: "typing..." -> blur it (ffmpeg delogo on the box) or regenerate with 'no writing or letters anywhere'
+- **INFO** [text] text in the picture 0:14.5-0:25.5: "Read" -> blur it (ffmpeg delogo on the box) or regenerate with 'no writing or letters anywhere'
+- **INFO** [text] text in the picture 0:16.5-0:18.5: "online" -> blur it (ffmpeg delogo on the box) or regenerate with 'no writing or letters anywhere'
+- **INFO** [text] text in the picture 0:16.5-0:50.5: "Sort of. Quick question" -> blur it (ffmpeg delogo on the box) or regenerate with 'no writing or letters anywhere'
+- **INFO** [text] text in the picture 0:16.5-0:50.5: "though." -> blur it (ffmpeg delogo on the box) or regenerate with 'no writing or letters anywhere'
+- **INFO** [text] text in the picture 0:19.5-0:21.5: "typing..." -> blur it (ffmpeg delogo on the box) or regenerate with 'no writing or letters anywhere'
+- **INFO** [text] text in the picture 0:22.5-0:27.5: "online" -> blur it (ffmpeg delogo on the box) or regenerate with 'no writing or letters anywhere'
+- **INFO** [text] text in the picture 0:22.5-0:50.5: "How attached are you to" -> blur it (ffmpeg delogo on the box) or regenerate with 'no writing or letters anywhere'
+- **INFO** [text] text in the picture 0:22.5-0:50.5: "the ladder?" -> blur it (ffmpeg delogo on the box) or regenerate with 'no writing or letters anywhere'
+- **INFO** [text] text in the picture 0:26.5-0:50.5: "...why?" -> blur it (ffmpeg delogo on the box) or regenerate with 'no writing or letters anywhere'
+- **INFO** [text] text in the picture 0:26.5-0:39.5: "Message" -> blur it (ffmpeg delogo on the box) or regenerate with 'no writing or letters anywhere'
+- **INFO** [text] text in the picture 0:28.5-0:29.5: "typing..." -> blur it (ffmpeg delogo on the box) or regenerate with 'no writing or letters anywhere'
+- **INFO** [text] text in the picture 0:28.5-0:41.5: "Read" -> blur it (ffmpeg delogo on the box) or regenerate with 'no writing or letters anywhere'
+- **INFO** [text] text in the picture 0:28.5-0:50.5: "Today 18:42" -> blur it (ffmpeg delogo on the box) or regenerate with 'no writing or letters anywhere'
+- **INFO** [text] text in the picture 0:30.5-0:32.5: "online" -> blur it (ffmpeg delogo on the box) or regenerate with 'no writing or letters anywhere'
+- **INFO** [text] text in the picture 0:30.5-0:50.5: "It's fine. It's mostly fine." -> blur it (ffmpeg delogo on the box) or regenerate with 'no writing or letters anywhere'
+- **INFO** [text] text in the picture 0:33.5-0:34.5: "typing..." -> blur it (ffmpeg delogo on the box) or regenerate with 'no writing or letters anywhere'
+- **INFO** [text] text in the picture 0:35.5-0:44.5: "online" -> blur it (ffmpeg delogo on the box) or regenerate with 'no writing or letters anywhere'
+- **INFO** [text] text in the picture 0:35.5-0:50.5: "It is now two slightly" -> blur it (ffmpeg delogo on the box) or regenerate with 'no writing or letters anywhere'
+- **INFO** [text] text in the picture 0:35.5-0:50.5: "shorter ladders." -> blur it (ffmpeg delogo on the box) or regenerate with 'no writing or letters anywhere'
+- **INFO** [text] text in the picture 0:40.5-0:40.5: "You cutmy" -> blur it (ffmpeg delogo on the box) or regenerate with 'no writing or letters anywhere'
+- **INFO** [text] text in the picture 0:41.5-0:41.5: "You cut my ladder in HAL" -> blur it (ffmpeg delogo on the box) or regenerate with 'no writing or letters anywhere'
+- **INFO** [text] text in the picture 0:42.5-0:50.5: "You cut my ladder in" -> blur it (ffmpeg delogo on the box) or regenerate with 'no writing or letters anywhere'
+- **INFO** [text] text in the picture 0:42.5-0:50.5: "HALF?" -> blur it (ffmpeg delogo on the box) or regenerate with 'no writing or letters anywhere'
+- **INFO** [text] text in the picture 0:42.5-0:50.5: "Message" -> blur it (ffmpeg delogo on the box) or regenerate with 'no writing or letters anywhere'
+- **INFO** [text] text in the picture 0:45.5-0:46.5: "typing..." -> blur it (ffmpeg delogo on the box) or regenerate with 'no writing or letters anywhere'
+- **INFO** [text] text in the picture 0:45.5-0:50.5: "Read" -> blur it (ffmpeg delogo on the box) or regenerate with 'no writing or letters anywhere'
+- **INFO** [text] text in the picture 0:47.5-0:50.5: "online" -> blur it (ffmpeg delogo on the box) or regenerate with 'no writing or letters anywhere'
+- **INFO** [text] text in the picture 0:47.5-0:50.5: "I prefer to think I doublea" -> blur it (ffmpeg delogo on the box) or regenerate with 'no writing or letters anywhere'
+- **INFO** [text] text in the picture 0:47.5-0:50.5: "it." -> blur it (ffmpeg delogo on the box) or regenerate with 'no writing or letters anywhere'
+
+## A human must still check
+- voice tone and timing (the gate cannot hear)
+- lip sync on talking shots
+- does each joke land (watch, do not read)
+- character consistency between shots (face, costume)

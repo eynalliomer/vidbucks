@@ -1,0 +1,23 @@
+{
+ "video": "../exports/data-race-demo.mp4",
+ "samples": 20,
+ "every": 0.5,
+ "fails": 0,
+ "warns": 1,
+ "issues": [
+  {
+   "sev": "WARN",
+   "kind": "SAFE",
+   "text": "Source: Illustrative data (not real)",
+   "start": 0.25,
+   "end": 9.75,
+   "box": [
+    0.059,
+    0.036,
+    0.183,
+    0.019
+   ],
+   "why": "outside the 4 % title-safe margin"
+  }
+ ]
+}

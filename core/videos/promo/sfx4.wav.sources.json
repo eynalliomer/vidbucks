@@ -1,0 +1,508 @@
+{
+ "license_note": "pack samples are CC0 (no attribution required); synth sounds are our own",
+ "cues": [
+  {
+   "t": 0.0,
+   "kind": "swell",
+   "sample": "kit-shimmer-medium-soft",
+   "license": "CC0-1.0",
+   "source": "https://github.com/wyzowl/sfx-kit/blob/92780e7ab0cdfb557497a988089c47f46e8c7412/sounds/shimmers/shimmer-medium-soft.wav"
+  },
+  {
+   "t": 0.1,
+   "kind": "whoosh",
+   "sample": "kit-whoosh-medium-medium",
+   "license": "CC0-1.0",
+   "source": "https://github.com/wyzowl/sfx-kit/blob/92780e7ab0cdfb557497a988089c47f46e8c7412/sounds/whooshes/whoosh-medium-medium.wav"
+  },
+  {
+   "t": 0.6,
+   "kind": "appear",
+   "sample": "kit-appear-materialise",
+   "license": "CC0-1.0",
+   "source": "https://github.com/wyzowl/sfx-kit/blob/92780e7ab0cdfb557497a988089c47f46e8c7412/sounds/appear-and-vanish/appear-materialise.wav"
+  },
+  {
+   "t": 0.9,
+   "kind": "swipe",
+   "sample": "ui-glass-swipe",
+   "license": "CC0-1.0",
+   "source": "https://github.com/romainsimon/uisfx/blob/9950fe66f993a6660dab9c2651dcbcd899ffd83b/packages/uisfx/sounds/glass/swipe.mp3"
+  },
+  {
+   "t": 1.35,
+   "kind": "thud",
+   "sample": "ui-glass-drop",
+   "license": "CC0-1.0",
+   "source": "https://github.com/romainsimon/uisfx/blob/9950fe66f993a6660dab9c2651dcbcd899ffd83b/packages/uisfx/sounds/glass/drop.mp3"
+  },
+  {
+   "t": 1.5,
+   "kind": "scan",
+   "sample": "kit-digital-scan-subtle",
+   "license": "CC0-1.0",
+   "source": "https://github.com/wyzowl/sfx-kit/blob/92780e7ab0cdfb557497a988089c47f46e8c7412/sounds/digital/digital-scan-subtle.wav"
+  },
+  {
+   "t": 2.55,
+   "kind": "sparkle",
+   "sample": "ui-glass-badge",
+   "license": "CC0-1.0",
+   "source": "https://github.com/romainsimon/uisfx/blob/9950fe66f993a6660dab9c2651dcbcd899ffd83b/packages/uisfx/sounds/glass/badge.mp3"
+  },
+  {
+   "t": 2.6,
+   "kind": "pop",
+   "sample": "ui-glass-drop",
+   "license": "CC0-1.0",
+   "source": "https://github.com/romainsimon/uisfx/blob/9950fe66f993a6660dab9c2651dcbcd899ffd83b/packages/uisfx/sounds/glass/drop.mp3"
+  },
+  {
+   "t": 2.8,
+   "kind": "pop",
+   "sample": "ui-glass-expand",
+   "license": "CC0-1.0",
+   "source": "https://github.com/romainsimon/uisfx/blob/9950fe66f993a6660dab9c2651dcbcd899ffd83b/packages/uisfx/sounds/glass/expand.mp3"
+  },
+  {
+   "t": 3.0,
+   "kind": "ticks",
+   "sample": "kit-data-countup-short",
+   "license": "CC0-1.0",
+   "source": "https://github.com/wyzowl/sfx-kit/blob/92780e7ab0cdfb557497a988089c47f46e8c7412/sounds/data/data-countup-short.wav"
+  },
+  {
+   "t": 3.2,
+   "kind": "blip",
+   "sample": "ui-glass-focus",
+   "license": "CC0-1.0",
+   "source": "https://github.com/romainsimon/uisfx/blob/9950fe66f993a6660dab9c2651dcbcd899ffd83b/packages/uisfx/sounds/glass/focus.mp3"
+  },
+  {
+   "t": 3.35,
+   "kind": "blip",
+   "sample": "ui-glass-hover",
+   "license": "CC0-1.0",
+   "source": "https://github.com/romainsimon/uisfx/blob/9950fe66f993a6660dab9c2651dcbcd899ffd83b/packages/uisfx/sounds/glass/hover.mp3"
+  },
+  {
+   "t": 3.5,
+   "kind": "blip",
+   "sample": "kit-digital-blip-clear",
+   "license": "CC0-1.0",
+   "source": "https://github.com/wyzowl/sfx-kit/blob/92780e7ab0cdfb557497a988089c47f46e8c7412/sounds/digital/digital-blip-clear.wav"
+  },
+  {
+   "t": 3.65,
+   "kind": "blip",
+   "sample": "ui-glass-focus",
+   "license": "CC0-1.0",
+   "source": "https://github.com/romainsimon/uisfx/blob/9950fe66f993a6660dab9c2651dcbcd899ffd83b/packages/uisfx/sounds/glass/focus.mp3"
+  },
+  {
+   "t": 4.3,
+   "kind": "whoosh",
+   "sample": "kit-whoosh-medium-medium",
+   "license": "CC0-1.0",
+   "source": "https://github.com/wyzowl/sfx-kit/blob/92780e7ab0cdfb557497a988089c47f46e8c7412/sounds/whooshes/whoosh-medium-medium.wav"
+  },
+  {
+   "t": 4.75,
+   "kind": "zoomin",
+   "sample": "kit-move-zoom-in",
+   "license": "CC0-1.0",
+   "source": "https://github.com/wyzowl/sfx-kit/blob/92780e7ab0cdfb557497a988089c47f46e8c7412/sounds/bounce-spin-zoom/move-zoom-in.wav"
+  },
+  {
+   "t": 5.0,
+   "kind": "pencil",
+   "sample": "kit-writing-pencil-write",
+   "license": "CC0-1.0",
+   "source": "https://github.com/wyzowl/sfx-kit/blob/92780e7ab0cdfb557497a988089c47f46e8c7412/sounds/writing-and-drawing/writing-pencil-write.wav"
+  },
+  {
+   "t": 5.0,
+   "kind": "click",
+   "sample": "ui-glass-double-click",
+   "license": "CC0-1.0",
+   "source": "https://github.com/romainsimon/uisfx/blob/9950fe66f993a6660dab9c2651dcbcd899ffd83b/packages/uisfx/sounds/glass/double-click.mp3"
+  },
+  {
+   "t": 6.45,
+   "kind": "paper",
+   "sample": "kit-foley-paper-touch",
+   "license": "CC0-1.0",
+   "source": "https://github.com/wyzowl/sfx-kit/blob/92780e7ab0cdfb557497a988089c47f46e8c7412/sounds/foley/foley-paper-touch.wav"
+  },
+  {
+   "t": 6.5,
+   "kind": "click",
+   "sample": "ui-glass-press",
+   "license": "CC0-1.0",
+   "source": "https://github.com/romainsimon/uisfx/blob/9950fe66f993a6660dab9c2651dcbcd899ffd83b/packages/uisfx/sounds/glass/press.mp3"
+  },
+  {
+   "t": 7.85,
+   "kind": "slide",
+   "sample": "kit-foley-paper-slide",
+   "license": "CC0-1.0",
+   "source": "https://github.com/wyzowl/sfx-kit/blob/92780e7ab0cdfb557497a988089c47f46e8c7412/sounds/foley/foley-paper-slide.wav"
+  },
+  {
+   "t": 8.05,
+   "kind": "stamp",
+   "sample": "kit-impact-medium-firm",
+   "license": "CC0-1.0",
+   "source": "https://github.com/wyzowl/sfx-kit/blob/92780e7ab0cdfb557497a988089c47f46e8c7412/sounds/impacts/impact-medium-firm.wav"
+  },
+  {
+   "t": 8.0,
+   "kind": "click",
+   "sample": "ui-glass-select",
+   "license": "CC0-1.0",
+   "source": "https://github.com/romainsimon/uisfx/blob/9950fe66f993a6660dab9c2651dcbcd899ffd83b/packages/uisfx/sounds/glass/select.mp3"
+  },
+  {
+   "t": 9.55,
+   "kind": "coin",
+   "sample": "ui-glass-add-to-cart",
+   "license": "CC0-1.0",
+   "source": "https://github.com/romainsimon/uisfx/blob/9950fe66f993a6660dab9c2651dcbcd899ffd83b/packages/uisfx/sounds/glass/add-to-cart.mp3"
+  },
+  {
+   "t": 9.4,
+   "kind": "glitch",
+   "sample": "kit-digital-glitch-clear",
+   "license": "CC0-1.0",
+   "source": "https://github.com/wyzowl/sfx-kit/blob/92780e7ab0cdfb557497a988089c47f46e8c7412/sounds/digital/digital-glitch-clear.wav"
+  },
+  {
+   "t": 9.5,
+   "kind": "click",
+   "sample": "ui-glass-double-click",
+   "license": "CC0-1.0",
+   "source": "https://github.com/romainsimon/uisfx/blob/9950fe66f993a6660dab9c2651dcbcd899ffd83b/packages/uisfx/sounds/glass/double-click.mp3"
+  },
+  {
+   "t": 10.85,
+   "kind": "whoosh",
+   "sample": "kit-whoosh-medium-medium",
+   "license": "CC0-1.0",
+   "source": "https://github.com/wyzowl/sfx-kit/blob/92780e7ab0cdfb557497a988089c47f46e8c7412/sounds/whooshes/whoosh-medium-medium.wav"
+  },
+  {
+   "t": 11.1,
+   "kind": "thud",
+   "sample": "kit-foley-wood-touch",
+   "license": "CC0-1.0",
+   "source": "https://github.com/wyzowl/sfx-kit/blob/92780e7ab0cdfb557497a988089c47f46e8c7412/sounds/foley/foley-wood-touch.wav"
+  },
+  {
+   "t": 11.0,
+   "kind": "click",
+   "sample": "ui-glass-press",
+   "license": "CC0-1.0",
+   "source": "https://github.com/romainsimon/uisfx/blob/9950fe66f993a6660dab9c2651dcbcd899ffd83b/packages/uisfx/sounds/glass/press.mp3"
+  },
+  {
+   "t": 12.3,
+   "kind": "scan",
+   "sample": "kit-digital-scan-subtle",
+   "license": "CC0-1.0",
+   "source": "https://github.com/wyzowl/sfx-kit/blob/92780e7ab0cdfb557497a988089c47f46e8c7412/sounds/digital/digital-scan-subtle.wav"
+  },
+  {
+   "t": 12.5,
+   "kind": "zap",
+   "sample": null,
+   "synth": "zap"
+  },
+  {
+   "t": 12.5,
+   "kind": "click",
+   "sample": "ui-glass-select",
+   "license": "CC0-1.0",
+   "source": "https://github.com/romainsimon/uisfx/blob/9950fe66f993a6660dab9c2651dcbcd899ffd83b/packages/uisfx/sounds/glass/select.mp3"
+  },
+  {
+   "t": 13.8,
+   "kind": "swipe",
+   "sample": "kit-swipe-medium-soft",
+   "license": "CC0-1.0",
+   "source": "https://github.com/wyzowl/sfx-kit/blob/92780e7ab0cdfb557497a988089c47f46e8c7412/sounds/swipes/swipe-medium-soft.wav"
+  },
+  {
+   "t": 14.15,
+   "kind": "thud",
+   "sample": "kit-impact-light-soft",
+   "license": "CC0-1.0",
+   "source": "https://github.com/wyzowl/sfx-kit/blob/92780e7ab0cdfb557497a988089c47f46e8c7412/sounds/impacts/impact-light-soft.wav"
+  },
+  {
+   "t": 14.3,
+   "kind": "keys",
+   "sample": "kit-keyboard-typing-quick-short",
+   "license": "CC0-1.0",
+   "source": "https://github.com/wyzowl/sfx-kit/blob/92780e7ab0cdfb557497a988089c47f46e8c7412/sounds/keyboard/keyboard-typing-quick-short.wav"
+  },
+  {
+   "t": 15.1,
+   "kind": "error",
+   "sample": "ui-glass-blocked",
+   "license": "CC0-1.0",
+   "source": "https://github.com/romainsimon/uisfx/blob/9950fe66f993a6660dab9c2651dcbcd899ffd83b/packages/uisfx/sounds/glass/blocked.mp3"
+  },
+  {
+   "t": 15.4,
+   "kind": "knife",
+   "sample": "kit-swish-hard",
+   "license": "CC0-1.0",
+   "source": "https://github.com/wyzowl/sfx-kit/blob/92780e7ab0cdfb557497a988089c47f46e8c7412/sounds/swishes-and-zips/swish-hard.wav"
+  },
+  {
+   "t": 15.8,
+   "kind": "shrink",
+   "sample": "kit-transform-shrink",
+   "license": "CC0-1.0",
+   "source": "https://github.com/wyzowl/sfx-kit/blob/92780e7ab0cdfb557497a988089c47f46e8c7412/sounds/shape-changes/transform-shrink.wav"
+  },
+  {
+   "t": 15.85,
+   "kind": "slide",
+   "sample": "kit-foley-card-slide",
+   "license": "CC0-1.0",
+   "source": "https://github.com/wyzowl/sfx-kit/blob/92780e7ab0cdfb557497a988089c47f46e8c7412/sounds/foley/foley-card-slide.wav"
+  },
+  {
+   "t": 16.0,
+   "kind": "blip",
+   "sample": "ui-glass-hover",
+   "license": "CC0-1.0",
+   "source": "https://github.com/romainsimon/uisfx/blob/9950fe66f993a6660dab9c2651dcbcd899ffd83b/packages/uisfx/sounds/glass/hover.mp3"
+  },
+  {
+   "t": 16.9,
+   "kind": "morph",
+   "sample": "kit-transform-morph",
+   "license": "CC0-1.0",
+   "source": "https://github.com/wyzowl/sfx-kit/blob/92780e7ab0cdfb557497a988089c47f46e8c7412/sounds/shape-changes/transform-morph.wav"
+  },
+  {
+   "t": 17.0,
+   "kind": "blip",
+   "sample": "kit-digital-blip-clear",
+   "license": "CC0-1.0",
+   "source": "https://github.com/wyzowl/sfx-kit/blob/92780e7ab0cdfb557497a988089c47f46e8c7412/sounds/digital/digital-blip-clear.wav"
+  },
+  {
+   "t": 17.9,
+   "kind": "pop",
+   "sample": "ui-glass-open",
+   "license": "CC0-1.0",
+   "source": "https://github.com/romainsimon/uisfx/blob/9950fe66f993a6660dab9c2651dcbcd899ffd83b/packages/uisfx/sounds/glass/open.mp3"
+  },
+  {
+   "t": 18.25,
+   "kind": "pop",
+   "sample": "ui-glass-drop",
+   "license": "CC0-1.0",
+   "source": "https://github.com/romainsimon/uisfx/blob/9950fe66f993a6660dab9c2651dcbcd899ffd83b/packages/uisfx/sounds/glass/drop.mp3"
+  },
+  {
+   "t": 18.6,
+   "kind": "pop",
+   "sample": "ui-glass-expand",
+   "license": "CC0-1.0",
+   "source": "https://github.com/romainsimon/uisfx/blob/9950fe66f993a6660dab9c2651dcbcd899ffd83b/packages/uisfx/sounds/glass/expand.mp3"
+  },
+  {
+   "t": 18.95,
+   "kind": "pop",
+   "sample": "ui-glass-open",
+   "license": "CC0-1.0",
+   "source": "https://github.com/romainsimon/uisfx/blob/9950fe66f993a6660dab9c2651dcbcd899ffd83b/packages/uisfx/sounds/glass/open.mp3"
+  },
+  {
+   "t": 17.95,
+   "kind": "blip",
+   "sample": "ui-glass-focus",
+   "license": "CC0-1.0",
+   "source": "https://github.com/romainsimon/uisfx/blob/9950fe66f993a6660dab9c2651dcbcd899ffd83b/packages/uisfx/sounds/glass/focus.mp3"
+  },
+  {
+   "t": 19.1,
+   "kind": "swipe",
+   "sample": "kit-swipe-fast-soft",
+   "license": "CC0-1.0",
+   "source": "https://github.com/wyzowl/sfx-kit/blob/92780e7ab0cdfb557497a988089c47f46e8c7412/sounds/swipes/swipe-fast-soft.wav"
+  },
+  {
+   "t": 20.75,
+   "kind": "morph",
+   "sample": "kit-transform-grow",
+   "license": "CC0-1.0",
+   "source": "https://github.com/wyzowl/sfx-kit/blob/92780e7ab0cdfb557497a988089c47f46e8c7412/sounds/shape-changes/transform-grow.wav"
+  },
+  {
+   "t": 21.0,
+   "kind": "appear",
+   "sample": "kit-appear-poof",
+   "license": "CC0-1.0",
+   "source": "https://github.com/wyzowl/sfx-kit/blob/92780e7ab0cdfb557497a988089c47f46e8c7412/sounds/appear-and-vanish/appear-poof.wav"
+  },
+  {
+   "t": 21.3,
+   "kind": "msgin",
+   "sample": "ui-glass-mention",
+   "license": "CC0-1.0",
+   "source": "https://github.com/romainsimon/uisfx/blob/9950fe66f993a6660dab9c2651dcbcd899ffd83b/packages/uisfx/sounds/glass/mention.mp3"
+  },
+  {
+   "t": 21.95,
+   "kind": "tap",
+   "sample": "ui-glass-press",
+   "license": "CC0-1.0",
+   "source": "https://github.com/romainsimon/uisfx/blob/9950fe66f993a6660dab9c2651dcbcd899ffd83b/packages/uisfx/sounds/glass/press.mp3"
+  },
+  {
+   "t": 22.3,
+   "kind": "msgout",
+   "sample": "ui-glass-send",
+   "license": "CC0-1.0",
+   "source": "https://github.com/romainsimon/uisfx/blob/9950fe66f993a6660dab9c2651dcbcd899ffd83b/packages/uisfx/sounds/glass/send.mp3"
+  },
+  {
+   "t": 23.2,
+   "kind": "swell",
+   "sample": "kit-shimmer-long-soft",
+   "license": "CC0-1.0",
+   "source": "https://github.com/wyzowl/sfx-kit/blob/92780e7ab0cdfb557497a988089c47f46e8c7412/sounds/shimmers/shimmer-long-soft.wav"
+  },
+  {
+   "t": 23.3,
+   "kind": "whoosh",
+   "sample": "kit-whoosh-medium-soft",
+   "license": "CC0-1.0",
+   "source": "https://github.com/wyzowl/sfx-kit/blob/92780e7ab0cdfb557497a988089c47f46e8c7412/sounds/whooshes/whoosh-medium-soft.wav"
+  },
+  {
+   "t": 24.0,
+   "kind": "chart",
+   "sample": "kit-data-chart-reveal",
+   "license": "CC0-1.0",
+   "source": "https://github.com/wyzowl/sfx-kit/blob/92780e7ab0cdfb557497a988089c47f46e8c7412/sounds/data/data-chart-reveal.wav"
+  },
+  {
+   "t": 25.55,
+   "kind": "riser",
+   "sample": "kit-riser-1s-soft",
+   "license": "CC0-1.0",
+   "source": "https://github.com/wyzowl/sfx-kit/blob/92780e7ab0cdfb557497a988089c47f46e8c7412/sounds/risers-and-fallers/riser-1s-soft.wav"
+  },
+  {
+   "t": 26.45,
+   "kind": "hit",
+   "sample": "kit-cinematic-slam-big",
+   "license": "CC0-1.0",
+   "source": "https://github.com/wyzowl/sfx-kit/blob/92780e7ab0cdfb557497a988089c47f46e8c7412/sounds/cinematic-hits/cinematic-slam-big.wav"
+  },
+  {
+   "t": 26.55,
+   "kind": "sparkle",
+   "sample": "ui-glass-streak",
+   "license": "CC0-1.0",
+   "source": "https://github.com/romainsimon/uisfx/blob/9950fe66f993a6660dab9c2651dcbcd899ffd83b/packages/uisfx/sounds/glass/streak.mp3"
+  },
+  {
+   "t": 27.25,
+   "kind": "swipe",
+   "sample": "ui-glass-swipe",
+   "license": "CC0-1.0",
+   "source": "https://github.com/romainsimon/uisfx/blob/9950fe66f993a6660dab9c2651dcbcd899ffd83b/packages/uisfx/sounds/glass/swipe.mp3"
+  },
+  {
+   "t": 27.9,
+   "kind": "marker",
+   "sample": "kit-writing-highlighter",
+   "license": "CC0-1.0",
+   "source": "https://github.com/wyzowl/sfx-kit/blob/92780e7ab0cdfb557497a988089c47f46e8c7412/sounds/writing-and-drawing/writing-highlighter.wav"
+  },
+  {
+   "t": 28.25,
+   "kind": "pencil",
+   "sample": "kit-writing-pen-draw",
+   "license": "CC0-1.0",
+   "source": "https://github.com/wyzowl/sfx-kit/blob/92780e7ab0cdfb557497a988089c47f46e8c7412/sounds/writing-and-drawing/writing-pen-draw.wav"
+  },
+  {
+   "t": 28.8,
+   "kind": "whoosh",
+   "sample": "kit-whoosh-medium-medium",
+   "license": "CC0-1.0",
+   "source": "https://github.com/wyzowl/sfx-kit/blob/92780e7ab0cdfb557497a988089c47f46e8c7412/sounds/whooshes/whoosh-medium-medium.wav"
+  },
+  {
+   "t": 29.25,
+   "kind": "progress",
+   "sample": "kit-data-progress-short",
+   "license": "CC0-1.0",
+   "source": "https://github.com/wyzowl/sfx-kit/blob/92780e7ab0cdfb557497a988089c47f46e8c7412/sounds/data/data-progress-short.wav"
+  },
+  {
+   "t": 29.9,
+   "kind": "success",
+   "sample": "ui-glass-check",
+   "license": "CC0-1.0",
+   "source": "https://github.com/romainsimon/uisfx/blob/9950fe66f993a6660dab9c2651dcbcd899ffd83b/packages/uisfx/sounds/glass/check.mp3"
+  },
+  {
+   "t": 30.4,
+   "kind": "success",
+   "sample": "ui-glass-complete",
+   "license": "CC0-1.0",
+   "source": "https://github.com/romainsimon/uisfx/blob/9950fe66f993a6660dab9c2651dcbcd899ffd83b/packages/uisfx/sounds/glass/complete.mp3"
+  },
+  {
+   "t": 30.9,
+   "kind": "success",
+   "sample": "ui-glass-success",
+   "license": "CC0-1.0",
+   "source": "https://github.com/romainsimon/uisfx/blob/9950fe66f993a6660dab9c2651dcbcd899ffd83b/packages/uisfx/sounds/glass/success.mp3"
+  },
+  {
+   "t": 31.4,
+   "kind": "reverse",
+   "sample": "kit-reverse-whoosh-short-soft",
+   "license": "CC0-1.0",
+   "source": "https://github.com/wyzowl/sfx-kit/blob/92780e7ab0cdfb557497a988089c47f46e8c7412/sounds/reverse-whooshes/reverse-whoosh-short-soft.wav"
+  },
+  {
+   "t": 32.0,
+   "kind": "braam",
+   "sample": "opus-trailer-braam-hit",
+   "license": "CC0-1.0",
+   "source": "https://github.com/Tguntenaar/opus-sound-directory/blob/b2a5766693be325a4e608a64a5a8c10969968feb/public/assets/trailer-braam-hit/out.mp3"
+  },
+  {
+   "t": 32.4,
+   "kind": "sparkle",
+   "sample": "kit-shimmer-short-sparkle",
+   "license": "CC0-1.0",
+   "source": "https://github.com/wyzowl/sfx-kit/blob/92780e7ab0cdfb557497a988089c47f46e8c7412/sounds/shimmers/shimmer-short-sparkle.wav"
+  },
+  {
+   "t": 33.0,
+   "kind": "chime",
+   "sample": "ui-glass-achievement",
+   "license": "CC0-1.0",
+   "source": "https://github.com/romainsimon/uisfx/blob/9950fe66f993a6660dab9c2651dcbcd899ffd83b/packages/uisfx/sounds/glass/achievement.mp3"
+  },
+  {
+   "t": 33.8,
+   "kind": "notify",
+   "sample": "ui-glass-info",
+   "license": "CC0-1.0",
+   "source": "https://github.com/romainsimon/uisfx/blob/9950fe66f993a6660dab9c2651dcbcd899ffd83b/packages/uisfx/sounds/glass/info.mp3"
+  }
+ ]
+}

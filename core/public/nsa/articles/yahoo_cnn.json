@@ -1,0 +1,20 @@
+{
+ "url": "https://www.yahoo.com/news/us/articles/nsa-classified-network-goes-down-192635696.html",
+ "w": 910,
+ "h": 760,
+ "scale": 1.5,
+ "headline": "NSA Classified Network Goes Down as White House Says No Evidence of Cyberattack",
+ "marks": [
+  {
+   "phrase": "We see no evidence that this was a cyberattack",
+   "rects": [
+    [
+     122.75,
+     1372.328125,
+     381.734375,
+     21
+    ]
+   ]
+  }
+ ]
+}

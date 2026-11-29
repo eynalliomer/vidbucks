@@ -1,0 +1,37 @@
+{
+ "video": "../exports/miller-hybrid-v1.mp4",
+ "samples": 42,
+ "every": 0.5,
+ "fails": 0,
+ "warns": 2,
+ "issues": [
+  {
+   "sev": "WARN",
+   "kind": "CONTRAST",
+   "text": "his chest and",
+   "start": 1.25,
+   "end": 1.75,
+   "box": [
+    0.279,
+    0.278,
+    0.439,
+    0.039
+   ],
+   "why": "contrast 2.0:1 (needs 3:1, ideally 4.5:1)"
+  },
+  {
+   "sev": "WARN",
+   "kind": "CONTRAST",
+   "text": "nobody noticed",
+   "start": 9.25,
+   "end": 9.25,
+   "box": [
+    0.237,
+    0.266,
+    0.526,
+    0.059
+   ],
+   "why": "contrast 2.5:1 (needs 3:1, ideally 4.5:1)"
+  }
+ ]
+}

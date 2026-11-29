@@ -1,0 +1,145 @@
+On Tuesday morning, the network America's spy agency uses to talk to itself went quiet.
+
+The National Security Agency's classified internal network stopped working. For a while, nobody outside Fort Meade could say why.
+
+It was the latest in a run of failures that has hit the United States for six days straight.
+
+Email, flights, banks, and now the intelligence community. So was it an attack? Here is what we know, and what we still do not.
+
+The story broke on November seventeenth. CNN reported that the network, known inside the agency as NSA Net, was down, citing six people familiar with the matter. Nextgov confirmed the outage with six sources of its own.
+
+NSA Net is the classified backbone of the agency. Employees use it to share classified information, and Nextgov calls it the agency's primary platform for transmitting top secret data.
+
+A CNN reporter on the story compared it to a highly classified version of a workplace chat app.
+
+The effect was felt at the front gate.
+
+Sources told CBS News the agency staggered arrival times at its headquarters in Fort Meade, Maryland. The goal was to stop large numbers of employees logging on at the same moment.
+
+CBS reported that the modified schedule was known internally as Code Gray. Sources also said some work was shifted to other NSA facilities around the country. The campus itself stayed open, with its gates and services running normally.
+
+Later that day, the agency issued a statement. An NSA spokesperson said the agency, quote, experienced temporary degradation during scheduled routine maintenance. Some internal systems were affected, the statement said, but mission critical capabilities remained fully operational.
+
+The NSA added that its infrastructure has multiple layers of redundancy. Those layers are meant to keep work running during planned maintenance or unexpected events. The agency did not say which systems failed, or for how long.
+
+So what caused it? The answers so far point inward, not outward. Four of the people who spoke to Nextgov pointed to a series of software upgrades on the network.
+
+Two sources told CBS News the disruption came from routine system patching.
+
+A person familiar with the incident told the Wall Street Journal the agency was simply updating its software to patch the system. That person said the network would be offline only temporarily.
+
+The White House moved quickly to calm nerves. Spokesperson Lauren Bis said on Newsmax, quote, we see no evidence that this was a cyberattack. She added that there was no crisis for Americans to worry about.
+
+Two US officials told CBS the same thing. At this point, there is no evidence of a cyberattack. That is an important phrase.
+
+No evidence is not the same as proof of innocence. It means investigators have not found signs of an intruder.
+
+What about the work that matters most? A current and a former US official told CNN the outage would not stop urgent intelligence reaching the president. He was travelling in Asia. They pointed to multiple backup networks.
+
+What about the allies? A source from one Five Eyes country and a former US intelligence official spoke to CNN. They said the separate system for sharing intelligence with Britain, Canada, Australia and New Zealand was not affected.
+
+To understand why this outage drew so much attention, you have to look at the calendar. The NSA was not the first major system in the United States to fail that week. Far from it.
+
+It started on Thursday, November twelfth. Around four in the afternoon, universal time, Microsoft three sixty five began failing. Outlook, Teams and SharePoint went down for users around the world.
+
+The problems lasted roughly twenty four hours. According to Fox News, Microsoft executive Charles Lamanna pointed to a previously undetected software defect, heavy traffic and reduced server capacity.
+
+He said there was no indication of malicious activity, and a full root cause report is still to come.
+
+The next day was worse. On Friday, November thirteenth, at about four in the afternoon Eastern time, the Federal Aviation Administration stopped departures across the entire country.
+
+The ground stop lasted more than four hours. According to CNBC, more than nine thousand flights were cancelled that Friday, about a third of the day's schedule. FlightAware counted about six thousand five hundred more cancellations on Saturday.
+
+The cause turned out to be surprisingly small. Transportation Secretary Sean Duffy said a single new router, installed in El Dorado, Arkansas, caused intermittent communications and radar signals at seventeen of the FAA's twenty two regional control centers.
+
+The router was part of a long running upgrade, replacing old copper lines with fiber optic cable.
+
+The FAA said the device flooded the network with excessive data, at a rate of one thousand connection attempts every four to five seconds.
+
+Duffy put it this way on Fox News: we think it was the installation or the router that was the bad actor.
+
+FAA Administrator Bryan Bedford said there was zero evidence that anything nefarious, or anything driven by artificial intelligence, was involved.
+
+Not everyone agrees on where the fault lies. Hewlett Packard Enterprise, which owns the router's maker Juniper, said the device functioned as it was configured to by the installer. The contractor, L3Harris, said it is supporting the investigation.
+
+After the ground stop, the FAA paused new installations of these routers and disabled the ones already in place. For now, the air traffic network is running on older routers that have been in service for about twenty five years.
+
+Then came Monday, November sixteenth. Customers of Chase, Bank of America and Wells Fargo reported problems with online banking. Chase said a software release rolled out that day affected part of its systems, with no sign of malicious activity.
+
+Bank of America said its systems operated normally throughout the day. On the same Monday, United Airlines said a computer problem halted many departing flights.
+
+And then, on Tuesday morning, the NSA. Five major failures in six days. Where a cause was given, it sounded familiar. A software defect, a router during an upgrade, a software release, and scheduled maintenance.
+
+Put them on a timeline and they look like a pattern. Look at the stated causes, and the pattern starts to fall apart.
+
+No official has linked any of these events to each other, and none of them has been tied to an attack.
+
+Homeland Security Secretary Markwayne Mullin said, speaking about the flight disruption, that he was ninety eight percent certain it came from a fifty year old system, not from hackers.
+
+In separate remarks, he said companies may need to warn customers before scheduled upgrades.
+
+So why did so many people assume the worst? Part of the answer is history.
+
+In November twenty twenty four, the FBI and the Cybersecurity and Infrastructure Security Agency said hackers linked to China had broken into American telecommunications networks. The campaign became known as Salt Typhoon.
+
+And this spring, a joint advisory from US agencies, including the NSA itself, warned that hackers linked to Iran were targeting American critical infrastructure. Against that backdrop, any silent network invites suspicion.
+
+Beth Sanner, a former deputy director of national intelligence, pushed back on that instinct. As quoted in the Jerusalem Post, she said, a cyberattack is the least likely scenario.
+
+She noted that the system is firewalled, and run by what she called the most competent cyber agency in the world.
+
+On CNN, Sanner also warned against seeing patterns where none exist. The human brain, she said, wants to line these events up. Sometimes, there is no pattern at all.
+
+Here is something that rarely comes up in the coverage. The NSA has been here before. In late January of the year two thousand, the agency's headquarters computer network went down for about three days.
+
+At the time, the agency said the outage did not affect intelligence collection, but did affect the processing of intelligence. It took about seventy two hours and roughly one and a half million dollars to bring the system back.
+
+An NSA spokeswoman said the cause was not a virus and not the year two thousand date problem.
+
+The Los Angeles Times later reported that the director, Michael Hayden, blamed a software anomaly in a complex network running near its capacity.
+
+Twenty six years apart, the two incidents share a lesson. Even the most secret networks in the world are still networks. They run on software, they get updated, and updates sometimes fail.
+
+That is the uncomfortable thread running through this whole week. Almost every official explanation involves a change. An upgrade, a patch, a new router, a new software release. Systems broke while people were trying to improve them.
+
+Chris Krebs, the former director of the Cybersecurity and Infrastructure Security Agency, made that point on CNN. Any time you push a patch or roll out an update, he said, it can destabilize a system.
+
+Krebs said organisations are now finding and patching software flaws at a much faster pace than before, partly with the help of artificial intelligence.
+
+Moving that fast, he argued, means some services will stumble. He said he expects more disruptions in the coming months.
+
+He also pointed to age. During the FAA work, he noted, decades old equipment was being connected to modern fiber, and the old and new technology did not get along.
+
+Secretary Duffy has said the air traffic system was neglected for decades.
+
+The administration has asked Congress for fifty point one billion dollars to modernise the air traffic system and improve airports. Ten point one billion of that would go to the air traffic control system itself.
+
+There is also a question of people. The Cybersecurity and Infrastructure Security Agency, the federal government's lead civilian cyber defence agency, lost around one thousand employees in twenty twenty five, according to Axios.
+
+That was close to a third of its workforce.
+
+The agency announced plans this year to hire more than three hundred people.
+
+ Krebs told CNN that most of this week's failures would have happened even with a fully staffed agency, because the patches were pushed by private companies themselves.
+
+So, where does this leave us? Let's separate what is confirmed from what is not.
+
+Confirmed: the NSA's internal network suffered a disruption on Tuesday. The agency says it happened during scheduled maintenance, and that mission critical work continued. Officials say they have seen no evidence of a cyberattack.
+
+Also confirmed: the flight ground stop has been tied to a router during an upgrade. Microsoft says it saw no malicious activity. Chase pointed to its own software release.
+
+Reported, but not independently confirmed: the Code Gray schedule, work moving to other sites, the Five Eyes system staying online, and the patching detail in the Wall Street Journal's account.
+
+And still unknown: how long the NSA network was down, exactly which update caused it, why the FAA router failed, and what Microsoft's final report will say. Nobody has shown that these events are connected.
+
+Lawmakers are already asking questions. Senate Democrats wrote to Secretary Duffy that identifying the device that failed does not establish why it failed. That sentence could apply to the whole week.
+
+For now, the most likely explanation, according to every official on the record, is not a foreign hacker. It is the risky, unglamorous work of updating old systems while they are still running.
+
+That may be reassuring. It may also be the bigger warning.
+
+If routine maintenance can disrupt the NSA's own network, even briefly, the question is not only who might attack these systems, but how well they hold up on their own.
+
+Do you think the failures this week are a coincidence, or a warning? Tell us in the comments.
+
+We will keep following this story as the investigations continue. All sources for this report are linked in the description.

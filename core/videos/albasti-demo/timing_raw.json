@@ -1,0 +1,419 @@
+{
+ "duration": 32.29,
+ "paras": [
+  {
+   "start": 0.0,
+   "end": 3.42,
+   "text": "Hayal et. Y\u00fcz y\u0131l \u00f6nce, bir Anadolu k\u00f6y\u00fcndesin."
+  },
+  {
+   "start": 3.77,
+   "end": 6.61,
+   "text": "Ablan do\u011fum yapt\u0131. Bebek be\u015fi\u011finde uyuyor."
+  },
+  {
+   "start": 6.96,
+   "end": 12.7,
+   "text": "Ninen yast\u0131\u011f\u0131n alt\u0131na bir b\u0131\u00e7ak koyuyor, ablan\u0131n ba\u015f\u0131na k\u0131rm\u0131z\u0131 bir t\u00fclbent \u00f6rt\u00fcyor."
+  },
+  {
+   "start": 13.05,
+   "end": 15.75,
+   "text": "\u00c7\u00fcnk\u00fc k\u0131rk g\u00fcn boyunca, kap\u0131da biri bekliyor."
+  },
+  {
+   "start": 16.1,
+   "end": 18.76,
+   "text": "Ona Al Kar\u0131s\u0131 derler. Albast\u0131."
+  },
+  {
+   "start": 19.11,
+   "end": 24.45,
+   "text": "Anlat\u0131lara g\u00f6re k\u0131l\u0131k de\u011fi\u015ftirip gelir, lohusan\u0131n ci\u011ferini s\u00f6k\u00fcp suya g\u00f6t\u00fcr\u00fcr."
+  },
+  {
+   "start": 24.8,
+   "end": 31.94,
+   "text": "Ama bu korkunun ard\u0131nda ger\u00e7ek bir tehlike vard\u0131. Halk dilinde albast\u0131, lohusa hummas\u0131n\u0131n da ad\u0131yd\u0131."
+  }
+ ],
+ "sentences": [
+  {
+   "text": "Hayalet, 100 y\u0131l \u00f6nce bir Anadolu k\u00f6y\u00fcndesin.",
+   "start": 0.0,
+   "end": 3.14
+  },
+  {
+   "text": "Ablam do\u011fum yapt\u0131.",
+   "start": 3.77,
+   "end": 5.03
+  },
+  {
+   "text": "Bebek be\u015fi\u011finde uyuyor.",
+   "start": 5.15,
+   "end": 6.33
+  },
+  {
+   "text": "Ninen yast\u0131\u011f\u0131n alt\u0131na bir b\u0131\u00e7ak koyuyor, ablan\u0131n ba\u015f\u0131na k\u0131rm\u0131z\u0131 bir t\u00fcr bent \u00f6rt\u00fcyor.",
+   "start": 6.96,
+   "end": 12.42
+  },
+  {
+   "text": "\u00c7\u00fcnk\u00fc 40 g\u00fcn boyunca kap\u0131da biri bekliyor.",
+   "start": 13.05,
+   "end": 15.45
+  },
+  {
+   "text": "Ona al kar\u0131s\u0131 derler, al bast\u0131.",
+   "start": 16.1,
+   "end": 18.44
+  },
+  {
+   "text": "Anlat\u0131lara g\u00f6re k\u0131l\u0131k de\u011fi\u015ftirip gelir.",
+   "start": 19.11,
+   "end": 21.45
+  },
+  {
+   "text": "Lohusa 'n\u0131n ci\u011ferini s\u00f6k\u00fcp suya g\u00f6t\u00fcr\u00fcr.",
+   "start": 21.85,
+   "end": 24.17
+  },
+  {
+   "text": "Ama bu korkunun ard\u0131nda ger\u00e7ek bir tehlike vard\u0131.",
+   "start": 24.8,
+   "end": 27.84
+  },
+  {
+   "text": "Halk dilinde albast\u0131\u011f\u0131, lohusa h\u0131nmas\u0131n\u0131n da ad\u0131yd\u0131.",
+   "start": 28.32,
+   "end": 31.64
+  }
+ ],
+ "words": [
+  {
+   "w": "Hayalet,",
+   "s": 0.0,
+   "e": 0.68
+  },
+  {
+   "w": "100",
+   "s": 0.9,
+   "e": 1.14
+  },
+  {
+   "w": "y\u0131l",
+   "s": 1.14,
+   "e": 1.38
+  },
+  {
+   "w": "\u00f6nce",
+   "s": 1.38,
+   "e": 1.72
+  },
+  {
+   "w": "bir",
+   "s": 1.72,
+   "e": 2.04
+  },
+  {
+   "w": "Anadolu",
+   "s": 2.04,
+   "e": 2.62
+  },
+  {
+   "w": "k\u00f6y\u00fcndesin.",
+   "s": 2.62,
+   "e": 3.14
+  },
+  {
+   "w": "Ablam",
+   "s": 3.77,
+   "e": 4.21
+  },
+  {
+   "w": "do\u011fum",
+   "s": 4.21,
+   "e": 4.53
+  },
+  {
+   "w": "yapt\u0131.",
+   "s": 4.53,
+   "e": 5.03
+  },
+  {
+   "w": "Bebek",
+   "s": 5.15,
+   "e": 5.43
+  },
+  {
+   "w": "be\u015fi\u011finde",
+   "s": 5.43,
+   "e": 5.91
+  },
+  {
+   "w": "uyuyor.",
+   "s": 5.91,
+   "e": 6.33
+  },
+  {
+   "w": "Ninen",
+   "s": 6.96,
+   "e": 7.66
+  },
+  {
+   "w": "yast\u0131\u011f\u0131n",
+   "s": 7.66,
+   "e": 8.2
+  },
+  {
+   "w": "alt\u0131na",
+   "s": 8.2,
+   "e": 8.6
+  },
+  {
+   "w": "bir",
+   "s": 8.6,
+   "e": 8.78
+  },
+  {
+   "w": "b\u0131\u00e7ak",
+   "s": 8.78,
+   "e": 9.16
+  },
+  {
+   "w": "koyuyor,",
+   "s": 9.16,
+   "e": 9.68
+  },
+  {
+   "w": "ablan\u0131n",
+   "s": 10.06,
+   "e": 10.56
+  },
+  {
+   "w": "ba\u015f\u0131na",
+   "s": 10.56,
+   "e": 10.94
+  },
+  {
+   "w": "k\u0131rm\u0131z\u0131",
+   "s": 10.94,
+   "e": 11.44
+  },
+  {
+   "w": "bir",
+   "s": 11.44,
+   "e": 11.52
+  },
+  {
+   "w": "t\u00fcr",
+   "s": 11.52,
+   "e": 11.72
+  },
+  {
+   "w": "bent",
+   "s": 11.72,
+   "e": 11.98
+  },
+  {
+   "w": "\u00f6rt\u00fcyor.",
+   "s": 11.98,
+   "e": 12.42
+  },
+  {
+   "w": "\u00c7\u00fcnk\u00fc",
+   "s": 13.05,
+   "e": 13.45
+  },
+  {
+   "w": "40",
+   "s": 13.45,
+   "e": 13.75
+  },
+  {
+   "w": "g\u00fcn",
+   "s": 13.75,
+   "e": 13.97
+  },
+  {
+   "w": "boyunca",
+   "s": 13.97,
+   "e": 14.45
+  },
+  {
+   "w": "kap\u0131da",
+   "s": 14.45,
+   "e": 14.87
+  },
+  {
+   "w": "biri",
+   "s": 14.87,
+   "e": 15.03
+  },
+  {
+   "w": "bekliyor.",
+   "s": 15.03,
+   "e": 15.45
+  },
+  {
+   "w": "Ona",
+   "s": 16.1,
+   "e": 16.4
+  },
+  {
+   "w": "al",
+   "s": 16.4,
+   "e": 16.68
+  },
+  {
+   "w": "kar\u0131s\u0131",
+   "s": 16.68,
+   "e": 17.06
+  },
+  {
+   "w": "derler,",
+   "s": 17.06,
+   "e": 17.54
+  },
+  {
+   "w": "al",
+   "s": 17.78,
+   "e": 18.0
+  },
+  {
+   "w": "bast\u0131.",
+   "s": 18.0,
+   "e": 18.44
+  },
+  {
+   "w": "Anlat\u0131lara",
+   "s": 19.11,
+   "e": 19.89
+  },
+  {
+   "w": "g\u00f6re",
+   "s": 19.89,
+   "e": 20.09
+  },
+  {
+   "w": "k\u0131l\u0131k",
+   "s": 20.09,
+   "e": 20.61
+  },
+  {
+   "w": "de\u011fi\u015ftirip",
+   "s": 20.61,
+   "e": 21.17
+  },
+  {
+   "w": "gelir.",
+   "s": 21.17,
+   "e": 21.45
+  },
+  {
+   "w": "Lohusa",
+   "s": 21.85,
+   "e": 22.39
+  },
+  {
+   "w": "'n\u0131n",
+   "s": 22.39,
+   "e": 22.57
+  },
+  {
+   "w": "ci\u011ferini",
+   "s": 22.57,
+   "e": 23.07
+  },
+  {
+   "w": "s\u00f6k\u00fcp",
+   "s": 23.07,
+   "e": 23.43
+  },
+  {
+   "w": "suya",
+   "s": 23.43,
+   "e": 23.73
+  },
+  {
+   "w": "g\u00f6t\u00fcr\u00fcr.",
+   "s": 23.73,
+   "e": 24.17
+  },
+  {
+   "w": "Ama",
+   "s": 24.8,
+   "e": 25.06
+  },
+  {
+   "w": "bu",
+   "s": 25.06,
+   "e": 25.26
+  },
+  {
+   "w": "korkunun",
+   "s": 25.26,
+   "e": 25.74
+  },
+  {
+   "w": "ard\u0131nda",
+   "s": 25.74,
+   "e": 26.26
+  },
+  {
+   "w": "ger\u00e7ek",
+   "s": 26.26,
+   "e": 26.68
+  },
+  {
+   "w": "bir",
+   "s": 26.68,
+   "e": 26.98
+  },
+  {
+   "w": "tehlike",
+   "s": 26.98,
+   "e": 27.46
+  },
+  {
+   "w": "vard\u0131.",
+   "s": 27.46,
+   "e": 27.84
+  },
+  {
+   "w": "Halk",
+   "s": 28.32,
+   "e": 28.58
+  },
+  {
+   "w": "dilinde",
+   "s": 28.58,
+   "e": 28.96
+  },
+  {
+   "w": "albast\u0131\u011f\u0131,",
+   "s": 28.96,
+   "e": 29.72
+  },
+  {
+   "w": "lohusa",
+   "s": 29.96,
+   "e": 30.36
+  },
+  {
+   "w": "h\u0131nmas\u0131n\u0131n",
+   "s": 30.36,
+   "e": 30.98
+  },
+  {
+   "w": "da",
+   "s": 30.98,
+   "e": 31.14
+  },
+  {
+   "w": "ad\u0131yd\u0131.",
+   "s": 31.14,
+   "e": 31.64
+  }
+ ]
+}

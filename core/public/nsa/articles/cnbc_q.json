@@ -1,0 +1,20 @@
+{
+ "url": "https://www.cnbc.com/2026/11/14/faa-ground-stop-flights-resume-delays.html",
+ "w": 1120,
+ "h": 640,
+ "scale": 1.5,
+ "headline": "DOT Sec. Duffy ties router in southern Arkansas to issues that led to nationwide ground stop",
+ "marks": [
+  {
+   "phrase": "the installation or the router that was the bad actor",
+   "rects": [
+    [
+     260,
+     300,
+     388.890625,
+     18
+    ]
+   ]
+  }
+ ]
+}

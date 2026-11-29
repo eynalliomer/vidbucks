@@ -1,0 +1,163 @@
+Pazartesi sabahı CNN, BBC, Zoom ve Salesforce'un siteleri, ziyaretçilerine zararlı kod sundu. Ama bu sitelerin hiçbiri doğrudan hacklenmedi.
+
+Peki kod oraya nasıl girdi? Cevap, hepsinin güvendiği tek bir yazılımda.
+
+Güvenlik firması Report URI'ye göre yüz yetmiş sekiz kuruluşun sitesi etkilendi. Kod, kripto cüzdan adreslerini değiştirdi. Kart bilgisi toplamaya çalıştı. Eski iPhone'lara saldırı kiti göndermeye uğraştı.
+
+Bu videoda neyin kanıtlandığını, neyin hâlâ bilinmediğini ayrı ayrı göstereceğiz. Saatler Türkiye saatiyle.
+
+Ve baştan söyleyelim: saldırganın kim olduğu bilinmiyor. Hiçbir grup üstlenmedi, hiçbir resmî kurum bir ülkeyi ya da grubu işaret etmedi.
+
+Önce aracı tanıyalım. Optimizely, şirketlerin sitelerinde deney yapmasını sağlayan bir platform. Bir butonun rengini ya da bir başlığın metnini değiştirip hangisinin daha çok tıklandığını ölçüyorlar.
+
+Bunu yapmak için siteler, sayfalarına Optimizely'nin küçük bir JavaScript dosyasını ekliyor. Dosya, Optimizely'nin kendi sunucularından geliyor ve sitedeki her sayfada çalışıyor.
+
+Bu dosyanın içinde, Project JavaScript adlı isteğe bağlı bir alan var. Müşteri buraya kendi kodunu yazabiliyor ve bu kod, ziyaretçinin açtığı her sayfada çalışıyor.
+
+Saldırgan tam olarak bu alanı kullandı. Birbiriyle ilgisi olmayan pek çok müşterinin projesine küçük bir yükleyici kod yazdı.
+
+Dosya yine Optimizely'nin adresinden, yine geçerli sertifikayla geldi. Tarayıcılar için her şey normal görünüyordu.
+
+Report URI'nin kurucusu Scott Helme bunu şöyle özetliyor: sunucu, kendisine verileni olduğu gibi dağıttı. Yani bu bir önbellek zehirlemesi değildi. Zararlı kod, platformun içine yazılmıştı.
+
+Peki saldırgan bu alana nasıl yazdı? Optimizely, BleepingComputer'a yaptığı açıklamada, deney hesaplarının kayıt akışındaki bir açığın istismar edildiğini söyledi. Açığın teknik ayrıntısı ise henüz açıklanmadı.
+
+Şimdi o günü saat saat izleyelim. Hikâye aslında iki ay önce başlıyor. Report URI'ye göre aynı saldırganın yükleyicisi, on yedi Eylül'de ilk kez Türk sitelerinde görüldü.
+
+On üç Kasım'dan itibaren aynı yükleyici başka üçüncü taraf betiklerde de ortaya çıktı: Kissmetrics, StorifyMe ve Minute Media. Yani Optimizely ilk durak değildi.
+
+On altı Kasım Pazartesi, Türkiye saatiyle sabah yediyi yirmi bir geçe. Optimizely üzerinden ilk enjeksiyon, BBC'nin betiğinde görülüyor.
+
+Bir saat sonra, ana yükü dağıtacak sunucunun alan adı kaydediliyor. Saat on biri on geçe, kripto cüzdanlarını hedefleyen kodun ilk sürümü hazır.
+
+Öğleden sonra ikiyi yirmi geçe Zoom'un betiği değiştiriliyor. Saat dördü üç geçe, saldırgan topladığı kriptoyu borsalara aktarıyor.
+
+Saat dördü kırk üç geçe koda yeni bir parça ekleniyor: bir kart kopyalayıcı. Yani ödeme formlarına yazılan kart bilgilerini toplamaya çalışan bir modül.
+
+Akşam sekizi on üç geçe ile sekizi elli yedi geçe arasında bir aşama daha geliyor. Eski iOS sürümlerini kullanan ziyaretçilerin sayfasına gizli bir çerçeve ekleniyor.
+
+Bu çerçeve, bilinen bir iPhone saldırı kitine bağlanıyor. Gün boyunca saldırgan, yükünü yirmi altı kez yeniden derledi.
+
+Gece on biri yirmi yedi geçe Scott Helme bir uyarı yayımladı. Saldırganın alan adının hemen engellenmesini istedi. Kısa süre sonra Optimizely toplu temizliğe başladı.
+
+Gece yarısını elli iki geçe, yüz seksen sekiz betikten yalnızca biri hâlâ enfekteydi. On yedi Kasım sabaha karşı ikiyi on bir geçe, tüm betikler temizlenmişti.
+
+Bazı siteler yaklaşık on dokuz saat boyunca zararlı kod sundu. Sabaha karşı üçü otuz yedi geçe, saldırganın ana alan adı askıya alındı.
+
+Optimizely olayı dördü iki geçe durum sayfasında kabul etti. Sabah yedi ile sekiz buçuk arasında ise saldırgan cüzdanlarını boşalttı.
+
+Bir ayrıntı daha var. The Hacker News'e göre Smartsheet'in betiği, temizlendikten sonra yeniden enfekte edildi. Bu da saldırganın o saatte erişimini hâlâ koruduğunu gösteriyor.
+
+Peki bu kod ziyaretçinin tarayıcısında ne yapıyordu? Report URI, StepSecurity ve BleepingComputer'ın analizlerinde dört ayrı işlev öne çıkıyor.
+
+Birincisi, kripto adres değiştirme. Kod; sayfada, panoda ya da giden istekte bir cüzdan adresi görürse, onu saldırganın adresiyle değiştiriyordu. Sekiz farklı kripto ağı hedefteydi.
+
+Bu saldırının en sinsi yanı burada. Siz doğru adresi kopyaladığınızı sanıyorsunuz. Yapıştırdığınız adres ise başkasının. İki adres ilk bakışta birbirine benzeyebiliyor.
+
+İkincisi, kart bilgisi toplama. Öğleden sonra dördü kırk üç geçeden itibaren kod, sitenin kendi formlarını izledi. Kart numarası, son kullanma tarihi ve güvenlik kodunu toplamaya çalıştı.
+
+Burada önemli bir sınır var. Stripe ya da Adyen gibi sağlayıcıların ayrı çerçevede açılan ödeme formlarına bu kod erişemiyordu. Risk, sitenin kendi formuna yazılan kartlar içindi.
+
+Üçüncüsü, çerez ve ekran görüntüsü. Kod, korumasız çerezleri ve sayfanın ekran görüntüsünü saldırganın sunucusuna göndermeye çalıştı. The Hacker News'e göre gönderim, bir adres değişiminden sonra başlıyordu.
+
+Dördüncüsü, iPhone. Kod ziyaretçinin iOS sürümünü okuyup, eski sürümlerde gizli bir çerçeve açıyordu. Bu çerçeve, Coruna ve DarkSword adlı bilinen saldırı kitlerine bağlanıyordu.
+
+Ama burada da dikkatli olmak gerekiyor. Hudson Rock'a göre mevcut kanıtlar, başarılı bir cihaz ele geçirmesini göstermiyor. Cynet de bunu koşullu bir yükleme girişimi olarak tanımlıyor.
+
+Saldırganın bir önlemi daha vardı. Yükleyicinin üç farklı biçimi kullanıldı: düz bir betik, gizlenmiş bir kod ve sayfaya gömülü bir kopya. Bu yüzden tek bir alan adını engellemek yetmiyordu.
+
+Şimdi rakamlara bakalım. Report URI, bin altı yüz on bir farklı Optimizely betiğini taradı. Bunların yüz seksen sekizinde zararlı kod buldu. Bu betikler, yüz yetmiş sekiz kuruluşa aitti.
+
+Bu sayıyı Reuters, BleepingComputer ve The Register da kullanıyor. Ama hepsi aynı kaynaktan, Report URI'den aktarıyor. Yani bağımsız bir doğrulama değil. Helme'ye göre gerçek sayı muhtemelen daha yüksek.
+
+Sektörlere göre dağılımda bankacılık ve finans, otuz iki kuruluşla başı çekiyor. Onu yirmi üç kuruluşla teknoloji, yirmi kuruluşla perakende izliyor.
+
+Yayıncılık ve eğlence on iki, haber ve medya on, havayolu ve seyahat dokuz kuruluşla listede.
+
+Para tarafında ise rakamlar çelişkili. Report URI'ye göre saldırganın cüzdanlarına yaklaşık yedi bin dolar girdi. StepSecurity'nin tahmini yaklaşık altı bin altı yüz dolar.
+
+Bitquery'nin yalnızca onaylı kurban ödemeleri için tahmini ise yaklaşık iki bin üç yüz dolar.
+
+Neden bu fark? Çünkü cüzdanlardan ikisi saldırıdan önce de kullanılıyordu. Hangi transferin kurbanlardan geldiğini ayırmak mümkün değil. Doğru ifade şu: cüzdanlara yedi bin dolara kadar para girdi.
+
+Bir başka rakam, sitelerin kendi savunmasıyla ilgili. Report URI, etkilenen sitelerdeki içerik güvenlik politikasını inceledi. Kısaca CSP denen bu kural, tarayıcıya hangi koda izin verileceğini söylüyor.
+
+Altmış sekiz sitede hiç CSP yoktu. Elli sitede kural vardı, ama zararlı kodun hem çalışmasına hem de veri göndermesine izin verdi.
+
+On yedi sitede kod çalıştı, ama veri gönderimi engellendi. Yalnızca yirmi dört sitede kod tamamen durduruldu.
+
+Etkilenen isimler arasında Zoom, CNN, BBC, Fox News, Salesforce, GitLab, IKEA, Equifax, Air France ve KLM, Ledger, Peacock ve Alaska Airlines var. Optimizely'nin kendi sitesi de listede.
+
+BleepingComputer bu sitelerin on birini, bağımsız taramalarla doğruladı. Aralarında Zoom, KLM, GitLab, BBC, CNN, Smartsheet ve Salesforce var.
+
+Ama listede olmak, o sitenin her ziyaretçisinin verisinin çalındığı anlamına gelmiyor. Kart modülü ancak öğleden sonra eklendi ve yalnızca sitenin kendi formlarında çalışabiliyordu.
+
+Optimizely'nin durum sayfasındaki açıklamaya göre, yetkisiz bir taraf bir açığı istismar etti. Şirket, açığın giderildiğini ve enjekte edilen kodun kaldırıldığını söylüyor.
+
+Şirket BleepingComputer'a ayrıca, aktif oturumları sonlandırdığını, erişim anahtarlarını iptal ettiğini ve etkilenen tüm müşterileri bilgilendirdiğini söyledi.
+
+Burada bir zaman farkı var. Report URI'nin kamuya açık uyarısı gece on biri yirmi yedi geçe geldi. Optimizely'nin durum sayfası ise sabaha karşı dördü iki geçe güncellendi.
+
+Zoom, önlem olarak üretim ortamlarının tamamında Optimizely'yi devre dışı bıraktığını açıkladı. Şirkete göre şu an müşteri verilerinde bir etki tespit edilmedi.
+
+Salesforce, Optimizely betiklerinin devre dışı olduğunu ve incelemenin sürdüğünü söyledi. Yetkisiz erişim saptanırsa, müşterilerini gecikmeden bilgilendirecek.
+
+Equifax, Reuters'a sistemlerinde bir ihlal kanıtı bulmadığını söyledi ve platformu kullanmayı bıraktı. IKEA ise olası etkiyi incelediğini açıkladı.
+
+HSBC'de bir çelişki var. Report URI listesinde HSBC'nin üç ayrı sitesi yer alıyor. HSBC ise Reuters'a, yetkisiz betiklerin sitelerinde aktif olmadığını söyledi. İki tarafı da aktarıyoruz.
+
+Şimdi tabloyu ikiye ayıralım. Kanıtlanmış olanlar: olay yaşandı ve Optimizely bunu kabul etti. Yöntem belli: kod, platformun kendi sunucusundan dağıtılan betiklere yazıldı.
+
+Kodun dört işlevi, birden fazla bağımsız analizle doğrulandı. Temizlik saatleri kaynaklar arasında uyumlu. Şirket açıklamaları da kayıtlı.
+
+Bilinmeyenler ise uzun bir liste. Saldırganın kim olduğu bilinmiyor. Elimizde yalnızca, aynı cüzdanların daha önceki saldırılarda da kullanıldığına dair izler var. Bu bir kimlik değil.
+
+Kaç kartın kopyalandığı bilinmiyor. Kaç iPhone'un hedef alındığı bilinmiyor. Scott Helme'ye göre saldırı durdurulmadan önce kaç kartın, çerezin ya da cihazın etkilendiğini görmenin bir yolu yok.
+
+Saldırganın birden fazla müşteri projesine nasıl yazma yetkisi aldığı da açıklanmadı. Optimizely'nin durum sayfası hâlâ izleme aşamasında, olay kapanmış değil.
+
+Optimizely olayı tek başına değildi. Aynı hafta ABD'de siber güvenlik gündemi yoğundu. Diğer başlıklara kısaca bakalım.
+
+Birincisi, yapay zekâ altyapı sağlayıcısı Fireworks AI. Şirketin on yedi Kasım tarihli bültenine göre, otuz Ekim'den önce açılan tüm hesapların hesap ve fatura bilgilerine erişildi.
+
+Uber ise kendi hizmet sağlayıcısının kimlik bilgilerinin ele geçirildiğini açıkladı. Yüz kırk dokuz bin üç yüz kırk altı sürücünün ehliyet bilgileri çalındı.
+
+Uber sağlayıcının adını vermedi. Fireworks bağlantısı, TechCrunch'ın kaynaklarına dayanıyor. Cursor ve Notion ise kendi bildirimlerinde Fireworks'ü açıkça adlandırdı.
+
+Cursor'a göre mağazasına yaklaşık on bir saat boyunca kötü niyetli bir eklenti kopyası kondu. En fazla beş bin kullanıcı etkilenmiş olabilir.
+
+İkincisi, FBI'ın on üç Kasım'da yayımladığı uyarı. Konu, yapay zekâ destekli açık kaynaklı bir sızma testi aracı olan ARTEX'in, saldırganlar tarafından kullanılması.
+
+FBI'a göre bazı saldırılar, ilk hedeflemeden ayrıcalıklı erişime üç saatin altında ilerledi. FBI bunu çeşitli kötü niyetli aktörlere bağlıyor, tek bir ülke ya da grup adı vermiyor.
+
+Üçüncüsü, Adalet Bakanlığı'nın on iki Kasım'da duyurduğu Gootloader operasyonu. Yüzden fazla sunucudan zararlı yazılım temizlendi, alan adlarına el konuldu.
+
+Bakanlığa göre en az yirmi beş bin bilgisayar enfekte olmuştu. Zararlı yazılım, ABD'de en az kırk dört fidye saldırısıyla ilişkilendirildi.
+
+Dördüncüsü, on altı Kasım'daki bir iade. Adalet Bakanlığı, Eight Digits Team adlı fidye grubunun üyesi olduğu iddia edilen bir kişinin, İtalya'dan ABD'ye iade edildiğini duyurdu.
+
+Bakanlığa göre grup hastane ve okulları hedef aldı, beş yüz milyon doları aşan fidye talebinde bulundu. İddianame yalnızca bir suçlamadır, kişi mahkûm edilene kadar masum sayılır.
+
+Beşincisi, ağ güvenliği şirketi Infoblox. Şirket, ele geçirilmiş bir veri taşıma sağlayıcısı üzerinden bazı şirket bilgilerine yetkisiz erişim olduğunu doğruladı.
+
+Altıncısı, sinema bileti sitesi Fandango. Şirkete göre Ekim ayında ödeme sayfasına yerleştirilen bir kodla kart bilgileri çalındı. Yöntem benziyor, ama Optimizely ile bağlantısına dair bir kanıt yok.
+
+Ve bir düzeltme. On üç Kasım'da ABD'de uçuşları durduran hava trafiği kesintisi, siber saldırı değildi.
+
+Federal Havacılık İdaresi, mevcut tüm kanıtlara göre bir siber saldırıya ya da dışarıdan kötü niyetli bir aktöre işaret olmadığını açıkladı. Sosyal medyadaki aksi iddialar doğru değil.
+
+Peki siz ne yapmalısınız? Önce şunu net söyleyelim: bu listedeki bir siteyi ziyaret ettiyseniz, bu kartınızın çalındığı anlamına gelmez. Ama birkaç kontrol yapmak mantıklı.
+
+On altı Kasım'da bu sitelerden birinde kripto gönderdiyseniz, işlemin hedef adresini kontrol edin. Bundan sonra da yapıştırdığınız adresin başını ve sonunu karşılaştırın.
+
+On altı Kasım öğleden sonra bu sitelerden birinin kendi formuna kart bilgisi yazdıysanız, kart ekstrenizi takip edin. Şüpheli bir işlem görürseniz bankanızla iletişime geçin.
+
+iPhone kullanıyorsanız cihazınızı güncelleyin. Araştırmacılara göre bu kitlere karşı yamalı sürümler, iOS on sekiz nokta yedi nokta üç ve iOS yirmi altı nokta üç ile sonrası.
+
+Site sahipleri için öneri de net. Uzmanlar, üçüncü taraf betiklerin yazma yetkilerini gözden geçirmeyi ve sıkı bir içerik güvenlik politikası kurmayı öneriyor.
+
+Bu olayın asıl dersi, Scott Helme'nin bir cümlesinde. Güvenilen JavaScript her zaman güvenilir kalmaz. Bir site, kendi kodu hiç ihlal edilmeden, güvendiği bir üçüncü taraf üzerinden ele geçirilebilir.
+
+Olay hâlâ gelişiyor. Optimizely henüz kök neden raporu yayımlamadı ve saldırganın kimliği bilinmiyor. Yeni bilgi geldikçe güncelleyeceğiz. Kaynakların tamamı açıklamada.
+
+Siz o gün bu sitelerden birini kullandınız mı? Fark ettiğiniz bir şey olduysa yorumlarda yazın.

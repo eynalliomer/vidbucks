@@ -1,0 +1,47 @@
+[
+  {
+    "file": "airport-departure-board-1.jpg",
+    "query": "airport departure board",
+    "type": "image",
+    "url": "https://live.staticflickr.com/2358/2190339380_0304c7b468_b.jpg",
+    "title": "Singapore Changi International Airport Departure Board",
+    "creator": "Snipergirl",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+    "pageUrl": "https://www.flickr.com/photos/64885532@N00/2190339380",
+    "ext": ".jpg",
+    "source": "openverse/flickr",
+    "attribution": true,
+    "fetchedAt": "2026-11-17"
+  },
+  {
+    "file": "airport-departure-board-2.jpg",
+    "query": "airport departure board",
+    "type": "image",
+    "url": "https://live.staticflickr.com/8616/16101202963_4352c9493e_b.jpg",
+    "title": "Sydney airport departures board",
+    "creator": "Simon_sees",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+    "pageUrl": "https://www.flickr.com/photos/39551170@N02/16101202963",
+    "ext": ".jpg",
+    "source": "openverse/flickr",
+    "attribution": true,
+    "fetchedAt": "2026-11-17"
+  },
+  {
+    "file": "airport-departure-board-3.jpg",
+    "query": "airport departure board",
+    "type": "image",
+    "url": "https://live.staticflickr.com/65535/52626577915_08b027e1a5_b.jpg",
+    "title": "Cairns airport departures board in indigenous languages",
+    "creator": "philip.mallis",
+    "license": "CC BY-SA 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0/",
+    "pageUrl": "https://www.flickr.com/photos/122687277@N03/52626577915",
+    "ext": ".jpg",
+    "source": "openverse/flickr",
+    "attribution": true,
+    "fetchedAt": "2026-11-17"
+  }
+]

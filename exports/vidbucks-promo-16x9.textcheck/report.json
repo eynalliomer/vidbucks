@@ -1,0 +1,527 @@
+{
+ "video": "../exports/vidbucks-promo-16x9.mp4",
+ "samples": 60,
+ "every": 0.5,
+ "fails": 0,
+ "warns": 3,
+ "issues": [
+  {
+   "sev": "OK",
+   "kind": "CONTRAST",
+   "text": "Barely. What happened",
+   "start": 12.75,
+   "end": 12.75,
+   "box": [
+    0.408,
+    0.708,
+    0.053,
+    0.014
+   ],
+   "why": "contrast 2.5:1 (needs 3:1, ideally 4.5:1) (allowed: --ignore)"
+  },
+  {
+   "sev": "OK",
+   "kind": "CONTRAST",
+   "text": "3,227",
+   "start": 12.75,
+   "end": 12.75,
+   "box": [
+    0.147,
+    0.63,
+    0.105,
+    0.085
+   ],
+   "why": "contrast 3.0:1 (needs 3:1, ideally 4.5:1) (allowed: --ignore)"
+  },
+  {
+   "sev": "OK",
+   "kind": "CONTRAST",
+   "text": "By 1900 it had grown to 4.500 homes.",
+   "start": 12.75,
+   "end": 13.25,
+   "box": [
+    0.142,
+    0.508,
+    0.111,
+    0.019
+   ],
+   "why": "contrast 2.6:1 (needs 3:1, ideally 4.5:1) (allowed: --ignore)"
+  },
+  {
+   "sev": "OK",
+   "kind": "CONTRAST",
+   "text": "YOU",
+   "start": 12.75,
+   "end": 13.75,
+   "box": [
+    0.483,
+    0.653,
+    0.014,
+    0.014
+   ],
+   "why": "contrast 2.2:1 (needs 3:1, ideally 4.5:1) (allowed: --ignore)"
+  },
+  {
+   "sev": "OK",
+   "kind": "CONTRAST",
+   "text": "Data race",
+   "start": 12.75,
+   "end": 12.75,
+   "box": [
+    0.673,
+    0.513,
+    0.05,
+    0.017
+   ],
+   "why": "contrast 2.2:1 (needs 3:1, ideally 4.5:1) (allowed: --ignore)"
+  },
+  {
+   "sev": "OK",
+   "kind": "CONTRAST",
+   "text": "Barely. What happened?",
+   "start": 13.25,
+   "end": 14.75,
+   "box": [
+    0.408,
+    0.708,
+    0.056,
+    0.014
+   ],
+   "why": "contrast 2.5:1 (needs 3:1, ideally 4.5:1) (allowed: --ignore)"
+  },
+  {
+   "sev": "OK",
+   "kind": "CONTRAST",
+   "text": "homes by 1900",
+   "start": 13.25,
+   "end": 15.25,
+   "box": [
+    0.172,
+    0.611,
+    0.055,
+    0.02
+   ],
+   "why": "contrast 2.5:1 (needs 3:1, ideally 4.5:1) (allowed: --ignore)"
+  },
+  {
+   "sev": "OK",
+   "kind": "GARBLED",
+   "text": "Pnones lose signar and bauery, puper does",
+   "start": 13.25,
+   "end": 13.25,
+   "box": [
+    0.077,
+    0.261,
+    0.125,
+    0.008
+   ],
+   "why": "reads as non-words: overlapping or broken text? (allowed: --ignore)"
+  },
+  {
+   "sev": "OK",
+   "kind": "CONTRAST",
+   "text": "Countdown",
+   "start": 13.25,
+   "end": 13.25,
+   "box": [
+    0.064,
+    0.2,
+    0.061,
+    0.017
+   ],
+   "why": "contrast 1.9:1 (needs 3:1, ideally 4.5:1) (allowed: --ignore)"
+  },
+  {
+   "sev": "OK",
+   "kind": "CONTRAST",
+   "text": "By 1900 it had grown to 4,500 homes.",
+   "start": 13.75,
+   "end": 14.25,
+   "box": [
+    0.142,
+    0.508,
+    0.111,
+    0.019
+   ],
+   "why": "contrast 2.7:1 (needs 3:1, ideally 4.5:1) (allowed: --ignore)"
+  },
+  {
+   "sev": "OK",
+   "kind": "CONTRAST",
+   "text": "Whiteboard",
+   "start": 13.75,
+   "end": 13.75,
+   "box": [
+    0.366,
+    0.197,
+    0.064,
+    0.019
+   ],
+   "why": "contrast 2.2:1 (needs 3:1, ideally 4.5:1) (allowed: --ignore)"
+  },
+  {
+   "sev": "OK",
+   "kind": "CONTRAST",
+   "text": "Look outside. Now.",
+   "start": 14.25,
+   "end": 14.25,
+   "box": [
+    0.483,
+    0.611,
+    0.123,
+    0.028
+   ],
+   "why": "contrast 1.7:1 (needs 3:1, ideally 4.5:1) (allowed: --ignore)"
+  },
+  {
+   "sev": "OK",
+   "kind": "CONTRAST",
+   "text": "By 1900 it had grown to 4,500 homos.",
+   "start": 14.75,
+   "end": 15.75,
+   "box": [
+    0.731,
+    0.197,
+    0.147,
+    0.014
+   ],
+   "why": "contrast 2.4:1 (needs 3:1, ideally 4.5:1) (allowed: --ignore)"
+  },
+  {
+   "sev": "OK",
+   "kind": "CONTRAST",
+   "text": "Barely. What happened!",
+   "start": 15.25,
+   "end": 15.25,
+   "box": [
+    0.408,
+    0.708,
+    0.055,
+    0.014
+   ],
+   "why": "contrast 2.5:1 (needs 3:1, ideally 4.5:1) (allowed: --ignore)"
+  },
+  {
+   "sev": "OK",
+   "kind": "CONTRAST",
+   "text": "Barely. What happened?",
+   "start": 15.75,
+   "end": 15.75,
+   "box": [
+    0.408,
+    0.708,
+    0.056,
+    0.014
+   ],
+   "why": "contrast 2.4:1 (needs 3:1, ideally 4.5:1) (allowed: --ignore)"
+  },
+  {
+   "sev": "OK",
+   "kind": "CONTRAST",
+   "text": "homes",
+   "start": 16.25,
+   "end": 17.25,
+   "box": [
+    0.125,
+    0.731,
+    0.023,
+    0.011
+   ],
+   "why": "contrast 3.0:1 (needs 3:1, ideally 4.5:1) (allowed: --ignore)"
+  },
+  {
+   "sev": "OK",
+   "kind": "CONTRAST",
+   "text": "Cut paper",
+   "start": 16.25,
+   "end": 17.25,
+   "box": [
+    0.064,
+    0.511,
+    0.053,
+    0.019
+   ],
+   "why": "contrast 2.8:1 (needs 3:1, ideally 4.5:1) (allowed: --ignore)"
+  },
+  {
+   "sev": "OK",
+   "kind": "CONTRAST",
+   "text": "2019",
+   "start": 16.25,
+   "end": 16.75,
+   "box": [
+    0.869,
+    0.533,
+    0.067,
+    0.045
+   ],
+   "why": "contrast 2.1:1 (needs 3:1, ideally 4.5:1) (allowed: --ignore)"
+  },
+  {
+   "sev": "OK",
+   "kind": "CONTRAST",
+   "text": "Then the money",
+   "start": 16.25,
+   "end": 17.25,
+   "box": [
+    0.162,
+    0.511,
+    0.048,
+    0.017
+   ],
+   "why": "contrast 2.1:1 (needs 3:1, ideally 4.5:1) (allowed: --ignore)"
+  },
+  {
+   "sev": "OK",
+   "kind": "CONTRAST",
+   "text": "500",
+   "start": 16.25,
+   "end": 17.25,
+   "box": [
+    0.787,
+    0.336,
+    0.089,
+    0.064
+   ],
+   "why": "contrast 2.4:1 (needs 3:1, ideally 4.5:1) (allowed: --ignore)"
+  },
+  {
+   "sev": "OK",
+   "kind": "CONTRAST",
+   "text": "as by 1900",
+   "start": 16.25,
+   "end": 17.25,
+   "box": [
+    0.789,
+    0.297,
+    0.059,
+    0.02
+   ],
+   "why": "contrast 2.1:1 (needs 3:1, ideally 4.5:1) (allowed: --ignore)"
+  },
+  {
+   "sev": "OK",
+   "kind": "CONTRAST",
+   "text": "Riso print",
+   "start": 16.25,
+   "end": 17.75,
+   "box": [
+    0.673,
+    0.197,
+    0.053,
+    0.017
+   ],
+   "why": "contrast 2.4:1 (needs 3:1, ideally 4.5:1) (allowed: --ignore)"
+  },
+  {
+   "sev": "OK",
+   "kind": "CONTRAST",
+   "text": "By 1800 it had grown to 4,500 homos",
+   "start": 16.25,
+   "end": 16.25,
+   "box": [
+    0.731,
+    0.197,
+    0.145,
+    0.014
+   ],
+   "why": "contrast 1.5:1 (needs 3:1, ideally 4.5:1) (allowed: --ignore)"
+  },
+  {
+   "sev": "OK",
+   "kind": "CONTRAST",
+   "text": "By 1800 Tl had grown to 4,500 homos",
+   "start": 16.75,
+   "end": 16.75,
+   "box": [
+    0.731,
+    0.197,
+    0.145,
+    0.014
+   ],
+   "why": "contrast 1.6:1 (needs 3:1, ideally 4.5:1) (allowed: --ignore)"
+  },
+  {
+   "sev": "OK",
+   "kind": "CONTRAST",
+   "text": "2020",
+   "start": 17.25,
+   "end": 17.25,
+   "box": [
+    0.862,
+    0.533,
+    0.074,
+    0.045
+   ],
+   "why": "contrast 2.1:1 (needs 3:1, ideally 4.5:1) (allowed: --ignore)"
+  },
+  {
+   "sev": "OK",
+   "kind": "CONTRAST",
+   "text": "By 1800 Tl had grown to 4,500 homes.",
+   "start": 17.25,
+   "end": 17.25,
+   "box": [
+    0.731,
+    0.197,
+    0.148,
+    0.014
+   ],
+   "why": "contrast 1.9:1 (needs 3:1, ideally 4.5:1) (allowed: --ignore)"
+  },
+  {
+   "sev": "OK",
+   "kind": "CONTRAST",
+   "text": "money",
+   "start": 17.75,
+   "end": 17.75,
+   "box": [
+    0.245,
+    0.728,
+    0.025,
+    0.017
+   ],
+   "why": "contrast 2.8:1 (needs 3:1, ideally 4.5:1) (allowed: --ignore)"
+  },
+  {
+   "sev": "OK",
+   "kind": "CONTRAST",
+   "text": "HOMES",
+   "start": 17.75,
+   "end": 19.25,
+   "box": [
+    0.728,
+    0.414,
+    0.034,
+    0.014
+   ],
+   "why": "contrast 1.5:1 (needs 3:1, ideally 4.5:1) (allowed: --ignore)"
+  },
+  {
+   "sev": "OK",
+   "kind": "CONTRAST",
+   "text": "Thon the money came",
+   "start": 17.75,
+   "end": 17.75,
+   "box": [
+    0.761,
+    0.2,
+    0.086,
+    0.008
+   ],
+   "why": "contrast 1.9:1 (needs 3:1, ideally 4.5:1) (allowed: --ignore)"
+  },
+  {
+   "sev": "OK",
+   "kind": "CONTRAST",
+   "text": "And time ran out.",
+   "start": 18.25,
+   "end": 18.75,
+   "box": [
+    0.17,
+    0.511,
+    0.055,
+    0.017
+   ],
+   "why": "contrast 2.7:1 (needs 3:1, ideally 4.5:1) (allowed: --ignore)"
+  },
+  {
+   "sev": "OK",
+   "kind": "CONTRAST",
+   "text": "Then the money cama",
+   "start": 18.25,
+   "end": 18.75,
+   "box": [
+    0.761,
+    0.2,
+    0.086,
+    0.008
+   ],
+   "why": "contrast 2.3:1 (needs 3:1, ideally 4.5:1) (allowed: --ignore)"
+  },
+  {
+   "sev": "OK",
+   "kind": "CONTRAST",
+   "text": "rent",
+   "start": 18.75,
+   "end": 19.25,
+   "box": [
+    0.186,
+    0.711,
+    0.028,
+    0.014
+   ],
+   "why": "contrast 2.3:1 (needs 3:1, ideally 4.5:1) (allowed: --ignore)"
+  },
+  {
+   "sev": "OK",
+   "kind": "CONTRAST",
+   "text": "debt",
+   "start": 19.25,
+   "end": 19.25,
+   "box": [
+    0.172,
+    0.678,
+    0.027,
+    0.014
+   ],
+   "why": "contrast 2.6:1 (needs 3:1, ideally 4.5:1) (allowed: --ignore)"
+  },
+  {
+   "sev": "OK",
+   "kind": "CONTRAST",
+   "text": "Barely. What happened",
+   "start": 19.25,
+   "end": 19.25,
+   "box": [
+    0.425,
+    0.708,
+    0.052,
+    0.014
+   ],
+   "why": "contrast 2.5:1 (needs 3:1, ideally 4.5:1) (allowed: --ignore)"
+  },
+  {
+   "sev": "WARN",
+   "kind": "CONTRAST",
+   "text": "fail 0 • -16.0 LUFS",
+   "start": 20.75,
+   "end": 20.75,
+   "box": [
+    0.228,
+    0.536,
+    0.108,
+    0.025
+   ],
+   "why": "contrast 2.2:1 (needs 3:1, ideally 4.5:1)"
+  },
+  {
+   "sev": "WARN",
+   "kind": "CONTRAST",
+   "text": "fail 0 • contrast >= 3:1",
+   "start": 21.25,
+   "end": 21.25,
+   "box": [
+    0.228,
+    0.394,
+    0.133,
+    0.025
+   ],
+   "why": "contrast 2.2:1 (needs 3:1, ideally 4.5:1)"
+  },
+  {
+   "sev": "WARN",
+   "kind": "CONTRAST",
+   "text": "onset +0.03 s",
+   "start": 21.75,
+   "end": 21.75,
+   "box": [
+    0.23,
+    0.256,
+    0.084,
+    0.022
+   ],
+   "why": "contrast 2.4:1 (needs 3:1, ideally 4.5:1)"
+  }
+ ]
+}

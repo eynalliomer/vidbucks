@@ -1,0 +1,400 @@
+{
+ "file": "../exports/miller-celink-v2.mp4",
+ "profile": "vlog",
+ "checks": [
+  {
+   "severity": "INFO",
+   "check": "text",
+   "t": 0.5,
+   "msg": "text in the picture 0:00.5-0:00.5: \"A miller opens\"",
+   "fix": "blur it (ffmpeg delogo on the box) or regenerate with 'no writing or letters anywhere'"
+  },
+  {
+   "severity": "INFO",
+   "check": "text",
+   "t": 1.5,
+   "msg": "text in the picture 0:01.5-0:01.5: \"his chest and\"",
+   "fix": "blur it (ffmpeg delogo on the box) or regenerate with 'no writing or letters anywhere'"
+  },
+  {
+   "severity": "INFO",
+   "check": "text",
+   "t": 2.5,
+   "msg": "text in the picture 0:02.5-0:02.5: \"screams\"",
+   "fix": "blur it (ffmpeg delogo on the box) or regenerate with 'no writing or letters anywhere'"
+  },
+  {
+   "severity": "INFO",
+   "check": "text",
+   "t": 3.5,
+   "msg": "text in the picture 0:03.5-0:03.5: \"it's empty\"",
+   "fix": "blur it (ffmpeg delogo on the box) or regenerate with 'no writing or letters anywhere'"
+  },
+  {
+   "severity": "INFO",
+   "check": "text",
+   "t": 4.5,
+   "msg": "text in the picture 0:04.5-0:04.5: \"For thirty years\"",
+   "fix": "blur it (ffmpeg delogo on the box) or regenerate with 'no writing or letters anywhere'"
+  },
+  {
+   "severity": "INFO",
+   "check": "text",
+   "t": 5.5,
+   "msg": "text in the picture 0:05.5-0:05.5: \"Otto cheated the\"",
+   "fix": "blur it (ffmpeg delogo on the box) or regenerate with 'no writing or letters anywhere'"
+  },
+  {
+   "severity": "INFO",
+   "check": "text",
+   "t": 6.5,
+   "msg": "text in the picture 0:06.5-0:06.5: \"village\"",
+   "fix": "blur it (ffmpeg delogo on the box) or regenerate with 'no writing or letters anywhere'"
+  },
+  {
+   "severity": "INFO",
+   "check": "text",
+   "t": 7.5,
+   "msg": "text in the picture 0:07.5-0:07.5: \"flour from every\"",
+   "fix": "blur it (ffmpeg delogo on the box) or regenerate with 'no writing or letters anywhere'"
+  },
+  {
+   "severity": "INFO",
+   "check": "text",
+   "t": 8.5,
+   "msg": "text in the picture 0:08.5-0:08.5: \"sack-\"",
+   "fix": "blur it (ffmpeg delogo on the box) or regenerate with 'no writing or letters anywhere'"
+  },
+  {
+   "severity": "INFO",
+   "check": "text",
+   "t": 9.5,
+   "msg": "text in the picture 0:09.5-0:10.5: \"nobody noticed\"",
+   "fix": "blur it (ffmpeg delogo on the box) or regenerate with 'no writing or letters anywhere'"
+  },
+  {
+   "severity": "INFO",
+   "check": "text",
+   "t": 11.5,
+   "msg": "text in the picture 0:11.5-0:11.5: \"counted\"",
+   "fix": "blur it (ffmpeg delogo on the box) or regenerate with 'no writing or letters anywhere'"
+  },
+  {
+   "severity": "INFO",
+   "check": "text",
+   "t": 12.5,
+   "msg": "text in the picture 0:12.5-0:12.5: \"he told the\"",
+   "fix": "blur it (ffmpeg delogo on the box) or regenerate with 'no writing or letters anywhere'"
+  },
+  {
+   "severity": "INFO",
+   "check": "text",
+   "t": 13.5,
+   "msg": "text in the picture 0:13.5-0:13.5: \"The baker told\"",
+   "fix": "blur it (ffmpeg delogo on the box) or regenerate with 'no writing or letters anywhere'"
+  },
+  {
+   "severity": "INFO",
+   "check": "text",
+   "t": 14.5,
+   "msg": "text in the picture 0:14.5-0:14.5: \"everyone\"",
+   "fix": "blur it (ffmpeg delogo on the box) or regenerate with 'no writing or letters anywhere'"
+  },
+  {
+   "severity": "INFO",
+   "check": "text",
+   "t": 15.5,
+   "msg": "text in the picture 0:15.5-0:15.5: \"tonight the whole\"",
+   "fix": "blur it (ffmpeg delogo on the box) or regenerate with 'no writing or letters anywhere'"
+  },
+  {
+   "severity": "INFO",
+   "check": "text",
+   "t": 16.5,
+   "msg": "text in the picture 0:16.5-0:16.5: \"village stands at\"",
+   "fix": "blur it (ffmpeg delogo on the box) or regenerate with 'no writing or letters anywhere'"
+  },
+  {
+   "severity": "INFO",
+   "check": "text",
+   "t": 17.5,
+   "msg": "text in the picture 0:17.5-0:17.5: \"his door\"",
+   "fix": "blur it (ffmpeg delogo on the box) or regenerate with 'no writing or letters anywhere'"
+  },
+  {
+   "severity": "INFO",
+   "check": "text",
+   "t": 18.5,
+   "msg": "text in the picture 0:18.5-0:18.5: \"and every one\"",
+   "fix": "blur it (ffmpeg delogo on the box) or regenerate with 'no writing or letters anywhere'"
+  },
+  {
+   "severity": "INFO",
+   "check": "text",
+   "t": 19.5,
+   "msg": "text in the picture 0:19.5-0:19.5: \"holding @ sack\"",
+   "fix": "blur it (ffmpeg delogo on the box) or regenerate with 'no writing or letters anywhere'"
+  }
+ ],
+ "human_must_check": [
+  "voice tone and timing (the gate cannot hear)",
+  "lip sync on talking shots",
+  "does each joke land (watch, do not read)",
+  "character consistency between shots (face, costume)",
+  "taste:joins-vary: Transitions, entrances and sounds vary across the film; the same join or whoosh on every beat is a note the user already gave (2026-11-17).",
+  "taste:news-shows-sources: News films show the researched sources on screen (article captures with the spoken line highlighted, posts, footage) and change their edit per section; no picture repeats without a reason.",
+  "taste:real-footage-over-cards: Prefer real footage and real pictures to static designed cards when the story has them."
+ ],
+ "streams": {
+  "format": 20.8,
+  "video": 20.8,
+  "audio": 20.8,
+  "w": 1080,
+  "h": 1920,
+  "fps": 30.0,
+  "has_audio": true
+ },
+ "life": {
+  "mean_change": 16.9,
+  "still_share": 0.24
+ },
+ "hook": 5.9,
+ "shots": 11,
+ "shot_lens": [
+  0.93,
+  1.87,
+  1.0,
+  2.73,
+  2.6,
+  1.4,
+  1.4,
+  1.4,
+  1.87,
+  2.73,
+  2.87
+ ],
+ "cuts_per_min": 28.8,
+ "silences": [],
+ "loudness": {
+  "lufs": -15.7,
+  "true_peak_db": -4.4,
+  "lra": 1.6
+ },
+ "defects": {
+  "flash": [],
+  "clip_seconds": [],
+  "dropouts": []
+ },
+ "ocr": "Apple Vision",
+ "burned_text": [
+  {
+   "text": "A miller opens",
+   "start": 0.5,
+   "end": 0.5,
+   "box": [
+    0.26,
+    0.27,
+    0.48,
+    0.05
+   ]
+  },
+  {
+   "text": "his chest and",
+   "start": 1.5,
+   "end": 1.5,
+   "box": [
+    0.27,
+    0.27,
+    0.45,
+    0.05
+   ]
+  },
+  {
+   "text": "screams",
+   "start": 2.5,
+   "end": 2.5,
+   "box": [
+    0.36,
+    0.28,
+    0.28,
+    0.03
+   ]
+  },
+  {
+   "text": "it's empty",
+   "start": 3.5,
+   "end": 3.5,
+   "box": [
+    0.33,
+    0.27,
+    0.34,
+    0.05
+   ]
+  },
+  {
+   "text": "For thirty years",
+   "start": 4.5,
+   "end": 4.5,
+   "box": [
+    0.23,
+    0.27,
+    0.54,
+    0.05
+   ]
+  },
+  {
+   "text": "Otto cheated the",
+   "start": 5.5,
+   "end": 5.5,
+   "box": [
+    0.21,
+    0.27,
+    0.59,
+    0.05
+   ]
+  },
+  {
+   "text": "village",
+   "start": 6.5,
+   "end": 6.5,
+   "box": [
+    0.38,
+    0.27,
+    0.25,
+    0.05
+   ]
+  },
+  {
+   "text": "flour from every",
+   "start": 7.5,
+   "end": 7.5,
+   "box": [
+    0.22,
+    0.27,
+    0.56,
+    0.05
+   ]
+  },
+  {
+   "text": "sack-",
+   "start": 8.5,
+   "end": 8.5,
+   "box": [
+    0.41,
+    0.28,
+    0.2,
+    0.04
+   ]
+  },
+  {
+   "text": "nobody noticed",
+   "start": 9.5,
+   "end": 10.5,
+   "box": [
+    0.24,
+    0.27,
+    0.53,
+    0.05
+   ]
+  },
+  {
+   "text": "counted",
+   "start": 11.5,
+   "end": 11.5,
+   "box": [
+    0.36,
+    0.28,
+    0.27,
+    0.04
+   ]
+  },
+  {
+   "text": "he told the",
+   "start": 12.5,
+   "end": 12.5,
+   "box": [
+    0.31,
+    0.28,
+    0.38,
+    0.05
+   ]
+  },
+  {
+   "text": "The baker told",
+   "start": 13.5,
+   "end": 13.5,
+   "box": [
+    0.25,
+    0.28,
+    0.5,
+    0.04
+   ]
+  },
+  {
+   "text": "everyone",
+   "start": 14.5,
+   "end": 14.5,
+   "box": [
+    0.33,
+    0.27,
+    0.33,
+    0.04
+   ]
+  },
+  {
+   "text": "tonight the whole",
+   "start": 15.5,
+   "end": 15.5,
+   "box": [
+    0.2,
+    0.27,
+    0.59,
+    0.04
+   ]
+  },
+  {
+   "text": "village stands at",
+   "start": 16.5,
+   "end": 16.5,
+   "box": [
+    0.21,
+    0.27,
+    0.56,
+    0.05
+   ]
+  },
+  {
+   "text": "his door",
+   "start": 17.5,
+   "end": 17.5,
+   "box": [
+    0.36,
+    0.27,
+    0.29,
+    0.06
+   ]
+  },
+  {
+   "text": "and every one",
+   "start": 18.5,
+   "end": 18.5,
+   "box": [
+    0.26,
+    0.27,
+    0.48,
+    0.04
+   ]
+  },
+  {
+   "text": "holding @ sack",
+   "start": 19.5,
+   "end": 19.5,
+   "box": [
+    0.24,
+    0.27,
+    0.5,
+    0.06
+   ]
+  }
+ ]
+}

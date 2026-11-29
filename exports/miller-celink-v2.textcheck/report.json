@@ -1,0 +1,79 @@
+{
+ "video": "../exports/miller-celink-v2.mp4",
+ "samples": 42,
+ "every": 0.5,
+ "fails": 0,
+ "warns": 5,
+ "issues": [
+  {
+   "sev": "WARN",
+   "kind": "CONTRAST",
+   "text": "his chest and",
+   "start": 1.25,
+   "end": 1.75,
+   "box": [
+    0.279,
+    0.278,
+    0.439,
+    0.039
+   ],
+   "why": "contrast 2.1:1 (needs 3:1, ideally 4.5:1)"
+  },
+  {
+   "sev": "WARN",
+   "kind": "CONTRAST",
+   "text": "nobody noticed",
+   "start": 9.25,
+   "end": 9.25,
+   "box": [
+    0.243,
+    0.272,
+    0.514,
+    0.044
+   ],
+   "why": "contrast 2.8:1 (needs 3:1, ideally 4.5:1)"
+  },
+  {
+   "sev": "WARN",
+   "kind": "CUT",
+   "text": "•000OO",
+   "start": 16.75,
+   "end": 16.75,
+   "box": [
+    0.008,
+    0.314,
+    0.99,
+    0.063
+   ],
+   "why": "text touches the frame edge (under 1 s: probably an entrance/exit; look)"
+  },
+  {
+   "sev": "WARN",
+   "kind": "SAFE",
+   "text": "•000OO",
+   "start": 16.75,
+   "end": 16.75,
+   "box": [
+    0.008,
+    0.314,
+    0.99,
+    0.063
+   ],
+   "why": "under the phone UI (bottom 18 % / right 14 %)"
+  },
+  {
+   "sev": "WARN",
+   "kind": "CONTRAST",
+   "text": "of them is",
+   "start": 18.75,
+   "end": 18.75,
+   "box": [
+    0.33,
+    0.276,
+    0.341,
+    0.045
+   ],
+   "why": "contrast 2.8:1 (needs 3:1, ideally 4.5:1)"
+  }
+ ]
+}

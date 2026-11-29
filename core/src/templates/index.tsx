@@ -36,6 +36,7 @@ import { VidbucksPromo2, PROMO2_LEN } from "../kits/promo/VidbucksPromo2";
 import { VidbucksPromo3, PROMO3_LEN } from "../kits/promo/VidbucksPromo3";
 import { VidbucksPromo4, PROMO4_LEN } from "../kits/promo/VidbucksPromo4";
 import { ClipVlog } from "../kits/vlog/ClipVlog";
+import { MythDoc, DEMO_MYTH } from "../kits/myth/MythDoc";
 import { AdSpot, DEMO_AD, AD_LEN } from "../kits/ad/AdSpot";
 import { LogoReveal, DEMO_LOGO } from "../kits/logo/LogoReveal";
 import { InkStory, MILLER_CEL, MILLER_AI, inkLength } from "../kits/ink/InkStory";
@@ -78,6 +79,7 @@ export const TemplateCompositions: React.FC = () => (
     <Composition id="InkStoryAI" component={InkStory as React.FC<any>} width={1080} height={1920} fps={30} durationInFrames={Math.round(inkLength(MILLER_AI) * 30)} defaultProps={{ cfg: MILLER_AI }} />
     <Composition id="StormWorld" component={StormWorld as React.FC<any>} width={1920} height={1080} fps={30} durationInFrames={Math.round(stormLength(DEMO_STORM) * 30)} defaultProps={{ cfg: DEMO_STORM }} calculateMetadata={({ props }: { props: any }) => ({ durationInFrames: Math.round(stormLength(props.cfg) * 30), ...(props.size ? { width: props.size[0], height: props.size[1] } : {}) })} />
     <Composition id="LogoReveal" component={LogoReveal as React.FC<any>} width={1920} height={1080} fps={30} durationInFrames={135} defaultProps={{ logo: DEMO_LOGO }} calculateMetadata={({ props }: { props: any }) => ({ durationInFrames: Math.round((props.duration ?? 4.5) * 30), ...(props.size ? { width: props.size[0], height: props.size[1] } : {}) })} />
+    <Composition id="MythDoc" component={MythDoc as React.FC<any>} width={1920} height={1080} fps={30} durationInFrames={180} defaultProps={{ cfg: DEMO_MYTH }} calculateMetadata={({ props }: { props: any }) => ({ durationInFrames: Math.round(props.cfg.duration * 30) })} />
     <Composition id="ClipVlog" component={ClipVlog as React.FC<any>} width={1080} height={1920} fps={30} durationInFrames={300} defaultProps={{ cfg: { segments: [], captions: [], duration: 10 } }} calculateMetadata={({ props }: { props: any }) => ({ durationInFrames: Math.round(props.cfg.duration * 30) })} />
     <Composition id="VidbucksPromo" component={VidbucksPromo as React.FC<any>} width={1920} height={1080} fps={30} durationInFrames={PROMO_LEN * 30} defaultProps={{}} calculateMetadata={({ props }: { props: any }) => (props.size ? { width: props.size[0], height: props.size[1] } : {})} />
     <Composition id="VidbucksPromo2" component={VidbucksPromo2 as React.FC<any>} width={1920} height={1080} fps={30} durationInFrames={PROMO2_LEN * 30} defaultProps={{}} calculateMetadata={({ props }: { props: any }) => (props.size ? { width: props.size[0], height: props.size[1] } : {})} />

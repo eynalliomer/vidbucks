@@ -1,0 +1,124 @@
+{
+ "license_note": "pack samples are CC0 (no attribution required); synth sounds are our own",
+ "cues": [
+  {
+   "t": 2.0,
+   "kind": "tick",
+   "sample": "kit-data-tick",
+   "license": "CC0-1.0",
+   "source": "https://github.com/wyzowl/sfx-kit/blob/92780e7ab0cdfb557497a988089c47f46e8c7412/sounds/data/data-tick.wav"
+  },
+  {
+   "t": 3.0,
+   "kind": "tick",
+   "sample": "kit-click-tap-soft",
+   "license": "CC0-1.0",
+   "source": "https://github.com/wyzowl/sfx-kit/blob/92780e7ab0cdfb557497a988089c47f46e8c7412/sounds/interface/click-tap-soft.wav"
+  },
+  {
+   "t": 4.0,
+   "kind": "tick",
+   "sample": "kit-data-tick",
+   "license": "CC0-1.0",
+   "source": "https://github.com/wyzowl/sfx-kit/blob/92780e7ab0cdfb557497a988089c47f46e8c7412/sounds/data/data-tick.wav"
+  },
+  {
+   "t": 5.0,
+   "kind": "tick",
+   "sample": "kit-click-tap-soft",
+   "license": "CC0-1.0",
+   "source": "https://github.com/wyzowl/sfx-kit/blob/92780e7ab0cdfb557497a988089c47f46e8c7412/sounds/interface/click-tap-soft.wav"
+  },
+  {
+   "t": 6.0,
+   "kind": "tick",
+   "sample": "kit-data-tick",
+   "license": "CC0-1.0",
+   "source": "https://github.com/wyzowl/sfx-kit/blob/92780e7ab0cdfb557497a988089c47f46e8c7412/sounds/data/data-tick.wav"
+  },
+  {
+   "t": 7.0,
+   "kind": "tick",
+   "sample": "kit-click-tap-soft",
+   "license": "CC0-1.0",
+   "source": "https://github.com/wyzowl/sfx-kit/blob/92780e7ab0cdfb557497a988089c47f46e8c7412/sounds/interface/click-tap-soft.wav"
+  },
+  {
+   "t": 8.0,
+   "kind": "tick",
+   "sample": "kit-data-tick",
+   "license": "CC0-1.0",
+   "source": "https://github.com/wyzowl/sfx-kit/blob/92780e7ab0cdfb557497a988089c47f46e8c7412/sounds/data/data-tick.wav"
+  },
+  {
+   "t": 9.0,
+   "kind": "tick",
+   "sample": "kit-click-tap-soft",
+   "license": "CC0-1.0",
+   "source": "https://github.com/wyzowl/sfx-kit/blob/92780e7ab0cdfb557497a988089c47f46e8c7412/sounds/interface/click-tap-soft.wav"
+  },
+  {
+   "t": 10.0,
+   "kind": "tick",
+   "sample": "kit-data-tick",
+   "license": "CC0-1.0",
+   "source": "https://github.com/wyzowl/sfx-kit/blob/92780e7ab0cdfb557497a988089c47f46e8c7412/sounds/data/data-tick.wav"
+  },
+  {
+   "t": 11.0,
+   "kind": "tick",
+   "sample": "kit-click-tap-soft",
+   "license": "CC0-1.0",
+   "source": "https://github.com/wyzowl/sfx-kit/blob/92780e7ab0cdfb557497a988089c47f46e8c7412/sounds/interface/click-tap-soft.wav"
+  },
+  {
+   "t": 11.8,
+   "kind": "whoosh",
+   "sample": "kit-whoosh-medium-medium",
+   "license": "CC0-1.0",
+   "source": "https://github.com/wyzowl/sfx-kit/blob/92780e7ab0cdfb557497a988089c47f46e8c7412/sounds/whooshes/whoosh-medium-medium.wav"
+  },
+  {
+   "t": 13.5,
+   "kind": "chime",
+   "sample": "kit-notification-success-chime",
+   "license": "CC0-1.0",
+   "source": "https://github.com/wyzowl/sfx-kit/blob/92780e7ab0cdfb557497a988089c47f46e8c7412/sounds/notifications/notification-success-chime.wav"
+  },
+  {
+   "t": 14.8,
+   "kind": "whoosh",
+   "sample": "kit-whoosh-medium-soft",
+   "license": "CC0-1.0",
+   "source": "https://github.com/wyzowl/sfx-kit/blob/92780e7ab0cdfb557497a988089c47f46e8c7412/sounds/whooshes/whoosh-medium-soft.wav"
+  },
+  {
+   "t": 18.9,
+   "kind": "paper",
+   "sample": "kit-foley-paper-touch",
+   "license": "CC0-1.0",
+   "source": "https://github.com/wyzowl/sfx-kit/blob/92780e7ab0cdfb557497a988089c47f46e8c7412/sounds/foley/foley-paper-touch.wav"
+  },
+  {
+   "t": 19.2,
+   "kind": "thunk",
+   "sample": "kit-data-number-land",
+   "license": "CC0-1.0",
+   "source": "https://github.com/wyzowl/sfx-kit/blob/92780e7ab0cdfb557497a988089c47f46e8c7412/sounds/data/data-number-land.wav"
+  },
+  {
+   "t": 25.0,
+   "kind": "impact",
+   "sample": "kit-impact-medium-hard",
+   "license": "CC0-1.0",
+   "source": "https://github.com/wyzowl/sfx-kit/blob/92780e7ab0cdfb557497a988089c47f46e8c7412/sounds/impacts/impact-medium-hard.wav"
+  },
+  {
+   "t": 25.6,
+   "kind": "pop",
+   "sample": "kit-pop-small-in",
+   "license": "CC0-1.0",
+   "source": "https://github.com/wyzowl/sfx-kit/blob/92780e7ab0cdfb557497a988089c47f46e8c7412/sounds/pops/pop-small-in.wav"
+  }
+ ]
+}

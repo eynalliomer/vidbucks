@@ -1,0 +1,47 @@
+[
+  {
+    "file": "hospital-corridor-1.jpg",
+    "query": "hospital corridor",
+    "type": "image",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/2/2e/Hospital_corridor_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "title": "Hospital corridor 2.jpg",
+    "creator": "tanakawho from Tokyo, Japan",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:Hospital_corridor_2.jpg",
+    "ext": ".jpg",
+    "source": "wikimedia",
+    "attribution": true,
+    "fetchedAt": "2026-11-17"
+  },
+  {
+    "file": "hospital-corridor-2.jpg",
+    "query": "hospital corridor",
+    "type": "image",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6d/Corridor_on_the_second_level_-_N%C3%84L_hospital_1.jpg/1920px-Corridor_on_the_second_level_-_N%C3%84L_hospital_1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "title": "Corridor on the second level - NÄL hospital 1.jpg",
+    "creator": "W.carter",
+    "license": "CC0",
+    "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:Corridor_on_the_second_level_-_N%C3%84L_hospital_1.jpg",
+    "ext": ".jpg",
+    "source": "wikimedia",
+    "attribution": false,
+    "fetchedAt": "2026-11-17"
+  },
+  {
+    "file": "hospital-corridor-3.jpg",
+    "query": "hospital corridor",
+    "type": "image",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dc/Corridor_on_the_second_level_-_N%C3%84L_hospital_2.jpg/1920px-Corridor_on_the_second_level_-_N%C3%84L_hospital_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "title": "Corridor on the second level - NÄL hospital 2.jpg",
+    "creator": "W.carter",
+    "license": "CC0",
+    "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:Corridor_on_the_second_level_-_N%C3%84L_hospital_2.jpg",
+    "ext": ".jpg",
+    "source": "wikimedia",
+    "attribution": false,
+    "fetchedAt": "2026-11-17"
+  }
+]

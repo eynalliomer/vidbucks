@@ -12,6 +12,7 @@ Rule of the whole system: **copy the structure, never the material.** Same pacin
 | screen-recording tutorial | one task, imperative labels | ~5 min | ~20 s | ~2.5 | real UI recording, high-contrast step labels (2-5 imperative words) | `Do [task] with one click` |
 | wordless animated short film | one abstract concept, music + few lines | 2.5-4.5 min | ~5 s | ~12 | near-black background, one hero, one accent colour, a recurring HUD/counter | `{CONCEPT} \| An Animated Short Film` |
 | narrated map documentary | "why is X rich/poor" | 9-10 min | ~5 s | ~12 | relief map, camera flights, pinned icons, year cards | `Why {place} {fact}` |
+| myth-correction folklore documentary | "the original is darker than you think", sourced chapters, second-person cold open | 12-20 min (+ 35-55 min guides) | ~2.7 s (hook ~5 s) | ~22 | letterboxed public-domain art and museum objects on black, museum-label captions, ink drawings with one blood-red accent, serif chapter cards | `Why {creature} {surprising behaviour}` / `{Creature} Was Never Meant to Be {pop version}` |
 | minimal motion-graphics Short | one ball/dot, thin lines, tiny serif captions, one icon per phrase | 8-15 s | ~1-2 s | ~30-50 | pure black or paper, a single accent | none (visual hook) |
 
 ## What transfers to the stickman engine

@@ -1,0 +1,345 @@
+{
+ "video": "../exports/archivedoc-demo-v2.mp4",
+ "samples": 138,
+ "every": 0.5,
+ "fails": 0,
+ "warns": 24,
+ "issues": [
+  {
+   "sev": "WARN",
+   "kind": "CONTRAST",
+   "text": "[U.S. Navy]",
+   "start": 4.25,
+   "end": 4.25,
+   "box": [
+    0.897,
+    0.931,
+    0.05,
+    0.017
+   ],
+   "why": "contrast 2.4:1 (needs 3:1, ideally 4.5:1)"
+  },
+  {
+   "sev": "WARN",
+   "kind": "CONTRAST",
+   "text": "a fictional place card",
+   "start": 5.25,
+   "end": 5.25,
+   "box": [
+    0.445,
+    0.367,
+    0.109,
+    0.025
+   ],
+   "why": "contrast 1.7:1 (needs 3:1, ideally 4.5:1) (under 1 s: probably an entrance/exit; look)"
+  },
+  {
+   "sev": "WARN",
+   "kind": "CONTRAST",
+   "text": "RETE]",
+   "start": 19.75,
+   "end": 19.75,
+   "box": [
+    0.359,
+    0.392,
+    0.017,
+    0.022
+   ],
+   "why": "contrast 1.9:1 (needs 3:1, ideally 4.5:1) (under 1 s: probably an entrance/exit; look)"
+  },
+  {
+   "sev": "WARN",
+   "kind": "GARBLED",
+   "text": "ILEUSTRATIVE FIQURE",
+   "start": 19.75,
+   "end": 19.75,
+   "box": [
+    0.425,
+    0.381,
+    0.147,
+    0.036
+   ],
+   "why": "reads as non-words: overlapping or broken text?"
+  },
+  {
+   "sev": "WARN",
+   "kind": "SAFE",
+   "text": "NETHERLANDS",
+   "start": 26.75,
+   "end": 26.75,
+   "box": [
+    0.888,
+    0.781,
+    0.092,
+    0.017
+   ],
+   "why": "outside the 4 % title-safe margin"
+  },
+  {
+   "sev": "WARN",
+   "kind": "SAFE",
+   "text": "BELGIUM",
+   "start": 28.75,
+   "end": 28.75,
+   "box": [
+    0.908,
+    0.519,
+    0.056,
+    0.017
+   ],
+   "why": "outside the 4 % title-safe margin"
+  },
+  {
+   "sev": "WARN",
+   "kind": "CONTRAST",
+   "text": "Today",
+   "start": 44.75,
+   "end": 45.25,
+   "box": [
+    0.73,
+    0.058,
+    0.045,
+    0.031
+   ],
+   "why": "contrast 1.8:1 (needs 3:1, ideally 4.5:1) (under 1 s: probably an entrance/exit; look)"
+  },
+  {
+   "sev": "WARN",
+   "kind": "CONTRAST",
+   "text": "Today",
+   "start": 46.75,
+   "end": 46.75,
+   "box": [
+    0.728,
+    0.058,
+    0.042,
+    0.031
+   ],
+   "why": "contrast 2.9:1 (needs 3:1, ideally 4.5:1)"
+  },
+  {
+   "sev": "WARN",
+   "kind": "CONTRAST",
+   "text": "Today",
+   "start": 47.75,
+   "end": 47.75,
+   "box": [
+    0.728,
+    0.056,
+    0.044,
+    0.036
+   ],
+   "why": "contrast 2.9:1 (needs 3:1, ideally 4.5:1)"
+  },
+  {
+   "sev": "WARN",
+   "kind": "CONTRAST",
+   "text": "MEMORANDUM • NOT FOR RELEASE",
+   "start": 48.25,
+   "end": 48.25,
+   "box": [
+    0.395,
+    0.769,
+    0.206,
+    0.019
+   ],
+   "why": "contrast 1.9:1 (needs 3:1, ideally 4.5:1) (under 1 s: probably an entrance/exit; look)"
+  },
+  {
+   "sev": "WARN",
+   "kind": "CONTRAST",
+   "text": "Day 23: the guns fall silent (illustrative)",
+   "start": 61.25,
+   "end": 61.25,
+   "box": [
+    0.387,
+    0.3,
+    0.225,
+    0.031
+   ],
+   "why": "contrast 1.6:1 (needs 3:1, ideally 4.5:1) (under 1 s: probably an entrance/exit; look)"
+  },
+  {
+   "sev": "WARN",
+   "kind": "CONTRAST",
+   "text": "1945",
+   "start": 62.25,
+   "end": 62.25,
+   "box": [
+    0.275,
+    0.214,
+    0.03,
+    0.022
+   ],
+   "why": "contrast 2.2:1 (needs 3:1, ideally 4.5:1)"
+  },
+  {
+   "sev": "WARN",
+   "kind": "CONTRAST",
+   "text": "DEDIONTEO TO DEE",
+   "start": 66.25,
+   "end": 66.25,
+   "box": [
+    0.731,
+    0.539,
+    0.07,
+    0.014
+   ],
+   "why": "contrast 2.4:1 (needs 3:1, ideally 4.5:1)"
+  },
+  {
+   "sev": "WARN",
+   "kind": "CONTRAST",
+   "text": "OF WANE",
+   "start": 66.25,
+   "end": 66.25,
+   "box": [
+    0.747,
+    0.508,
+    0.037,
+    0.014
+   ],
+   "why": "contrast 1.7:1 (needs 3:1, ideally 4.5:1) (under 1 s: probably an entrance/exit; look)"
+  },
+  {
+   "sev": "WARN",
+   "kind": "CONTRAST",
+   "text": "OF WANG",
+   "start": 66.75,
+   "end": 66.75,
+   "box": [
+    0.75,
+    0.508,
+    0.036,
+    0.014
+   ],
+   "why": "contrast 2.1:1 (needs 3:1, ideally 4.5:1)"
+  },
+  {
+   "sev": "WARN",
+   "kind": "CONTRAST",
+   "text": "OF WANE",
+   "start": 67.25,
+   "end": 68.25,
+   "box": [
+    0.756,
+    0.506,
+    0.038,
+    0.017
+   ],
+   "why": "contrast 2.0:1 (needs 3:1, ideally 4.5:1)"
+  },
+  {
+   "sev": "WARN",
+   "kind": "CONTRAST",
+   "text": "31 060 - 93 0E0 19411",
+   "start": 67.25,
+   "end": 67.25,
+   "box": [
+    0.731,
+    0.489,
+    0.086,
+    0.017
+   ],
+   "why": "contrast 1.7:1 (needs 3:1, ideally 4.5:1) (under 1 s: probably an entrance/exit; look)"
+  },
+  {
+   "sev": "WARN",
+   "kind": "GARBLED",
+   "text": "BITUADION (N GOUGT\"",
+   "start": 67.25,
+   "end": 67.25,
+   "box": [
+    0.733,
+    0.456,
+    0.081,
+    0.014
+   ],
+   "why": "reads as non-words: overlapping or broken text?"
+  },
+  {
+   "sev": "WARN",
+   "kind": "CONTRAST",
+   "text": "BITUADION (N GOUGT\"",
+   "start": 67.25,
+   "end": 67.25,
+   "box": [
+    0.733,
+    0.456,
+    0.081,
+    0.014
+   ],
+   "why": "contrast 1.9:1 (needs 3:1, ideally 4.5:1) (under 1 s: probably an entrance/exit; look)"
+  },
+  {
+   "sev": "WARN",
+   "kind": "CONTRAST",
+   "text": "CHELANE",
+   "start": 67.75,
+   "end": 67.75,
+   "box": [
+    0.739,
+    0.525,
+    0.038,
+    0.015
+   ],
+   "why": "contrast 2.2:1 (needs 3:1, ideally 4.5:1)"
+  },
+  {
+   "sev": "WARN",
+   "kind": "CONTRAST",
+   "text": "156) 030 13 -- 030 6",
+   "start": 68.25,
+   "end": 68.25,
+   "box": [
+    0.739,
+    0.486,
+    0.089,
+    0.017
+   ],
+   "why": "contrast 1.7:1 (needs 3:1, ideally 4.5:1) (under 1 s: probably an entrance/exit; look)"
+  },
+  {
+   "sev": "WARN",
+   "kind": "CONTRAST",
+   "text": "CALLANT",
+   "start": 68.75,
+   "end": 68.75,
+   "box": [
+    0.742,
+    0.525,
+    0.038,
+    0.015
+   ],
+   "why": "contrast 2.3:1 (needs 3:1, ideally 4.5:1)"
+  },
+  {
+   "sev": "WARN",
+   "kind": "CONTRAST",
+   "text": "OF WANG",
+   "start": 68.75,
+   "end": 68.75,
+   "box": [
+    0.766,
+    0.505,
+    0.039,
+    0.014
+   ],
+   "why": "contrast 2.1:1 (needs 3:1, ideally 4.5:1)"
+  },
+  {
+   "sev": "WARN",
+   "kind": "CONTRAST",
+   "text": "B 0ED - 23060 (941",
+   "start": 68.75,
+   "end": 68.75,
+   "box": [
+    0.739,
+    0.486,
+    0.091,
+    0.017
+   ],
+   "why": "contrast 1.8:1 (needs 3:1, ideally 4.5:1) (under 1 s: probably an entrance/exit; look)"
+  }
+ ]
+}

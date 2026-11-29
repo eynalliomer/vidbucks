@@ -1,0 +1,20 @@
+{
+ "story": {
+  "status": "approved",
+  "hash": "fcd140b73eff",
+  "at": "2026-11-18T02:46:34",
+  "notes": "timing-only update to the beat times (real narration clock); beat content unchanged from the version the user approved in chat",
+  "approved_at": "2026-11-18T02:46:41"
+ },
+ "look": {
+  "status": "approved",
+  "notes": "user approved look_sheet + voice sample in chat",
+  "approved_at": "2026-11-18T02:10:59"
+ },
+ "board": {
+  "status": "approved",
+  "at": "2026-11-18T02:46:58",
+  "notes": "user approved board.jpg in chat",
+  "approved_at": "2026-11-18T02:47:31"
+ }
+}

@@ -1,0 +1,93 @@
+{
+ "video": "../exports/miller-celink-v1.mp4",
+ "samples": 42,
+ "every": 0.5,
+ "fails": 0,
+ "warns": 6,
+ "issues": [
+  {
+   "sev": "WARN",
+   "kind": "CONTRAST",
+   "text": "his chest and",
+   "start": 1.75,
+   "end": 1.75,
+   "box": [
+    0.274,
+    0.192,
+    0.444,
+    0.042
+   ],
+   "why": "contrast 1.9:1 (needs 3:1, ideally 4.5:1) (under 1 s: probably an entrance/exit; look)"
+  },
+  {
+   "sev": "WARN",
+   "kind": "CONTRAST",
+   "text": "screams",
+   "start": 2.25,
+   "end": 2.75,
+   "box": [
+    0.359,
+    0.196,
+    0.277,
+    0.028
+   ],
+   "why": "contrast 1.9:1 (needs 3:1, ideally 4.5:1) (under 1 s: probably an entrance/exit; look)"
+  },
+  {
+   "sev": "WARN",
+   "kind": "CONTRAST",
+   "text": "nobody noticed",
+   "start": 9.25,
+   "end": 9.25,
+   "box": [
+    0.243,
+    0.186,
+    0.512,
+    0.047
+   ],
+   "why": "contrast 2.7:1 (needs 3:1, ideally 4.5:1)"
+  },
+  {
+   "sev": "WARN",
+   "kind": "CONTRAST",
+   "text": "everyone",
+   "start": 14.25,
+   "end": 14.25,
+   "box": [
+    0.343,
+    0.19,
+    0.31,
+    0.035
+   ],
+   "why": "contrast 2.8:1 (needs 3:1, ideally 4.5:1)"
+  },
+  {
+   "sev": "WARN",
+   "kind": "SAFE",
+   "text": "•000OO",
+   "start": 16.75,
+   "end": 16.75,
+   "box": [
+    0.005,
+    0.317,
+    0.987,
+    0.058
+   ],
+   "why": "outside the 4 % title-safe margin"
+  },
+  {
+   "sev": "WARN",
+   "kind": "SAFE",
+   "text": "holding o sack",
+   "start": 19.25,
+   "end": 19.25,
+   "box": [
+    0.252,
+    0.178,
+    0.497,
+    0.06
+   ],
+   "why": "under the phone UI (bottom 18 % / right 14 %)"
+  }
+ ]
+}

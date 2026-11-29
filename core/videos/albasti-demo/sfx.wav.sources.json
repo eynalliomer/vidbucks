@@ -1,0 +1,81 @@
+{
+ "license_note": "pack samples are CC0 (no attribution required); synth sounds are our own",
+ "cues": [
+  {
+   "t": 0.0,
+   "kind": "swell",
+   "sample": "kit-shimmer-long-soft",
+   "license": "CC0-1.0",
+   "source": "https://github.com/wyzowl/sfx-kit/blob/92780e7ab0cdfb557497a988089c47f46e8c7412/sounds/shimmers/shimmer-long-soft.wav"
+  },
+  {
+   "t": 3.28,
+   "kind": "whoosh",
+   "sample": "kit-whoosh-medium-soft",
+   "license": "CC0-1.0",
+   "source": "https://github.com/wyzowl/sfx-kit/blob/92780e7ab0cdfb557497a988089c47f46e8c7412/sounds/whooshes/whoosh-medium-soft.wav"
+  },
+  {
+   "t": 6.18,
+   "kind": "whoosh",
+   "sample": "kit-whoosh-medium-medium",
+   "license": "CC0-1.0",
+   "source": "https://github.com/wyzowl/sfx-kit/blob/92780e7ab0cdfb557497a988089c47f46e8c7412/sounds/whooshes/whoosh-medium-medium.wav"
+  },
+  {
+   "t": 11.71,
+   "kind": "whoosh",
+   "sample": "kit-whoosh-medium-soft",
+   "license": "CC0-1.0",
+   "source": "https://github.com/wyzowl/sfx-kit/blob/92780e7ab0cdfb557497a988089c47f46e8c7412/sounds/whooshes/whoosh-medium-soft.wav"
+  },
+  {
+   "t": 13.59,
+   "kind": "thud",
+   "sample": "kit-foley-wood-touch",
+   "license": "CC0-1.0",
+   "source": "https://github.com/wyzowl/sfx-kit/blob/92780e7ab0cdfb557497a988089c47f46e8c7412/sounds/foley/foley-wood-touch.wav"
+  },
+  {
+   "t": 13.89,
+   "kind": "thud",
+   "sample": "kit-foley-wood-touch",
+   "license": "CC0-1.0",
+   "source": "https://github.com/wyzowl/sfx-kit/blob/92780e7ab0cdfb557497a988089c47f46e8c7412/sounds/foley/foley-wood-touch.wav"
+  },
+  {
+   "t": 13.74,
+   "kind": "reverse",
+   "sample": "kit-reverse-whoosh-medium-soft",
+   "license": "CC0-1.0",
+   "source": "https://github.com/wyzowl/sfx-kit/blob/92780e7ab0cdfb557497a988089c47f46e8c7412/sounds/reverse-whooshes/reverse-whoosh-medium-soft.wav"
+  },
+  {
+   "t": 14.636,
+   "kind": "braam",
+   "sample": "opus-trailer-braam-hit",
+   "license": "CC0-1.0",
+   "source": "https://github.com/Tguntenaar/opus-sound-directory/blob/b2a5766693be325a4e608a64a5a8c10969968feb/public/assets/trailer-braam-hit/out.mp3"
+  },
+  {
+   "t": 17.22,
+   "kind": "whoosh",
+   "sample": "kit-whoosh-medium-medium",
+   "license": "CC0-1.0",
+   "source": "https://github.com/wyzowl/sfx-kit/blob/92780e7ab0cdfb557497a988089c47f46e8c7412/sounds/whooshes/whoosh-medium-medium.wav"
+  },
+  {
+   "t": 21.65,
+   "kind": "splash",
+   "sample": "kit-props-splash",
+   "license": "CC0-1.0",
+   "source": "https://github.com/wyzowl/sfx-kit/blob/92780e7ab0cdfb557497a988089c47f46e8c7412/sounds/everyday-props/props-splash.wav"
+  },
+  {
+   "t": 26.14,
+   "kind": "heartbeat",
+   "sample": null,
+   "synth": "heartbeat"
+  }
+ ]
+}

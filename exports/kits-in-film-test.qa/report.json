@@ -1,0 +1,270 @@
+{
+ "file": "../exports/kits-in-film-test.mp4",
+ "checks": [
+  {
+   "severity": "INFO",
+   "check": "text",
+   "t": 2.5,
+   "msg": "text in the picture 0:02.5-0:05.5: \"SEED\"",
+   "fix": "blur it (ffmpeg delogo on the box) or regenerate with 'no writing or letters anywhere'"
+  },
+  {
+   "severity": "INFO",
+   "check": "text",
+   "t": 4.5,
+   "msg": "text in the picture 0:04.5-0:05.5: \"WATER\"",
+   "fix": "blur it (ffmpeg delogo on the box) or regenerate with 'no writing or letters anywhere'"
+  },
+  {
+   "severity": "INFO",
+   "check": "text",
+   "t": 8.5,
+   "msg": "text in the picture 0:08.5-0:10.5: \"CLIMBS\"",
+   "fix": "blur it (ffmpeg delogo on the box) or regenerate with 'no writing or letters anywhere'"
+  },
+  {
+   "severity": "INFO",
+   "check": "text",
+   "t": 10.5,
+   "msg": "text in the picture 0:10.5-0:10.5: \"LEAVES\"",
+   "fix": "blur it (ffmpeg delogo on the box) or regenerate with 'no writing or letters anywhere'"
+  },
+  {
+   "severity": "INFO",
+   "check": "text",
+   "t": 11.5,
+   "msg": "text in the picture 0:11.5-0:13.5: \"Here are three things every young\"",
+   "fix": "blur it (ffmpeg delogo on the box) or regenerate with 'no writing or letters anywhere'"
+  },
+  {
+   "severity": "INFO",
+   "check": "text",
+   "t": 11.5,
+   "msg": "text in the picture 0:11.5-0:13.5: \"tree needs.\"",
+   "fix": "blur it (ffmpeg delogo on the box) or regenerate with 'no writing or letters anywhere'"
+  },
+  {
+   "severity": "INFO",
+   "check": "text",
+   "t": 14.5,
+   "msg": "text in the picture 0:14.5-0:17.5: \"Room\"",
+   "fix": "blur it (ffmpeg delogo on the box) or regenerate with 'no writing or letters anywhere'"
+  },
+  {
+   "severity": "INFO",
+   "check": "text",
+   "t": 14.5,
+   "msg": "text in the picture 0:14.5-0:17.5: \"Roots often spread wider than the branches.\"",
+   "fix": "blur it (ffmpeg delogo on the box) or regenerate with 'no writing or letters anywhere'"
+  },
+  {
+   "severity": "INFO",
+   "check": "text",
+   "t": 19.5,
+   "msg": "text in the picture 0:19.5-0:21.5: \"Water\"",
+   "fix": "blur it (ffmpeg delogo on the box) or regenerate with 'no writing or letters anywhere'"
+  },
+  {
+   "severity": "INFO",
+   "check": "text",
+   "t": 19.5,
+   "msg": "text in the picture 0:19.5-0:21.5: \"A little and often in the first summer\"",
+   "fix": "blur it (ffmpeg delogo on the box) or regenerate with 'no writing or letters anywhere'"
+  },
+  {
+   "severity": "INFO",
+   "check": "text",
+   "t": 22.5,
+   "msg": "text in the picture 0:22.5-0:26.5: \"Time\"",
+   "fix": "blur it (ffmpeg delogo on the box) or regenerate with 'no writing or letters anywhere'"
+  },
+  {
+   "severity": "INFO",
+   "check": "text",
+   "t": 22.5,
+   "msg": "text in the picture 0:22.5-0:26.5: \"Most of the growing happens where you\"",
+   "fix": "blur it (ffmpeg delogo on the box) or regenerate with 'no writing or letters anywhere'"
+  },
+  {
+   "severity": "INFO",
+   "check": "text",
+   "t": 22.5,
+   "msg": "text in the picture 0:22.5-0:26.5: \"cannot see it.\"",
+   "fix": "blur it (ffmpeg delogo on the box) or regenerate with 'no writing or letters anywhere'"
+  }
+ ],
+ "human_must_check": [
+  "voice tone and timing (the gate cannot hear)",
+  "lip sync on talking shots",
+  "does each joke land (watch, do not read)",
+  "character consistency between shots (face, costume)"
+ ],
+ "streams": {
+  "format": 26.5,
+  "video": 26.5,
+  "audio": 26.5,
+  "w": 1920,
+  "h": 1080,
+  "fps": 30.0,
+  "has_audio": true
+ },
+ "life": {
+  "mean_change": 5.9,
+  "still_share": 0.78
+ },
+ "hook": 4.5,
+ "shots": 6,
+ "cuts_per_min": 11.3,
+ "silences": [],
+ "loudness": {
+  "lufs": -16.0,
+  "true_peak_db": -1.5,
+  "lra": 1.8
+ },
+ "ocr": "Apple Vision",
+ "burned_text": [
+  {
+   "text": "SEED",
+   "start": 2.5,
+   "end": 5.5,
+   "box": [
+    0.25,
+    0.32,
+    0.09,
+    0.06
+   ]
+  },
+  {
+   "text": "WATER",
+   "start": 4.5,
+   "end": 5.5,
+   "box": [
+    0.64,
+    0.32,
+    0.14,
+    0.06
+   ]
+  },
+  {
+   "text": "CLIMBS",
+   "start": 8.5,
+   "end": 10.5,
+   "box": [
+    0.23,
+    0.32,
+    0.15,
+    0.06
+   ]
+  },
+  {
+   "text": "LEAVES",
+   "start": 10.5,
+   "end": 10.5,
+   "box": [
+    0.63,
+    0.32,
+    0.14,
+    0.06
+   ]
+  },
+  {
+   "text": "Here are three things every young",
+   "start": 11.5,
+   "end": 13.5,
+   "box": [
+    0.05,
+    0.49,
+    0.89,
+    0.09
+   ]
+  },
+  {
+   "text": "tree needs.",
+   "start": 11.5,
+   "end": 13.5,
+   "box": [
+    0.35,
+    0.4,
+    0.3,
+    0.09
+   ]
+  },
+  {
+   "text": "Room",
+   "start": 14.5,
+   "end": 17.5,
+   "box": [
+    0.1,
+    0.37,
+    0.11,
+    0.06
+   ]
+  },
+  {
+   "text": "Roots often spread wider than the branches.",
+   "start": 14.5,
+   "end": 17.5,
+   "box": [
+    0.1,
+    0.3,
+    0.42,
+    0.04
+   ]
+  },
+  {
+   "text": "Water",
+   "start": 19.5,
+   "end": 21.5,
+   "box": [
+    0.1,
+    0.37,
+    0.12,
+    0.06
+   ]
+  },
+  {
+   "text": "A little and often in the first summer",
+   "start": 19.5,
+   "end": 21.5,
+   "box": [
+    0.1,
+    0.3,
+    0.34,
+    0.04
+   ]
+  },
+  {
+   "text": "Time",
+   "start": 22.5,
+   "end": 26.5,
+   "box": [
+    0.1,
+    0.37,
+    0.1,
+    0.07
+   ]
+  },
+  {
+   "text": "Most of the growing happens where you",
+   "start": 22.5,
+   "end": 26.5,
+   "box": [
+    0.1,
+    0.29,
+    0.39,
+    0.04
+   ]
+  },
+  {
+   "text": "cannot see it.",
+   "start": 22.5,
+   "end": 26.5,
+   "box": [
+    0.1,
+    0.25,
+    0.13,
+    0.04
+   ]
+  }
+ ]
+}

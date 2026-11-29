@@ -1,0 +1,1944 @@
+{
+ "duration": 652.87,
+ "fps": 30,
+ "audio": "nsa/mix.m4a",
+ "topic": "NSA NETWORK OUTAGE \u00b7 WHAT WE KNOW",
+ "shots": [
+  {
+   "kind": "breaking",
+   "kicker": "BREAKING",
+   "text": "NSA's classified network goes down",
+   "bg": "nsa/stock/nsa-headquarters-aerial-4.jpg",
+   "t0": 0.0,
+   "t1": 2.425,
+   "trans": "flash"
+  },
+  {
+   "kind": "network",
+   "down": 0.6,
+   "label": "NSA Net",
+   "t0": 2.425,
+   "t1": 4.849,
+   "trans": "whip"
+  },
+  {
+   "kind": "photo",
+   "src": "nsa/stock/nsa-headquarters-aerial-4.jpg",
+   "credit": "File photo \u00b7 Trevor Paglen (CC0)",
+   "move": "in",
+   "tag": "Fort Meade, Maryland",
+   "focus": [
+    0.4,
+    0.45
+   ],
+   "t0": 4.849,
+   "t1": 12.46,
+   "trans": "flash"
+  },
+  {
+   "kind": "wall",
+   "items": [
+    {
+     "src": "nsa/articles/cio_ms.png",
+     "w": 1156,
+     "h": 700,
+     "cx": 0,
+     "cy": 0,
+     "cw": 1156,
+     "ch": 420,
+     "outlet": "CIO"
+    },
+    {
+     "src": "nsa/articles/cnbc_faa.png",
+     "w": 1120,
+     "h": 760,
+     "cx": 0,
+     "cy": 0,
+     "cw": 1120,
+     "ch": 380,
+     "outlet": "CNBC"
+    },
+    {
+     "src": "nsa/articles/fox_timeline.png",
+     "w": 1392,
+     "h": 700,
+     "cx": 180,
+     "cy": 0,
+     "cw": 1040,
+     "ch": 360,
+     "outlet": "FOX NEWS"
+    },
+    {
+     "src": "nsa/articles/nbc.png",
+     "w": 1120,
+     "h": 700,
+     "cx": 0,
+     "cy": 0,
+     "cw": 1120,
+     "ch": 300,
+     "outlet": "NBC NEWS"
+    },
+    {
+     "src": "nsa/articles/nextgov.png",
+     "w": 960,
+     "h": 760,
+     "cx": 0,
+     "cy": 0,
+     "cw": 960,
+     "ch": 460,
+     "outlet": "NEXTGOV/FCW"
+    },
+    {
+     "src": "nsa/articles/yahoo_cnn.png",
+     "w": 910,
+     "h": 760,
+     "cx": 0,
+     "cy": 0,
+     "cw": 910,
+     "ch": 460,
+     "outlet": "YAHOO NEWS / CNN"
+    }
+   ],
+   "title": "Six days of failures",
+   "t0": 12.46,
+   "t1": 17.125,
+   "trans": "zoom"
+  },
+  {
+   "kind": "headline",
+   "lines": [
+    "Email. Flights.",
+    "Banks. Spies."
+   ],
+   "accent": 1,
+   "bgSrc": "nsa/stock/airport-departure-board-cancelled-flight-13.jpg",
+   "t0": 17.125,
+   "t1": 21.915,
+   "trans": "glitch"
+  },
+  {
+   "kind": "headline",
+   "lines": [
+    "Was it",
+    "an attack?"
+   ],
+   "accent": 1,
+   "t0": 21.915,
+   "t1": 25.18,
+   "trans": "whip"
+  },
+  {
+   "kind": "chapter",
+   "num": "01",
+   "title": "What happened at Fort Meade",
+   "sub": "Tuesday, November 17, 2026",
+   "t0": 25.18,
+   "t1": 27.78,
+   "trans": "glitch"
+  },
+  {
+   "kind": "article",
+   "src": "nsa/articles/nbc.png",
+   "meta": {
+    "w": 1120,
+    "h": 700,
+    "scale": 1.5,
+    "marks": []
+   },
+   "mark": null,
+   "outlet": "NBC NEWS",
+   "date": "NOV 17, 2026",
+   "crop": [
+    0,
+    0,
+    1120,
+    300
+   ],
+   "t0": 27.78,
+   "t1": 33.221,
+   "trans": "stack"
+  },
+  {
+   "kind": "stat",
+   "value": 6,
+   "label": "people familiar with the matter confirmed the outage",
+   "src": "CNN; Nextgov",
+   "prefix": "",
+   "suffix": "",
+   "decimals": 0,
+   "t0": 33.221,
+   "t1": 36.813,
+   "trans": "push"
+  },
+  {
+   "kind": "article",
+   "src": "nsa/articles/nextgov.png",
+   "meta": {
+    "w": 960,
+    "h": 760,
+    "scale": 1.5,
+    "marks": [
+     {
+      "phrase": "a series of software upgrades on the network",
+      "rects": [
+       [
+        734.671875,
+        718,
+        99.5625,
+        26
+       ],
+       [
+        250,
+        742,
+        337.28125,
+        26
+       ]
+      ]
+     }
+    ]
+   },
+   "mark": null,
+   "outlet": "NEXTGOV/FCW",
+   "date": "NOV 17, 2026",
+   "t0": 36.813,
+   "t1": 40.224,
+   "trans": "luma"
+  },
+  {
+   "kind": "photo",
+   "src": "nsa/stock/network-router-rack-data-center-21.jpg",
+   "credit": "File photo \u00b7 NeoSpire / CC BY 2.0",
+   "move": "up",
+   "tag": "NSA Net",
+   "grade": "cool",
+   "t0": 40.224,
+   "t1": 47.487,
+   "trans": "zoom"
+  },
+  {
+   "kind": "headline",
+   "lines": [
+    "A highly classified",
+    "workplace chat"
+   ],
+   "kicker": "HOW A CNN REPORTER DESCRIBED IT",
+   "accent": 1,
+   "t0": 47.487,
+   "t1": 52.971,
+   "trans": "stack"
+  },
+  {
+   "kind": "photo",
+   "src": "nsa/stock/national-security-agency-headquarters-fo-1.jpg",
+   "credit": "File photo \u00b7 National Security Agency (Public domain)",
+   "move": "left",
+   "tag": "NSA headquarters",
+   "t0": 52.971,
+   "t1": 55.461,
+   "trans": "push"
+  },
+  {
+   "kind": "article",
+   "src": "nsa/articles/cbs.png",
+   "meta": {
+    "w": 780,
+    "h": 900,
+    "scale": 1.5,
+    "marks": [
+     {
+      "phrase": "temporary degradation during scheduled routine maintenance",
+      "rects": [
+       [
+        199.296875,
+        625,
+        442.671875,
+        26
+       ],
+       [
+        60,
+        655,
+        119.46875,
+        26
+       ]
+      ]
+     },
+     {
+      "phrase": "there is no evidence the disruption was caused by a cyberattack",
+      "rects": [
+       [
+        524.234375,
+        875,
+        96.453125,
+        26
+       ],
+       [
+        60,
+        905,
+        475.46875,
+        26
+       ]
+      ]
+     },
+     {
+      "phrase": "Fort Meade, Maryland",
+      "rects": [
+       [
+        206.578125,
+        435,
+        201.390625,
+        26
+       ]
+      ]
+     }
+    ]
+   },
+   "mark": 2,
+   "outlet": "CBS NEWS",
+   "date": "NOV 17, 2026",
+   "t0": 55.461,
+   "t1": 61.28,
+   "trans": "luma"
+  },
+  {
+   "kind": "map",
+   "pins": [
+    "Fort Meade"
+   ],
+   "label": "FORT MEADE, MARYLAND",
+   "zoom": 1.0,
+   "t0": 61.28,
+   "t1": 65.41,
+   "trans": "zoom"
+  },
+  {
+   "kind": "headline",
+   "lines": [
+    "Code",
+    "Gray"
+   ],
+   "kicker": "CBS NEWS SOURCES \u00b7 MODIFIED SCHEDULE",
+   "accent": 1,
+   "t0": 65.41,
+   "t1": 69.452,
+   "trans": "stack"
+  },
+  {
+   "kind": "photo",
+   "src": "nsa/stock/utah-data-center-nsa-bluffdale-50.jpg",
+   "credit": "File photo \u00b7 Swilsonmc / CC BY-SA 3.0",
+   "move": "right",
+   "tag": "An NSA facility in Utah",
+   "t0": 69.452,
+   "t1": 77.347,
+   "trans": "push"
+  },
+  {
+   "kind": "article",
+   "src": "nsa/articles/cbs.png",
+   "meta": {
+    "w": 780,
+    "h": 900,
+    "scale": 1.5,
+    "marks": [
+     {
+      "phrase": "temporary degradation during scheduled routine maintenance",
+      "rects": [
+       [
+        199.296875,
+        625,
+        442.671875,
+        26
+       ],
+       [
+        60,
+        655,
+        119.46875,
+        26
+       ]
+      ]
+     },
+     {
+      "phrase": "there is no evidence the disruption was caused by a cyberattack",
+      "rects": [
+       [
+        524.234375,
+        875,
+        96.453125,
+        26
+       ],
+       [
+        60,
+        905,
+        475.46875,
+        26
+       ]
+      ]
+     },
+     {
+      "phrase": "Fort Meade, Maryland",
+      "rects": [
+       [
+        206.578125,
+        435,
+        201.390625,
+        26
+       ]
+      ]
+     }
+    ]
+   },
+   "mark": 0,
+   "outlet": "CBS NEWS",
+   "date": "NOV 17, 2026",
+   "t0": 77.347,
+   "t1": 87.165,
+   "trans": "luma"
+  },
+  {
+   "kind": "headline",
+   "lines": [
+    "Mission-critical",
+    "fully operational"
+   ],
+   "kicker": "NSA STATEMENT",
+   "accent": 1,
+   "bgSrc": "nsa/stock/national-security-agency-headquarters-fo-1.jpg",
+   "t0": 87.165,
+   "t1": 93.844,
+   "trans": "zoom"
+  },
+  {
+   "kind": "photo",
+   "src": "nsa/stock/server-room-data-center-23.jpg",
+   "credit": "File photo \u00b7 BalticServers.com / CC BY-SA 3.0",
+   "move": "left",
+   "tag": "Multiple layers of redundancy",
+   "t0": 93.844,
+   "t1": 98.166,
+   "trans": "stack"
+  },
+  {
+   "kind": "photo",
+   "src": "nsa/stock/fiber-optic-splicing-59.jpg",
+   "credit": "File photo \u00b7 Dhaluza at English Wikipedia / CC BY 3.0",
+   "move": "in",
+   "tag": "Planned maintenance",
+   "t0": 98.166,
+   "t1": 106.669,
+   "trans": "push"
+  },
+  {
+   "kind": "chapter",
+   "num": "02",
+   "title": "What caused it",
+   "t0": 106.669,
+   "t1": 109.269,
+   "trans": "glitch"
+  },
+  {
+   "kind": "headline",
+   "lines": [
+    "Inward,",
+    "not outward"
+   ],
+   "accent": 1,
+   "t0": 109.269,
+   "t1": 112.46,
+   "trans": "luma"
+  },
+  {
+   "kind": "article",
+   "src": "nsa/articles/nextgov.png",
+   "meta": {
+    "w": 960,
+    "h": 760,
+    "scale": 1.5,
+    "marks": [
+     {
+      "phrase": "a series of software upgrades on the network",
+      "rects": [
+       [
+        734.671875,
+        718,
+        99.5625,
+        26
+       ],
+       [
+        250,
+        742,
+        337.28125,
+        26
+       ]
+      ]
+     }
+    ]
+   },
+   "mark": 0,
+   "outlet": "NEXTGOV/FCW",
+   "date": "NOV 17, 2026",
+   "t0": 112.46,
+   "t1": 115.356,
+   "trans": "iris"
+  },
+  {
+   "kind": "photo",
+   "src": "nsa/stock/computer-code-screen-48.jpg",
+   "credit": "File photo \u00b7 Markus Spiske markusspiske (CC0)",
+   "move": "in",
+   "tag": "Routine system patching",
+   "grade": "cool",
+   "t0": 115.356,
+   "t1": 120.886,
+   "trans": "diagonal"
+  },
+  {
+   "kind": "xpost",
+   "author": "Kaelan Deese",
+   "handle": "@KaelanDC",
+   "text": "NEW: Reported NSA systems outage only a cyber update, per WSJ.",
+   "date": "November 17, 2026",
+   "color": "#2b6cb0",
+   "bg": "nsa/stock/computer-code-screen-47.jpg",
+   "t0": 120.886,
+   "t1": 127.103,
+   "trans": "push"
+  },
+  {
+   "kind": "article",
+   "src": "nsa/articles/jpost.png",
+   "meta": {
+    "w": 1060,
+    "h": 760,
+    "scale": 1.5,
+    "marks": [
+     {
+      "phrase": "A cyberattack is the least likely scenario",
+      "rects": [
+       [
+        744.578125,
+        2638.859375,
+        13.8125,
+        24
+       ],
+       [
+        124,
+        2674.859375,
+        359.75,
+        24
+       ]
+      ]
+     }
+    ]
+   },
+   "mark": null,
+   "outlet": "THE JERUSALEM POST",
+   "date": "NOV 17, 2026",
+   "t0": 127.103,
+   "t1": 130.625,
+   "trans": "luma"
+  },
+  {
+   "kind": "photo",
+   "src": "nsa/stock/white-house-north-portico-25.jpg",
+   "credit": "File photo \u00b7 Don Ramey Logan / CC BY-SA 4.0",
+   "move": "in",
+   "tag": "The White House",
+   "t0": 130.625,
+   "t1": 137.59,
+   "trans": "iris"
+  },
+  {
+   "kind": "article",
+   "src": "nsa/articles/yahoo_q.png",
+   "meta": {
+    "w": 910,
+    "h": 640,
+    "scale": 1.5,
+    "marks": [
+     {
+      "phrase": "We see no evidence that this was a cyberattack",
+      "rects": [
+       [
+        122.75,
+        300,
+        381.734375,
+        21
+       ]
+      ]
+     }
+    ]
+   },
+   "mark": 0,
+   "outlet": "YAHOO NEWS / CNN",
+   "date": "NOV 17, 2026",
+   "t0": 137.59,
+   "t1": 140.855,
+   "trans": "diagonal"
+  },
+  {
+   "kind": "article",
+   "src": "nsa/articles/cbs.png",
+   "meta": {
+    "w": 780,
+    "h": 900,
+    "scale": 1.5,
+    "marks": [
+     {
+      "phrase": "temporary degradation during scheduled routine maintenance",
+      "rects": [
+       [
+        199.296875,
+        625,
+        442.671875,
+        26
+       ],
+       [
+        60,
+        655,
+        119.46875,
+        26
+       ]
+      ]
+     },
+     {
+      "phrase": "there is no evidence the disruption was caused by a cyberattack",
+      "rects": [
+       [
+        524.234375,
+        875,
+        96.453125,
+        26
+       ],
+       [
+        60,
+        905,
+        475.46875,
+        26
+       ]
+      ]
+     },
+     {
+      "phrase": "Fort Meade, Maryland",
+      "rects": [
+       [
+        206.578125,
+        435,
+        201.390625,
+        26
+       ]
+      ]
+     }
+    ]
+   },
+   "mark": 1,
+   "outlet": "CBS NEWS",
+   "date": "NOV 17, 2026",
+   "t0": 140.855,
+   "t1": 148.443,
+   "trans": "push"
+  },
+  {
+   "kind": "headline",
+   "lines": [
+    "No evidence",
+    "is not proof"
+   ],
+   "accent": 1,
+   "t0": 148.443,
+   "t1": 155.025,
+   "trans": "luma"
+  },
+  {
+   "kind": "photo",
+   "src": "nsa/stock/washington-monument-skyline-night-52.jpg",
+   "credit": "File photo \u00b7 Lseabolt68 / CC BY-SA 4.0",
+   "move": "in",
+   "tag": "Urgent intelligence to the president",
+   "t0": 155.025,
+   "t1": 162.434,
+   "trans": "iris"
+  },
+  {
+   "kind": "network",
+   "down": 0,
+   "label": "Backup networks",
+   "t0": 162.434,
+   "t1": 166.097,
+   "trans": "diagonal"
+  },
+  {
+   "kind": "photo",
+   "src": "nsa/stock/ethernet-cables-patch-panel-32.jpg",
+   "credit": "File photo \u00b7 Inisheer / CC BY-SA 3.0",
+   "move": "left",
+   "tag": "Allied intelligence sharing",
+   "t0": 166.097,
+   "t1": 172.524,
+   "trans": "push"
+  },
+  {
+   "kind": "headline",
+   "lines": [
+    "Five Eyes",
+    "sharing system:",
+    "not affected"
+   ],
+   "kicker": "CNN SOURCES",
+   "accent": 2,
+   "t0": 172.524,
+   "t1": 178.992,
+   "trans": "luma"
+  },
+  {
+   "kind": "chapter",
+   "num": "03",
+   "title": "Six days of failures",
+   "sub": "Thursday Nov 12 to Tuesday Nov 17",
+   "t0": 178.992,
+   "t1": 181.592,
+   "trans": "tiles"
+  },
+  {
+   "kind": "timeline",
+   "active": -1,
+   "t0": 181.592,
+   "t1": 189.339,
+   "trans": "push"
+  },
+  {
+   "kind": "timeline",
+   "active": 0,
+   "t0": 189.339,
+   "t1": 195.039,
+   "trans": "zoom"
+  },
+  {
+   "kind": "article",
+   "src": "nsa/articles/cio_ms.png",
+   "meta": {
+    "w": 1156,
+    "h": 700,
+    "scale": 1.5,
+    "marks": []
+   },
+   "mark": null,
+   "outlet": "CIO",
+   "date": "NOV 13, 2026",
+   "crop": [
+    0,
+    0,
+    1156,
+    420
+   ],
+   "t0": 195.039,
+   "t1": 200.739,
+   "trans": "flash"
+  },
+  {
+   "kind": "stat",
+   "value": 24,
+   "label": "hours: the Microsoft 365 outage, roughly",
+   "src": "Microsoft admin centre record",
+   "prefix": "~",
+   "suffix": "",
+   "decimals": 0,
+   "bgSrc": "nsa/stock/server-room-data-center-22.jpg",
+   "t0": 200.739,
+   "t1": 206.485,
+   "trans": "stack"
+  },
+  {
+   "kind": "photo",
+   "src": "nsa/stock/network-router-rack-data-center-20.jpg",
+   "credit": "File photo \u00b7 bugeaters / CC BY 2.0",
+   "move": "in",
+   "tag": "Software defect, per Fox News",
+   "t0": 206.485,
+   "t1": 212.231,
+   "trans": "whip"
+  },
+  {
+   "kind": "photo",
+   "src": "nsa/stock/computer-code-screen-46.jpg",
+   "credit": "File photo \u00b7 unknown / CC BY-SA 3.0",
+   "move": "left",
+   "tag": "Root cause report still to come",
+   "grade": "cool",
+   "t0": 212.231,
+   "t1": 218.369,
+   "trans": "push"
+  },
+  {
+   "kind": "timeline",
+   "active": 1,
+   "t0": 218.369,
+   "t1": 221.779,
+   "trans": "zoom"
+  },
+  {
+   "kind": "xpost",
+   "author": "CBS News",
+   "handle": "@CBSNews",
+   "text": "BREAKING: The FAA issues a nationwide ground stop at airports \u201cdue to extraordinary circumstances and for safety reasons.\u201d",
+   "date": "November 13, 2026",
+   "color": "#1a1a1a",
+   "bg": "nsa/stock/air-traffic-control-tower-faa-8.jpg",
+   "t0": 221.779,
+   "t1": 225.189,
+   "trans": "flash"
+  },
+  {
+   "kind": "archive",
+   "src": "nsa/archive/radar_dome.mp4",
+   "len": 6.0,
+   "from": 0.0,
+   "label": "FAA AIRWAYS MAP, 1960s",
+   "sepia": 0.35,
+   "credit": "Archive: \u201cA Traveler Meets Air Traffic Control\u201d, Federal Aviation Agency (public domain, National Archives)",
+   "t0": 225.189,
+   "t1": 228.599,
+   "trans": "stack"
+  },
+  {
+   "kind": "xpost",
+   "author": "The Washington Post",
+   "handle": "@washingtonpost",
+   "text": "Breaking news: The Federal Aviation Administration has issued an unexpected nationwide ground stop, citing a communication issue.\nThe FAA said its information was preliminary and subject to change.",
+   "date": "November 13, 2026",
+   "color": "#111111",
+   "bg": "nsa/stock/airport-departure-board-cancelled-flight-14.jpg",
+   "t0": 228.599,
+   "t1": 231.168,
+   "trans": "whip"
+  },
+  {
+   "kind": "stat",
+   "value": 9000,
+   "label": "flights cancelled on Friday",
+   "src": "CNBC",
+   "prefix": "",
+   "suffix": "+",
+   "decimals": 0,
+   "bgSrc": "nsa/stock/airport-departure-board-cancelled-flight-13.jpg",
+   "t0": 231.168,
+   "t1": 234.652,
+   "trans": "push"
+  },
+  {
+   "kind": "stat",
+   "value": 6500,
+   "label": "more cancellations on Saturday",
+   "src": "FlightAware via CNBC",
+   "prefix": "~",
+   "suffix": "",
+   "decimals": 0,
+   "bgSrc": "nsa/stock/airport-departure-board-cancelled-flight-15.jpg",
+   "t0": 234.652,
+   "t1": 240.349,
+   "trans": "zoom"
+  },
+  {
+   "kind": "xpost",
+   "author": "Fox News",
+   "handle": "@FoxNews",
+   "text": "BREAKING: Transportation Sec. Sean Duffy confirms the FAA has issued a nationwide ground stop following a \u201ccommunication issue impacting all Air Route Traffic Control Centers.\u201d\nDuffy says FAA technicians are investigating the issue.",
+   "date": "November 13, 2026",
+   "color": "#003366",
+   "bg": "nsa/stock/air-traffic-control-tower-night-57.jpg",
+   "t0": 240.349,
+   "t1": 243.315,
+   "trans": "flash"
+  },
+  {
+   "kind": "photo",
+   "src": "nsa/stock/el-dorado-arkansas-downtown-63.jpg",
+   "credit": "File photo \u00b7 Billy Hathorn / CC BY-SA 3.0",
+   "move": "in",
+   "tag": "El Dorado, Arkansas",
+   "t0": 243.315,
+   "t1": 249.585,
+   "trans": "stack"
+  },
+  {
+   "kind": "grid",
+   "n": 22,
+   "lit": 17,
+   "label": "regional air traffic control centres hit",
+   "src": "Sec. Duffy via AP",
+   "t0": 249.585,
+   "t1": 254.203,
+   "trans": "whip"
+  },
+  {
+   "kind": "split",
+   "left": {
+    "src": "nsa/stock/copper-telephone-cable-40.jpg",
+    "label": "Copper",
+    "filter": "grayscale(1) contrast(1.15) brightness(0.85)"
+   },
+   "right": {
+    "src": "nsa/stock/fiber-optic-splicing-60.jpg",
+    "label": "Fiber"
+   },
+   "credit": "File photos: NARA (public domain); MTA (CC BY 2.0)",
+   "t0": 254.203,
+   "t1": 259.733,
+   "trans": "push"
+  },
+  {
+   "kind": "stat",
+   "value": 1000,
+   "label": "connection attempts every 4 to 5 seconds",
+   "src": "FAA via AP",
+   "prefix": "",
+   "suffix": "",
+   "decimals": 0,
+   "t0": 259.733,
+   "t1": 263.469,
+   "trans": "zoom"
+  },
+  {
+   "kind": "archive",
+   "src": "nsa/archive/radar_green.mp4",
+   "len": 6.0,
+   "from": 0.0,
+   "label": "RADAR SCOPE, FAA FILM 1960s",
+   "sepia": 0.35,
+   "credit": "Archive: \u201cRadar Contact\u201d, Federal Aviation Agency (public domain, National Archives)",
+   "t0": 263.469,
+   "t1": 267.204,
+   "trans": "flash"
+  },
+  {
+   "kind": "article",
+   "src": "nsa/articles/cnbc_q.png",
+   "meta": {
+    "w": 1120,
+    "h": 640,
+    "scale": 1.5,
+    "marks": [
+     {
+      "phrase": "the installation or the router that was the bad actor",
+      "rects": [
+       [
+        260,
+        300,
+        388.890625,
+        18
+       ]
+      ]
+     }
+    ]
+   },
+   "mark": 0,
+   "outlet": "CNBC",
+   "date": "NOV 14, 2026",
+   "t0": 267.204,
+   "t1": 272.875,
+   "trans": "stack"
+  },
+  {
+   "kind": "headline",
+   "lines": [
+    "\u201cZero evidence\u201d",
+    "of anything nefarious"
+   ],
+   "kicker": "FAA ADMINISTRATOR BRYAN BEDFORD \u00b7 CNBC",
+   "accent": 0,
+   "bgSrc": "nsa/stock/air-traffic-controllers-radar-scope-10.jpg",
+   "t0": 272.875,
+   "t1": 280.953,
+   "trans": "whip"
+  },
+  {
+   "kind": "headline",
+   "lines": [
+    "Where is",
+    "the fault?"
+   ],
+   "accent": 1,
+   "t0": 280.953,
+   "t1": 290.186,
+   "trans": "push"
+  },
+  {
+   "kind": "quote",
+   "who": "Hewlett Packard Enterprise",
+   "role": "Owner of router maker Juniper",
+   "text": "The device functioned as it was configured to by the installer.",
+   "src": "HPE via ABC News, AP",
+   "bgSrc": "nsa/stock/juniper-networks-router-62.jpg",
+   "t0": 290.186,
+   "t1": 294.246,
+   "trans": "zoom"
+  },
+  {
+   "kind": "article",
+   "src": "nsa/articles/pbs_faa.png",
+   "meta": {
+    "w": 809,
+    "h": 760,
+    "scale": 1.5,
+    "marks": [
+     {
+      "phrase": "Identifying the device that failed does not establish why it failed",
+      "rects": [
+       [
+        65.9375,
+        1943.09375,
+        502.859375,
+        23
+       ]
+      ]
+     }
+    ]
+   },
+   "mark": null,
+   "outlet": "PBS NEWSHOUR / AP",
+   "date": "NOV 17, 2026",
+   "crop": [
+    0,
+    0,
+    809,
+    520
+   ],
+   "t0": 294.246,
+   "t1": 300.042,
+   "trans": "flash"
+  },
+  {
+   "kind": "archive",
+   "src": "nsa/archive/equipment_racks.mp4",
+   "len": 6.0,
+   "from": 2.6,
+   "label": "FAA EQUIPMENT, 1960s FILM",
+   "sepia": 0.35,
+   "credit": "Archive: \u201cRadar Contact\u201d, Federal Aviation Agency (public domain, National Archives)",
+   "t0": 300.042,
+   "t1": 305.412,
+   "trans": "stack"
+  },
+  {
+   "kind": "timeline",
+   "active": 2,
+   "t0": 305.412,
+   "t1": 313.265,
+   "trans": "whip"
+  },
+  {
+   "kind": "photo",
+   "src": "nsa/stock/ethernet-cables-patch-panel-33.jpg",
+   "credit": "File photo \u00b7 BrokenSphere / CC BY-SA 3.0",
+   "move": "in",
+   "tag": "Chase: software release",
+   "t0": 313.265,
+   "t1": 319.406,
+   "trans": "push"
+  },
+  {
+   "kind": "photo",
+   "src": "nsa/stock/airplanes-parked-airport-gate-36.jpg",
+   "credit": "File photo \u00b7 Ferrous B\u00fcller from Portland, Oregon, Un / CC BY-SA 2.0",
+   "move": "left",
+   "tag": "Monday, November 16",
+   "t0": 319.406,
+   "t1": 322.864,
+   "trans": "zoom"
+  },
+  {
+   "kind": "photo",
+   "src": "nsa/stock/airplane-takeoff-runway-sunset-56.jpg",
+   "credit": "File photo \u00b7 RON ROV (CC0)",
+   "move": "right",
+   "tag": "United: computer problem",
+   "t0": 322.864,
+   "t1": 327.696,
+   "trans": "flash"
+  },
+  {
+   "kind": "timeline",
+   "active": 4,
+   "t0": 327.696,
+   "t1": 334.099,
+   "trans": "stack"
+  },
+  {
+   "kind": "causes",
+   "title": "WHERE A CAUSE WAS GIVEN",
+   "items": [
+    "Software defect",
+    "Router in an upgrade",
+    "Software release",
+    "Scheduled maintenance"
+   ],
+   "t0": 334.099,
+   "t1": 338.721,
+   "trans": "whip"
+  },
+  {
+   "kind": "wall",
+   "items": [
+    {
+     "src": "nsa/articles/cbs.png",
+     "w": 780,
+     "h": 900,
+     "cx": 0,
+     "cy": 0,
+     "cw": 780,
+     "ch": 460,
+     "outlet": "CBS NEWS"
+    },
+    {
+     "src": "nsa/articles/cio_ms.png",
+     "w": 1156,
+     "h": 700,
+     "cx": 0,
+     "cy": 0,
+     "cw": 1156,
+     "ch": 420,
+     "outlet": "CIO"
+    },
+    {
+     "src": "nsa/articles/cnbc_faa.png",
+     "w": 1120,
+     "h": 760,
+     "cx": 0,
+     "cy": 0,
+     "cw": 1120,
+     "ch": 380,
+     "outlet": "CNBC"
+    },
+    {
+     "src": "nsa/articles/fox_timeline.png",
+     "w": 1392,
+     "h": 700,
+     "cx": 180,
+     "cy": 0,
+     "cw": 1040,
+     "ch": 360,
+     "outlet": "FOX NEWS"
+    },
+    {
+     "src": "nsa/articles/pbs_faa.png",
+     "w": 809,
+     "h": 760,
+     "cx": 0,
+     "cy": 0,
+     "cw": 809,
+     "ch": 520,
+     "outlet": "PBS NEWSHOUR / AP"
+    },
+    {
+     "src": "nsa/articles/yahoo_cnn.png",
+     "w": 910,
+     "h": 760,
+     "cx": 0,
+     "cy": 0,
+     "cw": 910,
+     "ch": 460,
+     "outlet": "YAHOO NEWS / CNN"
+    }
+   ],
+   "title": "A pattern?",
+   "t0": 338.721,
+   "t1": 341.359,
+   "trans": "push"
+  },
+  {
+   "kind": "headline",
+   "lines": [
+    "Or four",
+    "different causes?"
+   ],
+   "accent": 1,
+   "t0": 341.359,
+   "t1": 345.069,
+   "trans": "zoom"
+  },
+  {
+   "kind": "headline",
+   "lines": [
+    "No official links.",
+    "No attack found."
+   ],
+   "kicker": "CBS \u00b7 CNN \u00b7 FOX NEWS",
+   "accent": 1,
+   "t0": 345.069,
+   "t1": 350.365,
+   "trans": "flash"
+  },
+  {
+   "kind": "stat",
+   "value": 98,
+   "label": "Mullin: certain the flight outage came from a 50-year-old system",
+   "src": "Fox News via The Daily Beast",
+   "prefix": "",
+   "suffix": "%",
+   "decimals": 0,
+   "bgSrc": "nsa/stock/faa-building-washington-72.jpg",
+   "t0": 350.365,
+   "t1": 359.753,
+   "trans": "stack"
+  },
+  {
+   "kind": "photo",
+   "src": "nsa/stock/faa-building-washington-72.jpg",
+   "credit": "File photo \u00b7 G. Edward Johnson / CC BY 4.0",
+   "move": "up",
+   "tag": "Warn customers before upgrades",
+   "t0": 359.753,
+   "t1": 365.073,
+   "trans": "whip"
+  },
+  {
+   "kind": "chapter",
+   "num": "04",
+   "title": "Why everyone suspected an attack",
+   "t0": 365.073,
+   "t1": 367.673,
+   "trans": "tiles"
+  },
+  {
+   "kind": "photo",
+   "src": "nsa/stock/pentagon-aerial-44.jpg",
+   "credit": "File photo \u00b7 David B. Gleason from Chicago, IL / CC BY-SA 2.0",
+   "move": "in",
+   "tag": "Washington",
+   "grade": "red",
+   "t0": 367.673,
+   "t1": 369.457,
+   "trans": "glitch"
+  },
+  {
+   "kind": "article",
+   "src": "nsa/articles/cisa_2024.png",
+   "meta": {
+    "w": 1260,
+    "h": 700,
+    "scale": 1.5,
+    "marks": []
+   },
+   "mark": null,
+   "outlet": "CISA",
+   "date": "NOV 13, 2024",
+   "crop": [
+    0,
+    0,
+    1260,
+    360
+   ],
+   "t0": 369.457,
+   "t1": 375.952,
+   "trans": "flash"
+  },
+  {
+   "kind": "headline",
+   "lines": [
+    "Salt",
+    "Typhoon"
+   ],
+   "kicker": "NOV 2024 \u00b7 FBI AND CISA: CHINA-LINKED HACKERS IN US TELECOM",
+   "accent": 1,
+   "bgSrc": "nsa/stock/ethernet-cables-patch-panel-31.jpg",
+   "t0": 375.952,
+   "t1": 382.447,
+   "trans": "whip"
+  },
+  {
+   "kind": "photo",
+   "src": "nsa/stock/computer-code-screen-47.jpg",
+   "credit": "File photo \u00b7 Sai Kiran Anagani _imkiran (CC0)",
+   "move": "up",
+   "tag": "Critical infrastructure",
+   "grade": "red",
+   "t0": 382.447,
+   "t1": 391.422,
+   "trans": "bars"
+  },
+  {
+   "kind": "headline",
+   "lines": [
+    "Iran-linked",
+    "hackers"
+   ],
+   "kicker": "JOINT US ADVISORY \u00b7 SPRING 2026",
+   "accent": 1,
+   "t0": 391.422,
+   "t1": 395.132,
+   "trans": "glitch"
+  },
+  {
+   "kind": "article",
+   "src": "nsa/articles/jpost_q.png",
+   "meta": {
+    "w": 1060,
+    "h": 640,
+    "scale": 1.5,
+    "marks": [
+     {
+      "phrase": "A cyberattack is the least likely scenario",
+      "rects": [
+       [
+        744.578125,
+        300,
+        13.8125,
+        24
+       ],
+       [
+        124,
+        336,
+        359.75,
+        24
+       ]
+      ]
+     }
+    ]
+   },
+   "mark": 0,
+   "outlet": "THE JERUSALEM POST",
+   "date": "NOV 17, 2026",
+   "t0": 395.132,
+   "t1": 405.596,
+   "trans": "flash"
+  },
+  {
+   "kind": "photo",
+   "src": "nsa/stock/nsa-headquarters-aerial-5.jpg",
+   "credit": "File photo \u00b7 Ken Lund from Reno, Nevada, USA / CC BY-SA 2.0",
+   "move": "in",
+   "tag": "\u201cFirewalled\u201d",
+   "grade": "red",
+   "t0": 405.596,
+   "t1": 411.827,
+   "trans": "whip"
+  },
+  {
+   "kind": "headline",
+   "lines": [
+    "Seeing patterns",
+    "where none exist"
+   ],
+   "kicker": "BETH SANNER \u00b7 CNN",
+   "accent": 1,
+   "t0": 411.827,
+   "t1": 415.986,
+   "trans": "bars"
+  },
+  {
+   "kind": "network",
+   "down": 0,
+   "label": "Sometimes, there is no pattern",
+   "t0": 415.986,
+   "t1": 421.519,
+   "trans": "glitch"
+  },
+  {
+   "kind": "chapter",
+   "num": "05",
+   "title": "It happened before",
+   "sub": "January 2000",
+   "t0": 421.519,
+   "t1": 424.119,
+   "trans": "glitch"
+  },
+  {
+   "kind": "article",
+   "src": "nsa/articles/latimes_q.png",
+   "meta": {
+    "w": 900,
+    "h": 700,
+    "scale": 1.5,
+    "marks": [
+     {
+      "phrase": "anomaly",
+      "rects": [
+       [
+        743.640625,
+        300,
+        62.046875,
+        24
+       ]
+      ]
+     },
+     {
+      "phrase": "crashed for the first time ever",
+      "rects": [
+       [
+        260,
+        127.765625,
+        206.140625,
+        24
+       ]
+      ]
+     }
+    ]
+   },
+   "mark": 1,
+   "outlet": "LOS ANGELES TIMES",
+   "date": "MAR 13, 2000",
+   "t0": 424.119,
+   "t1": 432.1,
+   "trans": "iris"
+  },
+  {
+   "kind": "article",
+   "src": "nsa/articles/gcn_q.png",
+   "meta": {
+    "w": 960,
+    "h": 640,
+    "scale": 1.5,
+    "marks": [
+     {
+      "phrase": "did not affect intelligence collection but did affect the processing of intelligence",
+      "rects": [
+       [
+        818.359375,
+        300,
+        24.765625,
+        25
+       ],
+       [
+        250,
+        330,
+        595.53125,
+        25
+       ]
+      ]
+     }
+    ]
+   },
+   "mark": 0,
+   "outlet": "GCN",
+   "date": "FEB 6, 2000",
+   "t0": 432.1,
+   "t1": 438.457,
+   "trans": "wave"
+  },
+  {
+   "kind": "compare",
+   "left": {
+    "head": "2000",
+    "lines": [
+     "~72 hours down",
+     "~$1.5 million to rebuild",
+     "Processing hit, collection not"
+    ]
+   },
+   "right": {
+    "head": "2026",
+    "lines": [
+     "Duration: unknown",
+     "Cause: maintenance (NSA)",
+     "Mission-critical work continued"
+    ]
+   },
+   "t0": 438.457,
+   "t1": 443.218,
+   "trans": "luma"
+  },
+  {
+   "kind": "headline",
+   "lines": [
+    "Not a virus.",
+    "Not Y2K."
+   ],
+   "kicker": "NSA SPOKESWOMAN, 2000",
+   "accent": 1,
+   "bgSrc": "nsa/stock/national-security-agency-headquarters-fo-2.png",
+   "t0": 443.218,
+   "t1": 448.632,
+   "trans": "iris"
+  },
+  {
+   "kind": "article",
+   "src": "nsa/articles/latimes_q.png",
+   "meta": {
+    "w": 900,
+    "h": 700,
+    "scale": 1.5,
+    "marks": [
+     {
+      "phrase": "anomaly",
+      "rects": [
+       [
+        743.640625,
+        300,
+        62.046875,
+        24
+       ]
+      ]
+     },
+     {
+      "phrase": "crashed for the first time ever",
+      "rects": [
+       [
+        260,
+        127.765625,
+        206.140625,
+        24
+       ]
+      ]
+     }
+    ]
+   },
+   "mark": 0,
+   "outlet": "LOS ANGELES TIMES",
+   "date": "MAR 13, 2000",
+   "t0": 448.632,
+   "t1": 456.196,
+   "trans": "wave"
+  },
+  {
+   "kind": "headline",
+   "lines": [
+    "26 years",
+    "apart"
+   ],
+   "accent": 1,
+   "t0": 456.196,
+   "t1": 461.594,
+   "trans": "luma"
+  },
+  {
+   "kind": "archive",
+   "src": "nsa/archive/scope_network.mp4",
+   "len": 6.0,
+   "from": 0.0,
+   "label": "CONTROL PANEL, FAA FILM 1960s",
+   "sepia": 0.35,
+   "credit": "Archive: \u201cA Traveler Meets Air Traffic Control\u201d, Federal Aviation Agency (public domain, National Archives)",
+   "t0": 461.594,
+   "t1": 465.28,
+   "trans": "iris"
+  },
+  {
+   "kind": "chapter",
+   "num": "06",
+   "title": "The upgrade problem",
+   "t0": 465.28,
+   "t1": 467.88,
+   "trans": "tiles"
+  },
+  {
+   "kind": "causes",
+   "title": "EVERY EXPLANATION INVOLVES A CHANGE",
+   "items": [
+    "An upgrade",
+    "A patch",
+    "A new router",
+    "A software release"
+   ],
+   "t0": 467.88,
+   "t1": 478.34,
+   "trans": "zoom"
+  },
+  {
+   "kind": "photo",
+   "src": "nsa/stock/network-router-rack-data-center-19.jpg",
+   "credit": "File photo \u00b7 bugeaters / CC BY 2.0",
+   "move": "left",
+   "tag": "Chris Krebs \u00b7 CNN",
+   "t0": 478.34,
+   "t1": 484.509,
+   "trans": "luma"
+  },
+  {
+   "kind": "headline",
+   "lines": [
+    "Every patch can",
+    "destabilize a system"
+   ],
+   "kicker": "CHRIS KREBS, FORMER CISA DIRECTOR \u00b7 CNN",
+   "accent": 1,
+   "bgSrc": "nsa/stock/network-router-rack-data-center-19.jpg",
+   "t0": 484.509,
+   "t1": 489.55,
+   "trans": "push"
+  },
+  {
+   "kind": "photo",
+   "src": "nsa/stock/server-room-data-center-22.jpg",
+   "credit": "File photo \u00b7 123net / CC BY-SA 3.0",
+   "move": "in",
+   "tag": "Patching faster, with AI's help",
+   "t0": 489.55,
+   "t1": 493.835,
+   "trans": "diagonal"
+  },
+  {
+   "kind": "photo",
+   "src": "nsa/stock/fiber-optic-cable-18.jpg",
+   "credit": "File photo \u00b7 Asurnipal / CC BY-SA 4.0",
+   "move": "left",
+   "tag": "Every update is a change",
+   "t0": 493.835,
+   "t1": 498.12,
+   "trans": "zoom"
+  },
+  {
+   "kind": "headline",
+   "lines": [
+    "More disruptions",
+    "expected"
+   ],
+   "kicker": "KREBS \u00b7 THE COMING MONTHS",
+   "accent": 1,
+   "t0": 498.12,
+   "t1": 504.961,
+   "trans": "luma"
+  },
+  {
+   "kind": "split",
+   "left": {
+    "src": "nsa/archive/radar_antenna.mp4",
+    "video": true,
+    "len": 6.0,
+    "from": 2.5,
+    "label": "Decades old",
+    "filter": "sepia(0.4) contrast(1.1)"
+   },
+   "right": {
+    "src": "nsa/stock/fiber-optic-cable-17.jpg",
+    "label": "Modern fiber"
+   },
+   "credit": "Archive: \u201cRadar Contact\u201d, FAA (public domain); photo: Asurnipal (CC BY-SA 4.0)",
+   "t0": 504.961,
+   "t1": 514.209,
+   "trans": "push"
+  },
+  {
+   "kind": "archive",
+   "src": "nsa/archive/controllers_scope.mp4",
+   "len": 6.0,
+   "from": 0.0,
+   "label": "AIR TRAFFIC CONTROL, FAA FILM 1960s",
+   "sepia": 0.35,
+   "credit": "Archive: \u201cA Traveler Meets Air Traffic Control\u201d, Federal Aviation Agency (public domain, National Archives)",
+   "t0": 514.209,
+   "t1": 516.366,
+   "trans": "diagonal"
+  },
+  {
+   "kind": "photo",
+   "src": "nsa/stock/air-traffic-control-tower-night-57.jpg",
+   "credit": "File photo \u00b7 U.S. Air Force photo by Staff Sgt. Jonat (Public domain)",
+   "move": "up",
+   "tag": "\u201cNeglected for decades\u201d",
+   "t0": 516.366,
+   "t1": 518.523,
+   "trans": "zoom"
+  },
+  {
+   "kind": "stat",
+   "value": 50.1,
+   "label": "requested to modernise air traffic and airports",
+   "src": "Administration request via AP",
+   "prefix": "$",
+   "suffix": "B",
+   "decimals": 1,
+   "bgSrc": "nsa/stock/air-traffic-control-tower-night-58.jpg",
+   "t0": 518.523,
+   "t1": 524.81,
+   "trans": "luma"
+  },
+  {
+   "kind": "stat",
+   "value": 10.1,
+   "label": "of it for air traffic control itself",
+   "src": "Administration request via AP",
+   "prefix": "$",
+   "suffix": "B",
+   "decimals": 1,
+   "bgSrc": "nsa/stock/air-traffic-control-tower-faa-8.jpg",
+   "t0": 524.81,
+   "t1": 529.897,
+   "trans": "push"
+  },
+  {
+   "kind": "photo",
+   "src": "nsa/stock/capitol-at-night-70.jpg",
+   "credit": "File photo \u00b7 Maiquel Sampaio / CC BY 2.0",
+   "move": "in",
+   "tag": "A question of people",
+   "t0": 529.897,
+   "t1": 536.929,
+   "trans": "diagonal"
+  },
+  {
+   "kind": "stat",
+   "value": 1000,
+   "label": "CISA employees left in 2025",
+   "src": "Axios",
+   "prefix": "~",
+   "suffix": "",
+   "decimals": 0,
+   "bgSrc": "nsa/stock/united-states-capitol-dome-29.jpg",
+   "t0": 536.929,
+   "t1": 543.962,
+   "trans": "zoom"
+  },
+  {
+   "kind": "headline",
+   "lines": [
+    "Close to",
+    "a third",
+    "of the workforce"
+   ],
+   "accent": 1,
+   "t0": 543.962,
+   "t1": 546.92,
+   "trans": "luma"
+  },
+  {
+   "kind": "stat",
+   "value": 300,
+   "label": "new hires planned this year",
+   "src": "CISA, March 2026",
+   "prefix": "",
+   "suffix": "+",
+   "decimals": 0,
+   "t0": 546.92,
+   "t1": 551.492,
+   "trans": "push"
+  },
+  {
+   "kind": "photo",
+   "src": "nsa/stock/juniper-networks-router-62.jpg",
+   "credit": "File photo \u00b7 RobH / CC BY-SA 3.0",
+   "move": "right",
+   "tag": "Patches pushed by private companies",
+   "t0": 551.492,
+   "t1": 555.695,
+   "trans": "diagonal"
+  },
+  {
+   "kind": "photo",
+   "src": "nsa/stock/ethernet-cables-patch-panel-31.jpg",
+   "credit": "File photo \u00b7 unknown (Public domain)",
+   "move": "in",
+   "tag": "Vendors decide the patch cycle",
+   "t0": 555.695,
+   "t1": 559.898,
+   "trans": "zoom"
+  },
+  {
+   "kind": "chapter",
+   "num": "07",
+   "title": "What we know",
+   "t0": 559.898,
+   "t1": 564.983,
+   "trans": "tiles"
+  },
+  {
+   "kind": "board",
+   "col": "confirmed",
+   "items": [
+    "NSA internal network disrupted on Tuesday",
+    "NSA: during scheduled maintenance",
+    "Officials: no evidence of a cyberattack"
+   ],
+   "t0": 564.983,
+   "t1": 577.365,
+   "trans": "luma"
+  },
+  {
+   "kind": "wall",
+   "items": [
+    {
+     "src": "nsa/articles/cnbc_faa.png",
+     "w": 1120,
+     "h": 760,
+     "cx": 0,
+     "cy": 0,
+     "cw": 1120,
+     "ch": 380,
+     "outlet": "CNBC"
+    },
+    {
+     "src": "nsa/articles/cio_ms.png",
+     "w": 1156,
+     "h": 700,
+     "cx": 0,
+     "cy": 0,
+     "cw": 1156,
+     "ch": 420,
+     "outlet": "CIO"
+    },
+    {
+     "src": "nsa/articles/fox_timeline.png",
+     "w": 1392,
+     "h": 700,
+     "cx": 180,
+     "cy": 0,
+     "cw": 1040,
+     "ch": 360,
+     "outlet": "FOX NEWS"
+    }
+   ],
+   "title": "Also confirmed",
+   "t0": 577.365,
+   "t1": 581.827,
+   "trans": "stack"
+  },
+  {
+   "kind": "board",
+   "col": "confirmed",
+   "items": [
+    "FAA stop tied to a router in an upgrade",
+    "Microsoft: no malicious activity",
+    "Chase: its own software release"
+   ],
+   "t0": 581.827,
+   "t1": 586.893,
+   "trans": "push"
+  },
+  {
+   "kind": "board",
+   "col": "reported",
+   "items": [
+    "\u201cCode Gray\u201d arrival schedule",
+    "Work moved to other NSA sites",
+    "Five Eyes system unaffected",
+    "Patching detail (WSJ source)"
+   ],
+   "t0": 586.893,
+   "t1": 596.702,
+   "trans": "luma"
+  },
+  {
+   "kind": "board",
+   "col": "unknown",
+   "items": [
+    "How long NSA Net was down",
+    "Which update caused it",
+    "Why the FAA router failed",
+    "Microsoft's final report"
+   ],
+   "t0": 596.702,
+   "t1": 608.242,
+   "trans": "stack"
+  },
+  {
+   "kind": "photo",
+   "src": "nsa/stock/united-states-capitol-dome-28.jpg",
+   "credit": "File photo \u00b7 Diliff / CC BY 2.5",
+   "move": "up",
+   "tag": "Congress",
+   "t0": 608.242,
+   "t1": 613.462,
+   "trans": "push"
+  },
+  {
+   "kind": "quote",
+   "who": "Senate Democrats",
+   "role": "Letter to Secretary Duffy",
+   "text": "Identifying the device that failed does not establish why it failed.",
+   "src": "AP",
+   "bgSrc": "nsa/stock/capitol-at-night-70.jpg",
+   "t0": 613.462,
+   "t1": 618.682,
+   "trans": "luma"
+  },
+  {
+   "kind": "photo",
+   "src": "nsa/stock/nsa-headquarters-aerial-4.jpg",
+   "credit": "File photo \u00b7 Trevor Paglen (CC0)",
+   "move": "out",
+   "tag": "The most likely explanation",
+   "t0": 618.682,
+   "t1": 623.729,
+   "trans": "stack"
+  },
+  {
+   "kind": "photo",
+   "src": "nsa/stock/nsa-headquarters-aerial-4.jpg",
+   "credit": "File photo \u00b7 Trevor Paglen (CC0)",
+   "move": "right",
+   "t0": 623.729,
+   "t1": 627.93,
+   "trans": "push"
+  },
+  {
+   "kind": "headline",
+   "lines": [
+    "Reassuring?",
+    "Or a warning?"
+   ],
+   "accent": 1,
+   "t0": 627.93,
+   "t1": 631.519,
+   "trans": "luma"
+  },
+  {
+   "kind": "network",
+   "down": 1.2,
+   "label": "How well do they hold up?",
+   "t0": 631.519,
+   "t1": 640.019,
+   "trans": "stack"
+  },
+  {
+   "kind": "headline",
+   "lines": [
+    "Coincidence",
+    "or warning?"
+   ],
+   "kicker": "TELL US IN THE COMMENTS",
+   "accent": 1,
+   "t0": 640.019,
+   "t1": 644.918,
+   "trans": "push"
+  },
+  {
+   "kind": "photo",
+   "src": "nsa/stock/national-security-agency-headquarters-fo-1.jpg",
+   "credit": "File photo \u00b7 National Security Agency (Public domain)",
+   "move": "out",
+   "tag": "Sources in the description",
+   "t0": 644.918,
+   "t1": 652.867,
+   "trans": "luma"
+  }
+ ],
+ "chapters": [
+  {
+   "t": 25.3,
+   "title": "What happened at Fort Meade"
+  },
+  {
+   "t": 106.79,
+   "title": "What caused it"
+  },
+  {
+   "t": 179.11,
+   "title": "Six days of failures"
+  },
+  {
+   "t": 365.19,
+   "title": "Why everyone suspected an attack",
+   "tint": "#e3241b"
+  },
+  {
+   "t": 421.64,
+   "title": "It happened before",
+   "tint": "#b07a3a"
+  },
+  {
+   "t": 465.4,
+   "title": "The upgrade problem"
+  },
+  {
+   "t": 560.02,
+   "title": "What we know"
+  }
+ ],
+ "ticker": [
+  "NSA: \u201ctemporary degradation during scheduled routine maintenance\u201d",
+  "White House: no evidence of a cyberattack",
+  "FAA pauses new router installations after nationwide ground stop",
+  "Microsoft: no indication of malicious activity in the Nov 12 outage",
+  "Chase points to a software release in Monday's disruption",
+  "Allied sharing system unaffected, sources tell CNN",
+  "Duration of the NSA outage not disclosed"
+ ]
+}

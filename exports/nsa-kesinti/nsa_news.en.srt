@@ -1,0 +1,1120 @@
+1
+00:00:00,000 --> 00:00:02,441
+On Tuesday morning, the network America spy agency
+
+2
+00:00:02,291 --> 00:00:04,172
+uses to talk to itself went quiet.
+
+3
+00:00:04,969 --> 00:00:08,182
+The National Security Agency's classified internal network stopped
+
+4
+00:00:08,032 --> 00:00:11,152
+working. For a while, nobody outside Fort Me
+
+5
+00:00:11,002 --> 00:00:11,876
+could say why.
+
+6
+00:00:12,580 --> 00:00:13,969
+It was the latest in a run of
+
+7
+00:00:13,819 --> 00:00:15,769
+failures that has hit the United States for
+
+8
+00:00:15,619 --> 00:00:16,540
+six days straight.
+
+9
+00:00:17,245 --> 00:00:20,293
+Email, flight, spanks, and now the intelligence community,
+
+10
+00:00:20,565 --> 00:00:21,673
+so was it an attack?
+
+11
+00:00:22,015 --> 00:00:23,754
+Here is what we know, and what we
+
+12
+00:00:23,605 --> 00:00:24,596
+still do not.
+
+13
+00:00:25,300 --> 00:00:27,741
+The story broke on November 17, and reported
+
+14
+00:00:27,591 --> 00:00:29,915
+that the network, known inside the agency as
+
+15
+00:00:29,765 --> 00:00:32,558
+Enza Net, was down, citing six people familiar
+
+16
+00:00:32,408 --> 00:00:33,167
+with the matter.
+
+17
+00:00:33,320 --> 00:00:35,878
+NextGolf confirmed the outage with six sources of
+
+18
+00:00:35,728 --> 00:00:39,094
+its own. EntusNet is the classified backbone of
+
+19
+00:00:38,944 --> 00:00:41,573
+the agency. Employees use it to share classified
+
+20
+00:00:41,423 --> 00:00:44,542
+information, and NextGov calls it the agency's primary
+
+21
+00:00:44,392 --> 00:00:46,833
+platform for transmitting top -secret data.
+
+22
+00:00:47,606 --> 00:00:49,674
+A Senn Reporter on the story compared it
+
+23
+00:00:49,524 --> 00:00:51,661
+to a highly classified version of a workplace
+
+24
+00:00:51,512 --> 00:00:54,385
+chat app. The effect was felt at the
+
+25
+00:00:54,235 --> 00:00:57,811
+front gate. Sources told CBS News the agency
+
+26
+00:00:57,661 --> 00:01:00,408
+staggered arrival times at its headquarters in Fort
+
+27
+00:01:00,258 --> 00:01:02,534
+Meade, Maryland. The goal was to stop large
+
+28
+00:01:02,384 --> 00:01:04,429
+numbers of employees logging on at the same
+
+29
+00:01:04,278 --> 00:01:07,691
+moment. CB's reported that the modified schedule was
+
+30
+00:01:07,540 --> 00:01:09,328
+known internally as Code Grey.
+
+31
+00:01:09,552 --> 00:01:11,620
+Sources also said some work was shifted to
+
+32
+00:01:11,469 --> 00:01:13,280
+other NSF facilities around the country.
+
+33
+00:01:13,409 --> 00:01:15,478
+The campus itself stayed open, with its gates
+
+34
+00:01:15,328 --> 00:01:16,740
+and services running normally.
+
+35
+00:01:17,466 --> 00:01:19,932
+Later that day, the agency issued a statement.
+
+36
+00:01:20,436 --> 00:01:23,790
+An ensauce spokesperson said the agency quote, experienced
+
+37
+00:01:23,640 --> 00:01:26,877
+temporary degradation during scheduled routine maintenance.
+
+38
+00:01:27,265 --> 00:01:30,221
+Some internal systems were affected, the statement said,
+
+39
+00:01:30,397 --> 00:01:33,027
+but mission critical capabilities remained fully operational.
+
+40
+00:01:33,963 --> 00:01:36,639
+The ENSA added that its infrastructure has multiple
+
+41
+00:01:36,489 --> 00:01:37,691
+layers of redundancy.
+
+42
+00:01:38,266 --> 00:01:40,077
+Those layers are meant to keep work running
+
+43
+00:01:39,927 --> 00:01:42,484
+during planned maintenance or unexpected events.
+
+44
+00:01:42,920 --> 00:01:45,010
+The agency did not say which systems failed
+
+45
+00:01:44,859 --> 00:01:46,086
+or for how long.
+
+46
+00:01:46,789 --> 00:01:47,664
+So what caused it?
+
+47
+00:01:47,795 --> 00:01:50,330
+The answer's so far point inward, not outward.
+
+48
+00:01:50,507 --> 00:01:52,246
+Four of the people who spoke to Nexgov
+
+49
+00:01:52,096 --> 00:01:54,445
+pointed to a series of software upgrades on
+
+50
+00:01:54,295 --> 00:01:57,240
+the network. Two sources told CB's news.
+
+51
+00:01:57,768 --> 00:02:00,279
+The disruption came from routine system patching.
+
+52
+00:02:01,006 --> 00:02:03,284
+A person familiar with the incident told the
+
+53
+00:02:03,134 --> 00:02:05,365
+Wall Street Journal the agency was simply updating
+
+54
+00:02:05,215 --> 00:02:06,885
+its software to patch the system.
+
+55
+00:02:07,203 --> 00:02:08,943
+That person said the network would be offline
+
+56
+00:02:08,793 --> 00:02:12,040
+only temporarily. The White House moved quickly to
+
+57
+00:02:11,890 --> 00:02:14,753
+calm nerves. Spokesperson Lauren Biss said on Newsmax,
+
+58
+00:02:14,931 --> 00:02:16,834
+quote, We see no evidence that this was
+
+59
+00:02:16,683 --> 00:02:17,466
+a cyber attack.
+
+60
+00:02:17,689 --> 00:02:19,289
+She added that there was no crisis for
+
+61
+00:02:19,139 --> 00:02:20,272
+Americans to worry about.
+
+62
+00:02:20,974 --> 00:02:23,650
+Two US officials told CBS the same thing.
+
+63
+00:02:23,991 --> 00:02:25,731
+At this point, there is no evidence of
+
+64
+00:02:25,581 --> 00:02:26,362
+a cyber attack.
+
+65
+00:02:26,563 --> 00:02:27,859
+That is an important phrase.
+
+66
+00:02:28,562 --> 00:02:30,582
+No evidence is not the same as proof
+
+67
+00:02:30,432 --> 00:02:33,506
+of innocence. It means investigators have not found
+
+68
+00:02:33,355 --> 00:02:34,442
+signs of an intruder.
+
+69
+00:02:35,145 --> 00:02:36,628
+What about the work that matters most?
+
+70
+00:02:36,991 --> 00:02:38,990
+A current and a former S official told
+
+71
+00:02:38,840 --> 00:02:41,328
+N the outage would not stop urgent intelligence
+
+72
+00:02:41,177 --> 00:02:42,332
+reaching the president.
+
+73
+00:02:42,533 --> 00:02:43,596
+He was traveling in Asia.
+
+74
+00:02:43,819 --> 00:02:45,513
+They pointed to multiple backup networks.
+
+75
+00:02:46,217 --> 00:02:47,068
+What about the Allies?
+
+76
+00:02:47,712 --> 00:02:49,897
+A source from one five -eyes country and
+
+77
+00:02:49,747 --> 00:02:52,236
+a former US intelligence official spoke to N.
+
+78
+00:02:52,623 --> 00:02:54,948
+They said the separate system for sharing intelligence
+
+79
+00:02:54,798 --> 00:02:57,871
+with Britain, Canada, Australia and New Zealand was
+
+80
+00:02:57,721 --> 00:03:01,063
+not affected. To understand why this outage drew
+
+81
+00:03:00,913 --> 00:03:03,167
+so much attention, you have to look at
+
+82
+00:03:03,016 --> 00:03:05,342
+the calendar. The UNSAL was not the first
+
+83
+00:03:05,192 --> 00:03:07,330
+major system in the United States to fail
+
+84
+00:03:07,180 --> 00:03:08,733
+that week. Far from it.
+
+85
+00:03:09,459 --> 00:03:12,556
+It started on Thursday, November 12th, around 4
+
+86
+00:03:12,406 --> 00:03:16,274
+in the afternoon, universal time, Microsoft 365 began
+
+87
+00:03:16,123 --> 00:03:19,126
+failing, Outlook, Teams and SharePoint went down for
+
+88
+00:03:18,975 --> 00:03:20,155
+users around the world.
+
+89
+00:03:20,859 --> 00:03:23,112
+The problems lasted roughly 24 hours.
+
+90
+00:03:23,524 --> 00:03:26,503
+According to Fox News, Microsoft executive Charles Lamanna
+
+91
+00:03:26,353 --> 00:03:29,800
+pointed to a previously undetected software defect, heavy
+
+92
+00:03:29,650 --> 00:03:31,507
+traffic and reduced server capacity.
+
+93
+00:03:32,350 --> 00:03:34,442
+He said there was no indication of malicious
+
+94
+00:03:34,292 --> 00:03:37,153
+activity, and a full -root cause report is
+
+95
+00:03:37,003 --> 00:03:37,762
+still to come.
+
+96
+00:03:38,489 --> 00:03:39,621
+The next day was worse.
+
+97
+00:03:40,056 --> 00:03:42,497
+On Friday, November 13th, at about four in
+
+98
+00:03:42,347 --> 00:03:45,700
+the afternoon eastern time, the Federal Aviation Administration
+
+99
+00:03:45,550 --> 00:03:47,992
+stopped departures across the entire country.
+
+100
+00:03:48,718 --> 00:03:50,740
+The ground stop lasted more than four hours.
+
+101
+00:03:51,268 --> 00:03:53,359
+According to InB, more than 9 ,000 flights
+
+102
+00:03:53,209 --> 00:03:54,317
+were canceled that Friday.
+
+103
+00:03:54,752 --> 00:03:56,562
+About a third of the day's schedule, flight
+
+104
+00:03:56,412 --> 00:03:59,462
+-aware counted about 6 ,500 more cancellations on
+
+105
+00:03:59,312 --> 00:04:01,998
+Saturday. A cause turned out to be surprisingly
+
+106
+00:04:01,848 --> 00:04:05,623
+small. Transportation Secretary Cine Duffy said a single
+
+107
+00:04:05,473 --> 00:04:08,802
+new router, installed an El Dorado Arkansas, caused
+
+108
+00:04:08,652 --> 00:04:11,656
+intermittent communications and radar signals at 17 of
+
+109
+00:04:11,506 --> 00:04:13,597
+the Phase 22 regional control centers.
+
+110
+00:04:14,323 --> 00:04:15,923
+The router was part of a long running
+
+111
+00:04:15,772 --> 00:04:18,775
+upgrade, replacing old copper lines with fiber optic
+
+112
+00:04:18,625 --> 00:04:21,663
+cable. The phase said the device flooded the
+
+113
+00:04:21,514 --> 00:04:23,884
+network with excessive data at a rate of
+
+114
+00:04:23,735 --> 00:04:26,222
+1 ,000 connection attempts every four to five
+
+115
+00:04:26,072 --> 00:04:28,666
+seconds. Duffy put it this way on Fox
+
+116
+00:04:28,516 --> 00:04:30,981
+News, we think it was the installation or
+
+117
+00:04:30,831 --> 00:04:32,267
+the router that was the bad actor.
+
+118
+00:04:32,995 --> 00:04:35,552
+V Administrator Brian Bedford said there was zero
+
+119
+00:04:35,403 --> 00:04:38,568
+evidence that anything nefarious, or anything driven by
+
+120
+00:04:38,418 --> 00:04:40,322
+artificial intelligence, was involved.
+
+121
+00:04:41,072 --> 00:04:43,233
+Not everyone agrees on where the fault lies.
+
+122
+00:04:43,644 --> 00:04:46,413
+Hewlett -Packard Enterprise, which owns the router's maker
+
+123
+00:04:46,264 --> 00:04:48,658
+Juniper, said the device functioned as it was
+
+124
+00:04:48,509 --> 00:04:49,897
+configured to by the installer.
+
+125
+00:04:50,286 --> 00:04:51,464
+The contractor, L .L.
+
+126
+00:04:51,314 --> 00:04:53,639
+Alfrie Harris said it is supporting the investigation.
+
+127
+00:04:54,365 --> 00:04:56,503
+After the ground stop, the Faye paused new
+
+128
+00:04:56,353 --> 00:04:58,818
+installations of these routers and disabled the ones
+
+129
+00:04:58,668 --> 00:04:59,637
+already in place.
+
+130
+00:05:00,141 --> 00:05:02,021
+For now, the air traffic network is running
+
+131
+00:05:01,872 --> 00:05:03,495
+on older routers that have been in service
+
+132
+00:05:03,345 --> 00:05:04,827
+for about 25 years.
+
+133
+00:05:05,531 --> 00:05:07,949
+Then came Monday, November 16th.
+
+134
+00:05:08,360 --> 00:05:10,404
+Customers of Chase, Bank of America, and Wells
+
+135
+00:05:10,254 --> 00:05:12,789
+Fargo reported problems with online banking.
+
+136
+00:05:13,365 --> 00:05:15,478
+Chase set a software release rolled out that
+
+137
+00:05:15,329 --> 00:05:17,512
+day, affected part of its systems, with no
+
+138
+00:05:17,362 --> 00:05:18,775
+sign of malicious activity.
+
+139
+00:05:19,526 --> 00:05:21,990
+Bank of America said its systems operated normally
+
+140
+00:05:21,841 --> 00:05:22,810
+throughout the day.
+
+141
+00:05:22,963 --> 00:05:25,241
+On the same Monday, United Airlines said a
+
+142
+00:05:25,091 --> 00:05:27,111
+computer problem halted many departing flights.
+
+143
+00:05:27,815 --> 00:05:30,396
+and then on Tuesday morning, the NSF -5
+
+144
+00:05:30,247 --> 00:05:32,618
+major failures in six days, where a cause
+
+145
+00:05:32,468 --> 00:05:33,951
+was given, it sounded familiar.
+
+146
+00:05:34,199 --> 00:05:36,266
+A software defect, a router during an upgrade,
+
+147
+00:05:36,396 --> 00:05:38,066
+a software release, and scheduled maintenance.
+
+148
+00:05:38,841 --> 00:05:40,510
+Put them on a timeline and they look
+
+149
+00:05:40,360 --> 00:05:41,164
+like a pattern.
+
+150
+00:05:41,459 --> 00:05:43,058
+Look at the state it causes and the
+
+151
+00:05:42,908 --> 00:05:44,438
+pattern starts to fall apart.
+
+152
+00:05:45,189 --> 00:05:47,209
+No official has linked any of these events
+
+153
+00:05:47,060 --> 00:05:48,752
+to each other, and none of them has
+
+154
+00:05:48,603 --> 00:05:49,757
+been tied to an attack.
+
+155
+00:05:50,485 --> 00:05:53,627
+Homeland Security Secretary Mark Wayne Mullen said, speaking
+
+156
+00:05:53,478 --> 00:05:55,872
+about the flight disruption, that he was 98
+
+157
+00:05:55,723 --> 00:05:57,836
+percent certain it came from a 50 -year
+
+158
+00:05:57,687 --> 00:05:59,146
+-old system, not from hackers.
+
+159
+00:05:59,872 --> 00:06:02,174
+In separate remarks, he said companies may need
+
+160
+00:06:02,024 --> 00:06:04,209
+to warn customers before scheduled upgrades.
+
+161
+00:06:05,192 --> 00:06:06,792
+So why did so many people assume the
+
+162
+00:06:06,642 --> 00:06:08,826
+worst? Part of the answer is history.
+
+163
+00:06:09,576 --> 00:06:13,164
+In November 2024, the FBI and the Cybersecurity
+
+164
+00:06:13,014 --> 00:06:16,086
+and Infrastructure Security Agency said hackers linked to
+
+165
+00:06:15,937 --> 00:06:19,197
+China had broken into American telecommunications networks.
+
+166
+00:06:19,795 --> 00:06:21,839
+The campaign became known as Salt Typhoon.
+
+167
+00:06:22,567 --> 00:06:24,984
+And this spring, a joint advisory from us
+
+168
+00:06:24,834 --> 00:06:27,930
+agencies, including the NSA itself, warned that hackers
+
+169
+00:06:27,781 --> 00:06:31,344
+linked to Iran were targeting American critical infrastructure.
+
+170
+00:06:31,521 --> 00:06:34,477
+Against that backdrop, any silent network invites suspicion.
+
+171
+00:06:35,252 --> 00:06:37,973
+Beth Sander, a former deputy director of national
+
+172
+00:06:37,824 --> 00:06:40,031
+intelligence, pushed back on that instinct.
+
+173
+00:06:40,560 --> 00:06:42,486
+As quoted in the Jerusalem Post, she said,
+
+174
+00:06:42,687 --> 00:06:44,988
+a cyber attack is the least likely scenario.
+
+175
+00:06:45,716 --> 00:06:48,156
+She noted that the system is firewalled and
+
+176
+00:06:48,007 --> 00:06:49,746
+run by what she called the most competent
+
+177
+00:06:49,596 --> 00:06:51,219
+cyber agency in the world.
+
+178
+00:06:51,947 --> 00:06:54,528
+On NN, Santa are also warned against seeing
+
+179
+00:06:54,379 --> 00:06:55,627
+patterns where none exist.
+
+180
+00:06:56,086 --> 00:06:58,316
+The human brain, she said, wants to line
+
+181
+00:06:58,166 --> 00:06:59,017
+these events up.
+
+182
+00:06:59,125 --> 00:07:00,935
+Sometimes, there is no pattern at all.
+
+183
+00:07:01,639 --> 00:07:03,635
+Here is something that rarely comes up in
+
+184
+00:07:03,485 --> 00:07:05,810
+the coverage. The ENSA has been here before.
+
+185
+00:07:06,081 --> 00:07:08,476
+In late January of the year 2000, the
+
+186
+00:07:08,326 --> 00:07:10,931
+agency's headquarters computer network went down for about
+
+187
+00:07:10,781 --> 00:07:13,889
+three days. At the time, the agency said
+
+188
+00:07:13,740 --> 00:07:16,508
+the outage did not affect intelligence collection, but
+
+189
+00:07:16,358 --> 00:07:17,911
+did affect the processing of intelligence.
+
+190
+00:07:18,557 --> 00:07:20,740
+It took about 72 hours and roughly $1
+
+191
+00:07:20,591 --> 00:07:22,611
+.5 million to bring the system back.
+
+192
+00:07:23,338 --> 00:07:25,592
+An NSA spokeswoman said the cause was not
+
+193
+00:07:25,442 --> 00:07:28,048
+a virus and not the year 2008 problem.
+
+194
+00:07:28,752 --> 00:07:30,888
+The Los Angeles Times later reported that the
+
+195
+00:07:30,738 --> 00:07:33,460
+director, Michael Hayden, blamed a software anomaly in
+
+196
+00:07:33,310 --> 00:07:35,401
+a complex network running near its capacity.
+
+197
+00:07:36,315 --> 00:07:38,803
+26 years apart, the two incidents share a
+
+198
+00:07:38,653 --> 00:07:40,697
+lesson, even the most secret networks in the
+
+199
+00:07:40,548 --> 00:07:41,539
+world are still networks.
+
+200
+00:07:41,694 --> 00:07:43,690
+They run on software, they get updated, and
+
+201
+00:07:43,540 --> 00:07:44,697
+updates sometimes fail.
+
+202
+00:07:45,399 --> 00:07:47,794
+That is the uncomfortable thread running through this
+
+203
+00:07:47,644 --> 00:07:50,880
+whole week. Almost every official explanation involves a
+
+204
+00:07:50,730 --> 00:07:53,944
+change. An upgrade, a patch, a new router,
+
+205
+00:07:54,122 --> 00:07:55,113
+a new software release.
+
+206
+00:07:55,689 --> 00:07:57,404
+Systems broke while people were trying to improve
+
+207
+00:07:57,254 --> 00:08:00,549
+them. Chris Kreps, the former director of the
+
+208
+00:08:00,399 --> 00:08:03,894
+Cybersecurity and Infrastructure Security Agency, made that point
+
+209
+00:08:03,744 --> 00:08:04,384
+on an end.
+
+210
+00:08:04,608 --> 00:08:06,442
+Anytime you push a patch or roll out
+
+211
+00:08:06,293 --> 00:08:08,663
+an update, he said, it can destabilize the
+
+212
+00:08:08,514 --> 00:08:12,134
+system. Krebs said organizations are now finding and
+
+213
+00:08:11,985 --> 00:08:14,496
+patching software flaws at a much faster pace
+
+214
+00:08:14,346 --> 00:08:16,787
+than before, partly with the help of artificial
+
+215
+00:08:16,637 --> 00:08:20,634
+intelligence. Moving that fast, he argued, means some
+
+216
+00:08:20,485 --> 00:08:21,546
+services will stumble.
+
+217
+00:08:21,935 --> 00:08:23,908
+He said he expects more disruptions in the
+
+218
+00:08:23,759 --> 00:08:26,447
+coming months. He also pointed to age.
+
+219
+00:08:27,045 --> 00:08:29,205
+During the fey work, he noted, decades -old
+
+220
+00:08:29,055 --> 00:08:31,730
+equipment was being connected to modern fiber, and
+
+221
+00:08:31,581 --> 00:08:33,367
+the old and new technology did not get
+
+222
+00:08:33,217 --> 00:08:36,348
+along. Secretary Duffy has said the air traffic
+
+223
+00:08:36,198 --> 00:08:37,846
+system was neglected for decades.
+
+224
+00:08:38,643 --> 00:08:41,294
+The administration has asked Congress for $50 .1
+
+225
+00:08:41,144 --> 00:08:43,797
+billion to modernize the air traffic system and
+
+226
+00:08:43,647 --> 00:08:46,438
+improve airports. 10 .1 billion of that would
+
+227
+00:08:46,288 --> 00:08:48,263
+go to the air traffic control system itself.
+
+228
+00:08:49,000 --> 00:08:51,757
+Itself. There is also a question of people.
+
+229
+00:08:52,261 --> 00:08:56,106
+The Cybersecurity and Infrastructure Security Agency, the Federal
+
+230
+00:08:55,956 --> 00:08:59,870
+Government's Lead Civilian Cyber Defense Agency, lost around
+
+231
+00:08:59,721 --> 00:09:03,355
+1 ,000 employees in 2025, according to Axios.
+
+232
+00:09:04,081 --> 00:09:05,891
+That was close to a third of its
+
+233
+00:09:05,741 --> 00:09:09,177
+workforce. The agency announced plans this year to
+
+234
+00:09:09,028 --> 00:09:10,837
+hire more than 300 people.
+
+235
+00:09:11,611 --> 00:09:13,865
+Credge told Kennan that most of this week's
+
+236
+00:09:13,716 --> 00:09:15,689
+failures would have happened even with a fully
+
+237
+00:09:15,539 --> 00:09:18,168
+staffed agency because the patches were pushed by
+
+238
+00:09:18,018 --> 00:09:19,266
+private companies themselves.
+
+239
+00:09:20,018 --> 00:09:21,524
+So, where does this leave us?
+
+240
+00:09:21,912 --> 00:09:24,119
+Let's separate what is confirmed from what is
+
+241
+00:09:23,969 --> 00:09:27,871
+not. Confirmed, the ENSAW's internal network suffered a
+
+242
+00:09:27,721 --> 00:09:29,018
+disruption on Tuesday.
+
+243
+00:09:29,570 --> 00:09:31,894
+The agency says it happened during scheduled maintenance,
+
+244
+00:09:32,187 --> 00:09:33,788
+and that mission critical work continued.
+
+245
+00:09:34,153 --> 00:09:36,125
+Officials say they have seen no evidence of
+
+246
+00:09:35,975 --> 00:09:36,780
+a cyber attack.
+
+247
+00:09:37,485 --> 00:09:40,019
+Also confirmed, the flight ground stop has been
+
+248
+00:09:39,870 --> 00:09:41,562
+tied to a router during an upgrade.
+
+249
+00:09:41,927 --> 00:09:44,649
+Microsoft says it saw no malicious activity, Chase
+
+250
+00:09:44,499 --> 00:09:46,285
+pointed to its own software release.
+
+251
+00:09:47,013 --> 00:09:49,991
+reported but not independently confirmed, the code gray
+
+252
+00:09:49,841 --> 00:09:52,353
+schedule, work moving to other sites, the Phi
+
+253
+00:09:52,203 --> 00:09:54,716
+by System staying online, and the patching detail
+
+254
+00:09:54,566 --> 00:09:56,072
+in the Wall Street Journal's account.
+
+255
+00:09:56,822 --> 00:09:59,451
+and still unknown how long the ENSA network
+
+256
+00:09:59,301 --> 00:10:02,256
+was down, exactly which update caused it, why
+
+257
+00:10:02,106 --> 00:10:04,735
+the Fae Router failed, and what Microsoft's final
+
+258
+00:10:04,585 --> 00:10:06,886
+report will say, nobody has shown that these
+
+259
+00:10:06,736 --> 00:10:07,610
+events are connected.
+
+260
+00:10:08,361 --> 00:10:10,405
+Lawmakers are already asking questions.
+
+261
+00:10:10,700 --> 00:10:13,399
+Senate Democrats wrote to Secretary Duffy that identifying
+
+262
+00:10:13,249 --> 00:10:15,643
+the device that failed does not establish why
+
+263
+00:10:15,493 --> 00:10:17,607
+it failed. That sentence could apply to the
+
+264
+00:10:17,457 --> 00:10:20,424
+whole week. For now, the most likely explanation,
+
+265
+00:10:20,907 --> 00:10:22,879
+according to every official on the record, is
+
+266
+00:10:22,730 --> 00:10:23,605
+not a foreign hacker.
+
+267
+00:10:23,828 --> 00:10:25,966
+It is the risky, unglamorous work of updating
+
+268
+00:10:25,817 --> 00:10:27,322
+old systems while they are still running.
+
+269
+00:10:28,049 --> 00:10:30,257
+that may be reassuring, it may also be
+
+270
+00:10:30,107 --> 00:10:30,935
+the bigger warning.
+
+271
+00:10:31,639 --> 00:10:33,963
+If routine maintenance can disrupt the ENS's own
+
+272
+00:10:33,813 --> 00:10:36,395
+network even briefly, the question is not only
+
+273
+00:10:36,245 --> 00:10:38,476
+who might attack these systems, but how well
+
+274
+00:10:38,326 --> 00:10:39,411
+they hold up on their own.
+
+275
+00:10:40,139 --> 00:10:41,831
+Do you think the failures this week are
+
+276
+00:10:41,682 --> 00:10:43,281
+a coincidence or a warning?
+
+277
+00:10:43,436 --> 00:10:44,310
+Tell us in the comments.
+
+278
+00:10:45,038 --> 00:10:47,057
+We will keep following the story as the
+
+279
+00:10:46,908 --> 00:10:50,192
+investigations continue. All sources for this report are
+
+280
+00:10:50,042 --> 00:10:50,939
+linked in the description.
+

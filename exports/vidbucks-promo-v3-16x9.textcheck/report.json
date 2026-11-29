@@ -1,0 +1,1717 @@
+{
+ "video": "../exports/vidbucks-promo-v3-16x9.mp4",
+ "samples": 60,
+ "every": 0.5,
+ "fails": 0,
+ "warns": 13,
+ "issues": [
+  {
+   "sev": "OK",
+   "kind": "CONTRAST",
+   "text": "DON'T LOOK BACK!",
+   "start": 0.25,
+   "end": 0.25,
+   "box": [
+    0.292,
+    0.815,
+    0.387,
+    0.137
+   ],
+   "why": "contrast 2.6:1 (needs 3:1, ideally 4.5:1) (allowed: --ignore)"
+  },
+  {
+   "sev": "OK",
+   "kind": "CUT",
+   "text": "01 / 08 • films made with this package",
+   "start": 0.25,
+   "end": 0.25,
+   "box": [
+    -0.0,
+    0.02,
+    0.321,
+    0.041
+   ],
+   "why": "text touches the frame edge (allowed: --ignore)"
+  },
+  {
+   "sev": "OK",
+   "kind": "CUT",
+   "text": "NIGHT O",
+   "start": 0.25,
+   "end": 0.25,
+   "box": [
+    0.939,
+    0.361,
+    0.059,
+    0.037
+   ],
+   "why": "text touches the frame edge (allowed: --ignore)"
+  },
+  {
+   "sev": "OK",
+   "kind": "CONTRAST",
+   "text": "DÜŞÜKR",
+   "start": 0.75,
+   "end": 0.75,
+   "box": [
+    0.144,
+    0.233,
+    0.056,
+    0.042
+   ],
+   "why": "contrast 1.8:1 (needs 3:1, ideally 4.5:1) (allowed: --ignore)"
+  },
+  {
+   "sev": "OK",
+   "kind": "CUT",
+   "text": "3 / 08 • films made with this package",
+   "start": 0.75,
+   "end": 0.75,
+   "box": [
+    -0.0,
+    0.024,
+    0.318,
+    0.048
+   ],
+   "why": "text touches the frame edge (allowed: --ignore)"
+  },
+  {
+   "sev": "OK",
+   "kind": "CONTRAST",
+   "text": "3 / 08 • films made with this package",
+   "start": 0.75,
+   "end": 0.75,
+   "box": [
+    -0.0,
+    0.024,
+    0.318,
+    0.048
+   ],
+   "why": "contrast 2.2:1 (needs 3:1, ideally 4.5:1) (allowed: --ignore)"
+  },
+  {
+   "sev": "OK",
+   "kind": "CONTRAST",
+   "text": "YÜKSEK",
+   "start": 0.75,
+   "end": 0.75,
+   "box": [
+    0.827,
+    0.206,
+    0.066,
+    0.036
+   ],
+   "why": "contrast 1.8:1 (needs 3:1, ideally 4.5:1) (allowed: --ignore)"
+  },
+  {
+   "sev": "OK",
+   "kind": "CUT",
+   "text": "05 / 08 • films made with this package",
+   "start": 1.25,
+   "end": 1.25,
+   "box": [
+    -0.0,
+    0.021,
+    0.321,
+    0.037
+   ],
+   "why": "text touches the frame edge (allowed: --ignore)"
+  },
+  {
+   "sev": "OK",
+   "kind": "SAFE",
+   "text": "07 / 08 • films made with this package",
+   "start": 1.75,
+   "end": 1.75,
+   "box": [
+    0.005,
+    0.005,
+    0.324,
+    0.036
+   ],
+   "why": "outside the 4 % title-safe margin (allowed: --ignore)"
+  },
+  {
+   "sev": "WARN",
+   "kind": "SAFE",
+   "text": "01",
+   "start": 4.25,
+   "end": 4.25,
+   "box": [
+    0.025,
+    0.922,
+    0.019,
+    0.025
+   ],
+   "why": "outside the 4 % title-safe margin"
+  },
+  {
+   "sev": "WARN",
+   "kind": "CONTRAST",
+   "text": "01",
+   "start": 4.25,
+   "end": 4.25,
+   "box": [
+    0.025,
+    0.922,
+    0.019,
+    0.025
+   ],
+   "why": "contrast 2.2:1 (needs 3:1, ideally 4.5:1)"
+  },
+  {
+   "sev": "WARN",
+   "kind": "SAFE",
+   "text": "02",
+   "start": 4.75,
+   "end": 4.75,
+   "box": [
+    0.014,
+    0.931,
+    0.022,
+    0.031
+   ],
+   "why": "outside the 4 % title-safe margin"
+  },
+  {
+   "sev": "WARN",
+   "kind": "SAFE",
+   "text": "04",
+   "start": 5.25,
+   "end": 5.75,
+   "box": [
+    0.025,
+    0.922,
+    0.019,
+    0.025
+   ],
+   "why": "outside the 4 % title-safe margin"
+  },
+  {
+   "sev": "WARN",
+   "kind": "CONTRAST",
+   "text": "04",
+   "start": 5.25,
+   "end": 5.75,
+   "box": [
+    0.025,
+    0.922,
+    0.019,
+    0.025
+   ],
+   "why": "contrast 2.1:1 (needs 3:1, ideally 4.5:1)"
+  },
+  {
+   "sev": "WARN",
+   "kind": "SAFE",
+   "text": "05",
+   "start": 5.75,
+   "end": 5.75,
+   "box": [
+    0.025,
+    0.208,
+    0.019,
+    0.025
+   ],
+   "why": "outside the 4 % title-safe margin"
+  },
+  {
+   "sev": "WARN",
+   "kind": "CONTRAST",
+   "text": "BUILD",
+   "start": 5.75,
+   "end": 5.75,
+   "box": [
+    0.211,
+    0.376,
+    0.596,
+    0.24
+   ],
+   "why": "contrast 2.9:1 (needs 3:1, ideally 4.5:1)"
+  },
+  {
+   "sev": "WARN",
+   "kind": "SAFE",
+   "text": "06",
+   "start": 6.25,
+   "end": 6.25,
+   "box": [
+    0.023,
+    0.919,
+    0.023,
+    0.033
+   ],
+   "why": "outside the 4 % title-safe margin"
+  },
+  {
+   "sev": "WARN",
+   "kind": "SAFE",
+   "text": "07",
+   "start": 6.75,
+   "end": 6.75,
+   "box": [
+    0.023,
+    0.922,
+    0.02,
+    0.028
+   ],
+   "why": "outside the 4 % title-safe margin"
+  },
+  {
+   "sev": "WARN",
+   "kind": "CONTRAST",
+   "text": "MEASURED, NOT GUESSED",
+   "start": 8.75,
+   "end": 8.75,
+   "box": [
+    0.25,
+    0.856,
+    0.498,
+    0.067
+   ],
+   "why": "contrast 1.6:1 (needs 3:1, ideally 4.5:1) (under 1 s: probably an entrance/exit; look)"
+  },
+  {
+   "sev": "WARN",
+   "kind": "CUT",
+   "text": "1-15.9",
+   "start": 9.25,
+   "end": 9.25,
+   "box": [
+    -0.001,
+    0.051,
+    0.175,
+    0.093
+   ],
+   "why": "text touches the frame edge (under 1 s: probably an entrance/exit; look)"
+  },
+  {
+   "sev": "OK",
+   "kind": "SAFE",
+   "text": "SLEEP IS A SUPERPOWER",
+   "start": 10.25,
+   "end": 10.25,
+   "box": [
+    0.016,
+    0.95,
+    0.15,
+    0.028
+   ],
+   "why": "outside the 4 % title-safe margin (allowed: --ignore)"
+  },
+  {
+   "sev": "OK",
+   "kind": "SAFE",
+   "text": "01 Animated story",
+   "start": 10.25,
+   "end": 10.25,
+   "box": [
+    0.03,
+    0.906,
+    0.256,
+    0.05
+   ],
+   "why": "outside the 4 % title-safe margin (allowed: --ignore)"
+  },
+  {
+   "sev": "OK",
+   "kind": "SAFE",
+   "text": "MERIDIAN LINE • NIGHT SERVICE",
+   "start": 10.25,
+   "end": 10.25,
+   "box": [
+    0.37,
+    0.95,
+    0.194,
+    0.025
+   ],
+   "why": "outside the 4 % title-safe margin (allowed: --ignore)"
+  },
+  {
+   "sev": "OK",
+   "kind": "CONTRAST",
+   "text": "MERIDIAN LINE • NIGHT SERVICE",
+   "start": 10.25,
+   "end": 10.25,
+   "box": [
+    0.37,
+    0.95,
+    0.194,
+    0.025
+   ],
+   "why": "contrast 2.5:1 (needs 3:1, ideally 4.5:1) (allowed: --ignore)"
+  },
+  {
+   "sev": "OK",
+   "kind": "SAFE",
+   "text": "REAL RENDERS NO STOCK",
+   "start": 10.25,
+   "end": 10.25,
+   "box": [
+    0.786,
+    0.922,
+    0.189,
+    0.025
+   ],
+   "why": "outside the 4 % title-safe margin (allowed: --ignore)"
+  },
+  {
+   "sev": "OK",
+   "kind": "CONTRAST",
+   "text": "WHOOSH",
+   "start": 10.25,
+   "end": 10.25,
+   "box": [
+    0.733,
+    0.591,
+    0.149,
+    0.095
+   ],
+   "why": "contrast 2.9:1 (needs 3:1, ideally 4.5:1) (allowed: --ignore)"
+  },
+  {
+   "sev": "OK",
+   "kind": "SAFE",
+   "text": "02",
+   "start": 10.75,
+   "end": 10.75,
+   "box": [
+    0.031,
+    0.919,
+    0.02,
+    0.025
+   ],
+   "why": "outside the 4 % title-safe margin (allowed: --ignore)"
+  },
+  {
+   "sev": "OK",
+   "kind": "SAFE",
+   "text": "REAL RENDERS • NO STOCK",
+   "start": 10.75,
+   "end": 11.75,
+   "box": [
+    0.786,
+    0.922,
+    0.189,
+    0.025
+   ],
+   "why": "outside the 4 % title-safe margin (allowed: --ignore)"
+  },
+  {
+   "sev": "OK",
+   "kind": "CUT",
+   "text": "13.000 km",
+   "start": 10.75,
+   "end": 10.75,
+   "box": [
+    -0.001,
+    0.497,
+    1.001,
+    0.324
+   ],
+   "why": "text touches the frame edge (allowed: --ignore)"
+  },
+  {
+   "sev": "OK",
+   "kind": "GARBLED",
+   "text": "KİLOMETRE, TEK SEFERDE",
+   "start": 10.75,
+   "end": 10.75,
+   "box": [
+    0.339,
+    0.383,
+    0.33,
+    0.047
+   ],
+   "why": "reads as non-words: overlapping or broken text? (allowed: --ignore)"
+  },
+  {
+   "sev": "OK",
+   "kind": "GARBLED",
+   "text": "On üç bin kilometreden fazla, tek seferde.",
+   "start": 10.75,
+   "end": 10.75,
+   "box": [
+    0.242,
+    0.051,
+    0.525,
+    0.053
+   ],
+   "why": "reads as non-words: overlapping or broken text? (allowed: --ignore)"
+  },
+  {
+   "sev": "OK",
+   "kind": "SAFE",
+   "text": "03",
+   "start": 11.25,
+   "end": 11.25,
+   "box": [
+    0.031,
+    0.919,
+    0.019,
+    0.025
+   ],
+   "why": "outside the 4 % title-safe margin (allowed: --ignore)"
+  },
+  {
+   "sev": "OK",
+   "kind": "SAFE",
+   "text": "KULE, XUZYIL)",
+   "start": 11.25,
+   "end": 11.25,
+   "box": [
+    0.028,
+    0.041,
+    0.193,
+    0.05
+   ],
+   "why": "outside the 4 % title-safe margin (allowed: --ignore)"
+  },
+  {
+   "sev": "OK",
+   "kind": "CONTRAST",
+   "text": "KULE, XUZYIL)",
+   "start": 11.25,
+   "end": 11.25,
+   "box": [
+    0.028,
+    0.041,
+    0.193,
+    0.05
+   ],
+   "why": "contrast 1.4:1 (needs 3:1, ideally 4.5:1) (allowed: --ignore)"
+  },
+  {
+   "sev": "OK",
+   "kind": "CUT",
+   "text": "BAQ",
+   "start": 11.25,
+   "end": 11.25,
+   "box": [
+    0.983,
+    0.975,
+    0.016,
+    0.014
+   ],
+   "why": "text touches the frame edge (allowed: --ignore)"
+  },
+  {
+   "sev": "OK",
+   "kind": "CONTRAST",
+   "text": "BAQ",
+   "start": 11.25,
+   "end": 11.25,
+   "box": [
+    0.983,
+    0.975,
+    0.016,
+    0.014
+   ],
+   "why": "contrast 1.7:1 (needs 3:1, ideally 4.5:1) (allowed: --ignore)"
+  },
+  {
+   "sev": "OK",
+   "kind": "CUT",
+   "text": "THE",
+   "start": 11.25,
+   "end": 11.25,
+   "box": [
+    0.981,
+    0.958,
+    0.017,
+    0.017
+   ],
+   "why": "text touches the frame edge (allowed: --ignore)"
+  },
+  {
+   "sev": "OK",
+   "kind": "CONTRAST",
+   "text": "THE",
+   "start": 11.25,
+   "end": 11.25,
+   "box": [
+    0.981,
+    0.958,
+    0.017,
+    0.017
+   ],
+   "why": "contrast 1.8:1 (needs 3:1, ideally 4.5:1) (allowed: --ignore)"
+  },
+  {
+   "sev": "OK",
+   "kind": "SAFE",
+   "text": "ERI",
+   "start": 11.25,
+   "end": 11.25,
+   "box": [
+    0.78,
+    0.792,
+    0.214,
+    0.086
+   ],
+   "why": "outside the 4 % title-safe margin (allowed: --ignore)"
+  },
+  {
+   "sev": "OK",
+   "kind": "CONTRAST",
+   "text": "ERI",
+   "start": 11.25,
+   "end": 11.25,
+   "box": [
+    0.78,
+    0.792,
+    0.214,
+    0.086
+   ],
+   "why": "contrast 1.4:1 (needs 3:1, ideally 4.5:1) (allowed: --ignore)"
+  },
+  {
+   "sev": "OK",
+   "kind": "CUT",
+   "text": "MOVE",
+   "start": 11.25,
+   "end": 11.25,
+   "box": [
+    0.78,
+    0.661,
+    0.219,
+    0.108
+   ],
+   "why": "text touches the frame edge (allowed: --ignore)"
+  },
+  {
+   "sev": "OK",
+   "kind": "CONTRAST",
+   "text": "MOVE",
+   "start": 11.25,
+   "end": 11.25,
+   "box": [
+    0.78,
+    0.661,
+    0.219,
+    0.108
+   ],
+   "why": "contrast 1.3:1 (needs 3:1, ideally 4.5:1) (allowed: --ignore)"
+  },
+  {
+   "sev": "OK",
+   "kind": "SAFE",
+   "text": "05",
+   "start": 11.75,
+   "end": 11.75,
+   "box": [
+    0.031,
+    0.919,
+    0.02,
+    0.025
+   ],
+   "why": "outside the 4 % title-safe margin (allowed: --ignore)"
+  },
+  {
+   "sev": "OK",
+   "kind": "SAFE",
+   "text": "06",
+   "start": 12.25,
+   "end": 12.25,
+   "box": [
+    0.028,
+    0.922,
+    0.02,
+    0.025
+   ],
+   "why": "outside the 4 % title-safe margin (allowed: --ignore)"
+  },
+  {
+   "sev": "OK",
+   "kind": "SAFE",
+   "text": "STOCK",
+   "start": 12.25,
+   "end": 12.25,
+   "box": [
+    0.928,
+    0.925,
+    0.05,
+    0.025
+   ],
+   "why": "outside the 4 % title-safe margin (allowed: --ignore)"
+  },
+  {
+   "sev": "OK",
+   "kind": "SAFE",
+   "text": "Gece üçte koridorda nedensiz bir yarış.",
+   "start": 12.25,
+   "end": 12.25,
+   "box": [
+    0.28,
+    0.039,
+    0.448,
+    0.047
+   ],
+   "why": "outside the 4 % title-safe margin (allowed: --ignore)"
+  },
+  {
+   "sev": "OK",
+   "kind": "GARBLED",
+   "text": "Gece üçte koridorda nedensiz bir yarış.",
+   "start": 12.25,
+   "end": 12.25,
+   "box": [
+    0.28,
+    0.039,
+    0.448,
+    0.047
+   ],
+   "why": "reads as non-words: overlapping or broken text? (allowed: --ignore)"
+  },
+  {
+   "sev": "OK",
+   "kind": "SAFE",
+   "text": "07",
+   "start": 12.75,
+   "end": 12.75,
+   "box": [
+    0.031,
+    0.919,
+    0.02,
+    0.025
+   ],
+   "why": "outside the 4 % title-safe margin (allowed: --ignore)"
+  },
+  {
+   "sev": "OK",
+   "kind": "SAFE",
+   "text": "• NO STOCK",
+   "start": 12.75,
+   "end": 12.75,
+   "box": [
+    0.891,
+    0.925,
+    0.086,
+    0.022
+   ],
+   "why": "outside the 4 % title-safe margin (allowed: --ignore)"
+  },
+  {
+   "sev": "OK",
+   "kind": "CONTRAST",
+   "text": "Kalp ritmi",
+   "start": 12.75,
+   "end": 12.75,
+   "box": [
+    0.734,
+    0.769,
+    0.157,
+    0.056
+   ],
+   "why": "contrast 2.9:1 (needs 3:1, ideally 4.5:1) (allowed: --ignore)"
+  },
+  {
+   "sev": "OK",
+   "kind": "SAFE",
+   "text": "Kalp ritmi, uyku ve oksijen",
+   "start": 12.75,
+   "end": 12.75,
+   "box": [
+    0.275,
+    0.031,
+    0.298,
+    0.053
+   ],
+   "why": "outside the 4 % title-safe margin (allowed: --ignore)"
+  },
+  {
+   "sev": "OK",
+   "kind": "GARBLED",
+   "text": "Kalp ritmi, uyku ve oksijen",
+   "start": 12.75,
+   "end": 12.75,
+   "box": [
+    0.275,
+    0.031,
+    0.298,
+    0.053
+   ],
+   "why": "reads as non-words: overlapping or broken text? (allowed: --ignore)"
+  },
+  {
+   "sev": "OK",
+   "kind": "SAFE",
+   "text": "9:16 too.",
+   "start": 13.25,
+   "end": 13.75,
+   "box": [
+    0.43,
+    0.913,
+    0.144,
+    0.052
+   ],
+   "why": "outside the 4 % title-safe margin (allowed: --ignore)"
+  },
+  {
+   "sev": "OK",
+   "kind": "SAFE",
+   "text": "you.",
+   "start": 13.25,
+   "end": 13.25,
+   "box": [
+    0.663,
+    0.033,
+    0.069,
+    0.044
+   ],
+   "why": "outside the 4 % title-safe margin (allowed: --ignore)"
+  },
+  {
+   "sev": "OK",
+   "kind": "CONTRAST",
+   "text": "typing",
+   "start": 13.75,
+   "end": 13.75,
+   "box": [
+    0.139,
+    0.783,
+    0.022,
+    0.014
+   ],
+   "why": "contrast 2.3:1 (needs 3:1, ideally 4.5:1) (allowed: --ignore)"
+  },
+  {
+   "sev": "OK",
+   "kind": "SAFE",
+   "text": "08",
+   "start": 14.25,
+   "end": 14.25,
+   "box": [
+    0.031,
+    0.919,
+    0.02,
+    0.025
+   ],
+   "why": "outside the 4 % title-safe margin (allowed: --ignore)"
+  },
+  {
+   "sev": "OK",
+   "kind": "SAFE",
+   "text": "Science short",
+   "start": 14.25,
+   "end": 14.25,
+   "box": [
+    0.067,
+    0.914,
+    0.2,
+    0.047
+   ],
+   "why": "outside the 4 % title-safe margin (allowed: --ignore)"
+  },
+  {
+   "sev": "OK",
+   "kind": "SAFE",
+   "text": "ALTIGEN",
+   "start": 14.25,
+   "end": 14.25,
+   "box": [
+    0.545,
+    0.913,
+    0.156,
+    0.052
+   ],
+   "why": "outside the 4 % title-safe margin (allowed: --ignore)"
+  },
+  {
+   "sev": "OK",
+   "kind": "SAFE",
+   "text": "REAL RENDERS • NO STOCK",
+   "start": 14.25,
+   "end": 14.75,
+   "box": [
+    0.786,
+    0.922,
+    0.191,
+    0.025
+   ],
+   "why": "outside the 4 % title-safe margin (allowed: --ignore)"
+  },
+  {
+   "sev": "OK",
+   "kind": "GARBLED",
+   "text": "DAİRELER YAN YANA GELİNCE ARALARINDA",
+   "start": 14.25,
+   "end": 14.25,
+   "box": [
+    0.172,
+    0.053,
+    0.486,
+    0.044
+   ],
+   "why": "reads as non-words: overlapping or broken text? (allowed: --ignore)"
+  },
+  {
+   "sev": "OK",
+   "kind": "SAFE",
+   "text": "'Ucon guide",
+   "start": 14.75,
+   "end": 14.75,
+   "box": [
+    0.028,
+    0.885,
+    0.19,
+    0.071
+   ],
+   "why": "outside the 4 % title-safe margin (allowed: --ignore)"
+  },
+  {
+   "sev": "OK",
+   "kind": "CONTRAST",
+   "text": "REAL RENDERS • NO STOCK",
+   "start": 14.75,
+   "end": 14.75,
+   "box": [
+    0.788,
+    0.925,
+    0.188,
+    0.022
+   ],
+   "why": "contrast 2.9:1 (needs 3:1, ideally 4.5:1) (allowed: --ignore)"
+  },
+  {
+   "sev": "OK",
+   "kind": "SAFE",
+   "text": "ÇANTANIZDA EN AZ ÜÇ GÜNLÜK SU OLSUN.",
+   "start": 14.75,
+   "end": 14.75,
+   "box": [
+    0.019,
+    0.021,
+    0.539,
+    0.065
+   ],
+   "why": "outside the 4 % title-safe margin (allowed: --ignore)"
+  },
+  {
+   "sev": "OK",
+   "kind": "GARBLED",
+   "text": "ÇANTANIZDA EN AZ ÜÇ GÜNLÜK SU OLSUN.",
+   "start": 14.75,
+   "end": 14.75,
+   "box": [
+    0.019,
+    0.021,
+    0.539,
+    0.065
+   ],
+   "why": "reads as non-words: overlapping or broken text? (allowed: --ignore)"
+  },
+  {
+   "sev": "OK",
+   "kind": "SAFE",
+   "text": "10",
+   "start": 15.25,
+   "end": 15.25,
+   "box": [
+    0.031,
+    0.917,
+    0.022,
+    0.031
+   ],
+   "why": "outside the 4 % title-safe margin (allowed: --ignore)"
+  },
+  {
+   "sev": "OK",
+   "kind": "SAFE",
+   "text": "NO STOCK",
+   "start": 15.25,
+   "end": 15.25,
+   "box": [
+    0.886,
+    0.919,
+    0.089,
+    0.025
+   ],
+   "why": "outside the 4 % title-safe margin (allowed: --ignore)"
+  },
+  {
+   "sev": "OK",
+   "kind": "SAFE",
+   "text": "VARŞOVA",
+   "start": 15.25,
+   "end": 15.25,
+   "box": [
+    0.856,
+    0.641,
+    0.106,
+    0.051
+   ],
+   "why": "outside the 4 % title-safe margin (allowed: --ignore)"
+  },
+  {
+   "sev": "OK",
+   "kind": "SAFE",
+   "text": "VARŞOVADA DOĞDU, OKUMAK İÇİN",
+   "start": 15.25,
+   "end": 15.25,
+   "box": [
+    0.039,
+    0.036,
+    0.413,
+    0.053
+   ],
+   "why": "outside the 4 % title-safe margin (allowed: --ignore)"
+  },
+  {
+   "sev": "OK",
+   "kind": "GARBLED",
+   "text": "VARŞOVADA DOĞDU, OKUMAK İÇİN",
+   "start": 15.25,
+   "end": 15.25,
+   "box": [
+    0.039,
+    0.036,
+    0.413,
+    0.053
+   ],
+   "why": "reads as non-words: overlapping or broken text? (allowed: --ignore)"
+  },
+  {
+   "sev": "OK",
+   "kind": "SAFE",
+   "text": "13",
+   "start": 16.25,
+   "end": 16.25,
+   "box": [
+    0.03,
+    0.917,
+    0.023,
+    0.031
+   ],
+   "why": "outside the 4 % title-safe margin (allowed: --ignore)"
+  },
+  {
+   "sev": "OK",
+   "kind": "CONTRAST",
+   "text": "13",
+   "start": 16.25,
+   "end": 16.25,
+   "box": [
+    0.03,
+    0.917,
+    0.023,
+    0.031
+   ],
+   "why": "contrast 2.7:1 (needs 3:1, ideally 4.5:1) (allowed: --ignore)"
+  },
+  {
+   "sev": "OK",
+   "kind": "SAFE",
+   "text": "KUTU",
+   "start": 16.25,
+   "end": 16.25,
+   "box": [
+    0.541,
+    0.908,
+    0.102,
+    0.056
+   ],
+   "why": "outside the 4 % title-safe margin (allowed: --ignore)"
+  },
+  {
+   "sev": "OK",
+   "kind": "SAFE",
+   "text": "REAL RENDERS • NO STOCK",
+   "start": 16.25,
+   "end": 16.75,
+   "box": [
+    0.784,
+    0.922,
+    0.191,
+    0.025
+   ],
+   "why": "outside the 4 % title-safe margin (allowed: --ignore)"
+  },
+  {
+   "sev": "OK",
+   "kind": "GARBLED",
+   "text": "Akşam: ona aldığım pahalı yatak",
+   "start": 16.25,
+   "end": 16.25,
+   "box": [
+    0.142,
+    0.042,
+    0.364,
+    0.047
+   ],
+   "why": "reads as non-words: overlapping or broken text? (allowed: --ignore)"
+  },
+  {
+   "sev": "OK",
+   "kind": "SAFE",
+   "text": "14",
+   "start": 16.75,
+   "end": 16.75,
+   "box": [
+    0.03,
+    0.919,
+    0.023,
+    0.025
+   ],
+   "why": "outside the 4 % title-safe margin (allowed: --ignore)"
+  },
+  {
+   "sev": "OK",
+   "kind": "CONTRAST",
+   "text": "67 M",
+   "start": 16.75,
+   "end": 16.75,
+   "box": [
+    0.339,
+    0.558,
+    0.32,
+    0.239
+   ],
+   "why": "contrast 2.1:1 (needs 3:1, ideally 4.5:1) (allowed: --ignore)"
+  },
+  {
+   "sev": "OK",
+   "kind": "SAFE",
+   "text": "ŞEHRİN",
+   "start": 16.75,
+   "end": 16.75,
+   "box": [
+    0.025,
+    0.039,
+    0.186,
+    0.15
+   ],
+   "why": "outside the 4 % title-safe margin (allowed: --ignore)"
+  },
+  {
+   "sev": "OK",
+   "kind": "SAFE",
+   "text": "One package. Every format.",
+   "start": 17.25,
+   "end": 18.25,
+   "box": [
+    0.294,
+    0.917,
+    0.416,
+    0.047
+   ],
+   "why": "outside the 4 % title-safe margin (allowed: --ignore)"
+  },
+  {
+   "sev": "OK",
+   "kind": "CONTRAST",
+   "text": "Chat atory",
+   "start": 17.25,
+   "end": 17.25,
+   "box": [
+    0.425,
+    0.662,
+    0.032,
+    0.026
+   ],
+   "why": "contrast 2.2:1 (needs 3:1, ideally 4.5:1) (allowed: --ignore)"
+  },
+  {
+   "sev": "OK",
+   "kind": "CONTRAST",
+   "text": "Every city starts with a single house.",
+   "start": 17.25,
+   "end": 17.25,
+   "box": [
+    0.13,
+    0.586,
+    0.117,
+    0.019
+   ],
+   "why": "contrast 2.8:1 (needs 3:1, ideally 4.5:1) (allowed: --ignore)"
+  },
+  {
+   "sev": "OK",
+   "kind": "CONTRAST",
+   "text": "Barely. What happened?",
+   "start": 17.75,
+   "end": 17.75,
+   "box": [
+    0.409,
+    0.797,
+    0.058,
+    0.017
+   ],
+   "why": "contrast 2.6:1 (needs 3:1, ideally 4.5:1) (allowed: --ignore)"
+  },
+  {
+   "sev": "OK",
+   "kind": "CONTRAST",
+   "text": "YOU",
+   "start": 17.75,
+   "end": 17.75,
+   "box": [
+    0.487,
+    0.736,
+    0.014,
+    0.014
+   ],
+   "why": "contrast 1.8:1 (needs 3:1, ideally 4.5:1) (allowed: --ignore)"
+  },
+  {
+   "sev": "OK",
+   "kind": "SAFE",
+   "text": "Cut paper",
+   "start": 17.75,
+   "end": 18.75,
+   "box": [
+    0.039,
+    0.605,
+    0.056,
+    0.026
+   ],
+   "why": "outside the 4 % title-safe margin (allowed: --ignore)"
+  },
+  {
+   "sev": "OK",
+   "kind": "GARBLED",
+   "text": "Losns per year caccon tuces",
+   "start": 17.75,
+   "end": 17.75,
+   "box": [
+    0.692,
+    0.809,
+    0.082,
+    0.014
+   ],
+   "why": "reads as non-words: overlapping or broken text? (allowed: --ignore)"
+  },
+  {
+   "sev": "OK",
+   "kind": "SAFE",
+   "text": "2017",
+   "start": 17.75,
+   "end": 18.75,
+   "box": [
+    0.897,
+    0.585,
+    0.069,
+    0.049
+   ],
+   "why": "outside the 4 % title-safe margin (allowed: --ignore)"
+  },
+  {
+   "sev": "OK",
+   "kind": "SAFE",
+   "text": "•#5",
+   "start": 17.75,
+   "end": 17.75,
+   "box": [
+    0.027,
+    0.431,
+    0.081,
+    0.106
+   ],
+   "why": "outside the 4 % title-safe margin (allowed: --ignore)"
+  },
+  {
+   "sev": "OK",
+   "kind": "SAFE",
+   "text": "Countdown",
+   "start": 17.75,
+   "end": 18.75,
+   "box": [
+    0.034,
+    0.279,
+    0.064,
+    0.02
+   ],
+   "why": "outside the 4 % title-safe margin (allowed: --ignore)"
+  },
+  {
+   "sev": "OK",
+   "kind": "SAFE",
+   "text": ":*4",
+   "start": 18.25,
+   "end": 18.75,
+   "box": [
+    0.019,
+    0.439,
+    0.084,
+    0.097
+   ],
+   "why": "outside the 4 % title-safe margin (allowed: --ignore)"
+  },
+  {
+   "sev": "OK",
+   "kind": "CONTRAST",
+   "text": "3,029",
+   "start": 18.25,
+   "end": 18.25,
+   "box": [
+    0.128,
+    0.742,
+    0.109,
+    0.094
+   ],
+   "why": "contrast 3.0:1 (needs 3:1, ideally 4.5:1) (allowed: --ignore)"
+  },
+  {
+   "sev": "OK",
+   "kind": "CONTRAST",
+   "text": "Barely, What happene",
+   "start": 18.25,
+   "end": 18.25,
+   "box": [
+    0.409,
+    0.806,
+    0.055,
+    0.019
+   ],
+   "why": "contrast 2.8:1 (needs 3:1, ideally 4.5:1) (allowed: --ignore)"
+  },
+  {
+   "sev": "OK",
+   "kind": "CONTRAST",
+   "text": "By 1900 it had grown to 4,500 homes.",
+   "start": 18.25,
+   "end": 20.75,
+   "box": [
+    0.116,
+    0.614,
+    0.12,
+    0.019
+   ],
+   "why": "contrast 2.5:1 (needs 3:1, ideally 4.5:1) (allowed: --ignore)"
+  },
+  {
+   "sev": "OK",
+   "kind": "CONTRAST",
+   "text": "754",
+   "start": 18.25,
+   "end": 18.25,
+   "box": [
+    0.781,
+    0.369,
+    0.102,
+    0.075
+   ],
+   "why": "contrast 1.5:1 (needs 3:1, ideally 4.5:1) (allowed: --ignore)"
+  },
+  {
+   "sev": "OK",
+   "kind": "SAFE",
+   "text": "One package. Every format-",
+   "start": 18.75,
+   "end": 18.75,
+   "box": [
+    0.295,
+    0.914,
+    0.414,
+    0.05
+   ],
+   "why": "outside the 4 % title-safe margin (allowed: --ignore)"
+  },
+  {
+   "sev": "OK",
+   "kind": "CONTRAST",
+   "text": "homes by 1900",
+   "start": 18.75,
+   "end": 18.75,
+   "box": [
+    0.142,
+    0.727,
+    0.061,
+    0.024
+   ],
+   "why": "contrast 2.8:1 (needs 3:1, ideally 4.5:1) (allowed: --ignore)"
+  },
+  {
+   "sev": "OK",
+   "kind": "CONTRAST",
+   "text": "Barely. What haps",
+   "start": 18.75,
+   "end": 18.75,
+   "box": [
+    0.408,
+    0.817,
+    0.044,
+    0.014
+   ],
+   "why": "contrast 2.5:1 (needs 3:1, ideally 4.5:1) (allowed: --ignore)"
+  },
+  {
+   "sev": "OK",
+   "kind": "CONTRAST",
+   "text": "YOU",
+   "start": 18.75,
+   "end": 18.75,
+   "box": [
+    0.489,
+    0.753,
+    0.014,
+    0.011
+   ],
+   "why": "contrast 2.8:1 (needs 3:1, ideally 4.5:1) (allowed: --ignore)"
+  },
+  {
+   "sev": "OK",
+   "kind": "SAFE",
+   "text": "A warm layer",
+   "start": 18.75,
+   "end": 18.75,
+   "box": [
+    0.032,
+    0.361,
+    0.086,
+    0.036
+   ],
+   "why": "outside the 4 % title-safe margin (allowed: --ignore)"
+  },
+  {
+   "sev": "OK",
+   "kind": "SAFE",
+   "text": "Hiltops are colder than the car park.",
+   "start": 18.75,
+   "end": 18.75,
+   "box": [
+    0.029,
+    0.34,
+    0.116,
+    0.024
+   ],
+   "why": "outside the 4 % title-safe margin (allowed: --ignore)"
+  },
+  {
+   "sev": "OK",
+   "kind": "CONTRAST",
+   "text": "By 1900 It had grown to 4,500 homes.",
+   "start": 18.75,
+   "end": 18.75,
+   "box": [
+    0.751,
+    0.216,
+    0.165,
+    0.027
+   ],
+   "why": "contrast 2.3:1 (needs 3:1, ideally 4.5:1) (allowed: --ignore)"
+  },
+  {
+   "sev": "OK",
+   "kind": "SAFE",
+   "text": "One package. Every format.",
+   "start": 19.25,
+   "end": 19.75,
+   "box": [
+    0.294,
+    0.914,
+    0.416,
+    0.05
+   ],
+   "why": "outside the 4 % title-safe margin (allowed: --ignore)"
+  },
+  {
+   "sev": "OK",
+   "kind": "GARBLED",
+   "text": "Louns per year fictional rumbers",
+   "start": 19.25,
+   "end": 19.25,
+   "box": [
+    0.531,
+    0.789,
+    0.086,
+    0.008
+   ],
+   "why": "reads as non-words: overlapping or broken text? (allowed: --ignore)"
+  },
+  {
+   "sev": "OK",
+   "kind": "CUT",
+   "text": "/hiteboard",
+   "start": 19.75,
+   "end": 19.75,
+   "box": [
+    -0.0,
+    0.593,
+    0.063,
+    0.024
+   ],
+   "why": "text touches the frame edge (allowed: --ignore)"
+  },
+  {
+   "sev": "OK",
+   "kind": "GARBLED",
+   "text": "Soace Bustative data (nst ma",
+   "start": 19.75,
+   "end": 19.75,
+   "box": [
+    0.348,
+    0.581,
+    0.067,
+    0.014
+   ],
+   "why": "reads as non-words: overlapping or broken text? (allowed: --ignore)"
+  },
+  {
+   "sev": "OK",
+   "kind": "CONTRAST",
+   "text": "Soace Bustative data (nst ma",
+   "start": 19.75,
+   "end": 19.75,
+   "box": [
+    0.348,
+    0.581,
+    0.067,
+    0.014
+   ],
+   "why": "contrast 2.7:1 (needs 3:1, ideally 4.5:1) (allowed: --ignore)"
+  },
+  {
+   "sev": "OK",
+   "kind": "CONTRAST",
+   "text": "homes by 1900",
+   "start": 19.75,
+   "end": 20.75,
+   "box": [
+    0.823,
+    0.717,
+    0.064,
+    0.025
+   ],
+   "why": "contrast 2.5:1 (needs 3:1, ideally 4.5:1) (allowed: --ignore)"
+  },
+  {
+   "sev": "OK",
+   "kind": "CONTRAST",
+   "text": "Barely. What happened?",
+   "start": 19.75,
+   "end": 19.75,
+   "box": [
+    0.745,
+    0.467,
+    0.067,
+    0.017
+   ],
+   "why": "contrast 2.7:1 (needs 3:1, ideally 4.5:1) (allowed: --ignore)"
+  },
+  {
+   "sev": "OK",
+   "kind": "SAFE",
+   "text": "Look outside. Now.",
+   "start": 19.75,
+   "end": 20.25,
+   "box": [
+    0.833,
+    0.367,
+    0.144,
+    0.031
+   ],
+   "why": "outside the 4 % title-safe margin (allowed: --ignore)"
+  },
+  {
+   "sev": "OK",
+   "kind": "CUT",
+   "text": "iso print",
+   "start": 19.75,
+   "end": 19.75,
+   "box": [
+    -0.0,
+    0.227,
+    0.052,
+    0.026
+   ],
+   "why": "text touches the frame edge (allowed: --ignore)"
+  },
+  {
+   "sev": "OK",
+   "kind": "CUT",
+   "text": "iteboard",
+   "start": 20.25,
+   "end": 20.25,
+   "box": [
+    0.0,
+    0.578,
+    0.052,
+    0.022
+   ],
+   "why": "text touches the frame edge (allowed: --ignore)"
+  },
+  {
+   "sev": "OK",
+   "kind": "SAFE",
+   "text": "One package. Everv format.",
+   "start": 20.25,
+   "end": 20.25,
+   "box": [
+    0.295,
+    0.917,
+    0.413,
+    0.047
+   ],
+   "why": "outside the 4 % title-safe margin (allowed: --ignore)"
+  },
+  {
+   "sev": "OK",
+   "kind": "GARBLED",
+   "text": "Sourcer Buntrove taca (not rest",
+   "start": 20.25,
+   "end": 20.25,
+   "box": [
+    0.345,
+    0.578,
+    0.066,
+    0.014
+   ],
+   "why": "reads as non-words: overlapping or broken text? (allowed: --ignore)"
+  },
+  {
+   "sev": "OK",
+   "kind": "CONTRAST",
+   "text": "Sourcer Buntrove taca (not rest",
+   "start": 20.25,
+   "end": 20.25,
+   "box": [
+    0.345,
+    0.578,
+    0.066,
+    0.014
+   ],
+   "why": "contrast 2.8:1 (needs 3:1, ideally 4.5:1) (allowed: --ignore)"
+  },
+  {
+   "sev": "OK",
+   "kind": "CONTRAST",
+   "text": "Barety. What happened?",
+   "start": 20.25,
+   "end": 20.25,
+   "box": [
+    0.751,
+    0.477,
+    0.066,
+    0.021
+   ],
+   "why": "contrast 2.8:1 (needs 3:1, ideally 4.5:1) (allowed: --ignore)"
+  },
+  {
+   "sev": "OK",
+   "kind": "CUT",
+   "text": "so print",
+   "start": 20.25,
+   "end": 20.25,
+   "box": [
+    0.0,
+    0.203,
+    0.045,
+    0.025
+   ],
+   "why": "text touches the frame edge (allowed: --ignore)"
+  },
+  {
+   "sev": "OK",
+   "kind": "CUT",
+   "text": "board",
+   "start": 20.75,
+   "end": 20.75,
+   "box": [
+    -0.0,
+    0.566,
+    0.041,
+    0.026
+   ],
+   "why": "text touches the frame edge (allowed: --ignore)"
+  },
+  {
+   "sev": "OK",
+   "kind": "SAFE",
+   "text": "One package. Everu fauma*",
+   "start": 20.75,
+   "end": 20.75,
+   "box": [
+    0.295,
+    0.922,
+    0.402,
+    0.044
+   ],
+   "why": "outside the 4 % title-safe margin (allowed: --ignore)"
+  },
+  {
+   "sev": "OK",
+   "kind": "GARBLED",
+   "text": "One package. Everu fauma*",
+   "start": 20.75,
+   "end": 20.75,
+   "box": [
+    0.295,
+    0.922,
+    0.402,
+    0.044
+   ],
+   "why": "reads as non-words: overlapping or broken text? (allowed: --ignore)"
+  },
+  {
+   "sev": "OK",
+   "kind": "CONTRAST",
+   "text": "Source: Ilustratve daca (not 1ead",
+   "start": 20.75,
+   "end": 20.75,
+   "box": [
+    0.342,
+    0.578,
+    0.067,
+    0.014
+   ],
+   "why": "contrast 2.6:1 (needs 3:1, ideally 4.5:1) (allowed: --ignore)"
+  },
+  {
+   "sev": "OK",
+   "kind": "CUT",
+   "text": "Look outside. Now.",
+   "start": 20.75,
+   "end": 20.75,
+   "box": [
+    0.848,
+    0.392,
+    0.15,
+    0.033
+   ],
+   "why": "text touches the frame edge (allowed: --ignore)"
+  },
+  {
+   "sev": "OK",
+   "kind": "CUT",
+   "text": "print",
+   "start": 20.75,
+   "end": 20.75,
+   "box": [
+    -0.0,
+    0.183,
+    0.036,
+    0.028
+   ],
+   "why": "text touches the frame edge (allowed: --ignore)"
+  },
+  {
+   "sev": "WARN",
+   "kind": "CONTRAST",
+   "text": "Vidbucks",
+   "start": 26.25,
+   "end": 26.25,
+   "box": [
+    0.373,
+    0.255,
+    0.252,
+    0.082
+   ],
+   "why": "contrast 1.6:1 (needs 3:1, ideally 4.5:1) (under 1 s: probably an entrance/exit; look)"
+  },
+  {
+   "sev": "WARN",
+   "kind": "CONTRAST",
+   "text": "reference in, original out",
+   "start": 26.75,
+   "end": 26.75,
+   "box": [
+    0.375,
+    0.186,
+    0.252,
+    0.047
+   ],
+   "why": "contrast 2.9:1 (needs 3:1, ideally 4.5:1)"
+  }
+ ]
+}

@@ -1,0 +1,5 @@
+Pazartesi sabahı CNN, BBC, Zoom ve Salesforce'un siteleri, ziyaretçilerine zararlı kod sundu. Ama bu sitelerin hiçbiri doğrudan hacklenmedi.
+
+Güvenlik firması Report URI'ye göre yüz yetmiş sekiz kuruluşun sitesi etkilendi. On altı Kasım, Türkiye saatiyle sabah yediyi yirmi bir geçe ilk enjeksiyon BBC'nin betiğinde görüldü.
+
+iPhone kullanıyorsanız cihazınızı güncelleyin. Yamalı sürümler, iOS on sekiz nokta yedi nokta üç ve sonrası.

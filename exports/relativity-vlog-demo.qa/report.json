@@ -1,0 +1,864 @@
+{
+ "file": "../exports/relativity-vlog-demo.mp4",
+ "checks": [
+  {
+   "severity": "INFO",
+   "check": "text",
+   "t": 0.5,
+   "msg": "text in the picture 0:00.5-0:01.5: \"1905 • Bern\"",
+   "fix": "blur it (ffmpeg delogo on the box) or regenerate with 'no writing or letters anywhere'"
+  },
+  {
+   "severity": "INFO",
+   "check": "text",
+   "t": 0.5,
+   "msg": "text in the picture 0:00.5-0:01.5: \"a patent clerk can't sleep\"",
+   "fix": "blur it (ffmpeg delogo on the box) or regenerate with 'no writing or letters anywhere'"
+  },
+  {
+   "severity": "INFO",
+   "check": "text",
+   "t": 0.5,
+   "msg": "text in the picture 0:00.5-0:00.5: \"It's 1905.\"",
+   "fix": "blur it (ffmpeg delogo on the box) or regenerate with 'no writing or letters anywhere'"
+  },
+  {
+   "severity": "INFO",
+   "check": "text",
+   "t": 1.5,
+   "msg": "text in the picture 0:01.5-0:02.5: \"I'm a patent clerk.\"",
+   "fix": "blur it (ffmpeg delogo on the box) or regenerate with 'no writing or letters anywhere'"
+  },
+  {
+   "severity": "INFO",
+   "check": "text",
+   "t": 2.5,
+   "msg": "text in the picture 0:02.5-0:02.5: \"Dreamina All\"",
+   "fix": "blur it (ffmpeg delogo on the box) or regenerate with 'no writing or letters anywhere'"
+  },
+  {
+   "severity": "INFO",
+   "check": "text",
+   "t": 3.5,
+   "msg": "text in the picture 0:03.5-0:03.5: \"Het\"",
+   "fix": "blur it (ffmpeg delogo on the box) or regenerate with 'no writing or letters anywhere'"
+  },
+  {
+   "severity": "INFO",
+   "check": "text",
+   "t": 3.5,
+   "msg": "text in the picture 0:03.5-0:03.5: \"And tonight...\"",
+   "fix": "blur it (ffmpeg delogo on the box) or regenerate with 'no writing or letters anywhere'"
+  },
+  {
+   "severity": "INFO",
+   "check": "text",
+   "t": 3.5,
+   "msg": "text in the picture 0:03.5-0:03.5: \"• DreaminaAl\"",
+   "fix": "blur it (ffmpeg delogo on the box) or regenerate with 'no writing or letters anywhere'"
+  },
+  {
+   "severity": "INFO",
+   "check": "text",
+   "t": 4.5,
+   "msg": "text in the picture 0:04.5-0:05.5: \"I broke time.\"",
+   "fix": "blur it (ffmpeg delogo on the box) or regenerate with 'no writing or letters anywhere'"
+  },
+  {
+   "severity": "INFO",
+   "check": "text",
+   "t": 4.5,
+   "msg": "text in the picture 0:04.5-0:05.5: \"• Dreamina Al\"",
+   "fix": "blur it (ffmpeg delogo on the box) or regenerate with 'no writing or letters anywhere'"
+  },
+  {
+   "severity": "INFO",
+   "check": "text",
+   "t": 6.5,
+   "msg": "text in the picture 0:06.5-0:06.5: \"Lanic\"",
+   "fix": "blur it (ffmpeg delogo on the box) or regenerate with 'no writing or letters anywhere'"
+  },
+  {
+   "severity": "INFO",
+   "check": "text",
+   "t": 6.5,
+   "msg": "text in the picture 0:06.5-0:08.5: \"If I ride next to a beam of light...\"",
+   "fix": "blur it (ffmpeg delogo on the box) or regenerate with 'no writing or letters anywhere'"
+  },
+  {
+   "severity": "INFO",
+   "check": "text",
+   "t": 6.5,
+   "msg": "text in the picture 0:06.5-0:07.5: \"Z Dreamina AI\"",
+   "fix": "blur it (ffmpeg delogo on the box) or regenerate with 'no writing or letters anywhere'"
+  },
+  {
+   "severity": "INFO",
+   "check": "text",
+   "t": 7.5,
+   "msg": "text in the picture 0:07.5-0:07.5: \"canic\"",
+   "fix": "blur it (ffmpeg delogo on the box) or regenerate with 'no writing or letters anywhere'"
+  },
+  {
+   "severity": "INFO",
+   "check": "text",
+   "t": 8.5,
+   "msg": "text in the picture 0:08.5-0:08.5: \"up caf\"",
+   "fix": "blur it (ffmpeg delogo on the box) or regenerate with 'no writing or letters anywhere'"
+  },
+  {
+   "severity": "INFO",
+   "check": "text",
+   "t": 8.5,
+   "msg": "text in the picture 0:08.5-0:08.5: \"Lanic\"",
+   "fix": "blur it (ffmpeg delogo on the box) or regenerate with 'no writing or letters anywhere'"
+  },
+  {
+   "severity": "INFO",
+   "check": "text",
+   "t": 8.5,
+   "msg": "text in the picture 0:08.5-0:09.5: \"• Dreamina Al\"",
+   "fix": "blur it (ffmpeg delogo on the box) or regenerate with 'no writing or letters anywhere'"
+  },
+  {
+   "severity": "INFO",
+   "check": "text",
+   "t": 9.5,
+   "msg": "text in the picture 0:09.5-0:09.5: \"Look!\"",
+   "fix": "blur it (ffmpeg delogo on the box) or regenerate with 'no writing or letters anywhere'"
+  },
+  {
+   "severity": "INFO",
+   "check": "text",
+   "t": 10.5,
+   "msg": "text in the picture 0:10.5-0:10.5: \"The clock is late!\"",
+   "fix": "blur it (ffmpeg delogo on the box) or regenerate with 'no writing or letters anywhere'"
+  },
+  {
+   "severity": "INFO",
+   "check": "text",
+   "t": 10.5,
+   "msg": "text in the picture 0:10.5-0:10.5: \"• DreaminaAl\"",
+   "fix": "blur it (ffmpeg delogo on the box) or regenerate with 'no writing or letters anywhere'"
+  },
+  {
+   "severity": "INFO",
+   "check": "text",
+   "t": 11.5,
+   "msg": "text in the picture 0:11.5-0:11.5: \"ot to wil\"",
+   "fix": "blur it (ffmpeg delogo on the box) or regenerate with 'no writing or letters anywhere'"
+  },
+  {
+   "severity": "INFO",
+   "check": "text",
+   "t": 11.5,
+   "msg": "text in the picture 0:11.5-0:11.5: \"it\"",
+   "fix": "blur it (ffmpeg delogo on the box) or regenerate with 'no writing or letters anywhere'"
+  },
+  {
+   "severity": "INFO",
+   "check": "text",
+   "t": 11.5,
+   "msg": "text in the picture 0:11.5-0:11.5: \"• Dreamina Al\"",
+   "fix": "blur it (ffmpeg delogo on the box) or regenerate with 'no writing or letters anywhere'"
+  },
+  {
+   "severity": "INFO",
+   "check": "text",
+   "t": 12.5,
+   "msg": "text in the picture 0:12.5-0:12.5: \"I forgot to wind it.\"",
+   "fix": "blur it (ffmpeg delogo on the box) or regenerate with 'no writing or letters anywhere'"
+  },
+  {
+   "severity": "INFO",
+   "check": "text",
+   "t": 13.5,
+   "msg": "text in the picture 0:13.5-0:13.5: \"Cafâc\"",
+   "fix": "blur it (ffmpeg delogo on the box) or regenerate with 'no writing or letters anywhere'"
+  },
+  {
+   "severity": "INFO",
+   "check": "text",
+   "t": 13.5,
+   "msg": "text in the picture 0:13.5-0:14.5: \"E = mc\"",
+   "fix": "blur it (ffmpeg delogo on the box) or regenerate with 'no writing or letters anywhere'"
+  },
+  {
+   "severity": "INFO",
+   "check": "text",
+   "t": 13.5,
+   "msg": "text in the picture 0:13.5-0:13.5: \"Wait.\"",
+   "fix": "blur it (ffmpeg delogo on the box) or regenerate with 'no writing or letters anywhere'"
+  },
+  {
+   "severity": "INFO",
+   "check": "text",
+   "t": 14.5,
+   "msg": "text in the picture 0:14.5-0:14.5: \"Wait wait wait.\"",
+   "fix": "blur it (ffmpeg delogo on the box) or regenerate with 'no writing or letters anywhere'"
+  },
+  {
+   "severity": "INFO",
+   "check": "text",
+   "t": 15.5,
+   "msg": "text in the picture 0:15.5-0:16.5: \"Moving clocks run slow.\"",
+   "fix": "blur it (ffmpeg delogo on the box) or regenerate with 'no writing or letters anywhere'"
+  },
+  {
+   "severity": "INFO",
+   "check": "text",
+   "t": 15.5,
+   "msg": "text in the picture 0:15.5-0:15.5: \"• DreaminaAl\"",
+   "fix": "blur it (ffmpeg delogo on the box) or regenerate with 'no writing or letters anywhere'"
+  },
+  {
+   "severity": "INFO",
+   "check": "text",
+   "t": 16.5,
+   "msg": "text in the picture 0:16.5-0:16.5: \"• DreaminaA/\"",
+   "fix": "blur it (ffmpeg delogo on the box) or regenerate with 'no writing or letters anywhere'"
+  },
+  {
+   "severity": "INFO",
+   "check": "text",
+   "t": 17.5,
+   "msg": "text in the picture 0:17.5-0:18.5: \"So if I keep running...\"",
+   "fix": "blur it (ffmpeg delogo on the box) or regenerate with 'no writing or letters anywhere'"
+  },
+  {
+   "severity": "INFO",
+   "check": "text",
+   "t": 17.5,
+   "msg": "text in the picture 0:17.5-0:18.5: \"• DreaminaAl\"",
+   "fix": "blur it (ffmpeg delogo on the box) or regenerate with 'no writing or letters anywhere'"
+  },
+  {
+   "severity": "INFO",
+   "check": "text",
+   "t": 19.5,
+   "msg": "text in the picture 0:19.5-0:19.5: \"I stay young!\"",
+   "fix": "blur it (ffmpeg delogo on the box) or regenerate with 'no writing or letters anywhere'"
+  },
+  {
+   "severity": "INFO",
+   "check": "text",
+   "t": 19.5,
+   "msg": "text in the picture 0:19.5-0:19.5: \"• DreaminaA/\"",
+   "fix": "blur it (ffmpeg delogo on the box) or regenerate with 'no writing or letters anywhere'"
+  },
+  {
+   "severity": "INFO",
+   "check": "text",
+   "t": 20.5,
+   "msg": "text in the picture 0:20.5-0:20.5: \"DreaminaA/\"",
+   "fix": "blur it (ffmpeg delogo on the box) or regenerate with 'no writing or letters anywhere'"
+  },
+  {
+   "severity": "INFO",
+   "check": "text",
+   "t": 21.5,
+   "msg": "text in the picture 0:21.5-0:21.5: \"Hat\"",
+   "fix": "blur it (ffmpeg delogo on the box) or regenerate with 'no writing or letters anywhere'"
+  },
+  {
+   "severity": "INFO",
+   "check": "text",
+   "t": 21.5,
+   "msg": "text in the picture 0:21.5-0:21.5: \"1b-7\"",
+   "fix": "blur it (ffmpeg delogo on the box) or regenerate with 'no writing or letters anywhere'"
+  },
+  {
+   "severity": "INFO",
+   "check": "text",
+   "t": 21.5,
+   "msg": "text in the picture 0:21.5-0:24.5: \"• DreaminaAl\"",
+   "fix": "blur it (ffmpeg delogo on the box) or regenerate with 'no writing or letters anywhere'"
+  },
+  {
+   "severity": "INFO",
+   "check": "text",
+   "t": 22.5,
+   "msg": "text in the picture 0:22.5-0:23.5: \"Everything is relative.\"",
+   "fix": "blur it (ffmpeg delogo on the box) or regenerate with 'no writing or letters anywhere'"
+  },
+  {
+   "severity": "INFO",
+   "check": "text",
+   "t": 23.5,
+   "msg": "text in the picture 0:23.5-0:23.5: \"- Арамли\"",
+   "fix": "blur it (ffmpeg delogo on the box) or regenerate with 'no writing or letters anywhere'"
+  },
+  {
+   "severity": "INFO",
+   "check": "text",
+   "t": 24.5,
+   "msg": "text in the picture 0:24.5-0:24.5: \"Except the rent.\"",
+   "fix": "blur it (ffmpeg delogo on the box) or regenerate with 'no writing or letters anywhere'"
+  },
+  {
+   "severity": "INFO",
+   "check": "text",
+   "t": 25.5,
+   "msg": "text in the picture 0:25.5-0:29.5: \"Everything is\"",
+   "fix": "blur it (ffmpeg delogo on the box) or regenerate with 'no writing or letters anywhere'"
+  },
+  {
+   "severity": "INFO",
+   "check": "text",
+   "t": 25.5,
+   "msg": "text in the picture 0:25.5-0:29.5: \"relative.\"",
+   "fix": "blur it (ffmpeg delogo on the box) or regenerate with 'no writing or letters anywhere'"
+  },
+  {
+   "severity": "INFO",
+   "check": "text",
+   "t": 25.5,
+   "msg": "text in the picture 0:25.5-0:29.5: \"(except the rent)\"",
+   "fix": "blur it (ffmpeg delogo on the box) or regenerate with 'no writing or letters anywhere'"
+  },
+  {
+   "severity": "INFO",
+   "check": "text",
+   "t": 26.5,
+   "msg": "text in the picture 0:26.5-0:29.5: \"A fictional comedy sketch • Al-generated video\"",
+   "fix": "blur it (ffmpeg delogo on the box) or regenerate with 'no writing or letters anywhere'"
+  }
+ ],
+ "human_must_check": [
+  "voice tone and timing (the gate cannot hear)",
+  "lip sync on talking shots",
+  "does each joke land (watch, do not read)",
+  "character consistency between shots (face, costume)"
+ ],
+ "streams": {
+  "format": 30.0,
+  "video": 30.0,
+  "audio": 30.0,
+  "w": 1080,
+  "h": 1920,
+  "fps": 30.0,
+  "has_audio": true
+ },
+ "life": {
+  "mean_change": 10.8,
+  "still_share": 0.32
+ },
+ "hook": 6.4,
+ "shots": 8,
+ "cuts_per_min": 16.0,
+ "silences": [],
+ "loudness": {
+  "lufs": -15.5,
+  "true_peak_db": -1.9,
+  "lra": 9.6
+ },
+ "ocr": "Apple Vision",
+ "burned_text": [
+  {
+   "text": "1905 • Bern",
+   "start": 0.5,
+   "end": 1.5,
+   "box": [
+    0.18,
+    0.5,
+    0.63,
+    0.05
+   ]
+  },
+  {
+   "text": "a patent clerk can't sleep",
+   "start": 0.5,
+   "end": 1.5,
+   "box": [
+    0.22,
+    0.44,
+    0.55,
+    0.04
+   ]
+  },
+  {
+   "text": "It's 1905.",
+   "start": 0.5,
+   "end": 0.5,
+   "box": [
+    0.38,
+    0.26,
+    0.24,
+    0.03
+   ]
+  },
+  {
+   "text": "I'm a patent clerk.",
+   "start": 1.5,
+   "end": 2.5,
+   "box": [
+    0.27,
+    0.25,
+    0.46,
+    0.04
+   ]
+  },
+  {
+   "text": "Dreamina All",
+   "start": 2.5,
+   "end": 2.5,
+   "box": [
+    0.78,
+    0.01,
+    0.21,
+    0.02
+   ]
+  },
+  {
+   "text": "Het",
+   "start": 3.5,
+   "end": 3.5,
+   "box": [
+    0.01,
+    0.83,
+    0.11,
+    0.02
+   ]
+  },
+  {
+   "text": "And tonight...",
+   "start": 3.5,
+   "end": 3.5,
+   "box": [
+    0.33,
+    0.26,
+    0.35,
+    0.03
+   ]
+  },
+  {
+   "text": "• DreaminaAl",
+   "start": 3.5,
+   "end": 3.5,
+   "box": [
+    0.74,
+    0.01,
+    0.25,
+    0.02
+   ]
+  },
+  {
+   "text": "I broke time.",
+   "start": 4.5,
+   "end": 5.5,
+   "box": [
+    0.35,
+    0.26,
+    0.31,
+    0.03
+   ]
+  },
+  {
+   "text": "• Dreamina Al",
+   "start": 4.5,
+   "end": 5.5,
+   "box": [
+    0.74,
+    0.01,
+    0.25,
+    0.02
+   ]
+  },
+  {
+   "text": "Lanic",
+   "start": 6.5,
+   "end": 6.5,
+   "box": [
+    0.0,
+    0.62,
+    0.08,
+    0.01
+   ]
+  },
+  {
+   "text": "If I ride next to a beam of light...",
+   "start": 6.5,
+   "end": 8.5,
+   "box": [
+    0.11,
+    0.26,
+    0.78,
+    0.03
+   ]
+  },
+  {
+   "text": "Z Dreamina AI",
+   "start": 6.5,
+   "end": 7.5,
+   "box": [
+    0.74,
+    0.01,
+    0.25,
+    0.02
+   ]
+  },
+  {
+   "text": "canic",
+   "start": 7.5,
+   "end": 7.5,
+   "box": [
+    0.0,
+    0.62,
+    0.08,
+    0.01
+   ]
+  },
+  {
+   "text": "up caf",
+   "start": 8.5,
+   "end": 8.5,
+   "box": [
+    0.03,
+    0.76,
+    0.13,
+    0.03
+   ]
+  },
+  {
+   "text": "Lanic",
+   "start": 8.5,
+   "end": 8.5,
+   "box": [
+    0.0,
+    0.62,
+    0.08,
+    0.02
+   ]
+  },
+  {
+   "text": "• Dreamina Al",
+   "start": 8.5,
+   "end": 9.5,
+   "box": [
+    0.74,
+    0.01,
+    0.25,
+    0.02
+   ]
+  },
+  {
+   "text": "Look!",
+   "start": 9.5,
+   "end": 9.5,
+   "box": [
+    0.41,
+    0.26,
+    0.17,
+    0.03
+   ]
+  },
+  {
+   "text": "The clock is late!",
+   "start": 10.5,
+   "end": 10.5,
+   "box": [
+    0.29,
+    0.26,
+    0.42,
+    0.03
+   ]
+  },
+  {
+   "text": "• DreaminaAl",
+   "start": 10.5,
+   "end": 10.5,
+   "box": [
+    0.74,
+    0.01,
+    0.25,
+    0.02
+   ]
+  },
+  {
+   "text": "ot to wil",
+   "start": 11.5,
+   "end": 11.5,
+   "box": [
+    0.41,
+    0.27,
+    0.19,
+    0.02
+   ]
+  },
+  {
+   "text": "it",
+   "start": 11.5,
+   "end": 11.5,
+   "box": [
+    0.64,
+    0.26,
+    0.05,
+    0.02
+   ]
+  },
+  {
+   "text": "• Dreamina Al",
+   "start": 11.5,
+   "end": 11.5,
+   "box": [
+    0.74,
+    0.01,
+    0.25,
+    0.02
+   ]
+  },
+  {
+   "text": "I forgot to wind it.",
+   "start": 12.5,
+   "end": 12.5,
+   "box": [
+    0.28,
+    0.26,
+    0.44,
+    0.03
+   ]
+  },
+  {
+   "text": "Cafâc",
+   "start": 13.5,
+   "end": 13.5,
+   "box": [
+    0.08,
+    0.79,
+    0.29,
+    0.06
+   ]
+  },
+  {
+   "text": "E = mc",
+   "start": 13.5,
+   "end": 14.5,
+   "box": [
+    0.21,
+    0.54,
+    0.5,
+    0.08
+   ]
+  },
+  {
+   "text": "Wait.",
+   "start": 13.5,
+   "end": 13.5,
+   "box": [
+    0.43,
+    0.26,
+    0.14,
+    0.03
+   ]
+  },
+  {
+   "text": "Wait wait wait.",
+   "start": 14.5,
+   "end": 14.5,
+   "box": [
+    0.32,
+    0.26,
+    0.37,
+    0.03
+   ]
+  },
+  {
+   "text": "Moving clocks run slow.",
+   "start": 15.5,
+   "end": 16.5,
+   "box": [
+    0.21,
+    0.26,
+    0.59,
+    0.03
+   ]
+  },
+  {
+   "text": "• DreaminaAl",
+   "start": 15.5,
+   "end": 15.5,
+   "box": [
+    0.74,
+    0.01,
+    0.26,
+    0.03
+   ]
+  },
+  {
+   "text": "• DreaminaA/",
+   "start": 16.5,
+   "end": 16.5,
+   "box": [
+    0.74,
+    0.01,
+    0.25,
+    0.02
+   ]
+  },
+  {
+   "text": "So if I keep running...",
+   "start": 17.5,
+   "end": 18.5,
+   "box": [
+    0.24,
+    0.26,
+    0.53,
+    0.03
+   ]
+  },
+  {
+   "text": "• DreaminaAl",
+   "start": 17.5,
+   "end": 18.5,
+   "box": [
+    0.74,
+    0.01,
+    0.25,
+    0.03
+   ]
+  },
+  {
+   "text": "I stay young!",
+   "start": 19.5,
+   "end": 19.5,
+   "box": [
+    0.33,
+    0.26,
+    0.33,
+    0.03
+   ]
+  },
+  {
+   "text": "• DreaminaA/",
+   "start": 19.5,
+   "end": 19.5,
+   "box": [
+    0.74,
+    0.01,
+    0.25,
+    0.02
+   ]
+  },
+  {
+   "text": "DreaminaA/",
+   "start": 20.5,
+   "end": 20.5,
+   "box": [
+    0.78,
+    0.01,
+    0.21,
+    0.02
+   ]
+  },
+  {
+   "text": "Hat",
+   "start": 21.5,
+   "end": 21.5,
+   "box": [
+    -0.0,
+    0.56,
+    0.07,
+    0.02
+   ]
+  },
+  {
+   "text": "1b-7",
+   "start": 21.5,
+   "end": 21.5,
+   "box": [
+    -0.0,
+    0.47,
+    0.06,
+    0.02
+   ]
+  },
+  {
+   "text": "• DreaminaAl",
+   "start": 21.5,
+   "end": 24.5,
+   "box": [
+    0.74,
+    0.01,
+    0.25,
+    0.03
+   ]
+  },
+  {
+   "text": "Everything is relative.",
+   "start": 22.5,
+   "end": 23.5,
+   "box": [
+    0.23,
+    0.26,
+    0.55,
+    0.03
+   ]
+  },
+  {
+   "text": "- Арамли",
+   "start": 23.5,
+   "end": 23.5,
+   "box": [
+    0.0,
+    0.54,
+    0.08,
+    0.02
+   ]
+  },
+  {
+   "text": "Except the rent.",
+   "start": 24.5,
+   "end": 24.5,
+   "box": [
+    0.3,
+    0.26,
+    0.4,
+    0.03
+   ]
+  },
+  {
+   "text": "Everything is",
+   "start": 25.5,
+   "end": 29.5,
+   "box": [
+    0.13,
+    0.52,
+    0.75,
+    0.06
+   ]
+  },
+  {
+   "text": "relative.",
+   "start": 25.5,
+   "end": 29.5,
+   "box": [
+    0.27,
+    0.46,
+    0.48,
+    0.07
+   ]
+  },
+  {
+   "text": "(except the rent)",
+   "start": 25.5,
+   "end": 29.5,
+   "box": [
+    0.31,
+    0.4,
+    0.38,
+    0.04
+   ]
+  },
+  {
+   "text": "A fictional comedy sketch • Al-generated video",
+   "start": 26.5,
+   "end": 29.5,
+   "box": [
+    0.18,
+    0.24,
+    0.63,
+    0.02
+   ]
+  }
+ ]
+}

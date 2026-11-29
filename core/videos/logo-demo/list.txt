@@ -1,0 +1,3 @@
+file '/Users/eyna/vb-test/vidbucks/core/videos/logo-demo/draw.mp4'
+file '/Users/eyna/vb-test/vidbucks/core/videos/logo-demo/assemble.mp4'
+file '/Users/eyna/vb-test/vidbucks/core/videos/logo-demo/mask.mp4'

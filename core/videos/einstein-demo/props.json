@@ -1,0 +1,132 @@
+{
+ "cfg": {
+  "duration": 30.0,
+  "accent": "#ffcf6b",
+  "segments": [
+   {
+    "kind": "card",
+    "at": 0,
+    "dur": 2.0,
+    "still": "vlog/relativity/kf1.jpg",
+    "title": "1905 · Bern",
+    "sub": "a patent clerk can't sleep"
+   },
+   {
+    "kind": "clip",
+    "at": 2.0,
+    "dur": 10.0,
+    "src": "vlog/relativity/clipA.mp4"
+   },
+   {
+    "kind": "insert",
+    "at": 12.0,
+    "dur": 3.0,
+    "still": "vlog/relativity/kf1.jpg",
+    "focus": [
+     0.16,
+     0.2
+    ],
+    "zoom": 2.4,
+    "write": "E = mc²",
+    "writeAt": 0.7
+   },
+   {
+    "kind": "clip",
+    "at": 15.0,
+    "dur": 10.0,
+    "src": "vlog/relativity/clipB.mp4"
+   },
+   {
+    "kind": "card",
+    "at": 25.0,
+    "dur": 5.0,
+    "still": "vlog/relativity/kf2.jpg",
+    "title": "Everything is relative.",
+    "sub": "(except the rent)",
+    "note": "A fictional comedy sketch · AI-generated video"
+   }
+  ],
+  "captions": [
+   {
+    "at": 0.4,
+    "end": 1.33,
+    "text": "It's 1905."
+   },
+   {
+    "at": 1.33,
+    "end": 3.11,
+    "text": "I'm a patent clerk."
+   },
+   {
+    "at": 3.11,
+    "end": 4.41,
+    "text": "And tonight..."
+   },
+   {
+    "at": 4.41,
+    "end": 5.62,
+    "text": "I broke time."
+   },
+   {
+    "at": 6.1,
+    "end": 8.82,
+    "text": "If I ride next to a beam of light..."
+   },
+   {
+    "at": 9.2,
+    "end": 9.59,
+    "text": "Look!"
+   },
+   {
+    "at": 9.59,
+    "end": 10.98,
+    "text": "The clock is late!"
+   },
+   {
+    "at": 10.98,
+    "end": 11.45,
+    "text": "...No."
+   },
+   {
+    "at": 11.45,
+    "end": 13.0,
+    "text": "I forgot to wind it."
+   },
+   {
+    "at": 13.1,
+    "end": 13.62,
+    "text": "Wait."
+   },
+   {
+    "at": 13.62,
+    "end": 15.2,
+    "text": "Wait wait wait."
+   },
+   {
+    "at": 15.4,
+    "end": 17.16,
+    "text": "Moving clocks run slow."
+   },
+   {
+    "at": 17.16,
+    "end": 18.93,
+    "text": "So if I keep running..."
+   },
+   {
+    "at": 18.93,
+    "end": 19.93,
+    "text": "I stay young!"
+   },
+   {
+    "at": 22.0,
+    "end": 23.92,
+    "text": "Everything is relative."
+   },
+   {
+    "at": 23.92,
+    "end": 25.25,
+    "text": "Except the rent."
+   }
+  ]
+ }
+}

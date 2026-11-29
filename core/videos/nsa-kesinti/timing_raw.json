@@ -1,0 +1,10859 @@
+{
+ "duration": 557.389,
+ "paras": [
+  {
+   "start": 0.0,
+   "end": 3.8,
+   "text": "On Tuesday morning, the network America's spy agency uses to talk to itself went quiet."
+  },
+  {
+   "start": 4.25,
+   "end": 10.31,
+   "text": "The National Security Agency's classified internal network stopped working. For a while, nobody outside Fort Meade could say why."
+  },
+  {
+   "start": 10.76,
+   "end": 14.3,
+   "text": "It was the latest in a run of failures that has hit the United States for six days straight."
+  },
+  {
+   "start": 14.75,
+   "end": 21.19,
+   "text": "Email, flights, banks, and now the intelligence community. So was it an attack? Here is what we know, and what we still do not."
+  },
+  {
+   "start": 21.64,
+   "end": 31.14,
+   "text": "The story broke on November seventeenth. CNN reported that the network, known inside the agency as NSA Net, was down, citing six people familiar with the matter. Nextgov confirmed the outage with six sources of its own."
+  },
+  {
+   "start": 31.59,
+   "end": 40.27,
+   "text": "NSA Net is the classified backbone of the agency. Employees use it to share classified information, and Nextgov calls it the agency's primary platform for transmitting top secret data."
+  },
+  {
+   "start": 40.72,
+   "end": 44.96,
+   "text": "A CNN reporter on the story compared it to a highly classified version of a workplace chat app."
+  },
+  {
+   "start": 45.41,
+   "end": 47.09,
+   "text": "The effect was felt at the front gate."
+  },
+  {
+   "start": 47.54,
+   "end": 55.6,
+   "text": "Sources told CBS News the agency staggered arrival times at its headquarters in Fort Meade, Maryland. The goal was to stop large numbers of employees logging on at the same moment."
+  },
+  {
+   "start": 56.05,
+   "end": 65.81,
+   "text": "CBS reported that the modified schedule was known internally as Code Gray. Sources also said some work was shifted to other NSA facilities around the country. The campus itself stayed open, with its gates and services running normally."
+  },
+  {
+   "start": 66.26,
+   "end": 79.92,
+   "text": "Later that day, the agency issued a statement. An NSA spokesperson said the agency, quote, experienced temporary degradation during scheduled routine maintenance. Some internal systems were affected, the statement said, but mission critical capabilities remained fully operational."
+  },
+  {
+   "start": 80.37,
+   "end": 90.89,
+   "text": "The NSA added that its infrastructure has multiple layers of redundancy. Those layers are meant to keep work running during planned maintenance or unexpected events. The agency did not say which systems failed, or for how long."
+  },
+  {
+   "start": 91.34,
+   "end": 98.32,
+   "text": "So what caused it? The answers so far point inward, not outward. Four of the people who spoke to Nextgov pointed to a series of software upgrades on the network."
+  },
+  {
+   "start": 98.77,
+   "end": 103.05,
+   "text": "Two sources told CBS News the disruption came from routine system patching."
+  },
+  {
+   "start": 103.5,
+   "end": 111.38,
+   "text": "A person familiar with the incident told the Wall Street Journal the agency was simply updating its software to patch the system. That person said the network would be offline only temporarily."
+  },
+  {
+   "start": 111.83,
+   "end": 120.13,
+   "text": "The White House moved quickly to calm nerves. Spokesperson Lauren Bis said on Newsmax, quote, we see no evidence that this was a cyberattack. She added that there was no crisis for Americans to worry about."
+  },
+  {
+   "start": 120.58,
+   "end": 126.62,
+   "text": "Two US officials told CBS the same thing. At this point, there is no evidence of a cyberattack. That is an important phrase."
+  },
+  {
+   "start": 127.07,
+   "end": 132.25,
+   "text": "No evidence is not the same as proof of innocence. It means investigators have not found signs of an intruder."
+  },
+  {
+   "start": 132.7,
+   "end": 141.72,
+   "text": "What about the work that matters most? A current and a former US official told CNN the outage would not stop urgent intelligence reaching the president. He was travelling in Asia. They pointed to multiple backup networks."
+  },
+  {
+   "start": 142.17,
+   "end": 152.75,
+   "text": "What about the allies? A source from one Five Eyes country and a former US intelligence official spoke to CNN. They said the separate system for sharing intelligence with Britain, Canada, Australia and New Zealand was not affected."
+  },
+  {
+   "start": 153.2,
+   "end": 161.6,
+   "text": "To understand why this outage drew so much attention, you have to look at the calendar. The NSA was not the first major system in the United States to fail that week. Far from it."
+  },
+  {
+   "start": 162.05,
+   "end": 171.35,
+   "text": "It started on Thursday, November twelfth. Around four in the afternoon, universal time, Microsoft three sixty five began failing. Outlook, Teams and SharePoint went down for users around the world."
+  },
+  {
+   "start": 171.8,
+   "end": 181.18,
+   "text": "The problems lasted roughly twenty four hours. According to Fox News, Microsoft executive Charles Lamanna pointed to a previously undetected software defect, heavy traffic and reduced server capacity."
+  },
+  {
+   "start": 181.63,
+   "end": 186.43,
+   "text": "He said there was no indication of malicious activity, and a full root cause report is still to come."
+  },
+  {
+   "start": 186.88,
+   "end": 195.18,
+   "text": "The next day was worse. On Friday, November thirteenth, at about four in the afternoon Eastern time, the Federal Aviation Administration stopped departures across the entire country."
+  },
+  {
+   "start": 195.63,
+   "end": 205.23,
+   "text": "The ground stop lasted more than four hours. According to CNBC, more than nine thousand flights were cancelled that Friday, about a third of the day's schedule. FlightAware counted about six thousand five hundred more cancellations on Saturday."
+  },
+  {
+   "start": 205.68,
+   "end": 217.08,
+   "text": "The cause turned out to be surprisingly small. Transportation Secretary Sean Duffy said a single new router, installed in El Dorado, Arkansas, caused intermittent communications and radar signals at seventeen of the FAA's twenty two regional control centers."
+  },
+  {
+   "start": 217.53,
+   "end": 221.81,
+   "text": "The router was part of a long running upgrade, replacing old copper lines with fiber optic cable."
+  },
+  {
+   "start": 222.26,
+   "end": 228.2,
+   "text": "The FAA said the device flooded the network with excessive data, at a rate of one thousand connection attempts every four to five seconds."
+  },
+  {
+   "start": 228.65,
+   "end": 233.05,
+   "text": "Duffy put it this way on Fox News: we think it was the installation or the router that was the bad actor."
+  },
+  {
+   "start": 233.5,
+   "end": 239.96,
+   "text": "FAA Administrator Bryan Bedford said there was zero evidence that anything nefarious, or anything driven by artificial intelligence, was involved."
+  },
+  {
+   "start": 240.41,
+   "end": 251.33,
+   "text": "Not everyone agrees on where the fault lies. Hewlett Packard Enterprise, which owns the router's maker Juniper, said the device functioned as it was configured to by the installer. The contractor, L3Harris, said it is supporting the investigation."
+  },
+  {
+   "start": 251.78,
+   "end": 260.88,
+   "text": "After the ground stop, the FAA paused new installations of these routers and disabled the ones already in place. For now, the air traffic network is running on older routers that have been in service for about twenty five years."
+  },
+  {
+   "start": 261.33,
+   "end": 272.85,
+   "text": "Then came Monday, November sixteenth. Customers of Chase, Bank of America and Wells Fargo reported problems with online banking. Chase said a software release rolled out that day affected part of its systems, with no sign of malicious activity."
+  },
+  {
+   "start": 273.3,
+   "end": 279.94,
+   "text": "Bank of America said its systems operated normally throughout the day. On the same Monday, United Airlines said a computer problem halted many departing flights."
+  },
+  {
+   "start": 280.39,
+   "end": 289.37,
+   "text": "And then, on Tuesday morning, the NSA. Five major failures in six days. Where a cause was given, it sounded familiar. A software defect, a router during an upgrade, a software release, and scheduled maintenance."
+  },
+  {
+   "start": 289.82,
+   "end": 294.8,
+   "text": "Put them on a timeline and they look like a pattern. Look at the stated causes, and the pattern starts to fall apart."
+  },
+  {
+   "start": 295.25,
+   "end": 299.33,
+   "text": "No official has linked any of these events to each other, and none of them has been tied to an attack."
+  },
+  {
+   "start": 299.78,
+   "end": 307.36,
+   "text": "Homeland Security Secretary Markwayne Mullin said, speaking about the flight disruption, that he was ninety eight percent certain it came from a fifty year old system, not from hackers."
+  },
+  {
+   "start": 307.81,
+   "end": 311.91,
+   "text": "In separate remarks, he said companies may need to warn customers before scheduled upgrades."
+  },
+  {
+   "start": 312.36,
+   "end": 315.66,
+   "text": "So why did so many people assume the worst? Part of the answer is history."
+  },
+  {
+   "start": 316.11,
+   "end": 326.77,
+   "text": "In November twenty twenty four, the FBI and the Cybersecurity and Infrastructure Security Agency said hackers linked to China had broken into American telecommunications networks. The campaign became known as Salt Typhoon."
+  },
+  {
+   "start": 327.22,
+   "end": 337.62,
+   "text": "And this spring, a joint advisory from US agencies, including the NSA itself, warned that hackers linked to Iran were targeting American critical infrastructure. Against that backdrop, any silent network invites suspicion."
+  },
+  {
+   "start": 338.07,
+   "end": 346.57,
+   "text": "Beth Sanner, a former deputy director of national intelligence, pushed back on that instinct. As quoted in the Jerusalem Post, she said, a cyberattack is the least likely scenario."
+  },
+  {
+   "start": 347.02,
+   "end": 351.9,
+   "text": "She noted that the system is firewalled, and run by what she called the most competent cyber agency in the world."
+  },
+  {
+   "start": 352.35,
+   "end": 360.19,
+   "text": "On CNN, Sanner also warned against seeing patterns where none exist. The human brain, she said, wants to line these events up. Sometimes, there is no pattern at all."
+  },
+  {
+   "start": 360.64,
+   "end": 369.24,
+   "text": "Here is something that rarely comes up in the coverage. The NSA has been here before. In late January of the year two thousand, the agency's headquarters computer network went down for about three days."
+  },
+  {
+   "start": 369.69,
+   "end": 378.75,
+   "text": "At the time, the agency said the outage did not affect intelligence collection, but did affect the processing of intelligence. It took about seventy two hours and roughly one and a half million dollars to bring the system back."
+  },
+  {
+   "start": 379.2,
+   "end": 383.38,
+   "text": "An NSA spokeswoman said the cause was not a virus and not the year two thousand date problem."
+  },
+  {
+   "start": 383.83,
+   "end": 389.85,
+   "text": "The Los Angeles Times later reported that the director, Michael Hayden, blamed a software anomaly in a complex network running near its capacity."
+  },
+  {
+   "start": 390.3,
+   "end": 397.62,
+   "text": "Twenty six years apart, the two incidents share a lesson. Even the most secret networks in the world are still networks. They run on software, they get updated, and updates sometimes fail."
+  },
+  {
+   "start": 398.07,
+   "end": 408.79,
+   "text": "That is the uncomfortable thread running through this whole week. Almost every official explanation involves a change. An upgrade, a patch, a new router, a new software release. Systems broke while people were trying to improve them."
+  },
+  {
+   "start": 409.24,
+   "end": 418.379,
+   "text": "Chris Krebs, the former director of the Cybersecurity and Infrastructure Security Agency, made that point on CNN. Any time you push a patch or roll out an update, he said, it can destabilize a system."
+  },
+  {
+   "start": 418.829,
+   "end": 425.709,
+   "text": "Krebs said organisations are now finding and patching software flaws at a much faster pace than before, partly with the help of artificial intelligence."
+  },
+  {
+   "start": 426.159,
+   "end": 431.559,
+   "text": "Moving that fast, he argued, means some services will stumble. He said he expects more disruptions in the coming months."
+  },
+  {
+   "start": 432.01,
+   "end": 439.469,
+   "text": "He also pointed to age. During the FAA work, he noted, decades old equipment was being connected to modern fiber, and the old and new technology did not get along."
+  },
+  {
+   "start": 439.92,
+   "end": 443.16,
+   "text": "Secretary Duffy has said the air traffic system was neglected for decades."
+  },
+  {
+   "start": 443.61,
+   "end": 452.889,
+   "text": "The administration has asked Congress for fifty point one billion dollars to modernise the air traffic system and improve airports. Ten point one billion of that would go to the air traffic control system itself."
+  },
+  {
+   "start": 453.339,
+   "end": 464.919,
+   "text": "There is also a question of people. The Cybersecurity and Infrastructure Security Agency, the federal government's lead civilian cyber defence agency, lost around one thousand employees in twenty twenty five, according to Axios."
+  },
+  {
+   "start": 465.369,
+   "end": 467.449,
+   "text": "That was close to a third of its workforce."
+  },
+  {
+   "start": 467.899,
+   "end": 471.359,
+   "text": "The agency announced plans this year to hire more than three hundred people."
+  },
+  {
+   "start": 471.809,
+   "end": 478.549,
+   "text": "Krebs told CNN that most of this week's failures would have happened even with a fully staffed agency, because the patches were pushed by private companies themselves."
+  },
+  {
+   "start": 478.999,
+   "end": 482.899,
+   "text": "So, where does this leave us? Let's separate what is confirmed from what is not."
+  },
+  {
+   "start": 483.349,
+   "end": 493.489,
+   "text": "Confirmed: the NSA's internal network suffered a disruption on Tuesday. The agency says it happened during scheduled maintenance, and that mission critical work continued. Officials say they have seen no evidence of a cyberattack."
+  },
+  {
+   "start": 493.939,
+   "end": 501.639,
+   "text": "Also confirmed: the flight ground stop has been tied to a router during an upgrade. Microsoft says it saw no malicious activity. Chase pointed to its own software release."
+  },
+  {
+   "start": 502.089,
+   "end": 510.029,
+   "text": "Reported, but not independently confirmed: the Code Gray schedule, work moving to other sites, the Five Eyes system staying online, and the patching detail in the Wall Street Journal's account."
+  },
+  {
+   "start": 510.479,
+   "end": 519.899,
+   "text": "And still unknown: how long the NSA network was down, exactly which update caused it, why the FAA router failed, and what Microsoft's final report will say. Nobody has shown that these events are connected."
+  },
+  {
+   "start": 520.349,
+   "end": 528.829,
+   "text": "Lawmakers are already asking questions. Senate Democrats wrote to Secretary Duffy that identifying the device that failed does not establish why it failed. That sentence could apply to the whole week."
+  },
+  {
+   "start": 529.279,
+   "end": 536.739,
+   "text": "For now, the most likely explanation, according to every official on the record, is not a foreign hacker. It is the risky, unglamorous work of updating old systems while they are still running."
+  },
+  {
+   "start": 537.189,
+   "end": 539.809,
+   "text": "That may be reassuring. It may also be the bigger warning."
+  },
+  {
+   "start": 540.259,
+   "end": 547.079,
+   "text": "If routine maintenance can disrupt the NSA's own network, even briefly, the question is not only who might attack these systems, but how well they hold up on their own."
+  },
+  {
+   "start": 547.529,
+   "end": 551.269,
+   "text": "Do you think the failures this week are a coincidence, or a warning? Tell us in the comments."
+  },
+  {
+   "start": 551.719,
+   "end": 556.939,
+   "text": "We will keep following this story as the investigations continue. All sources for this report are linked in the description."
+  }
+ ],
+ "sentences": [
+  {
+   "text": "On Tuesday morning, the network America spy agency uses to talk to itself went quiet.",
+   "start": 0.0,
+   "end": 3.44
+  },
+  {
+   "text": "The National Security Agency's classified internal network stopped working.",
+   "start": 4.25,
+   "end": 7.25
+  },
+  {
+   "text": "For a while, nobody outside Fort Me could say why.",
+   "start": 7.71,
+   "end": 10.03
+  },
+  {
+   "text": "It was the latest in a run of failures that has hit the United States for six days straight.",
+   "start": 10.76,
+   "end": 14.02
+  },
+  {
+   "text": "Email, flight, spanks, and now the intelligence community, so was it an attack?",
+   "start": 14.75,
+   "end": 18.41
+  },
+  {
+   "text": "Here is what we know, and what we still do not.",
+   "start": 18.83,
+   "end": 20.91
+  },
+  {
+   "text": "The story broke on November 17, and reported that the network, known inside the agency as Enza Net, was down, citing six people familiar with the matter.",
+   "start": 21.64,
+   "end": 28.24
+  },
+  {
+   "text": "NextGolf confirmed the outage with six sources of its own.",
+   "start": 28.5,
+   "end": 30.86
+  },
+  {
+   "text": "EntusNet is the classified backbone of the agency.",
+   "start": 31.59,
+   "end": 33.71
+  },
+  {
+   "text": "Employees use it to share classified information, and NextGov calls it the agency's primary platform for transmitting top -secret data.",
+   "start": 34.49,
+   "end": 39.93
+  },
+  {
+   "text": "A Senn Reporter on the story compared it to a highly classified version of a workplace chat app.",
+   "start": 40.72,
+   "end": 44.64
+  },
+  {
+   "text": "The effect was felt at the front gate.",
+   "start": 45.41,
+   "end": 46.81
+  },
+  {
+   "text": "Sources told CBS News the agency staggered arrival times at its headquarters in Fort Meade, Maryland.",
+   "start": 47.54,
+   "end": 52.1
+  },
+  {
+   "text": "The goal was to stop large numbers of employees logging on at the same moment.",
+   "start": 52.5,
+   "end": 55.26
+  },
+  {
+   "text": "CB's reported that the modified schedule was known internally as Code Grey.",
+   "start": 56.05,
+   "end": 59.17
+  },
+  {
+   "text": "Sources also said some work was shifted to other NSF facilities around the country.",
+   "start": 59.49,
+   "end": 62.55
+  },
+  {
+   "text": "The campus itself stayed open, with its gates and services running normally.",
+   "start": 62.79,
+   "end": 65.51
+  },
+  {
+   "text": "Later that day, the agency issued a statement.",
+   "start": 66.26,
+   "end": 68.24
+  },
+  {
+   "text": "An ensauce spokesperson said the agency quote, experienced temporary degradation during scheduled routine maintenance.",
+   "start": 68.8,
+   "end": 74.18
+  },
+  {
+   "text": "Some internal systems were affected, the statement said, but mission critical capabilities remained fully operational.",
+   "start": 74.64,
+   "end": 79.44
+  },
+  {
+   "text": "The ENSA added that its infrastructure has multiple layers of redundancy.",
+   "start": 80.37,
+   "end": 83.43
+  },
+  {
+   "text": "Those layers are meant to keep work running during planned maintenance or unexpected events.",
+   "start": 84.05,
+   "end": 87.53
+  },
+  {
+   "text": "The agency did not say which systems failed or for how long.",
+   "start": 88.03,
+   "end": 90.61
+  },
+  {
+   "text": "So what caused it?",
+   "start": 91.34,
+   "end": 91.96
+  },
+  {
+   "text": "The answer's so far point inward, not outward.",
+   "start": 92.2,
+   "end": 94.24
+  },
+  {
+   "text": "Four of the people who spoke to Nexgov pointed to a series of software upgrades on the network.",
+   "start": 94.52,
+   "end": 98.04
+  },
+  {
+   "text": "Two sources told CB's news.",
+   "start": 98.77,
+   "end": 100.15
+  },
+  {
+   "text": "The disruption came from routine system patching.",
+   "start": 100.73,
+   "end": 102.75
+  },
+  {
+   "text": "A person familiar with the incident told the Wall Street Journal the agency was simply updating its software to patch the system.",
+   "start": 103.5,
+   "end": 108.4
+  },
+  {
+   "text": "That person said the network would be offline only temporarily.",
+   "start": 108.8,
+   "end": 111.02
+  },
+  {
+   "text": "The White House moved quickly to calm nerves.",
+   "start": 111.83,
+   "end": 113.19
+  },
+  {
+   "text": "Spokesperson Lauren Biss said on Newsmax, quote, We see no evidence that this was a cyber attack.",
+   "start": 113.71,
+   "end": 117.45
+  },
+  {
+   "text": "She added that there was no crisis for Americans to worry about.",
+   "start": 117.77,
+   "end": 119.85
+  },
+  {
+   "text": "Two US officials told CBS the same thing.",
+   "start": 120.58,
+   "end": 122.74
+  },
+  {
+   "text": "At this point, there is no evidence of a cyber attack.",
+   "start": 123.16,
+   "end": 125.06
+  },
+  {
+   "text": "That is an important phrase.",
+   "start": 125.36,
+   "end": 126.34
+  },
+  {
+   "text": "No evidence is not the same as proof of innocence.",
+   "start": 127.07,
+   "end": 129.01
+  },
+  {
+   "text": "It means investigators have not found signs of an intruder.",
+   "start": 129.69,
+   "end": 131.97
+  },
+  {
+   "text": "What about the work that matters most?",
+   "start": 132.7,
+   "end": 133.84
+  },
+  {
+   "text": "A current and a former S official told N the outage would not stop urgent intelligence reaching the president.",
+   "start": 134.28,
+   "end": 138.72
+  },
+  {
+   "text": "He was traveling in Asia.",
+   "start": 139.02,
+   "end": 139.8
+  },
+  {
+   "text": "They pointed to multiple backup networks.",
+   "start": 140.12,
+   "end": 141.44
+  },
+  {
+   "text": "What about the Allies?",
+   "start": 142.17,
+   "end": 142.77
+  },
+  {
+   "text": "A source from one five -eyes country and a former US intelligence official spoke to N.",
+   "start": 143.45,
+   "end": 147.19
+  },
+  {
+   "text": "They said the separate system for sharing intelligence with Britain, Canada, Australia and New Zealand was not affected.",
+   "start": 147.65,
+   "end": 152.43
+  },
+  {
+   "text": "To understand why this outage drew so much attention, you have to look at the calendar.",
+   "start": 153.2,
+   "end": 156.9
+  },
+  {
+   "text": "The UNSAL was not the first major system in the United States to fail that week.",
+   "start": 157.44,
+   "end": 160.48
+  },
+  {
+   "text": "Far from it.",
+   "start": 160.9,
+   "end": 161.3
+  },
+  {
+   "text": "It started on Thursday, November 12th, around 4 in the afternoon, universal time, Microsoft 365 began failing, Outlook, Teams and SharePoint went down for users around the world.",
+   "start": 162.05,
+   "end": 171.07
+  },
+  {
+   "text": "The problems lasted roughly 24 hours.",
+   "start": 171.8,
+   "end": 173.6
+  },
+  {
+   "text": "According to Fox News, Microsoft executive Charles Lamanna pointed to a previously undetected software defect, heavy traffic and reduced server capacity.",
+   "start": 174.08,
+   "end": 180.78
+  },
+  {
+   "text": "He said there was no indication of malicious activity, and a full -root cause report is still to come.",
+   "start": 181.63,
+   "end": 186.13
+  },
+  {
+   "text": "The next day was worse.",
+   "start": 186.88,
+   "end": 187.72
+  },
+  {
+   "text": "On Friday, November 13th, at about four in the afternoon eastern time, the Federal Aviation Administration stopped departures across the entire country.",
+   "start": 188.22,
+   "end": 194.88
+  },
+  {
+   "text": "The ground stop lasted more than four hours.",
+   "start": 195.63,
+   "end": 197.23
+  },
+  {
+   "text": "According to InB, more than 9 ,000 flights were canceled that Friday.",
+   "start": 197.81,
+   "end": 200.29
+  },
+  {
+   "text": "About a third of the day's schedule, flight -aware counted about 6 ,500 more cancellations on Saturday.",
+   "start": 200.79,
+   "end": 204.91
+  },
+  {
+   "text": "A cause turned out to be surprisingly small.",
+   "start": 205.68,
+   "end": 207.4
+  },
+  {
+   "text": "Transportation Secretary Cine Duffy said a single new router, installed an El Dorado Arkansas, caused intermittent communications and radar signals at 17 of the Phase 22 regional control centers.",
+   "start": 208.2,
+   "end": 216.78
+  },
+  {
+   "text": "The router was part of a long running upgrade, replacing old copper lines with fiber optic cable.",
+   "start": 217.53,
+   "end": 221.51
+  },
+  {
+   "text": "The phase said the device flooded the network with excessive data at a rate of 1 ,000 connection attempts every four to five seconds.",
+   "start": 222.26,
+   "end": 227.9
+  },
+  {
+   "text": "Duffy put it this way on Fox News, we think it was the installation or the router that was the bad actor.",
+   "start": 228.65,
+   "end": 232.75
+  },
+  {
+   "text": "V Administrator Brian Bedford said there was zero evidence that anything nefarious, or anything driven by artificial intelligence, was involved.",
+   "start": 233.5,
+   "end": 239.64
+  },
+  {
+   "text": "Not everyone agrees on where the fault lies.",
+   "start": 240.41,
+   "end": 242.13
+  },
+  {
+   "text": "Hewlett -Packard Enterprise, which owns the router's maker Juniper, said the device functioned as it was configured to by the installer.",
+   "start": 242.61,
+   "end": 247.83
+  },
+  {
+   "text": "The contractor, L .L.",
+   "start": 248.29,
+   "end": 249.17
+  },
+  {
+   "text": "Alfrie Harris said it is supporting the investigation.",
+   "start": 249.17,
+   "end": 251.03
+  },
+  {
+   "text": "After the ground stop, the Faye paused new installations of these routers and disabled the ones already in place.",
+   "start": 251.78,
+   "end": 256.16
+  },
+  {
+   "text": "For now, the air traffic network is running on older routers that have been in service for about 25 years.",
+   "start": 256.72,
+   "end": 260.6
+  },
+  {
+   "text": "Then came Monday, November 16th.",
+   "start": 261.33,
+   "end": 263.27
+  },
+  {
+   "text": "Customers of Chase, Bank of America, and Wells Fargo reported problems with online banking.",
+   "start": 263.75,
+   "end": 267.41
+  },
+  {
+   "text": "Chase set a software release rolled out that day, affected part of its systems, with no sign of malicious activity.",
+   "start": 268.03,
+   "end": 272.53
+  },
+  {
+   "text": "Bank of America said its systems operated normally throughout the day.",
+   "start": 273.3,
+   "end": 275.98
+  },
+  {
+   "text": "On the same Monday, United Airlines said a computer problem halted many departing flights.",
+   "start": 276.24,
+   "end": 279.66
+  },
+  {
+   "text": "and then on Tuesday morning, the NSF -5 major failures in six days, where a cause was given, it sounded familiar.",
+   "start": 280.39,
+   "end": 285.51
+  },
+  {
+   "text": "A software defect, a router during an upgrade, a software release, and scheduled maintenance.",
+   "start": 285.85,
+   "end": 289.03
+  },
+  {
+   "text": "Put them on a timeline and they look like a pattern.",
+   "start": 289.82,
+   "end": 291.68
+  },
+  {
+   "text": "Look at the state it causes and the pattern starts to fall apart.",
+   "start": 292.06,
+   "end": 294.48
+  },
+  {
+   "text": "No official has linked any of these events to each other, and none of them has been tied to an attack.",
+   "start": 295.25,
+   "end": 299.03
+  },
+  {
+   "text": "Homeland Security Secretary Mark Wayne Mullen said, speaking about the flight disruption, that he was 98 percent certain it came from a 50 -year -old system, not from hackers.",
+   "start": 299.78,
+   "end": 307.06
+  },
+  {
+   "text": "In separate remarks, he said companies may need to warn customers before scheduled upgrades.",
+   "start": 307.81,
+   "end": 311.39
+  },
+  {
+   "text": "So why did so many people assume the worst?",
+   "start": 312.36,
+   "end": 313.8
+  },
+  {
+   "text": "Part of the answer is history.",
+   "start": 314.18,
+   "end": 315.34
+  },
+  {
+   "text": "In November 2024, the FBI and the Cybersecurity and Infrastructure Security Agency said hackers linked to China had broken into American telecommunications networks.",
+   "start": 316.11,
+   "end": 324.21
+  },
+  {
+   "text": "The campaign became known as Salt Typhoon.",
+   "start": 324.85,
+   "end": 326.47
+  },
+  {
+   "text": "And this spring, a joint advisory from us agencies, including the NSA itself, warned that hackers linked to Iran were targeting American critical infrastructure.",
+   "start": 327.22,
+   "end": 334.6
+  },
+  {
+   "text": "Against that backdrop, any silent network invites suspicion.",
+   "start": 334.88,
+   "end": 337.28
+  },
+  {
+   "text": "Beth Sander, a former deputy director of national intelligence, pushed back on that instinct.",
+   "start": 338.07,
+   "end": 342.03
+  },
+  {
+   "text": "As quoted in the Jerusalem Post, she said, a cyber attack is the least likely scenario.",
+   "start": 342.61,
+   "end": 346.27
+  },
+  {
+   "text": "She noted that the system is firewalled and run by what she called the most competent cyber agency in the world.",
+   "start": 347.02,
+   "end": 351.6
+  },
+  {
+   "text": "On NN, Santa are also warned against seeing patterns where none exist.",
+   "start": 352.35,
+   "end": 355.37
+  },
+  {
+   "text": "The human brain, she said, wants to line these events up.",
+   "start": 355.89,
+   "end": 358.27
+  },
+  {
+   "text": "Sometimes, there is no pattern at all.",
+   "start": 358.49,
+   "end": 359.91
+  },
+  {
+   "text": "Here is something that rarely comes up in the coverage.",
+   "start": 360.64,
+   "end": 362.56
+  },
+  {
+   "text": "The ENSA has been here before.",
+   "start": 363.02,
+   "end": 364.08
+  },
+  {
+   "text": "In late January of the year 2000, the agency's headquarters computer network went down for about three days.",
+   "start": 364.44,
+   "end": 368.92
+  },
+  {
+   "text": "At the time, the agency said the outage did not affect intelligence collection, but did affect the processing of intelligence.",
+   "start": 369.69,
+   "end": 374.43
+  },
+  {
+   "text": "It took about 72 hours and roughly $1 .5 million to bring the system back.",
+   "start": 375.11,
+   "end": 378.45
+  },
+  {
+   "text": "An NSA spokeswoman said the cause was not a virus and not the year 2008 problem.",
+   "start": 379.2,
+   "end": 383.1
+  },
+  {
+   "text": "The Los Angeles Times later reported that the director, Michael Hayden, blamed a software anomaly in a complex network running near its capacity.",
+   "start": 383.83,
+   "end": 389.39
+  },
+  {
+   "text": "26 years apart, the two incidents share a lesson, even the most secret networks in the world are still networks.",
+   "start": 390.3,
+   "end": 394.64
+  },
+  {
+   "text": "They run on software, they get updated, and updates sometimes fail.",
+   "start": 394.9,
+   "end": 397.34
+  },
+  {
+   "text": "That is the uncomfortable thread running through this whole week.",
+   "start": 398.07,
+   "end": 400.35
+  },
+  {
+   "text": "Almost every official explanation involves a change.",
+   "start": 400.91,
+   "end": 402.79
+  },
+  {
+   "text": "An upgrade, a patch, a new router, a new software release.",
+   "start": 403.41,
+   "end": 406.25
+  },
+  {
+   "text": "Systems broke while people were trying to improve them.",
+   "start": 406.87,
+   "end": 408.49
+  },
+  {
+   "text": "Chris Kreps, the former director of the Cybersecurity and Infrastructure Security Agency, made that point on an end.",
+   "start": 409.24,
+   "end": 414.18
+  },
+  {
+   "text": "Anytime you push a patch or roll out an update, he said, it can destabilize the system.",
+   "start": 414.5,
+   "end": 418.08
+  },
+  {
+   "text": "Krebs said organizations are now finding and patching software flaws at a much faster pace than before, partly with the help of artificial intelligence.",
+   "start": 418.829,
+   "end": 425.389
+  },
+  {
+   "text": "Moving that fast, he argued, means some services will stumble.",
+   "start": 426.159,
+   "end": 428.859
+  },
+  {
+   "text": "He said he expects more disruptions in the coming months.",
+   "start": 429.319,
+   "end": 431.279
+  },
+  {
+   "text": "He also pointed to age.",
+   "start": 432.01,
+   "end": 433.05
+  },
+  {
+   "text": "During the fey work, he noted, decades -old equipment was being connected to modern fiber, and the old and new technology did not get along.",
+   "start": 433.69,
+   "end": 439.13
+  },
+  {
+   "text": "Secretary Duffy has said the air traffic system was neglected for decades.",
+   "start": 439.92,
+   "end": 442.8
+  },
+  {
+   "text": "The administration has asked Congress for $50 .1 billion to modernize the air traffic system and improve airports.",
+   "start": 443.61,
+   "end": 448.47
+  },
+  {
+   "text": "10 .1 billion of that would go to the air traffic control system itself.",
+   "start": 448.97,
+   "end": 451.71
+  },
+  {
+   "text": "Itself.",
+   "start": 452.47,
+   "end": 452.59
+  },
+  {
+   "text": "There is also a question of people.",
+   "start": 453.339,
+   "end": 454.699
+  },
+  {
+   "text": "The Cybersecurity and Infrastructure Security Agency, the Federal Government's Lead Civilian Cyber Defense Agency, lost around 1 ,000 employees in 2025, according to Axios.",
+   "start": 455.259,
+   "end": 464.619
+  },
+  {
+   "text": "That was close to a third of its workforce.",
+   "start": 465.369,
+   "end": 467.109
+  },
+  {
+   "text": "The agency announced plans this year to hire more than 300 people.",
+   "start": 467.899,
+   "end": 471.019
+  },
+  {
+   "text": "Credge told Kennan that most of this week's failures would have happened even with a fully staffed agency because the patches were pushed by private companies themselves.",
+   "start": 471.809,
+   "end": 478.229
+  },
+  {
+   "text": "So, where does this leave us?",
+   "start": 478.999,
+   "end": 480.159
+  },
+  {
+   "text": "Let's separate what is confirmed from what is not.",
+   "start": 480.619,
+   "end": 482.599
+  },
+  {
+   "text": "Confirmed, the ENSAW's internal network suffered a disruption on Tuesday.",
+   "start": 483.349,
+   "end": 486.569
+  },
+  {
+   "text": "The agency says it happened during scheduled maintenance, and that mission critical work continued.",
+   "start": 487.169,
+   "end": 490.649
+  },
+  {
+   "text": "Officials say they have seen no evidence of a cyber attack.",
+   "start": 491.089,
+   "end": 493.209
+  },
+  {
+   "text": "Also confirmed, the flight ground stop has been tied to a router during an upgrade.",
+   "start": 493.939,
+   "end": 497.299
+  },
+  {
+   "text": "Microsoft says it saw no malicious activity, Chase pointed to its own software release.",
+   "start": 497.739,
+   "end": 501.339
+  },
+  {
+   "text": "reported but not independently confirmed, the code gray schedule, work moving to other sites, the Phi by System staying online, and the patching detail in the Wall Street Journal's account.",
+   "start": 502.089,
+   "end": 509.709
+  },
+  {
+   "text": "and still unknown how long the ENSA network was down, exactly which update caused it, why the Fae Router failed, and what Microsoft's final report will say, nobody has shown that these events are connected.",
+   "start": 510.479,
+   "end": 519.579
+  },
+  {
+   "text": "Lawmakers are already asking questions.",
+   "start": 520.349,
+   "end": 521.969
+  },
+  {
+   "text": "Senate Democrats wrote to Secretary Duffy that identifying the device that failed does not establish why it failed.",
+   "start": 522.349,
+   "end": 526.789
+  },
+  {
+   "text": "That sentence could apply to the whole week.",
+   "start": 527.109,
+   "end": 528.529
+  },
+  {
+   "text": "For now, the most likely explanation, according to every official on the record, is not a foreign hacker.",
+   "start": 529.279,
+   "end": 533.259
+  },
+  {
+   "text": "It is the risky, unglamorous work of updating old systems while they are still running.",
+   "start": 533.579,
+   "end": 536.439
+  },
+  {
+   "text": "that may be reassuring, it may also be the bigger warning.",
+   "start": 537.189,
+   "end": 539.529
+  },
+  {
+   "text": "If routine maintenance can disrupt the ENS's own network even briefly, the question is not only who might attack these systems, but how well they hold up on their own.",
+   "start": 540.259,
+   "end": 546.779
+  },
+  {
+   "text": "Do you think the failures this week are a coincidence or a warning?",
+   "start": 547.529,
+   "end": 550.089
+  },
+  {
+   "text": "Tell us in the comments.",
+   "start": 550.349,
+   "end": 550.969
+  },
+  {
+   "text": "We will keep following the story as the investigations continue.",
+   "start": 551.719,
+   "end": 554.359
+  },
+  {
+   "text": "All sources for this report are linked in the description.",
+   "start": 554.699,
+   "end": 556.639
+  }
+ ],
+ "words": [
+  {
+   "w": "On",
+   "s": 0.0,
+   "e": 0.08
+  },
+  {
+   "w": "Tuesday",
+   "s": 0.08,
+   "e": 0.24
+  },
+  {
+   "w": "morning,",
+   "s": 0.24,
+   "e": 0.62
+  },
+  {
+   "w": "the",
+   "s": 0.86,
+   "e": 0.92
+  },
+  {
+   "w": "network",
+   "s": 0.92,
+   "e": 1.08
+  },
+  {
+   "w": "America",
+   "s": 1.08,
+   "e": 1.4
+  },
+  {
+   "w": "spy",
+   "s": 1.4,
+   "e": 1.66
+  },
+  {
+   "w": "agency",
+   "s": 1.66,
+   "e": 1.96
+  },
+  {
+   "w": "uses",
+   "s": 1.96,
+   "e": 2.32
+  },
+  {
+   "w": "to",
+   "s": 2.32,
+   "e": 2.5
+  },
+  {
+   "w": "talk",
+   "s": 2.5,
+   "e": 2.66
+  },
+  {
+   "w": "to",
+   "s": 2.66,
+   "e": 2.78
+  },
+  {
+   "w": "itself",
+   "s": 2.78,
+   "e": 2.98
+  },
+  {
+   "w": "went",
+   "s": 2.98,
+   "e": 3.18
+  },
+  {
+   "w": "quiet.",
+   "s": 3.18,
+   "e": 3.44
+  },
+  {
+   "w": "The",
+   "s": 4.25,
+   "e": 4.37
+  },
+  {
+   "w": "National",
+   "s": 4.37,
+   "e": 4.51
+  },
+  {
+   "w": "Security",
+   "s": 4.51,
+   "e": 4.91
+  },
+  {
+   "w": "Agency's",
+   "s": 4.91,
+   "e": 5.53
+  },
+  {
+   "w": "classified",
+   "s": 5.53,
+   "e": 5.89
+  },
+  {
+   "w": "internal",
+   "s": 5.89,
+   "e": 6.19
+  },
+  {
+   "w": "network",
+   "s": 6.19,
+   "e": 6.61
+  },
+  {
+   "w": "stopped",
+   "s": 6.61,
+   "e": 6.87
+  },
+  {
+   "w": "working.",
+   "s": 6.87,
+   "e": 7.25
+  },
+  {
+   "w": "For",
+   "s": 7.71,
+   "e": 7.79
+  },
+  {
+   "w": "a",
+   "s": 7.79,
+   "e": 7.89
+  },
+  {
+   "w": "while,",
+   "s": 7.89,
+   "e": 8.13
+  },
+  {
+   "w": "nobody",
+   "s": 8.49,
+   "e": 8.63
+  },
+  {
+   "w": "outside",
+   "s": 8.63,
+   "e": 8.89
+  },
+  {
+   "w": "Fort",
+   "s": 8.89,
+   "e": 9.23
+  },
+  {
+   "w": "Me",
+   "s": 9.23,
+   "e": 9.41
+  },
+  {
+   "w": "could",
+   "s": 9.41,
+   "e": 9.59
+  },
+  {
+   "w": "say",
+   "s": 9.59,
+   "e": 9.73
+  },
+  {
+   "w": "why.",
+   "s": 9.73,
+   "e": 10.03
+  },
+  {
+   "w": "It",
+   "s": 10.76,
+   "e": 10.88
+  },
+  {
+   "w": "was",
+   "s": 10.88,
+   "e": 10.98
+  },
+  {
+   "w": "the",
+   "s": 10.98,
+   "e": 11.12
+  },
+  {
+   "w": "latest",
+   "s": 11.12,
+   "e": 11.32
+  },
+  {
+   "w": "in",
+   "s": 11.32,
+   "e": 11.54
+  },
+  {
+   "w": "a",
+   "s": 11.54,
+   "e": 11.62
+  },
+  {
+   "w": "run",
+   "s": 11.62,
+   "e": 11.74
+  },
+  {
+   "w": "of",
+   "s": 11.74,
+   "e": 11.82
+  },
+  {
+   "w": "failures",
+   "s": 11.82,
+   "e": 12.1
+  },
+  {
+   "w": "that",
+   "s": 12.1,
+   "e": 12.34
+  },
+  {
+   "w": "has",
+   "s": 12.34,
+   "e": 12.4
+  },
+  {
+   "w": "hit",
+   "s": 12.4,
+   "e": 12.56
+  },
+  {
+   "w": "the",
+   "s": 12.56,
+   "e": 12.66
+  },
+  {
+   "w": "United",
+   "s": 12.66,
+   "e": 12.82
+  },
+  {
+   "w": "States",
+   "s": 12.82,
+   "e": 13.1
+  },
+  {
+   "w": "for",
+   "s": 13.1,
+   "e": 13.36
+  },
+  {
+   "w": "six",
+   "s": 13.36,
+   "e": 13.54
+  },
+  {
+   "w": "days",
+   "s": 13.54,
+   "e": 13.74
+  },
+  {
+   "w": "straight.",
+   "s": 13.74,
+   "e": 14.02
+  },
+  {
+   "w": "Email,",
+   "s": 14.75,
+   "e": 15.07
+  },
+  {
+   "w": "flight,",
+   "s": 15.21,
+   "e": 15.41
+  },
+  {
+   "w": "spanks,",
+   "s": 15.75,
+   "e": 15.97
+  },
+  {
+   "w": "and",
+   "s": 16.15,
+   "e": 16.19
+  },
+  {
+   "w": "now",
+   "s": 16.19,
+   "e": 16.37
+  },
+  {
+   "w": "the",
+   "s": 16.37,
+   "e": 16.51
+  },
+  {
+   "w": "intelligence",
+   "s": 16.51,
+   "e": 16.75
+  },
+  {
+   "w": "community,",
+   "s": 16.75,
+   "e": 17.23
+  },
+  {
+   "w": "so",
+   "s": 17.59,
+   "e": 17.71
+  },
+  {
+   "w": "was",
+   "s": 17.71,
+   "e": 17.91
+  },
+  {
+   "w": "it",
+   "s": 17.91,
+   "e": 18.05
+  },
+  {
+   "w": "an",
+   "s": 18.05,
+   "e": 18.13
+  },
+  {
+   "w": "attack?",
+   "s": 18.13,
+   "e": 18.41
+  },
+  {
+   "w": "Here",
+   "s": 18.83,
+   "e": 18.91
+  },
+  {
+   "w": "is",
+   "s": 18.91,
+   "e": 19.05
+  },
+  {
+   "w": "what",
+   "s": 19.05,
+   "e": 19.25
+  },
+  {
+   "w": "we",
+   "s": 19.25,
+   "e": 19.35
+  },
+  {
+   "w": "know,",
+   "s": 19.35,
+   "e": 19.55
+  },
+  {
+   "w": "and",
+   "s": 19.83,
+   "e": 19.95
+  },
+  {
+   "w": "what",
+   "s": 19.95,
+   "e": 20.09
+  },
+  {
+   "w": "we",
+   "s": 20.09,
+   "e": 20.19
+  },
+  {
+   "w": "still",
+   "s": 20.19,
+   "e": 20.39
+  },
+  {
+   "w": "do",
+   "s": 20.39,
+   "e": 20.63
+  },
+  {
+   "w": "not.",
+   "s": 20.63,
+   "e": 20.91
+  },
+  {
+   "w": "The",
+   "s": 21.64,
+   "e": 21.74
+  },
+  {
+   "w": "story",
+   "s": 21.74,
+   "e": 21.92
+  },
+  {
+   "w": "broke",
+   "s": 21.92,
+   "e": 22.2
+  },
+  {
+   "w": "on",
+   "s": 22.2,
+   "e": 22.4
+  },
+  {
+   "w": "November",
+   "s": 22.4,
+   "e": 22.54
+  },
+  {
+   "w": "17,",
+   "s": 22.54,
+   "e": 22.88
+  },
+  {
+   "w": "and",
+   "s": 23.3,
+   "e": 23.36
+  },
+  {
+   "w": "reported",
+   "s": 23.36,
+   "e": 23.6
+  },
+  {
+   "w": "that",
+   "s": 23.6,
+   "e": 23.82
+  },
+  {
+   "w": "the",
+   "s": 23.82,
+   "e": 23.94
+  },
+  {
+   "w": "network,",
+   "s": 23.94,
+   "e": 24.2
+  },
+  {
+   "w": "known",
+   "s": 24.52,
+   "e": 24.58
+  },
+  {
+   "w": "inside",
+   "s": 24.58,
+   "e": 24.86
+  },
+  {
+   "w": "the",
+   "s": 24.86,
+   "e": 25.02
+  },
+  {
+   "w": "agency",
+   "s": 25.02,
+   "e": 25.3
+  },
+  {
+   "w": "as",
+   "s": 25.3,
+   "e": 25.46
+  },
+  {
+   "w": "Enza",
+   "s": 25.46,
+   "e": 25.74
+  },
+  {
+   "w": "Net,",
+   "s": 25.74,
+   "e": 25.94
+  },
+  {
+   "w": "was",
+   "s": 26.12,
+   "e": 26.18
+  },
+  {
+   "w": "down,",
+   "s": 26.18,
+   "e": 26.42
+  },
+  {
+   "w": "citing",
+   "s": 26.7,
+   "e": 26.9
+  },
+  {
+   "w": "six",
+   "s": 26.9,
+   "e": 27.16
+  },
+  {
+   "w": "people",
+   "s": 27.16,
+   "e": 27.36
+  },
+  {
+   "w": "familiar",
+   "s": 27.36,
+   "e": 27.72
+  },
+  {
+   "w": "with",
+   "s": 27.72,
+   "e": 27.94
+  },
+  {
+   "w": "the",
+   "s": 27.94,
+   "e": 28.02
+  },
+  {
+   "w": "matter.",
+   "s": 28.02,
+   "e": 28.24
+  },
+  {
+   "w": "NextGolf",
+   "s": 28.5,
+   "e": 28.9
+  },
+  {
+   "w": "confirmed",
+   "s": 28.9,
+   "e": 29.14
+  },
+  {
+   "w": "the",
+   "s": 29.14,
+   "e": 29.42
+  },
+  {
+   "w": "outage",
+   "s": 29.42,
+   "e": 29.6
+  },
+  {
+   "w": "with",
+   "s": 29.6,
+   "e": 29.86
+  },
+  {
+   "w": "six",
+   "s": 29.86,
+   "e": 30.04
+  },
+  {
+   "w": "sources",
+   "s": 30.04,
+   "e": 30.32
+  },
+  {
+   "w": "of",
+   "s": 30.32,
+   "e": 30.56
+  },
+  {
+   "w": "its",
+   "s": 30.56,
+   "e": 30.66
+  },
+  {
+   "w": "own.",
+   "s": 30.66,
+   "e": 30.86
+  },
+  {
+   "w": "EntusNet",
+   "s": 31.59,
+   "e": 31.99
+  },
+  {
+   "w": "is",
+   "s": 31.99,
+   "e": 32.21
+  },
+  {
+   "w": "the",
+   "s": 32.21,
+   "e": 32.31
+  },
+  {
+   "w": "classified",
+   "s": 32.31,
+   "e": 32.61
+  },
+  {
+   "w": "backbone",
+   "s": 32.61,
+   "e": 33.01
+  },
+  {
+   "w": "of",
+   "s": 33.01,
+   "e": 33.31
+  },
+  {
+   "w": "the",
+   "s": 33.31,
+   "e": 33.39
+  },
+  {
+   "w": "agency.",
+   "s": 33.39,
+   "e": 33.71
+  },
+  {
+   "w": "Employees",
+   "s": 34.49,
+   "e": 34.49
+  },
+  {
+   "w": "use",
+   "s": 34.49,
+   "e": 34.79
+  },
+  {
+   "w": "it",
+   "s": 34.79,
+   "e": 34.95
+  },
+  {
+   "w": "to",
+   "s": 34.95,
+   "e": 35.03
+  },
+  {
+   "w": "share",
+   "s": 35.03,
+   "e": 35.19
+  },
+  {
+   "w": "classified",
+   "s": 35.19,
+   "e": 35.43
+  },
+  {
+   "w": "information,",
+   "s": 35.43,
+   "e": 35.97
+  },
+  {
+   "w": "and",
+   "s": 36.41,
+   "e": 36.43
+  },
+  {
+   "w": "NextGov",
+   "s": 36.43,
+   "e": 36.79
+  },
+  {
+   "w": "calls",
+   "s": 36.79,
+   "e": 37.05
+  },
+  {
+   "w": "it",
+   "s": 37.05,
+   "e": 37.19
+  },
+  {
+   "w": "the",
+   "s": 37.19,
+   "e": 37.31
+  },
+  {
+   "w": "agency's",
+   "s": 37.31,
+   "e": 37.79
+  },
+  {
+   "w": "primary",
+   "s": 37.79,
+   "e": 37.97
+  },
+  {
+   "w": "platform",
+   "s": 37.97,
+   "e": 38.47
+  },
+  {
+   "w": "for",
+   "s": 38.47,
+   "e": 38.81
+  },
+  {
+   "w": "transmitting",
+   "s": 38.81,
+   "e": 39.21
+  },
+  {
+   "w": "top",
+   "s": 39.21,
+   "e": 39.43
+  },
+  {
+   "w": "-secret",
+   "s": 39.43,
+   "e": 39.65
+  },
+  {
+   "w": "data.",
+   "s": 39.65,
+   "e": 39.93
+  },
+  {
+   "w": "A",
+   "s": 40.72,
+   "e": 40.82
+  },
+  {
+   "w": "Senn",
+   "s": 40.82,
+   "e": 41.0
+  },
+  {
+   "w": "Reporter",
+   "s": 41.0,
+   "e": 41.24
+  },
+  {
+   "w": "on",
+   "s": 41.24,
+   "e": 41.52
+  },
+  {
+   "w": "the",
+   "s": 41.52,
+   "e": 41.62
+  },
+  {
+   "w": "story",
+   "s": 41.62,
+   "e": 41.8
+  },
+  {
+   "w": "compared",
+   "s": 41.8,
+   "e": 42.1
+  },
+  {
+   "w": "it",
+   "s": 42.1,
+   "e": 42.36
+  },
+  {
+   "w": "to",
+   "s": 42.36,
+   "e": 42.5
+  },
+  {
+   "w": "a",
+   "s": 42.5,
+   "e": 42.58
+  },
+  {
+   "w": "highly",
+   "s": 42.58,
+   "e": 42.78
+  },
+  {
+   "w": "classified",
+   "s": 42.78,
+   "e": 43.16
+  },
+  {
+   "w": "version",
+   "s": 43.16,
+   "e": 43.66
+  },
+  {
+   "w": "of",
+   "s": 43.66,
+   "e": 43.84
+  },
+  {
+   "w": "a",
+   "s": 43.84,
+   "e": 43.9
+  },
+  {
+   "w": "workplace",
+   "s": 43.9,
+   "e": 44.06
+  },
+  {
+   "w": "chat",
+   "s": 44.06,
+   "e": 44.46
+  },
+  {
+   "w": "app.",
+   "s": 44.46,
+   "e": 44.64
+  },
+  {
+   "w": "The",
+   "s": 45.41,
+   "e": 45.51
+  },
+  {
+   "w": "effect",
+   "s": 45.51,
+   "e": 45.73
+  },
+  {
+   "w": "was",
+   "s": 45.73,
+   "e": 45.93
+  },
+  {
+   "w": "felt",
+   "s": 45.93,
+   "e": 46.13
+  },
+  {
+   "w": "at",
+   "s": 46.13,
+   "e": 46.31
+  },
+  {
+   "w": "the",
+   "s": 46.31,
+   "e": 46.39
+  },
+  {
+   "w": "front",
+   "s": 46.39,
+   "e": 46.59
+  },
+  {
+   "w": "gate.",
+   "s": 46.59,
+   "e": 46.81
+  },
+  {
+   "w": "Sources",
+   "s": 47.54,
+   "e": 47.68
+  },
+  {
+   "w": "told",
+   "s": 47.68,
+   "e": 48.06
+  },
+  {
+   "w": "CBS",
+   "s": 48.06,
+   "e": 48.4
+  },
+  {
+   "w": "News",
+   "s": 48.4,
+   "e": 48.82
+  },
+  {
+   "w": "the",
+   "s": 48.82,
+   "e": 49.12
+  },
+  {
+   "w": "agency",
+   "s": 49.12,
+   "e": 49.32
+  },
+  {
+   "w": "staggered",
+   "s": 49.32,
+   "e": 49.78
+  },
+  {
+   "w": "arrival",
+   "s": 49.78,
+   "e": 50.04
+  },
+  {
+   "w": "times",
+   "s": 50.04,
+   "e": 50.48
+  },
+  {
+   "w": "at",
+   "s": 50.48,
+   "e": 50.68
+  },
+  {
+   "w": "its",
+   "s": 50.68,
+   "e": 50.8
+  },
+  {
+   "w": "headquarters",
+   "s": 50.8,
+   "e": 51.04
+  },
+  {
+   "w": "in",
+   "s": 51.04,
+   "e": 51.32
+  },
+  {
+   "w": "Fort",
+   "s": 51.32,
+   "e": 51.54
+  },
+  {
+   "w": "Meade,",
+   "s": 51.54,
+   "e": 51.8
+  },
+  {
+   "w": "Maryland.",
+   "s": 51.86,
+   "e": 52.1
+  },
+  {
+   "w": "The",
+   "s": 52.5,
+   "e": 52.58
+  },
+  {
+   "w": "goal",
+   "s": 52.58,
+   "e": 52.7
+  },
+  {
+   "w": "was",
+   "s": 52.7,
+   "e": 52.88
+  },
+  {
+   "w": "to",
+   "s": 52.88,
+   "e": 52.98
+  },
+  {
+   "w": "stop",
+   "s": 52.98,
+   "e": 53.14
+  },
+  {
+   "w": "large",
+   "s": 53.14,
+   "e": 53.36
+  },
+  {
+   "w": "numbers",
+   "s": 53.36,
+   "e": 53.62
+  },
+  {
+   "w": "of",
+   "s": 53.62,
+   "e": 53.76
+  },
+  {
+   "w": "employees",
+   "s": 53.76,
+   "e": 54.0
+  },
+  {
+   "w": "logging",
+   "s": 54.0,
+   "e": 54.38
+  },
+  {
+   "w": "on",
+   "s": 54.38,
+   "e": 54.62
+  },
+  {
+   "w": "at",
+   "s": 54.62,
+   "e": 54.74
+  },
+  {
+   "w": "the",
+   "s": 54.74,
+   "e": 54.8
+  },
+  {
+   "w": "same",
+   "s": 54.8,
+   "e": 54.98
+  },
+  {
+   "w": "moment.",
+   "s": 54.98,
+   "e": 55.26
+  },
+  {
+   "w": "CB's",
+   "s": 56.05,
+   "e": 56.41
+  },
+  {
+   "w": "reported",
+   "s": 56.41,
+   "e": 56.65
+  },
+  {
+   "w": "that",
+   "s": 56.65,
+   "e": 56.89
+  },
+  {
+   "w": "the",
+   "s": 56.89,
+   "e": 56.97
+  },
+  {
+   "w": "modified",
+   "s": 56.97,
+   "e": 57.17
+  },
+  {
+   "w": "schedule",
+   "s": 57.17,
+   "e": 57.59
+  },
+  {
+   "w": "was",
+   "s": 57.59,
+   "e": 57.77
+  },
+  {
+   "w": "known",
+   "s": 57.77,
+   "e": 57.91
+  },
+  {
+   "w": "internally",
+   "s": 57.91,
+   "e": 58.33
+  },
+  {
+   "w": "as",
+   "s": 58.33,
+   "e": 58.69
+  },
+  {
+   "w": "Code",
+   "s": 58.69,
+   "e": 58.93
+  },
+  {
+   "w": "Grey.",
+   "s": 58.93,
+   "e": 59.17
+  },
+  {
+   "w": "Sources",
+   "s": 59.49,
+   "e": 59.59
+  },
+  {
+   "w": "also",
+   "s": 59.59,
+   "e": 59.91
+  },
+  {
+   "w": "said",
+   "s": 59.91,
+   "e": 60.27
+  },
+  {
+   "w": "some",
+   "s": 60.27,
+   "e": 60.39
+  },
+  {
+   "w": "work",
+   "s": 60.39,
+   "e": 60.55
+  },
+  {
+   "w": "was",
+   "s": 60.55,
+   "e": 60.71
+  },
+  {
+   "w": "shifted",
+   "s": 60.71,
+   "e": 60.89
+  },
+  {
+   "w": "to",
+   "s": 60.89,
+   "e": 61.13
+  },
+  {
+   "w": "other",
+   "s": 61.13,
+   "e": 61.33
+  },
+  {
+   "w": "NSF",
+   "s": 61.33,
+   "e": 61.63
+  },
+  {
+   "w": "facilities",
+   "s": 61.63,
+   "e": 61.85
+  },
+  {
+   "w": "around",
+   "s": 61.85,
+   "e": 62.17
+  },
+  {
+   "w": "the",
+   "s": 62.17,
+   "e": 62.31
+  },
+  {
+   "w": "country.",
+   "s": 62.31,
+   "e": 62.55
+  },
+  {
+   "w": "The",
+   "s": 62.79,
+   "e": 62.83
+  },
+  {
+   "w": "campus",
+   "s": 62.83,
+   "e": 63.07
+  },
+  {
+   "w": "itself",
+   "s": 63.07,
+   "e": 63.23
+  },
+  {
+   "w": "stayed",
+   "s": 63.23,
+   "e": 63.61
+  },
+  {
+   "w": "open,",
+   "s": 63.61,
+   "e": 63.89
+  },
+  {
+   "w": "with",
+   "s": 64.13,
+   "e": 64.15
+  },
+  {
+   "w": "its",
+   "s": 64.15,
+   "e": 64.29
+  },
+  {
+   "w": "gates",
+   "s": 64.29,
+   "e": 64.43
+  },
+  {
+   "w": "and",
+   "s": 64.43,
+   "e": 64.61
+  },
+  {
+   "w": "services",
+   "s": 64.61,
+   "e": 64.89
+  },
+  {
+   "w": "running",
+   "s": 64.89,
+   "e": 65.13
+  },
+  {
+   "w": "normally.",
+   "s": 65.13,
+   "e": 65.51
+  },
+  {
+   "w": "Later",
+   "s": 66.26,
+   "e": 66.44
+  },
+  {
+   "w": "that",
+   "s": 66.44,
+   "e": 66.68
+  },
+  {
+   "w": "day,",
+   "s": 66.68,
+   "e": 66.9
+  },
+  {
+   "w": "the",
+   "s": 67.12,
+   "e": 67.2
+  },
+  {
+   "w": "agency",
+   "s": 67.2,
+   "e": 67.48
+  },
+  {
+   "w": "issued",
+   "s": 67.48,
+   "e": 67.78
+  },
+  {
+   "w": "a",
+   "s": 67.78,
+   "e": 67.78
+  },
+  {
+   "w": "statement.",
+   "s": 67.78,
+   "e": 68.24
+  },
+  {
+   "w": "An",
+   "s": 68.8,
+   "e": 68.82
+  },
+  {
+   "w": "ensauce",
+   "s": 68.82,
+   "e": 69.22
+  },
+  {
+   "w": "spokesperson",
+   "s": 69.22,
+   "e": 69.56
+  },
+  {
+   "w": "said",
+   "s": 69.56,
+   "e": 69.92
+  },
+  {
+   "w": "the",
+   "s": 69.92,
+   "e": 70.04
+  },
+  {
+   "w": "agency",
+   "s": 70.04,
+   "e": 70.28
+  },
+  {
+   "w": "quote,",
+   "s": 70.28,
+   "e": 70.68
+  },
+  {
+   "w": "experienced",
+   "s": 71.04,
+   "e": 71.54
+  },
+  {
+   "w": "temporary",
+   "s": 71.54,
+   "e": 71.98
+  },
+  {
+   "w": "degradation",
+   "s": 71.98,
+   "e": 72.66
+  },
+  {
+   "w": "during",
+   "s": 72.66,
+   "e": 73.02
+  },
+  {
+   "w": "scheduled",
+   "s": 73.02,
+   "e": 73.36
+  },
+  {
+   "w": "routine",
+   "s": 73.36,
+   "e": 73.66
+  },
+  {
+   "w": "maintenance.",
+   "s": 73.66,
+   "e": 74.18
+  },
+  {
+   "w": "Some",
+   "s": 74.64,
+   "e": 74.78
+  },
+  {
+   "w": "internal",
+   "s": 74.78,
+   "e": 75.08
+  },
+  {
+   "w": "systems",
+   "s": 75.08,
+   "e": 75.48
+  },
+  {
+   "w": "were",
+   "s": 75.48,
+   "e": 75.7
+  },
+  {
+   "w": "affected,",
+   "s": 75.7,
+   "e": 76.02
+  },
+  {
+   "w": "the",
+   "s": 76.38,
+   "e": 76.46
+  },
+  {
+   "w": "statement",
+   "s": 76.46,
+   "e": 76.66
+  },
+  {
+   "w": "said,",
+   "s": 76.66,
+   "e": 77.04
+  },
+  {
+   "w": "but",
+   "s": 77.32,
+   "e": 77.4
+  },
+  {
+   "w": "mission",
+   "s": 77.4,
+   "e": 77.64
+  },
+  {
+   "w": "critical",
+   "s": 77.64,
+   "e": 77.86
+  },
+  {
+   "w": "capabilities",
+   "s": 77.86,
+   "e": 78.48
+  },
+  {
+   "w": "remained",
+   "s": 78.48,
+   "e": 78.8
+  },
+  {
+   "w": "fully",
+   "s": 78.8,
+   "e": 79.16
+  },
+  {
+   "w": "operational.",
+   "s": 79.16,
+   "e": 79.44
+  },
+  {
+   "w": "The",
+   "s": 80.37,
+   "e": 80.49
+  },
+  {
+   "w": "ENSA",
+   "s": 80.49,
+   "e": 80.77
+  },
+  {
+   "w": "added",
+   "s": 80.77,
+   "e": 81.07
+  },
+  {
+   "w": "that",
+   "s": 81.07,
+   "e": 81.41
+  },
+  {
+   "w": "its",
+   "s": 81.41,
+   "e": 81.55
+  },
+  {
+   "w": "infrastructure",
+   "s": 81.55,
+   "e": 81.95
+  },
+  {
+   "w": "has",
+   "s": 81.95,
+   "e": 82.27
+  },
+  {
+   "w": "multiple",
+   "s": 82.27,
+   "e": 82.53
+  },
+  {
+   "w": "layers",
+   "s": 82.53,
+   "e": 83.05
+  },
+  {
+   "w": "of",
+   "s": 83.05,
+   "e": 83.21
+  },
+  {
+   "w": "redundancy.",
+   "s": 83.21,
+   "e": 83.43
+  },
+  {
+   "w": "Those",
+   "s": 84.05,
+   "e": 84.09
+  },
+  {
+   "w": "layers",
+   "s": 84.09,
+   "e": 84.37
+  },
+  {
+   "w": "are",
+   "s": 84.37,
+   "e": 84.63
+  },
+  {
+   "w": "meant",
+   "s": 84.63,
+   "e": 84.79
+  },
+  {
+   "w": "to",
+   "s": 84.79,
+   "e": 84.89
+  },
+  {
+   "w": "keep",
+   "s": 84.89,
+   "e": 85.07
+  },
+  {
+   "w": "work",
+   "s": 85.07,
+   "e": 85.25
+  },
+  {
+   "w": "running",
+   "s": 85.25,
+   "e": 85.47
+  },
+  {
+   "w": "during",
+   "s": 85.47,
+   "e": 85.77
+  },
+  {
+   "w": "planned",
+   "s": 85.77,
+   "e": 85.99
+  },
+  {
+   "w": "maintenance",
+   "s": 85.99,
+   "e": 86.47
+  },
+  {
+   "w": "or",
+   "s": 86.47,
+   "e": 86.69
+  },
+  {
+   "w": "unexpected",
+   "s": 86.69,
+   "e": 86.99
+  },
+  {
+   "w": "events.",
+   "s": 86.99,
+   "e": 87.53
+  },
+  {
+   "w": "The",
+   "s": 88.03,
+   "e": 88.05
+  },
+  {
+   "w": "agency",
+   "s": 88.05,
+   "e": 88.25
+  },
+  {
+   "w": "did",
+   "s": 88.25,
+   "e": 88.57
+  },
+  {
+   "w": "not",
+   "s": 88.57,
+   "e": 88.73
+  },
+  {
+   "w": "say",
+   "s": 88.73,
+   "e": 88.93
+  },
+  {
+   "w": "which",
+   "s": 88.93,
+   "e": 89.09
+  },
+  {
+   "w": "systems",
+   "s": 89.09,
+   "e": 89.31
+  },
+  {
+   "w": "failed",
+   "s": 89.31,
+   "e": 89.69
+  },
+  {
+   "w": "or",
+   "s": 89.69,
+   "e": 90.03
+  },
+  {
+   "w": "for",
+   "s": 90.03,
+   "e": 90.25
+  },
+  {
+   "w": "how",
+   "s": 90.25,
+   "e": 90.41
+  },
+  {
+   "w": "long.",
+   "s": 90.41,
+   "e": 90.61
+  },
+  {
+   "w": "So",
+   "s": 91.34,
+   "e": 91.44
+  },
+  {
+   "w": "what",
+   "s": 91.44,
+   "e": 91.52
+  },
+  {
+   "w": "caused",
+   "s": 91.52,
+   "e": 91.78
+  },
+  {
+   "w": "it?",
+   "s": 91.78,
+   "e": 91.96
+  },
+  {
+   "w": "The",
+   "s": 92.2,
+   "e": 92.28
+  },
+  {
+   "w": "answer's",
+   "s": 92.28,
+   "e": 92.66
+  },
+  {
+   "w": "so",
+   "s": 92.66,
+   "e": 92.82
+  },
+  {
+   "w": "far",
+   "s": 92.82,
+   "e": 93.0
+  },
+  {
+   "w": "point",
+   "s": 93.0,
+   "e": 93.2
+  },
+  {
+   "w": "inward,",
+   "s": 93.2,
+   "e": 93.46
+  },
+  {
+   "w": "not",
+   "s": 93.76,
+   "e": 93.9
+  },
+  {
+   "w": "outward.",
+   "s": 93.9,
+   "e": 94.24
+  },
+  {
+   "w": "Four",
+   "s": 94.52,
+   "e": 94.64
+  },
+  {
+   "w": "of",
+   "s": 94.64,
+   "e": 94.74
+  },
+  {
+   "w": "the",
+   "s": 94.74,
+   "e": 94.82
+  },
+  {
+   "w": "people",
+   "s": 94.82,
+   "e": 95.04
+  },
+  {
+   "w": "who",
+   "s": 95.04,
+   "e": 95.18
+  },
+  {
+   "w": "spoke",
+   "s": 95.18,
+   "e": 95.38
+  },
+  {
+   "w": "to",
+   "s": 95.38,
+   "e": 95.52
+  },
+  {
+   "w": "Nexgov",
+   "s": 95.52,
+   "e": 95.88
+  },
+  {
+   "w": "pointed",
+   "s": 95.88,
+   "e": 96.18
+  },
+  {
+   "w": "to",
+   "s": 96.18,
+   "e": 96.42
+  },
+  {
+   "w": "a",
+   "s": 96.42,
+   "e": 96.52
+  },
+  {
+   "w": "series",
+   "s": 96.52,
+   "e": 96.7
+  },
+  {
+   "w": "of",
+   "s": 96.7,
+   "e": 96.92
+  },
+  {
+   "w": "software",
+   "s": 96.92,
+   "e": 97.18
+  },
+  {
+   "w": "upgrades",
+   "s": 97.18,
+   "e": 97.54
+  },
+  {
+   "w": "on",
+   "s": 97.54,
+   "e": 97.76
+  },
+  {
+   "w": "the",
+   "s": 97.76,
+   "e": 97.86
+  },
+  {
+   "w": "network.",
+   "s": 97.86,
+   "e": 98.04
+  },
+  {
+   "w": "Two",
+   "s": 98.77,
+   "e": 98.87
+  },
+  {
+   "w": "sources",
+   "s": 98.87,
+   "e": 99.11
+  },
+  {
+   "w": "told",
+   "s": 99.11,
+   "e": 99.51
+  },
+  {
+   "w": "CB's",
+   "s": 99.51,
+   "e": 100.01
+  },
+  {
+   "w": "news.",
+   "s": 100.01,
+   "e": 100.15
+  },
+  {
+   "w": "The",
+   "s": 100.73,
+   "e": 100.75
+  },
+  {
+   "w": "disruption",
+   "s": 100.75,
+   "e": 100.91
+  },
+  {
+   "w": "came",
+   "s": 100.91,
+   "e": 101.43
+  },
+  {
+   "w": "from",
+   "s": 101.43,
+   "e": 101.65
+  },
+  {
+   "w": "routine",
+   "s": 101.65,
+   "e": 101.85
+  },
+  {
+   "w": "system",
+   "s": 101.85,
+   "e": 102.25
+  },
+  {
+   "w": "patching.",
+   "s": 102.25,
+   "e": 102.75
+  },
+  {
+   "w": "A",
+   "s": 103.5,
+   "e": 103.56
+  },
+  {
+   "w": "person",
+   "s": 103.56,
+   "e": 103.8
+  },
+  {
+   "w": "familiar",
+   "s": 103.8,
+   "e": 104.16
+  },
+  {
+   "w": "with",
+   "s": 104.16,
+   "e": 104.46
+  },
+  {
+   "w": "the",
+   "s": 104.46,
+   "e": 104.56
+  },
+  {
+   "w": "incident",
+   "s": 104.56,
+   "e": 104.84
+  },
+  {
+   "w": "told",
+   "s": 104.84,
+   "e": 105.18
+  },
+  {
+   "w": "the",
+   "s": 105.18,
+   "e": 105.32
+  },
+  {
+   "w": "Wall",
+   "s": 105.32,
+   "e": 105.44
+  },
+  {
+   "w": "Street",
+   "s": 105.44,
+   "e": 105.62
+  },
+  {
+   "w": "Journal",
+   "s": 105.62,
+   "e": 105.9
+  },
+  {
+   "w": "the",
+   "s": 105.9,
+   "e": 106.04
+  },
+  {
+   "w": "agency",
+   "s": 106.04,
+   "e": 106.22
+  },
+  {
+   "w": "was",
+   "s": 106.22,
+   "e": 106.56
+  },
+  {
+   "w": "simply",
+   "s": 106.56,
+   "e": 106.78
+  },
+  {
+   "w": "updating",
+   "s": 106.78,
+   "e": 107.1
+  },
+  {
+   "w": "its",
+   "s": 107.1,
+   "e": 107.32
+  },
+  {
+   "w": "software",
+   "s": 107.32,
+   "e": 107.54
+  },
+  {
+   "w": "to",
+   "s": 107.54,
+   "e": 107.78
+  },
+  {
+   "w": "patch",
+   "s": 107.78,
+   "e": 107.92
+  },
+  {
+   "w": "the",
+   "s": 107.92,
+   "e": 108.12
+  },
+  {
+   "w": "system.",
+   "s": 108.12,
+   "e": 108.4
+  },
+  {
+   "w": "That",
+   "s": 108.8,
+   "e": 108.86
+  },
+  {
+   "w": "person",
+   "s": 108.86,
+   "e": 109.12
+  },
+  {
+   "w": "said",
+   "s": 109.12,
+   "e": 109.4
+  },
+  {
+   "w": "the",
+   "s": 109.4,
+   "e": 109.5
+  },
+  {
+   "w": "network",
+   "s": 109.5,
+   "e": 109.68
+  },
+  {
+   "w": "would",
+   "s": 109.68,
+   "e": 109.86
+  },
+  {
+   "w": "be",
+   "s": 109.86,
+   "e": 109.98
+  },
+  {
+   "w": "offline",
+   "s": 109.98,
+   "e": 110.16
+  },
+  {
+   "w": "only",
+   "s": 110.16,
+   "e": 110.72
+  },
+  {
+   "w": "temporarily.",
+   "s": 110.72,
+   "e": 111.02
+  },
+  {
+   "w": "The",
+   "s": 111.83,
+   "e": 111.91
+  },
+  {
+   "w": "White",
+   "s": 111.91,
+   "e": 112.01
+  },
+  {
+   "w": "House",
+   "s": 112.01,
+   "e": 112.23
+  },
+  {
+   "w": "moved",
+   "s": 112.23,
+   "e": 112.35
+  },
+  {
+   "w": "quickly",
+   "s": 112.35,
+   "e": 112.57
+  },
+  {
+   "w": "to",
+   "s": 112.57,
+   "e": 112.81
+  },
+  {
+   "w": "calm",
+   "s": 112.81,
+   "e": 112.93
+  },
+  {
+   "w": "nerves.",
+   "s": 112.93,
+   "e": 113.19
+  },
+  {
+   "w": "Spokesperson",
+   "s": 113.71,
+   "e": 114.07
+  },
+  {
+   "w": "Lauren",
+   "s": 114.07,
+   "e": 114.31
+  },
+  {
+   "w": "Biss",
+   "s": 114.31,
+   "e": 114.53
+  },
+  {
+   "w": "said",
+   "s": 114.53,
+   "e": 114.69
+  },
+  {
+   "w": "on",
+   "s": 114.69,
+   "e": 114.79
+  },
+  {
+   "w": "Newsmax,",
+   "s": 114.79,
+   "e": 115.13
+  },
+  {
+   "w": "quote,",
+   "s": 115.41,
+   "e": 115.41
+  },
+  {
+   "w": "We",
+   "s": 115.77,
+   "e": 115.85
+  },
+  {
+   "w": "see",
+   "s": 115.85,
+   "e": 115.97
+  },
+  {
+   "w": "no",
+   "s": 115.97,
+   "e": 116.17
+  },
+  {
+   "w": "evidence",
+   "s": 116.17,
+   "e": 116.37
+  },
+  {
+   "w": "that",
+   "s": 116.37,
+   "e": 116.67
+  },
+  {
+   "w": "this",
+   "s": 116.67,
+   "e": 116.79
+  },
+  {
+   "w": "was",
+   "s": 116.79,
+   "e": 116.91
+  },
+  {
+   "w": "a",
+   "s": 116.91,
+   "e": 116.99
+  },
+  {
+   "w": "cyber",
+   "s": 116.99,
+   "e": 117.13
+  },
+  {
+   "w": "attack.",
+   "s": 117.13,
+   "e": 117.45
+  },
+  {
+   "w": "She",
+   "s": 117.77,
+   "e": 117.85
+  },
+  {
+   "w": "added",
+   "s": 117.85,
+   "e": 118.03
+  },
+  {
+   "w": "that",
+   "s": 118.03,
+   "e": 118.21
+  },
+  {
+   "w": "there",
+   "s": 118.21,
+   "e": 118.31
+  },
+  {
+   "w": "was",
+   "s": 118.31,
+   "e": 118.39
+  },
+  {
+   "w": "no",
+   "s": 118.39,
+   "e": 118.55
+  },
+  {
+   "w": "crisis",
+   "s": 118.55,
+   "e": 118.73
+  },
+  {
+   "w": "for",
+   "s": 118.73,
+   "e": 119.01
+  },
+  {
+   "w": "Americans",
+   "s": 119.01,
+   "e": 119.23
+  },
+  {
+   "w": "to",
+   "s": 119.23,
+   "e": 119.49
+  },
+  {
+   "w": "worry",
+   "s": 119.49,
+   "e": 119.63
+  },
+  {
+   "w": "about.",
+   "s": 119.63,
+   "e": 119.85
+  },
+  {
+   "w": "Two",
+   "s": 120.58,
+   "e": 120.7
+  },
+  {
+   "w": "US",
+   "s": 120.7,
+   "e": 120.88
+  },
+  {
+   "w": "officials",
+   "s": 120.88,
+   "e": 121.24
+  },
+  {
+   "w": "told",
+   "s": 121.24,
+   "e": 121.6
+  },
+  {
+   "w": "CBS",
+   "s": 121.6,
+   "e": 122.0
+  },
+  {
+   "w": "the",
+   "s": 122.0,
+   "e": 122.28
+  },
+  {
+   "w": "same",
+   "s": 122.28,
+   "e": 122.48
+  },
+  {
+   "w": "thing.",
+   "s": 122.48,
+   "e": 122.74
+  },
+  {
+   "w": "At",
+   "s": 123.16,
+   "e": 123.26
+  },
+  {
+   "w": "this",
+   "s": 123.26,
+   "e": 123.38
+  },
+  {
+   "w": "point,",
+   "s": 123.38,
+   "e": 123.6
+  },
+  {
+   "w": "there",
+   "s": 123.72,
+   "e": 123.78
+  },
+  {
+   "w": "is",
+   "s": 123.78,
+   "e": 123.88
+  },
+  {
+   "w": "no",
+   "s": 123.88,
+   "e": 124.06
+  },
+  {
+   "w": "evidence",
+   "s": 124.06,
+   "e": 124.3
+  },
+  {
+   "w": "of",
+   "s": 124.3,
+   "e": 124.52
+  },
+  {
+   "w": "a",
+   "s": 124.52,
+   "e": 124.6
+  },
+  {
+   "w": "cyber",
+   "s": 124.6,
+   "e": 124.76
+  },
+  {
+   "w": "attack.",
+   "s": 124.76,
+   "e": 125.06
+  },
+  {
+   "w": "That",
+   "s": 125.36,
+   "e": 125.42
+  },
+  {
+   "w": "is",
+   "s": 125.42,
+   "e": 125.56
+  },
+  {
+   "w": "an",
+   "s": 125.56,
+   "e": 125.74
+  },
+  {
+   "w": "important",
+   "s": 125.74,
+   "e": 125.98
+  },
+  {
+   "w": "phrase.",
+   "s": 125.98,
+   "e": 126.34
+  },
+  {
+   "w": "No",
+   "s": 127.07,
+   "e": 127.23
+  },
+  {
+   "w": "evidence",
+   "s": 127.23,
+   "e": 127.43
+  },
+  {
+   "w": "is",
+   "s": 127.43,
+   "e": 127.75
+  },
+  {
+   "w": "not",
+   "s": 127.75,
+   "e": 127.97
+  },
+  {
+   "w": "the",
+   "s": 127.97,
+   "e": 128.15
+  },
+  {
+   "w": "same",
+   "s": 128.15,
+   "e": 128.35
+  },
+  {
+   "w": "as",
+   "s": 128.35,
+   "e": 128.47
+  },
+  {
+   "w": "proof",
+   "s": 128.47,
+   "e": 128.67
+  },
+  {
+   "w": "of",
+   "s": 128.67,
+   "e": 128.83
+  },
+  {
+   "w": "innocence.",
+   "s": 128.83,
+   "e": 129.01
+  },
+  {
+   "w": "It",
+   "s": 129.69,
+   "e": 129.75
+  },
+  {
+   "w": "means",
+   "s": 129.75,
+   "e": 129.87
+  },
+  {
+   "w": "investigators",
+   "s": 129.87,
+   "e": 130.39
+  },
+  {
+   "w": "have",
+   "s": 130.39,
+   "e": 130.79
+  },
+  {
+   "w": "not",
+   "s": 130.79,
+   "e": 130.95
+  },
+  {
+   "w": "found",
+   "s": 130.95,
+   "e": 131.17
+  },
+  {
+   "w": "signs",
+   "s": 131.17,
+   "e": 131.45
+  },
+  {
+   "w": "of",
+   "s": 131.45,
+   "e": 131.67
+  },
+  {
+   "w": "an",
+   "s": 131.67,
+   "e": 131.71
+  },
+  {
+   "w": "intruder.",
+   "s": 131.71,
+   "e": 131.97
+  },
+  {
+   "w": "What",
+   "s": 132.7,
+   "e": 132.76
+  },
+  {
+   "w": "about",
+   "s": 132.76,
+   "e": 132.92
+  },
+  {
+   "w": "the",
+   "s": 132.92,
+   "e": 133.06
+  },
+  {
+   "w": "work",
+   "s": 133.06,
+   "e": 133.2
+  },
+  {
+   "w": "that",
+   "s": 133.2,
+   "e": 133.34
+  },
+  {
+   "w": "matters",
+   "s": 133.34,
+   "e": 133.56
+  },
+  {
+   "w": "most?",
+   "s": 133.56,
+   "e": 133.84
+  },
+  {
+   "w": "A",
+   "s": 134.28,
+   "e": 134.3
+  },
+  {
+   "w": "current",
+   "s": 134.3,
+   "e": 134.58
+  },
+  {
+   "w": "and",
+   "s": 134.58,
+   "e": 134.74
+  },
+  {
+   "w": "a",
+   "s": 134.74,
+   "e": 134.8
+  },
+  {
+   "w": "former",
+   "s": 134.8,
+   "e": 134.98
+  },
+  {
+   "w": "S",
+   "s": 134.98,
+   "e": 135.24
+  },
+  {
+   "w": "official",
+   "s": 135.24,
+   "e": 135.46
+  },
+  {
+   "w": "told",
+   "s": 135.46,
+   "e": 135.86
+  },
+  {
+   "w": "N",
+   "s": 135.86,
+   "e": 136.12
+  },
+  {
+   "w": "the",
+   "s": 136.12,
+   "e": 136.28
+  },
+  {
+   "w": "outage",
+   "s": 136.28,
+   "e": 136.48
+  },
+  {
+   "w": "would",
+   "s": 136.48,
+   "e": 136.78
+  },
+  {
+   "w": "not",
+   "s": 136.78,
+   "e": 136.94
+  },
+  {
+   "w": "stop",
+   "s": 136.94,
+   "e": 137.22
+  },
+  {
+   "w": "urgent",
+   "s": 137.22,
+   "e": 137.42
+  },
+  {
+   "w": "intelligence",
+   "s": 137.42,
+   "e": 137.86
+  },
+  {
+   "w": "reaching",
+   "s": 137.86,
+   "e": 138.22
+  },
+  {
+   "w": "the",
+   "s": 138.22,
+   "e": 138.44
+  },
+  {
+   "w": "president.",
+   "s": 138.44,
+   "e": 138.72
+  },
+  {
+   "w": "He",
+   "s": 139.02,
+   "e": 139.08
+  },
+  {
+   "w": "was",
+   "s": 139.08,
+   "e": 139.16
+  },
+  {
+   "w": "traveling",
+   "s": 139.16,
+   "e": 139.44
+  },
+  {
+   "w": "in",
+   "s": 139.44,
+   "e": 139.62
+  },
+  {
+   "w": "Asia.",
+   "s": 139.62,
+   "e": 139.8
+  },
+  {
+   "w": "They",
+   "s": 140.12,
+   "e": 140.2
+  },
+  {
+   "w": "pointed",
+   "s": 140.2,
+   "e": 140.38
+  },
+  {
+   "w": "to",
+   "s": 140.38,
+   "e": 140.56
+  },
+  {
+   "w": "multiple",
+   "s": 140.56,
+   "e": 140.74
+  },
+  {
+   "w": "backup",
+   "s": 140.74,
+   "e": 141.12
+  },
+  {
+   "w": "networks.",
+   "s": 141.12,
+   "e": 141.44
+  },
+  {
+   "w": "What",
+   "s": 142.17,
+   "e": 142.27
+  },
+  {
+   "w": "about",
+   "s": 142.27,
+   "e": 142.37
+  },
+  {
+   "w": "the",
+   "s": 142.37,
+   "e": 142.51
+  },
+  {
+   "w": "Allies?",
+   "s": 142.51,
+   "e": 142.77
+  },
+  {
+   "w": "A",
+   "s": 143.45,
+   "e": 143.47
+  },
+  {
+   "w": "source",
+   "s": 143.47,
+   "e": 143.67
+  },
+  {
+   "w": "from",
+   "s": 143.67,
+   "e": 143.93
+  },
+  {
+   "w": "one",
+   "s": 143.93,
+   "e": 144.09
+  },
+  {
+   "w": "five",
+   "s": 144.09,
+   "e": 144.37
+  },
+  {
+   "w": "-eyes",
+   "s": 144.37,
+   "e": 144.57
+  },
+  {
+   "w": "country",
+   "s": 144.57,
+   "e": 144.93
+  },
+  {
+   "w": "and",
+   "s": 144.93,
+   "e": 145.19
+  },
+  {
+   "w": "a",
+   "s": 145.19,
+   "e": 145.29
+  },
+  {
+   "w": "former",
+   "s": 145.29,
+   "e": 145.55
+  },
+  {
+   "w": "US",
+   "s": 145.55,
+   "e": 145.77
+  },
+  {
+   "w": "intelligence",
+   "s": 145.77,
+   "e": 146.03
+  },
+  {
+   "w": "official",
+   "s": 146.03,
+   "e": 146.59
+  },
+  {
+   "w": "spoke",
+   "s": 146.59,
+   "e": 146.87
+  },
+  {
+   "w": "to",
+   "s": 146.87,
+   "e": 147.05
+  },
+  {
+   "w": "N.",
+   "s": 147.05,
+   "e": 147.19
+  },
+  {
+   "w": "They",
+   "s": 147.65,
+   "e": 147.79
+  },
+  {
+   "w": "said",
+   "s": 147.79,
+   "e": 147.95
+  },
+  {
+   "w": "the",
+   "s": 147.95,
+   "e": 148.09
+  },
+  {
+   "w": "separate",
+   "s": 148.09,
+   "e": 148.41
+  },
+  {
+   "w": "system",
+   "s": 148.41,
+   "e": 148.75
+  },
+  {
+   "w": "for",
+   "s": 148.75,
+   "e": 148.95
+  },
+  {
+   "w": "sharing",
+   "s": 148.95,
+   "e": 149.11
+  },
+  {
+   "w": "intelligence",
+   "s": 149.11,
+   "e": 149.51
+  },
+  {
+   "w": "with",
+   "s": 149.51,
+   "e": 149.87
+  },
+  {
+   "w": "Britain,",
+   "s": 149.87,
+   "e": 150.03
+  },
+  {
+   "w": "Canada,",
+   "s": 150.29,
+   "e": 150.43
+  },
+  {
+   "w": "Australia",
+   "s": 150.69,
+   "e": 151.01
+  },
+  {
+   "w": "and",
+   "s": 151.01,
+   "e": 151.39
+  },
+  {
+   "w": "New",
+   "s": 151.39,
+   "e": 151.51
+  },
+  {
+   "w": "Zealand",
+   "s": 151.51,
+   "e": 151.83
+  },
+  {
+   "w": "was",
+   "s": 151.83,
+   "e": 152.01
+  },
+  {
+   "w": "not",
+   "s": 152.01,
+   "e": 152.17
+  },
+  {
+   "w": "affected.",
+   "s": 152.17,
+   "e": 152.43
+  },
+  {
+   "w": "To",
+   "s": 153.2,
+   "e": 153.28
+  },
+  {
+   "w": "understand",
+   "s": 153.28,
+   "e": 153.56
+  },
+  {
+   "w": "why",
+   "s": 153.56,
+   "e": 154.02
+  },
+  {
+   "w": "this",
+   "s": 154.02,
+   "e": 154.22
+  },
+  {
+   "w": "outage",
+   "s": 154.22,
+   "e": 154.46
+  },
+  {
+   "w": "drew",
+   "s": 154.46,
+   "e": 154.74
+  },
+  {
+   "w": "so",
+   "s": 154.74,
+   "e": 154.96
+  },
+  {
+   "w": "much",
+   "s": 154.96,
+   "e": 155.12
+  },
+  {
+   "w": "attention,",
+   "s": 155.12,
+   "e": 155.4
+  },
+  {
+   "w": "you",
+   "s": 155.9,
+   "e": 156.0
+  },
+  {
+   "w": "have",
+   "s": 156.0,
+   "e": 156.16
+  },
+  {
+   "w": "to",
+   "s": 156.16,
+   "e": 156.3
+  },
+  {
+   "w": "look",
+   "s": 156.3,
+   "e": 156.44
+  },
+  {
+   "w": "at",
+   "s": 156.44,
+   "e": 156.54
+  },
+  {
+   "w": "the",
+   "s": 156.54,
+   "e": 156.58
+  },
+  {
+   "w": "calendar.",
+   "s": 156.58,
+   "e": 156.9
+  },
+  {
+   "w": "The",
+   "s": 157.44,
+   "e": 157.44
+  },
+  {
+   "w": "UNSAL",
+   "s": 157.44,
+   "e": 157.8
+  },
+  {
+   "w": "was",
+   "s": 157.8,
+   "e": 157.94
+  },
+  {
+   "w": "not",
+   "s": 157.94,
+   "e": 158.08
+  },
+  {
+   "w": "the",
+   "s": 158.08,
+   "e": 158.2
+  },
+  {
+   "w": "first",
+   "s": 158.2,
+   "e": 158.4
+  },
+  {
+   "w": "major",
+   "s": 158.4,
+   "e": 158.58
+  },
+  {
+   "w": "system",
+   "s": 158.58,
+   "e": 158.92
+  },
+  {
+   "w": "in",
+   "s": 158.92,
+   "e": 159.14
+  },
+  {
+   "w": "the",
+   "s": 159.14,
+   "e": 159.18
+  },
+  {
+   "w": "United",
+   "s": 159.18,
+   "e": 159.36
+  },
+  {
+   "w": "States",
+   "s": 159.36,
+   "e": 159.7
+  },
+  {
+   "w": "to",
+   "s": 159.7,
+   "e": 159.92
+  },
+  {
+   "w": "fail",
+   "s": 159.92,
+   "e": 160.1
+  },
+  {
+   "w": "that",
+   "s": 160.1,
+   "e": 160.26
+  },
+  {
+   "w": "week.",
+   "s": 160.26,
+   "e": 160.48
+  },
+  {
+   "w": "Far",
+   "s": 160.9,
+   "e": 160.92
+  },
+  {
+   "w": "from",
+   "s": 160.92,
+   "e": 161.22
+  },
+  {
+   "w": "it.",
+   "s": 161.22,
+   "e": 161.3
+  },
+  {
+   "w": "It",
+   "s": 162.05,
+   "e": 162.17
+  },
+  {
+   "w": "started",
+   "s": 162.17,
+   "e": 162.39
+  },
+  {
+   "w": "on",
+   "s": 162.39,
+   "e": 162.63
+  },
+  {
+   "w": "Thursday,",
+   "s": 162.63,
+   "e": 162.89
+  },
+  {
+   "w": "November",
+   "s": 163.23,
+   "e": 163.45
+  },
+  {
+   "w": "12th,",
+   "s": 163.45,
+   "e": 164.09
+  },
+  {
+   "w": "around",
+   "s": 164.17,
+   "e": 164.29
+  },
+  {
+   "w": "4",
+   "s": 164.29,
+   "e": 164.57
+  },
+  {
+   "w": "in",
+   "s": 164.57,
+   "e": 164.75
+  },
+  {
+   "w": "the",
+   "s": 164.75,
+   "e": 164.81
+  },
+  {
+   "w": "afternoon,",
+   "s": 164.81,
+   "e": 165.15
+  },
+  {
+   "w": "universal",
+   "s": 165.51,
+   "e": 165.71
+  },
+  {
+   "w": "time,",
+   "s": 165.71,
+   "e": 166.17
+  },
+  {
+   "w": "Microsoft",
+   "s": 166.43,
+   "e": 166.65
+  },
+  {
+   "w": "365",
+   "s": 166.65,
+   "e": 167.17
+  },
+  {
+   "w": "began",
+   "s": 167.17,
+   "e": 167.75
+  },
+  {
+   "w": "failing,",
+   "s": 167.75,
+   "e": 168.13
+  },
+  {
+   "w": "Outlook,",
+   "s": 168.45,
+   "e": 168.69
+  },
+  {
+   "w": "Teams",
+   "s": 168.91,
+   "e": 169.03
+  },
+  {
+   "w": "and",
+   "s": 169.03,
+   "e": 169.23
+  },
+  {
+   "w": "SharePoint",
+   "s": 169.23,
+   "e": 169.61
+  },
+  {
+   "w": "went",
+   "s": 169.61,
+   "e": 169.79
+  },
+  {
+   "w": "down",
+   "s": 169.79,
+   "e": 170.01
+  },
+  {
+   "w": "for",
+   "s": 170.01,
+   "e": 170.19
+  },
+  {
+   "w": "users",
+   "s": 170.19,
+   "e": 170.41
+  },
+  {
+   "w": "around",
+   "s": 170.41,
+   "e": 170.71
+  },
+  {
+   "w": "the",
+   "s": 170.71,
+   "e": 170.85
+  },
+  {
+   "w": "world.",
+   "s": 170.85,
+   "e": 171.07
+  },
+  {
+   "w": "The",
+   "s": 171.8,
+   "e": 171.88
+  },
+  {
+   "w": "problems",
+   "s": 171.88,
+   "e": 172.14
+  },
+  {
+   "w": "lasted",
+   "s": 172.14,
+   "e": 172.42
+  },
+  {
+   "w": "roughly",
+   "s": 172.42,
+   "e": 172.8
+  },
+  {
+   "w": "24",
+   "s": 172.8,
+   "e": 173.12
+  },
+  {
+   "w": "hours.",
+   "s": 173.12,
+   "e": 173.6
+  },
+  {
+   "w": "According",
+   "s": 174.08,
+   "e": 174.2
+  },
+  {
+   "w": "to",
+   "s": 174.2,
+   "e": 174.42
+  },
+  {
+   "w": "Fox",
+   "s": 174.42,
+   "e": 174.58
+  },
+  {
+   "w": "News,",
+   "s": 174.58,
+   "e": 174.86
+  },
+  {
+   "w": "Microsoft",
+   "s": 175.2,
+   "e": 175.2
+  },
+  {
+   "w": "executive",
+   "s": 175.2,
+   "e": 175.82
+  },
+  {
+   "w": "Charles",
+   "s": 175.82,
+   "e": 176.14
+  },
+  {
+   "w": "Lamanna",
+   "s": 176.14,
+   "e": 176.5
+  },
+  {
+   "w": "pointed",
+   "s": 176.5,
+   "e": 176.76
+  },
+  {
+   "w": "to",
+   "s": 176.76,
+   "e": 177.02
+  },
+  {
+   "w": "a",
+   "s": 177.02,
+   "e": 177.1
+  },
+  {
+   "w": "previously",
+   "s": 177.1,
+   "e": 177.4
+  },
+  {
+   "w": "undetected",
+   "s": 177.4,
+   "e": 178.18
+  },
+  {
+   "w": "software",
+   "s": 178.18,
+   "e": 178.42
+  },
+  {
+   "w": "defect,",
+   "s": 178.42,
+   "e": 178.82
+  },
+  {
+   "w": "heavy",
+   "s": 179.16,
+   "e": 179.32
+  },
+  {
+   "w": "traffic",
+   "s": 179.32,
+   "e": 179.64
+  },
+  {
+   "w": "and",
+   "s": 179.64,
+   "e": 179.9
+  },
+  {
+   "w": "reduced",
+   "s": 179.9,
+   "e": 180.06
+  },
+  {
+   "w": "server",
+   "s": 180.06,
+   "e": 180.38
+  },
+  {
+   "w": "capacity.",
+   "s": 180.38,
+   "e": 180.78
+  },
+  {
+   "w": "He",
+   "s": 181.63,
+   "e": 181.77
+  },
+  {
+   "w": "said",
+   "s": 181.77,
+   "e": 181.95
+  },
+  {
+   "w": "there",
+   "s": 181.95,
+   "e": 182.09
+  },
+  {
+   "w": "was",
+   "s": 182.09,
+   "e": 182.19
+  },
+  {
+   "w": "no",
+   "s": 182.19,
+   "e": 182.41
+  },
+  {
+   "w": "indication",
+   "s": 182.41,
+   "e": 182.71
+  },
+  {
+   "w": "of",
+   "s": 182.71,
+   "e": 183.03
+  },
+  {
+   "w": "malicious",
+   "s": 183.03,
+   "e": 183.29
+  },
+  {
+   "w": "activity,",
+   "s": 183.29,
+   "e": 183.75
+  },
+  {
+   "w": "and",
+   "s": 184.31,
+   "e": 184.33
+  },
+  {
+   "w": "a",
+   "s": 184.33,
+   "e": 184.43
+  },
+  {
+   "w": "full",
+   "s": 184.43,
+   "e": 184.61
+  },
+  {
+   "w": "-root",
+   "s": 184.61,
+   "e": 184.85
+  },
+  {
+   "w": "cause",
+   "s": 184.85,
+   "e": 185.05
+  },
+  {
+   "w": "report",
+   "s": 185.05,
+   "e": 185.37
+  },
+  {
+   "w": "is",
+   "s": 185.37,
+   "e": 185.61
+  },
+  {
+   "w": "still",
+   "s": 185.61,
+   "e": 185.83
+  },
+  {
+   "w": "to",
+   "s": 185.83,
+   "e": 185.93
+  },
+  {
+   "w": "come.",
+   "s": 185.93,
+   "e": 186.13
+  },
+  {
+   "w": "The",
+   "s": 186.88,
+   "e": 186.98
+  },
+  {
+   "w": "next",
+   "s": 186.98,
+   "e": 187.1
+  },
+  {
+   "w": "day",
+   "s": 187.1,
+   "e": 187.34
+  },
+  {
+   "w": "was",
+   "s": 187.34,
+   "e": 187.48
+  },
+  {
+   "w": "worse.",
+   "s": 187.48,
+   "e": 187.72
+  },
+  {
+   "w": "On",
+   "s": 188.22,
+   "e": 188.24
+  },
+  {
+   "w": "Friday,",
+   "s": 188.24,
+   "e": 188.44
+  },
+  {
+   "w": "November",
+   "s": 188.62,
+   "e": 188.72
+  },
+  {
+   "w": "13th,",
+   "s": 188.72,
+   "e": 189.42
+  },
+  {
+   "w": "at",
+   "s": 189.48,
+   "e": 189.48
+  },
+  {
+   "w": "about",
+   "s": 189.48,
+   "e": 189.64
+  },
+  {
+   "w": "four",
+   "s": 189.64,
+   "e": 189.96
+  },
+  {
+   "w": "in",
+   "s": 189.96,
+   "e": 190.18
+  },
+  {
+   "w": "the",
+   "s": 190.18,
+   "e": 190.26
+  },
+  {
+   "w": "afternoon",
+   "s": 190.26,
+   "e": 190.64
+  },
+  {
+   "w": "eastern",
+   "s": 190.64,
+   "e": 190.9
+  },
+  {
+   "w": "time,",
+   "s": 190.9,
+   "e": 191.34
+  },
+  {
+   "w": "the",
+   "s": 191.68,
+   "e": 191.74
+  },
+  {
+   "w": "Federal",
+   "s": 191.74,
+   "e": 191.92
+  },
+  {
+   "w": "Aviation",
+   "s": 191.92,
+   "e": 192.24
+  },
+  {
+   "w": "Administration",
+   "s": 192.24,
+   "e": 192.92
+  },
+  {
+   "w": "stopped",
+   "s": 192.92,
+   "e": 193.3
+  },
+  {
+   "w": "departures",
+   "s": 193.3,
+   "e": 193.68
+  },
+  {
+   "w": "across",
+   "s": 193.68,
+   "e": 194.02
+  },
+  {
+   "w": "the",
+   "s": 194.02,
+   "e": 194.22
+  },
+  {
+   "w": "entire",
+   "s": 194.22,
+   "e": 194.32
+  },
+  {
+   "w": "country.",
+   "s": 194.32,
+   "e": 194.88
+  },
+  {
+   "w": "The",
+   "s": 195.63,
+   "e": 195.73
+  },
+  {
+   "w": "ground",
+   "s": 195.73,
+   "e": 195.85
+  },
+  {
+   "w": "stop",
+   "s": 195.85,
+   "e": 196.11
+  },
+  {
+   "w": "lasted",
+   "s": 196.11,
+   "e": 196.31
+  },
+  {
+   "w": "more",
+   "s": 196.31,
+   "e": 196.61
+  },
+  {
+   "w": "than",
+   "s": 196.61,
+   "e": 196.73
+  },
+  {
+   "w": "four",
+   "s": 196.73,
+   "e": 196.93
+  },
+  {
+   "w": "hours.",
+   "s": 196.93,
+   "e": 197.23
+  },
+  {
+   "w": "According",
+   "s": 197.81,
+   "e": 197.81
+  },
+  {
+   "w": "to",
+   "s": 197.81,
+   "e": 197.97
+  },
+  {
+   "w": "InB,",
+   "s": 197.97,
+   "e": 198.21
+  },
+  {
+   "w": "more",
+   "s": 198.39,
+   "e": 198.51
+  },
+  {
+   "w": "than",
+   "s": 198.51,
+   "e": 198.61
+  },
+  {
+   "w": "9",
+   "s": 198.61,
+   "e": 198.87
+  },
+  {
+   "w": ",000",
+   "s": 198.87,
+   "e": 199.25
+  },
+  {
+   "w": "flights",
+   "s": 199.25,
+   "e": 199.47
+  },
+  {
+   "w": "were",
+   "s": 199.47,
+   "e": 199.63
+  },
+  {
+   "w": "canceled",
+   "s": 199.63,
+   "e": 199.89
+  },
+  {
+   "w": "that",
+   "s": 199.89,
+   "e": 200.05
+  },
+  {
+   "w": "Friday.",
+   "s": 200.05,
+   "e": 200.29
+  },
+  {
+   "w": "About",
+   "s": 200.79,
+   "e": 200.79
+  },
+  {
+   "w": "a",
+   "s": 200.79,
+   "e": 200.91
+  },
+  {
+   "w": "third",
+   "s": 200.91,
+   "e": 201.15
+  },
+  {
+   "w": "of",
+   "s": 201.15,
+   "e": 201.27
+  },
+  {
+   "w": "the",
+   "s": 201.27,
+   "e": 201.37
+  },
+  {
+   "w": "day's",
+   "s": 201.37,
+   "e": 201.55
+  },
+  {
+   "w": "schedule,",
+   "s": 201.55,
+   "e": 201.85
+  },
+  {
+   "w": "flight",
+   "s": 202.05,
+   "e": 202.21
+  },
+  {
+   "w": "-aware",
+   "s": 202.21,
+   "e": 202.33
+  },
+  {
+   "w": "counted",
+   "s": 202.33,
+   "e": 202.63
+  },
+  {
+   "w": "about",
+   "s": 202.63,
+   "e": 202.85
+  },
+  {
+   "w": "6",
+   "s": 202.85,
+   "e": 203.11
+  },
+  {
+   "w": ",500",
+   "s": 203.11,
+   "e": 203.65
+  },
+  {
+   "w": "more",
+   "s": 203.65,
+   "e": 204.01
+  },
+  {
+   "w": "cancellations",
+   "s": 204.01,
+   "e": 204.51
+  },
+  {
+   "w": "on",
+   "s": 204.51,
+   "e": 204.69
+  },
+  {
+   "w": "Saturday.",
+   "s": 204.69,
+   "e": 204.91
+  },
+  {
+   "w": "A",
+   "s": 205.68,
+   "e": 205.74
+  },
+  {
+   "w": "cause",
+   "s": 205.74,
+   "e": 205.9
+  },
+  {
+   "w": "turned",
+   "s": 205.9,
+   "e": 206.16
+  },
+  {
+   "w": "out",
+   "s": 206.16,
+   "e": 206.32
+  },
+  {
+   "w": "to",
+   "s": 206.32,
+   "e": 206.44
+  },
+  {
+   "w": "be",
+   "s": 206.44,
+   "e": 206.52
+  },
+  {
+   "w": "surprisingly",
+   "s": 206.52,
+   "e": 206.86
+  },
+  {
+   "w": "small.",
+   "s": 206.86,
+   "e": 207.4
+  },
+  {
+   "w": "Transportation",
+   "s": 208.2,
+   "e": 208.2
+  },
+  {
+   "w": "Secretary",
+   "s": 208.2,
+   "e": 208.76
+  },
+  {
+   "w": "Cine",
+   "s": 208.76,
+   "e": 209.22
+  },
+  {
+   "w": "Duffy",
+   "s": 209.22,
+   "e": 209.36
+  },
+  {
+   "w": "said",
+   "s": 209.36,
+   "e": 209.7
+  },
+  {
+   "w": "a",
+   "s": 209.7,
+   "e": 209.8
+  },
+  {
+   "w": "single",
+   "s": 209.8,
+   "e": 209.96
+  },
+  {
+   "w": "new",
+   "s": 209.96,
+   "e": 210.22
+  },
+  {
+   "w": "router,",
+   "s": 210.22,
+   "e": 210.42
+  },
+  {
+   "w": "installed",
+   "s": 210.86,
+   "e": 211.02
+  },
+  {
+   "w": "an",
+   "s": 211.02,
+   "e": 211.24
+  },
+  {
+   "w": "El",
+   "s": 211.24,
+   "e": 211.34
+  },
+  {
+   "w": "Dorado",
+   "s": 211.34,
+   "e": 211.62
+  },
+  {
+   "w": "Arkansas,",
+   "s": 211.62,
+   "e": 212.02
+  },
+  {
+   "w": "caused",
+   "s": 212.5,
+   "e": 212.68
+  },
+  {
+   "w": "intermittent",
+   "s": 212.68,
+   "e": 213.04
+  },
+  {
+   "w": "communications",
+   "s": 213.04,
+   "e": 213.58
+  },
+  {
+   "w": "and",
+   "s": 213.58,
+   "e": 213.88
+  },
+  {
+   "w": "radar",
+   "s": 213.88,
+   "e": 214.02
+  },
+  {
+   "w": "signals",
+   "s": 214.02,
+   "e": 214.42
+  },
+  {
+   "w": "at",
+   "s": 214.42,
+   "e": 214.6
+  },
+  {
+   "w": "17",
+   "s": 214.6,
+   "e": 214.84
+  },
+  {
+   "w": "of",
+   "s": 214.84,
+   "e": 215.12
+  },
+  {
+   "w": "the",
+   "s": 215.12,
+   "e": 215.18
+  },
+  {
+   "w": "Phase",
+   "s": 215.18,
+   "e": 215.3
+  },
+  {
+   "w": "22",
+   "s": 215.3,
+   "e": 215.78
+  },
+  {
+   "w": "regional",
+   "s": 215.78,
+   "e": 216.12
+  },
+  {
+   "w": "control",
+   "s": 216.12,
+   "e": 216.34
+  },
+  {
+   "w": "centers.",
+   "s": 216.34,
+   "e": 216.78
+  },
+  {
+   "w": "The",
+   "s": 217.53,
+   "e": 217.63
+  },
+  {
+   "w": "router",
+   "s": 217.63,
+   "e": 217.79
+  },
+  {
+   "w": "was",
+   "s": 217.79,
+   "e": 218.01
+  },
+  {
+   "w": "part",
+   "s": 218.01,
+   "e": 218.19
+  },
+  {
+   "w": "of",
+   "s": 218.19,
+   "e": 218.29
+  },
+  {
+   "w": "a",
+   "s": 218.29,
+   "e": 218.33
+  },
+  {
+   "w": "long",
+   "s": 218.33,
+   "e": 218.53
+  },
+  {
+   "w": "running",
+   "s": 218.53,
+   "e": 218.77
+  },
+  {
+   "w": "upgrade,",
+   "s": 218.77,
+   "e": 219.17
+  },
+  {
+   "w": "replacing",
+   "s": 219.49,
+   "e": 219.69
+  },
+  {
+   "w": "old",
+   "s": 219.69,
+   "e": 219.99
+  },
+  {
+   "w": "copper",
+   "s": 219.99,
+   "e": 220.23
+  },
+  {
+   "w": "lines",
+   "s": 220.23,
+   "e": 220.57
+  },
+  {
+   "w": "with",
+   "s": 220.57,
+   "e": 220.75
+  },
+  {
+   "w": "fiber",
+   "s": 220.75,
+   "e": 220.95
+  },
+  {
+   "w": "optic",
+   "s": 220.95,
+   "e": 221.21
+  },
+  {
+   "w": "cable.",
+   "s": 221.21,
+   "e": 221.51
+  },
+  {
+   "w": "The",
+   "s": 222.26,
+   "e": 222.36
+  },
+  {
+   "w": "phase",
+   "s": 222.36,
+   "e": 222.58
+  },
+  {
+   "w": "said",
+   "s": 222.58,
+   "e": 222.82
+  },
+  {
+   "w": "the",
+   "s": 222.82,
+   "e": 222.92
+  },
+  {
+   "w": "device",
+   "s": 222.92,
+   "e": 223.12
+  },
+  {
+   "w": "flooded",
+   "s": 223.12,
+   "e": 223.46
+  },
+  {
+   "w": "the",
+   "s": 223.46,
+   "e": 223.68
+  },
+  {
+   "w": "network",
+   "s": 223.68,
+   "e": 223.92
+  },
+  {
+   "w": "with",
+   "s": 223.92,
+   "e": 224.2
+  },
+  {
+   "w": "excessive",
+   "s": 224.2,
+   "e": 224.54
+  },
+  {
+   "w": "data",
+   "s": 224.54,
+   "e": 224.92
+  },
+  {
+   "w": "at",
+   "s": 224.92,
+   "e": 225.28
+  },
+  {
+   "w": "a",
+   "s": 225.28,
+   "e": 225.34
+  },
+  {
+   "w": "rate",
+   "s": 225.34,
+   "e": 225.5
+  },
+  {
+   "w": "of",
+   "s": 225.5,
+   "e": 225.58
+  },
+  {
+   "w": "1",
+   "s": 225.58,
+   "e": 225.76
+  },
+  {
+   "w": ",000",
+   "s": 225.76,
+   "e": 226.06
+  },
+  {
+   "w": "connection",
+   "s": 226.06,
+   "e": 226.26
+  },
+  {
+   "w": "attempts",
+   "s": 226.26,
+   "e": 226.66
+  },
+  {
+   "w": "every",
+   "s": 226.66,
+   "e": 227.06
+  },
+  {
+   "w": "four",
+   "s": 227.06,
+   "e": 227.32
+  },
+  {
+   "w": "to",
+   "s": 227.32,
+   "e": 227.42
+  },
+  {
+   "w": "five",
+   "s": 227.42,
+   "e": 227.58
+  },
+  {
+   "w": "seconds.",
+   "s": 227.58,
+   "e": 227.9
+  },
+  {
+   "w": "Duffy",
+   "s": 228.65,
+   "e": 228.83
+  },
+  {
+   "w": "put",
+   "s": 228.83,
+   "e": 228.97
+  },
+  {
+   "w": "it",
+   "s": 228.97,
+   "e": 229.05
+  },
+  {
+   "w": "this",
+   "s": 229.05,
+   "e": 229.23
+  },
+  {
+   "w": "way",
+   "s": 229.23,
+   "e": 229.37
+  },
+  {
+   "w": "on",
+   "s": 229.37,
+   "e": 229.47
+  },
+  {
+   "w": "Fox",
+   "s": 229.47,
+   "e": 229.67
+  },
+  {
+   "w": "News,",
+   "s": 229.67,
+   "e": 229.95
+  },
+  {
+   "w": "we",
+   "s": 230.45,
+   "e": 230.47
+  },
+  {
+   "w": "think",
+   "s": 230.47,
+   "e": 230.61
+  },
+  {
+   "w": "it",
+   "s": 230.61,
+   "e": 230.73
+  },
+  {
+   "w": "was",
+   "s": 230.73,
+   "e": 230.83
+  },
+  {
+   "w": "the",
+   "s": 230.83,
+   "e": 230.93
+  },
+  {
+   "w": "installation",
+   "s": 230.93,
+   "e": 231.29
+  },
+  {
+   "w": "or",
+   "s": 231.29,
+   "e": 231.65
+  },
+  {
+   "w": "the",
+   "s": 231.65,
+   "e": 231.75
+  },
+  {
+   "w": "router",
+   "s": 231.75,
+   "e": 231.91
+  },
+  {
+   "w": "that",
+   "s": 231.91,
+   "e": 232.13
+  },
+  {
+   "w": "was",
+   "s": 232.13,
+   "e": 232.25
+  },
+  {
+   "w": "the",
+   "s": 232.25,
+   "e": 232.33
+  },
+  {
+   "w": "bad",
+   "s": 232.33,
+   "e": 232.47
+  },
+  {
+   "w": "actor.",
+   "s": 232.47,
+   "e": 232.75
+  },
+  {
+   "w": "V",
+   "s": 233.5,
+   "e": 233.58
+  },
+  {
+   "w": "Administrator",
+   "s": 233.58,
+   "e": 233.94
+  },
+  {
+   "w": "Brian",
+   "s": 233.94,
+   "e": 234.44
+  },
+  {
+   "w": "Bedford",
+   "s": 234.44,
+   "e": 234.72
+  },
+  {
+   "w": "said",
+   "s": 234.72,
+   "e": 235.06
+  },
+  {
+   "w": "there",
+   "s": 235.06,
+   "e": 235.18
+  },
+  {
+   "w": "was",
+   "s": 235.18,
+   "e": 235.3
+  },
+  {
+   "w": "zero",
+   "s": 235.3,
+   "e": 235.56
+  },
+  {
+   "w": "evidence",
+   "s": 235.56,
+   "e": 235.88
+  },
+  {
+   "w": "that",
+   "s": 235.88,
+   "e": 236.2
+  },
+  {
+   "w": "anything",
+   "s": 236.2,
+   "e": 236.46
+  },
+  {
+   "w": "nefarious,",
+   "s": 236.46,
+   "e": 236.96
+  },
+  {
+   "w": "or",
+   "s": 237.34,
+   "e": 237.42
+  },
+  {
+   "w": "anything",
+   "s": 237.42,
+   "e": 237.64
+  },
+  {
+   "w": "driven",
+   "s": 237.64,
+   "e": 237.92
+  },
+  {
+   "w": "by",
+   "s": 237.92,
+   "e": 238.14
+  },
+  {
+   "w": "artificial",
+   "s": 238.14,
+   "e": 238.4
+  },
+  {
+   "w": "intelligence,",
+   "s": 238.4,
+   "e": 238.96
+  },
+  {
+   "w": "was",
+   "s": 239.3,
+   "e": 239.38
+  },
+  {
+   "w": "involved.",
+   "s": 239.38,
+   "e": 239.64
+  },
+  {
+   "w": "Not",
+   "s": 240.41,
+   "e": 240.57
+  },
+  {
+   "w": "everyone",
+   "s": 240.57,
+   "e": 240.83
+  },
+  {
+   "w": "agrees",
+   "s": 240.83,
+   "e": 241.15
+  },
+  {
+   "w": "on",
+   "s": 241.15,
+   "e": 241.39
+  },
+  {
+   "w": "where",
+   "s": 241.39,
+   "e": 241.51
+  },
+  {
+   "w": "the",
+   "s": 241.51,
+   "e": 241.63
+  },
+  {
+   "w": "fault",
+   "s": 241.63,
+   "e": 241.79
+  },
+  {
+   "w": "lies.",
+   "s": 241.79,
+   "e": 242.13
+  },
+  {
+   "w": "Hewlett",
+   "s": 242.61,
+   "e": 242.85
+  },
+  {
+   "w": "-Packard",
+   "s": 242.85,
+   "e": 243.17
+  },
+  {
+   "w": "Enterprise,",
+   "s": 243.17,
+   "e": 243.47
+  },
+  {
+   "w": "which",
+   "s": 243.95,
+   "e": 244.01
+  },
+  {
+   "w": "owns",
+   "s": 244.01,
+   "e": 244.21
+  },
+  {
+   "w": "the",
+   "s": 244.21,
+   "e": 244.41
+  },
+  {
+   "w": "router's",
+   "s": 244.41,
+   "e": 244.73
+  },
+  {
+   "w": "maker",
+   "s": 244.73,
+   "e": 244.85
+  },
+  {
+   "w": "Juniper,",
+   "s": 244.85,
+   "e": 245.29
+  },
+  {
+   "w": "said",
+   "s": 245.57,
+   "e": 245.67
+  },
+  {
+   "w": "the",
+   "s": 245.67,
+   "e": 245.77
+  },
+  {
+   "w": "device",
+   "s": 245.77,
+   "e": 245.93
+  },
+  {
+   "w": "functioned",
+   "s": 245.93,
+   "e": 246.49
+  },
+  {
+   "w": "as",
+   "s": 246.49,
+   "e": 246.57
+  },
+  {
+   "w": "it",
+   "s": 246.57,
+   "e": 246.67
+  },
+  {
+   "w": "was",
+   "s": 246.67,
+   "e": 246.77
+  },
+  {
+   "w": "configured",
+   "s": 246.77,
+   "e": 246.99
+  },
+  {
+   "w": "to",
+   "s": 246.99,
+   "e": 247.31
+  },
+  {
+   "w": "by",
+   "s": 247.31,
+   "e": 247.47
+  },
+  {
+   "w": "the",
+   "s": 247.47,
+   "e": 247.57
+  },
+  {
+   "w": "installer.",
+   "s": 247.57,
+   "e": 247.83
+  },
+  {
+   "w": "The",
+   "s": 248.29,
+   "e": 248.35
+  },
+  {
+   "w": "contractor,",
+   "s": 248.35,
+   "e": 248.65
+  },
+  {
+   "w": "L",
+   "s": 248.97,
+   "e": 249.03
+  },
+  {
+   "w": ".L.",
+   "s": 249.03,
+   "e": 249.17
+  },
+  {
+   "w": "Alfrie",
+   "s": 249.17,
+   "e": 249.35
+  },
+  {
+   "w": "Harris",
+   "s": 249.35,
+   "e": 249.59
+  },
+  {
+   "w": "said",
+   "s": 249.59,
+   "e": 249.85
+  },
+  {
+   "w": "it",
+   "s": 249.85,
+   "e": 250.05
+  },
+  {
+   "w": "is",
+   "s": 250.05,
+   "e": 250.13
+  },
+  {
+   "w": "supporting",
+   "s": 250.13,
+   "e": 250.37
+  },
+  {
+   "w": "the",
+   "s": 250.37,
+   "e": 250.59
+  },
+  {
+   "w": "investigation.",
+   "s": 250.59,
+   "e": 251.03
+  },
+  {
+   "w": "After",
+   "s": 251.78,
+   "e": 252.0
+  },
+  {
+   "w": "the",
+   "s": 252.0,
+   "e": 252.14
+  },
+  {
+   "w": "ground",
+   "s": 252.14,
+   "e": 252.3
+  },
+  {
+   "w": "stop,",
+   "s": 252.3,
+   "e": 252.56
+  },
+  {
+   "w": "the",
+   "s": 252.86,
+   "e": 252.88
+  },
+  {
+   "w": "Faye",
+   "s": 252.88,
+   "e": 253.12
+  },
+  {
+   "w": "paused",
+   "s": 253.12,
+   "e": 253.26
+  },
+  {
+   "w": "new",
+   "s": 253.26,
+   "e": 253.48
+  },
+  {
+   "w": "installations",
+   "s": 253.48,
+   "e": 253.92
+  },
+  {
+   "w": "of",
+   "s": 253.92,
+   "e": 254.18
+  },
+  {
+   "w": "these",
+   "s": 254.18,
+   "e": 254.3
+  },
+  {
+   "w": "routers",
+   "s": 254.3,
+   "e": 254.5
+  },
+  {
+   "w": "and",
+   "s": 254.5,
+   "e": 254.82
+  },
+  {
+   "w": "disabled",
+   "s": 254.82,
+   "e": 255.08
+  },
+  {
+   "w": "the",
+   "s": 255.08,
+   "e": 255.34
+  },
+  {
+   "w": "ones",
+   "s": 255.34,
+   "e": 255.46
+  },
+  {
+   "w": "already",
+   "s": 255.46,
+   "e": 255.8
+  },
+  {
+   "w": "in",
+   "s": 255.8,
+   "e": 255.98
+  },
+  {
+   "w": "place.",
+   "s": 255.98,
+   "e": 256.16
+  },
+  {
+   "w": "For",
+   "s": 256.72,
+   "e": 256.76
+  },
+  {
+   "w": "now,",
+   "s": 256.76,
+   "e": 256.92
+  },
+  {
+   "w": "the",
+   "s": 257.18,
+   "e": 257.22
+  },
+  {
+   "w": "air",
+   "s": 257.22,
+   "e": 257.34
+  },
+  {
+   "w": "traffic",
+   "s": 257.34,
+   "e": 257.56
+  },
+  {
+   "w": "network",
+   "s": 257.56,
+   "e": 257.84
+  },
+  {
+   "w": "is",
+   "s": 257.84,
+   "e": 258.04
+  },
+  {
+   "w": "running",
+   "s": 258.04,
+   "e": 258.2
+  },
+  {
+   "w": "on",
+   "s": 258.2,
+   "e": 258.36
+  },
+  {
+   "w": "older",
+   "s": 258.36,
+   "e": 258.52
+  },
+  {
+   "w": "routers",
+   "s": 258.52,
+   "e": 258.82
+  },
+  {
+   "w": "that",
+   "s": 258.82,
+   "e": 259.04
+  },
+  {
+   "w": "have",
+   "s": 259.04,
+   "e": 259.14
+  },
+  {
+   "w": "been",
+   "s": 259.14,
+   "e": 259.22
+  },
+  {
+   "w": "in",
+   "s": 259.22,
+   "e": 259.3
+  },
+  {
+   "w": "service",
+   "s": 259.3,
+   "e": 259.46
+  },
+  {
+   "w": "for",
+   "s": 259.46,
+   "e": 259.76
+  },
+  {
+   "w": "about",
+   "s": 259.76,
+   "e": 259.88
+  },
+  {
+   "w": "25",
+   "s": 259.88,
+   "e": 260.18
+  },
+  {
+   "w": "years.",
+   "s": 260.18,
+   "e": 260.6
+  },
+  {
+   "w": "Then",
+   "s": 261.33,
+   "e": 261.51
+  },
+  {
+   "w": "came",
+   "s": 261.51,
+   "e": 261.73
+  },
+  {
+   "w": "Monday,",
+   "s": 261.73,
+   "e": 262.19
+  },
+  {
+   "w": "November",
+   "s": 262.33,
+   "e": 262.51
+  },
+  {
+   "w": "16th.",
+   "s": 262.51,
+   "e": 263.27
+  },
+  {
+   "w": "Customers",
+   "s": 263.75,
+   "e": 263.75
+  },
+  {
+   "w": "of",
+   "s": 263.75,
+   "e": 264.01
+  },
+  {
+   "w": "Chase,",
+   "s": 264.01,
+   "e": 264.15
+  },
+  {
+   "w": "Bank",
+   "s": 264.41,
+   "e": 264.49
+  },
+  {
+   "w": "of",
+   "s": 264.49,
+   "e": 264.65
+  },
+  {
+   "w": "America,",
+   "s": 264.65,
+   "e": 264.83
+  },
+  {
+   "w": "and",
+   "s": 265.17,
+   "e": 265.21
+  },
+  {
+   "w": "Wells",
+   "s": 265.21,
+   "e": 265.37
+  },
+  {
+   "w": "Fargo",
+   "s": 265.37,
+   "e": 265.63
+  },
+  {
+   "w": "reported",
+   "s": 265.63,
+   "e": 266.01
+  },
+  {
+   "w": "problems",
+   "s": 266.01,
+   "e": 266.45
+  },
+  {
+   "w": "with",
+   "s": 266.45,
+   "e": 266.77
+  },
+  {
+   "w": "online",
+   "s": 266.77,
+   "e": 266.93
+  },
+  {
+   "w": "banking.",
+   "s": 266.93,
+   "e": 267.41
+  },
+  {
+   "w": "Chase",
+   "s": 268.03,
+   "e": 268.19
+  },
+  {
+   "w": "set",
+   "s": 268.19,
+   "e": 268.49
+  },
+  {
+   "w": "a",
+   "s": 268.49,
+   "e": 268.55
+  },
+  {
+   "w": "software",
+   "s": 268.55,
+   "e": 268.77
+  },
+  {
+   "w": "release",
+   "s": 268.77,
+   "e": 269.17
+  },
+  {
+   "w": "rolled",
+   "s": 269.17,
+   "e": 269.39
+  },
+  {
+   "w": "out",
+   "s": 269.39,
+   "e": 269.57
+  },
+  {
+   "w": "that",
+   "s": 269.57,
+   "e": 269.71
+  },
+  {
+   "w": "day,",
+   "s": 269.71,
+   "e": 269.91
+  },
+  {
+   "w": "affected",
+   "s": 270.01,
+   "e": 270.27
+  },
+  {
+   "w": "part",
+   "s": 270.27,
+   "e": 270.47
+  },
+  {
+   "w": "of",
+   "s": 270.47,
+   "e": 270.59
+  },
+  {
+   "w": "its",
+   "s": 270.59,
+   "e": 270.67
+  },
+  {
+   "w": "systems,",
+   "s": 270.67,
+   "e": 270.97
+  },
+  {
+   "w": "with",
+   "s": 271.21,
+   "e": 271.25
+  },
+  {
+   "w": "no",
+   "s": 271.25,
+   "e": 271.45
+  },
+  {
+   "w": "sign",
+   "s": 271.45,
+   "e": 271.77
+  },
+  {
+   "w": "of",
+   "s": 271.77,
+   "e": 271.89
+  },
+  {
+   "w": "malicious",
+   "s": 271.89,
+   "e": 272.05
+  },
+  {
+   "w": "activity.",
+   "s": 272.05,
+   "e": 272.53
+  },
+  {
+   "w": "Bank",
+   "s": 273.3,
+   "e": 273.4
+  },
+  {
+   "w": "of",
+   "s": 273.4,
+   "e": 273.54
+  },
+  {
+   "w": "America",
+   "s": 273.54,
+   "e": 273.78
+  },
+  {
+   "w": "said",
+   "s": 273.78,
+   "e": 274.08
+  },
+  {
+   "w": "its",
+   "s": 274.08,
+   "e": 274.18
+  },
+  {
+   "w": "systems",
+   "s": 274.18,
+   "e": 274.48
+  },
+  {
+   "w": "operated",
+   "s": 274.48,
+   "e": 274.86
+  },
+  {
+   "w": "normally",
+   "s": 274.86,
+   "e": 275.28
+  },
+  {
+   "w": "throughout",
+   "s": 275.28,
+   "e": 275.62
+  },
+  {
+   "w": "the",
+   "s": 275.62,
+   "e": 275.8
+  },
+  {
+   "w": "day.",
+   "s": 275.8,
+   "e": 275.98
+  },
+  {
+   "w": "On",
+   "s": 276.24,
+   "e": 276.3
+  },
+  {
+   "w": "the",
+   "s": 276.3,
+   "e": 276.38
+  },
+  {
+   "w": "same",
+   "s": 276.38,
+   "e": 276.52
+  },
+  {
+   "w": "Monday,",
+   "s": 276.52,
+   "e": 276.82
+  },
+  {
+   "w": "United",
+   "s": 277.1,
+   "e": 277.32
+  },
+  {
+   "w": "Airlines",
+   "s": 277.32,
+   "e": 277.64
+  },
+  {
+   "w": "said",
+   "s": 277.64,
+   "e": 277.98
+  },
+  {
+   "w": "a",
+   "s": 277.98,
+   "e": 278.06
+  },
+  {
+   "w": "computer",
+   "s": 278.06,
+   "e": 278.26
+  },
+  {
+   "w": "problem",
+   "s": 278.26,
+   "e": 278.58
+  },
+  {
+   "w": "halted",
+   "s": 278.58,
+   "e": 278.8
+  },
+  {
+   "w": "many",
+   "s": 278.8,
+   "e": 279.04
+  },
+  {
+   "w": "departing",
+   "s": 279.04,
+   "e": 279.26
+  },
+  {
+   "w": "flights.",
+   "s": 279.26,
+   "e": 279.66
+  },
+  {
+   "w": "and",
+   "s": 280.39,
+   "e": 280.49
+  },
+  {
+   "w": "then",
+   "s": 280.49,
+   "e": 280.65
+  },
+  {
+   "w": "on",
+   "s": 280.65,
+   "e": 280.99
+  },
+  {
+   "w": "Tuesday",
+   "s": 280.99,
+   "e": 281.21
+  },
+  {
+   "w": "morning,",
+   "s": 281.21,
+   "e": 281.65
+  },
+  {
+   "w": "the",
+   "s": 281.91,
+   "e": 281.97
+  },
+  {
+   "w": "NSF",
+   "s": 281.97,
+   "e": 282.27
+  },
+  {
+   "w": "-5",
+   "s": 282.27,
+   "e": 282.47
+  },
+  {
+   "w": "major",
+   "s": 282.47,
+   "e": 282.65
+  },
+  {
+   "w": "failures",
+   "s": 282.65,
+   "e": 283.05
+  },
+  {
+   "w": "in",
+   "s": 283.05,
+   "e": 283.25
+  },
+  {
+   "w": "six",
+   "s": 283.25,
+   "e": 283.43
+  },
+  {
+   "w": "days,",
+   "s": 283.43,
+   "e": 283.67
+  },
+  {
+   "w": "where",
+   "s": 283.99,
+   "e": 284.09
+  },
+  {
+   "w": "a",
+   "s": 284.09,
+   "e": 284.17
+  },
+  {
+   "w": "cause",
+   "s": 284.17,
+   "e": 284.37
+  },
+  {
+   "w": "was",
+   "s": 284.37,
+   "e": 284.51
+  },
+  {
+   "w": "given,",
+   "s": 284.51,
+   "e": 284.71
+  },
+  {
+   "w": "it",
+   "s": 284.97,
+   "e": 284.99
+  },
+  {
+   "w": "sounded",
+   "s": 284.99,
+   "e": 285.13
+  },
+  {
+   "w": "familiar.",
+   "s": 285.13,
+   "e": 285.51
+  },
+  {
+   "w": "A",
+   "s": 285.85,
+   "e": 285.89
+  },
+  {
+   "w": "software",
+   "s": 285.89,
+   "e": 286.09
+  },
+  {
+   "w": "defect,",
+   "s": 286.09,
+   "e": 286.43
+  },
+  {
+   "w": "a",
+   "s": 286.73,
+   "e": 286.77
+  },
+  {
+   "w": "router",
+   "s": 286.77,
+   "e": 286.89
+  },
+  {
+   "w": "during",
+   "s": 286.89,
+   "e": 287.17
+  },
+  {
+   "w": "an",
+   "s": 287.17,
+   "e": 287.29
+  },
+  {
+   "w": "upgrade,",
+   "s": 287.29,
+   "e": 287.49
+  },
+  {
+   "w": "a",
+   "s": 287.73,
+   "e": 287.75
+  },
+  {
+   "w": "software",
+   "s": 287.75,
+   "e": 287.95
+  },
+  {
+   "w": "release,",
+   "s": 287.95,
+   "e": 288.25
+  },
+  {
+   "w": "and",
+   "s": 288.47,
+   "e": 288.49
+  },
+  {
+   "w": "scheduled",
+   "s": 288.49,
+   "e": 288.75
+  },
+  {
+   "w": "maintenance.",
+   "s": 288.75,
+   "e": 289.03
+  },
+  {
+   "w": "Put",
+   "s": 289.82,
+   "e": 289.9
+  },
+  {
+   "w": "them",
+   "s": 289.9,
+   "e": 290.04
+  },
+  {
+   "w": "on",
+   "s": 290.04,
+   "e": 290.14
+  },
+  {
+   "w": "a",
+   "s": 290.14,
+   "e": 290.22
+  },
+  {
+   "w": "timeline",
+   "s": 290.22,
+   "e": 290.5
+  },
+  {
+   "w": "and",
+   "s": 290.5,
+   "e": 290.88
+  },
+  {
+   "w": "they",
+   "s": 290.88,
+   "e": 290.98
+  },
+  {
+   "w": "look",
+   "s": 290.98,
+   "e": 291.12
+  },
+  {
+   "w": "like",
+   "s": 291.12,
+   "e": 291.24
+  },
+  {
+   "w": "a",
+   "s": 291.24,
+   "e": 291.32
+  },
+  {
+   "w": "pattern.",
+   "s": 291.32,
+   "e": 291.68
+  },
+  {
+   "w": "Look",
+   "s": 292.06,
+   "e": 292.1
+  },
+  {
+   "w": "at",
+   "s": 292.1,
+   "e": 292.2
+  },
+  {
+   "w": "the",
+   "s": 292.2,
+   "e": 292.28
+  },
+  {
+   "w": "state",
+   "s": 292.28,
+   "e": 292.48
+  },
+  {
+   "w": "it",
+   "s": 292.48,
+   "e": 292.64
+  },
+  {
+   "w": "causes",
+   "s": 292.64,
+   "e": 292.88
+  },
+  {
+   "w": "and",
+   "s": 292.88,
+   "e": 293.24
+  },
+  {
+   "w": "the",
+   "s": 293.24,
+   "e": 293.3
+  },
+  {
+   "w": "pattern",
+   "s": 293.3,
+   "e": 293.56
+  },
+  {
+   "w": "starts",
+   "s": 293.56,
+   "e": 293.8
+  },
+  {
+   "w": "to",
+   "s": 293.8,
+   "e": 294.0
+  },
+  {
+   "w": "fall",
+   "s": 294.0,
+   "e": 294.14
+  },
+  {
+   "w": "apart.",
+   "s": 294.14,
+   "e": 294.48
+  },
+  {
+   "w": "No",
+   "s": 295.25,
+   "e": 295.43
+  },
+  {
+   "w": "official",
+   "s": 295.43,
+   "e": 295.61
+  },
+  {
+   "w": "has",
+   "s": 295.61,
+   "e": 295.93
+  },
+  {
+   "w": "linked",
+   "s": 295.93,
+   "e": 296.09
+  },
+  {
+   "w": "any",
+   "s": 296.09,
+   "e": 296.39
+  },
+  {
+   "w": "of",
+   "s": 296.39,
+   "e": 296.51
+  },
+  {
+   "w": "these",
+   "s": 296.51,
+   "e": 296.65
+  },
+  {
+   "w": "events",
+   "s": 296.65,
+   "e": 296.85
+  },
+  {
+   "w": "to",
+   "s": 296.85,
+   "e": 297.05
+  },
+  {
+   "w": "each",
+   "s": 297.05,
+   "e": 297.13
+  },
+  {
+   "w": "other,",
+   "s": 297.13,
+   "e": 297.33
+  },
+  {
+   "w": "and",
+   "s": 297.69,
+   "e": 297.73
+  },
+  {
+   "w": "none",
+   "s": 297.73,
+   "e": 297.87
+  },
+  {
+   "w": "of",
+   "s": 297.87,
+   "e": 297.97
+  },
+  {
+   "w": "them",
+   "s": 297.97,
+   "e": 298.09
+  },
+  {
+   "w": "has",
+   "s": 298.09,
+   "e": 298.17
+  },
+  {
+   "w": "been",
+   "s": 298.17,
+   "e": 298.31
+  },
+  {
+   "w": "tied",
+   "s": 298.31,
+   "e": 298.49
+  },
+  {
+   "w": "to",
+   "s": 298.49,
+   "e": 298.71
+  },
+  {
+   "w": "an",
+   "s": 298.71,
+   "e": 298.77
+  },
+  {
+   "w": "attack.",
+   "s": 298.77,
+   "e": 299.03
+  },
+  {
+   "w": "Homeland",
+   "s": 299.78,
+   "e": 299.92
+  },
+  {
+   "w": "Security",
+   "s": 299.92,
+   "e": 300.28
+  },
+  {
+   "w": "Secretary",
+   "s": 300.28,
+   "e": 300.84
+  },
+  {
+   "w": "Mark",
+   "s": 300.84,
+   "e": 301.1
+  },
+  {
+   "w": "Wayne",
+   "s": 301.1,
+   "e": 301.28
+  },
+  {
+   "w": "Mullen",
+   "s": 301.28,
+   "e": 301.58
+  },
+  {
+   "w": "said,",
+   "s": 301.58,
+   "e": 301.84
+  },
+  {
+   "w": "speaking",
+   "s": 302.18,
+   "e": 302.34
+  },
+  {
+   "w": "about",
+   "s": 302.34,
+   "e": 302.6
+  },
+  {
+   "w": "the",
+   "s": 302.6,
+   "e": 302.74
+  },
+  {
+   "w": "flight",
+   "s": 302.74,
+   "e": 302.9
+  },
+  {
+   "w": "disruption,",
+   "s": 302.9,
+   "e": 303.16
+  },
+  {
+   "w": "that",
+   "s": 303.78,
+   "e": 303.82
+  },
+  {
+   "w": "he",
+   "s": 303.82,
+   "e": 303.9
+  },
+  {
+   "w": "was",
+   "s": 303.9,
+   "e": 304.0
+  },
+  {
+   "w": "98",
+   "s": 304.0,
+   "e": 304.26
+  },
+  {
+   "w": "percent",
+   "s": 304.26,
+   "e": 304.74
+  },
+  {
+   "w": "certain",
+   "s": 304.74,
+   "e": 305.02
+  },
+  {
+   "w": "it",
+   "s": 305.02,
+   "e": 305.16
+  },
+  {
+   "w": "came",
+   "s": 305.16,
+   "e": 305.34
+  },
+  {
+   "w": "from",
+   "s": 305.34,
+   "e": 305.48
+  },
+  {
+   "w": "a",
+   "s": 305.48,
+   "e": 305.56
+  },
+  {
+   "w": "50",
+   "s": 305.56,
+   "e": 305.72
+  },
+  {
+   "w": "-year",
+   "s": 305.72,
+   "e": 305.94
+  },
+  {
+   "w": "-old",
+   "s": 305.94,
+   "e": 306.06
+  },
+  {
+   "w": "system,",
+   "s": 306.06,
+   "e": 306.32
+  },
+  {
+   "w": "not",
+   "s": 306.58,
+   "e": 306.72
+  },
+  {
+   "w": "from",
+   "s": 306.72,
+   "e": 306.88
+  },
+  {
+   "w": "hackers.",
+   "s": 306.88,
+   "e": 307.06
+  },
+  {
+   "w": "In",
+   "s": 307.81,
+   "e": 307.91
+  },
+  {
+   "w": "separate",
+   "s": 307.91,
+   "e": 308.15
+  },
+  {
+   "w": "remarks,",
+   "s": 308.15,
+   "e": 308.47
+  },
+  {
+   "w": "he",
+   "s": 308.69,
+   "e": 308.73
+  },
+  {
+   "w": "said",
+   "s": 308.73,
+   "e": 308.85
+  },
+  {
+   "w": "companies",
+   "s": 308.85,
+   "e": 309.11
+  },
+  {
+   "w": "may",
+   "s": 309.11,
+   "e": 309.49
+  },
+  {
+   "w": "need",
+   "s": 309.49,
+   "e": 309.65
+  },
+  {
+   "w": "to",
+   "s": 309.65,
+   "e": 309.77
+  },
+  {
+   "w": "warn",
+   "s": 309.77,
+   "e": 309.95
+  },
+  {
+   "w": "customers",
+   "s": 309.95,
+   "e": 310.25
+  },
+  {
+   "w": "before",
+   "s": 310.25,
+   "e": 310.71
+  },
+  {
+   "w": "scheduled",
+   "s": 310.71,
+   "e": 311.05
+  },
+  {
+   "w": "upgrades.",
+   "s": 311.05,
+   "e": 311.39
+  },
+  {
+   "w": "So",
+   "s": 312.36,
+   "e": 312.44
+  },
+  {
+   "w": "why",
+   "s": 312.44,
+   "e": 312.58
+  },
+  {
+   "w": "did",
+   "s": 312.58,
+   "e": 312.7
+  },
+  {
+   "w": "so",
+   "s": 312.7,
+   "e": 312.84
+  },
+  {
+   "w": "many",
+   "s": 312.84,
+   "e": 312.96
+  },
+  {
+   "w": "people",
+   "s": 312.96,
+   "e": 313.24
+  },
+  {
+   "w": "assume",
+   "s": 313.24,
+   "e": 313.42
+  },
+  {
+   "w": "the",
+   "s": 313.42,
+   "e": 313.6
+  },
+  {
+   "w": "worst?",
+   "s": 313.6,
+   "e": 313.8
+  },
+  {
+   "w": "Part",
+   "s": 314.18,
+   "e": 314.26
+  },
+  {
+   "w": "of",
+   "s": 314.26,
+   "e": 314.38
+  },
+  {
+   "w": "the",
+   "s": 314.38,
+   "e": 314.46
+  },
+  {
+   "w": "answer",
+   "s": 314.46,
+   "e": 314.68
+  },
+  {
+   "w": "is",
+   "s": 314.68,
+   "e": 315.06
+  },
+  {
+   "w": "history.",
+   "s": 315.06,
+   "e": 315.34
+  },
+  {
+   "w": "In",
+   "s": 316.11,
+   "e": 316.19
+  },
+  {
+   "w": "November",
+   "s": 316.19,
+   "e": 316.35
+  },
+  {
+   "w": "2024,",
+   "s": 316.35,
+   "e": 316.97
+  },
+  {
+   "w": "the",
+   "s": 317.57,
+   "e": 317.71
+  },
+  {
+   "w": "FBI",
+   "s": 317.71,
+   "e": 317.91
+  },
+  {
+   "w": "and",
+   "s": 317.91,
+   "e": 318.41
+  },
+  {
+   "w": "the",
+   "s": 318.41,
+   "e": 318.49
+  },
+  {
+   "w": "Cybersecurity",
+   "s": 318.49,
+   "e": 319.05
+  },
+  {
+   "w": "and",
+   "s": 319.05,
+   "e": 319.31
+  },
+  {
+   "w": "Infrastructure",
+   "s": 319.31,
+   "e": 319.57
+  },
+  {
+   "w": "Security",
+   "s": 319.57,
+   "e": 320.17
+  },
+  {
+   "w": "Agency",
+   "s": 320.17,
+   "e": 320.59
+  },
+  {
+   "w": "said",
+   "s": 320.59,
+   "e": 320.91
+  },
+  {
+   "w": "hackers",
+   "s": 320.91,
+   "e": 321.17
+  },
+  {
+   "w": "linked",
+   "s": 321.17,
+   "e": 321.41
+  },
+  {
+   "w": "to",
+   "s": 321.41,
+   "e": 321.55
+  },
+  {
+   "w": "China",
+   "s": 321.55,
+   "e": 321.83
+  },
+  {
+   "w": "had",
+   "s": 321.83,
+   "e": 322.31
+  },
+  {
+   "w": "broken",
+   "s": 322.31,
+   "e": 322.49
+  },
+  {
+   "w": "into",
+   "s": 322.49,
+   "e": 322.75
+  },
+  {
+   "w": "American",
+   "s": 322.75,
+   "e": 322.97
+  },
+  {
+   "w": "telecommunications",
+   "s": 322.97,
+   "e": 323.35
+  },
+  {
+   "w": "networks.",
+   "s": 323.35,
+   "e": 324.21
+  },
+  {
+   "w": "The",
+   "s": 324.85,
+   "e": 324.87
+  },
+  {
+   "w": "campaign",
+   "s": 324.87,
+   "e": 325.05
+  },
+  {
+   "w": "became",
+   "s": 325.05,
+   "e": 325.35
+  },
+  {
+   "w": "known",
+   "s": 325.35,
+   "e": 325.71
+  },
+  {
+   "w": "as",
+   "s": 325.71,
+   "e": 325.91
+  },
+  {
+   "w": "Salt",
+   "s": 325.91,
+   "e": 326.17
+  },
+  {
+   "w": "Typhoon.",
+   "s": 326.17,
+   "e": 326.47
+  },
+  {
+   "w": "And",
+   "s": 327.22,
+   "e": 327.32
+  },
+  {
+   "w": "this",
+   "s": 327.32,
+   "e": 327.46
+  },
+  {
+   "w": "spring,",
+   "s": 327.46,
+   "e": 327.74
+  },
+  {
+   "w": "a",
+   "s": 328.06,
+   "e": 328.16
+  },
+  {
+   "w": "joint",
+   "s": 328.16,
+   "e": 328.32
+  },
+  {
+   "w": "advisory",
+   "s": 328.32,
+   "e": 328.72
+  },
+  {
+   "w": "from",
+   "s": 328.72,
+   "e": 329.04
+  },
+  {
+   "w": "us",
+   "s": 329.04,
+   "e": 329.16
+  },
+  {
+   "w": "agencies,",
+   "s": 329.16,
+   "e": 329.5
+  },
+  {
+   "w": "including",
+   "s": 329.84,
+   "e": 330.06
+  },
+  {
+   "w": "the",
+   "s": 330.06,
+   "e": 330.28
+  },
+  {
+   "w": "NSA",
+   "s": 330.28,
+   "e": 330.4
+  },
+  {
+   "w": "itself,",
+   "s": 330.4,
+   "e": 330.96
+  },
+  {
+   "w": "warned",
+   "s": 331.16,
+   "e": 331.3
+  },
+  {
+   "w": "that",
+   "s": 331.3,
+   "e": 331.46
+  },
+  {
+   "w": "hackers",
+   "s": 331.46,
+   "e": 331.68
+  },
+  {
+   "w": "linked",
+   "s": 331.68,
+   "e": 332.0
+  },
+  {
+   "w": "to",
+   "s": 332.0,
+   "e": 332.18
+  },
+  {
+   "w": "Iran",
+   "s": 332.18,
+   "e": 332.44
+  },
+  {
+   "w": "were",
+   "s": 332.44,
+   "e": 332.78
+  },
+  {
+   "w": "targeting",
+   "s": 332.78,
+   "e": 333.08
+  },
+  {
+   "w": "American",
+   "s": 333.08,
+   "e": 333.5
+  },
+  {
+   "w": "critical",
+   "s": 333.5,
+   "e": 333.86
+  },
+  {
+   "w": "infrastructure.",
+   "s": 333.86,
+   "e": 334.6
+  },
+  {
+   "w": "Against",
+   "s": 334.88,
+   "e": 335.02
+  },
+  {
+   "w": "that",
+   "s": 335.02,
+   "e": 335.26
+  },
+  {
+   "w": "backdrop,",
+   "s": 335.26,
+   "e": 335.6
+  },
+  {
+   "w": "any",
+   "s": 335.9,
+   "e": 336.0
+  },
+  {
+   "w": "silent",
+   "s": 336.0,
+   "e": 336.28
+  },
+  {
+   "w": "network",
+   "s": 336.28,
+   "e": 336.58
+  },
+  {
+   "w": "invites",
+   "s": 336.58,
+   "e": 336.9
+  },
+  {
+   "w": "suspicion.",
+   "s": 336.9,
+   "e": 337.28
+  },
+  {
+   "w": "Beth",
+   "s": 338.07,
+   "e": 338.21
+  },
+  {
+   "w": "Sander,",
+   "s": 338.21,
+   "e": 338.65
+  },
+  {
+   "w": "a",
+   "s": 338.95,
+   "e": 339.05
+  },
+  {
+   "w": "former",
+   "s": 339.05,
+   "e": 339.23
+  },
+  {
+   "w": "deputy",
+   "s": 339.23,
+   "e": 339.47
+  },
+  {
+   "w": "director",
+   "s": 339.47,
+   "e": 339.85
+  },
+  {
+   "w": "of",
+   "s": 339.85,
+   "e": 340.07
+  },
+  {
+   "w": "national",
+   "s": 340.07,
+   "e": 340.27
+  },
+  {
+   "w": "intelligence,",
+   "s": 340.27,
+   "e": 340.77
+  },
+  {
+   "w": "pushed",
+   "s": 341.15,
+   "e": 341.33
+  },
+  {
+   "w": "back",
+   "s": 341.33,
+   "e": 341.59
+  },
+  {
+   "w": "on",
+   "s": 341.59,
+   "e": 341.77
+  },
+  {
+   "w": "that",
+   "s": 341.77,
+   "e": 341.87
+  },
+  {
+   "w": "instinct.",
+   "s": 341.87,
+   "e": 342.03
+  },
+  {
+   "w": "As",
+   "s": 342.61,
+   "e": 342.67
+  },
+  {
+   "w": "quoted",
+   "s": 342.67,
+   "e": 342.93
+  },
+  {
+   "w": "in",
+   "s": 342.93,
+   "e": 343.09
+  },
+  {
+   "w": "the",
+   "s": 343.09,
+   "e": 343.17
+  },
+  {
+   "w": "Jerusalem",
+   "s": 343.17,
+   "e": 343.39
+  },
+  {
+   "w": "Post,",
+   "s": 343.39,
+   "e": 343.75
+  },
+  {
+   "w": "she",
+   "s": 343.93,
+   "e": 343.93
+  },
+  {
+   "w": "said,",
+   "s": 343.93,
+   "e": 344.13
+  },
+  {
+   "w": "a",
+   "s": 344.43,
+   "e": 344.53
+  },
+  {
+   "w": "cyber",
+   "s": 344.53,
+   "e": 344.75
+  },
+  {
+   "w": "attack",
+   "s": 344.75,
+   "e": 345.07
+  },
+  {
+   "w": "is",
+   "s": 345.07,
+   "e": 345.29
+  },
+  {
+   "w": "the",
+   "s": 345.29,
+   "e": 345.41
+  },
+  {
+   "w": "least",
+   "s": 345.41,
+   "e": 345.61
+  },
+  {
+   "w": "likely",
+   "s": 345.61,
+   "e": 345.83
+  },
+  {
+   "w": "scenario.",
+   "s": 345.83,
+   "e": 346.27
+  },
+  {
+   "w": "She",
+   "s": 347.02,
+   "e": 347.2
+  },
+  {
+   "w": "noted",
+   "s": 347.2,
+   "e": 347.38
+  },
+  {
+   "w": "that",
+   "s": 347.38,
+   "e": 347.56
+  },
+  {
+   "w": "the",
+   "s": 347.56,
+   "e": 347.64
+  },
+  {
+   "w": "system",
+   "s": 347.64,
+   "e": 347.88
+  },
+  {
+   "w": "is",
+   "s": 347.88,
+   "e": 348.04
+  },
+  {
+   "w": "firewalled",
+   "s": 348.04,
+   "e": 348.64
+  },
+  {
+   "w": "and",
+   "s": 348.64,
+   "e": 348.98
+  },
+  {
+   "w": "run",
+   "s": 348.98,
+   "e": 349.12
+  },
+  {
+   "w": "by",
+   "s": 349.12,
+   "e": 349.32
+  },
+  {
+   "w": "what",
+   "s": 349.32,
+   "e": 349.44
+  },
+  {
+   "w": "she",
+   "s": 349.44,
+   "e": 349.56
+  },
+  {
+   "w": "called",
+   "s": 349.56,
+   "e": 349.74
+  },
+  {
+   "w": "the",
+   "s": 349.74,
+   "e": 349.88
+  },
+  {
+   "w": "most",
+   "s": 349.88,
+   "e": 350.0
+  },
+  {
+   "w": "competent",
+   "s": 350.0,
+   "e": 350.34
+  },
+  {
+   "w": "cyber",
+   "s": 350.34,
+   "e": 350.66
+  },
+  {
+   "w": "agency",
+   "s": 350.66,
+   "e": 350.96
+  },
+  {
+   "w": "in",
+   "s": 350.96,
+   "e": 351.28
+  },
+  {
+   "w": "the",
+   "s": 351.28,
+   "e": 351.36
+  },
+  {
+   "w": "world.",
+   "s": 351.36,
+   "e": 351.6
+  },
+  {
+   "w": "On",
+   "s": 352.35,
+   "e": 352.47
+  },
+  {
+   "w": "NN,",
+   "s": 352.47,
+   "e": 352.79
+  },
+  {
+   "w": "Santa",
+   "s": 353.05,
+   "e": 353.25
+  },
+  {
+   "w": "are",
+   "s": 353.25,
+   "e": 353.43
+  },
+  {
+   "w": "also",
+   "s": 353.43,
+   "e": 353.75
+  },
+  {
+   "w": "warned",
+   "s": 353.75,
+   "e": 353.97
+  },
+  {
+   "w": "against",
+   "s": 353.97,
+   "e": 354.21
+  },
+  {
+   "w": "seeing",
+   "s": 354.21,
+   "e": 354.43
+  },
+  {
+   "w": "patterns",
+   "s": 354.43,
+   "e": 354.75
+  },
+  {
+   "w": "where",
+   "s": 354.75,
+   "e": 354.97
+  },
+  {
+   "w": "none",
+   "s": 354.97,
+   "e": 355.11
+  },
+  {
+   "w": "exist.",
+   "s": 355.11,
+   "e": 355.37
+  },
+  {
+   "w": "The",
+   "s": 355.89,
+   "e": 355.93
+  },
+  {
+   "w": "human",
+   "s": 355.93,
+   "e": 356.09
+  },
+  {
+   "w": "brain,",
+   "s": 356.09,
+   "e": 356.45
+  },
+  {
+   "w": "she",
+   "s": 356.57,
+   "e": 356.71
+  },
+  {
+   "w": "said,",
+   "s": 356.71,
+   "e": 356.93
+  },
+  {
+   "w": "wants",
+   "s": 357.21,
+   "e": 357.35
+  },
+  {
+   "w": "to",
+   "s": 357.35,
+   "e": 357.53
+  },
+  {
+   "w": "line",
+   "s": 357.53,
+   "e": 357.67
+  },
+  {
+   "w": "these",
+   "s": 357.67,
+   "e": 357.85
+  },
+  {
+   "w": "events",
+   "s": 357.85,
+   "e": 358.07
+  },
+  {
+   "w": "up.",
+   "s": 358.07,
+   "e": 358.27
+  },
+  {
+   "w": "Sometimes,",
+   "s": 358.49,
+   "e": 358.77
+  },
+  {
+   "w": "there",
+   "s": 358.97,
+   "e": 359.19
+  },
+  {
+   "w": "is",
+   "s": 359.19,
+   "e": 359.27
+  },
+  {
+   "w": "no",
+   "s": 359.27,
+   "e": 359.37
+  },
+  {
+   "w": "pattern",
+   "s": 359.37,
+   "e": 359.59
+  },
+  {
+   "w": "at",
+   "s": 359.59,
+   "e": 359.77
+  },
+  {
+   "w": "all.",
+   "s": 359.77,
+   "e": 359.91
+  },
+  {
+   "w": "Here",
+   "s": 360.64,
+   "e": 360.86
+  },
+  {
+   "w": "is",
+   "s": 360.86,
+   "e": 360.98
+  },
+  {
+   "w": "something",
+   "s": 360.98,
+   "e": 361.22
+  },
+  {
+   "w": "that",
+   "s": 361.22,
+   "e": 361.42
+  },
+  {
+   "w": "rarely",
+   "s": 361.42,
+   "e": 361.64
+  },
+  {
+   "w": "comes",
+   "s": 361.64,
+   "e": 361.96
+  },
+  {
+   "w": "up",
+   "s": 361.96,
+   "e": 362.12
+  },
+  {
+   "w": "in",
+   "s": 362.12,
+   "e": 362.22
+  },
+  {
+   "w": "the",
+   "s": 362.22,
+   "e": 362.3
+  },
+  {
+   "w": "coverage.",
+   "s": 362.3,
+   "e": 362.56
+  },
+  {
+   "w": "The",
+   "s": 363.02,
+   "e": 363.08
+  },
+  {
+   "w": "ENSA",
+   "s": 363.08,
+   "e": 363.38
+  },
+  {
+   "w": "has",
+   "s": 363.38,
+   "e": 363.5
+  },
+  {
+   "w": "been",
+   "s": 363.5,
+   "e": 363.64
+  },
+  {
+   "w": "here",
+   "s": 363.64,
+   "e": 363.78
+  },
+  {
+   "w": "before.",
+   "s": 363.78,
+   "e": 364.08
+  },
+  {
+   "w": "In",
+   "s": 364.44,
+   "e": 364.5
+  },
+  {
+   "w": "late",
+   "s": 364.5,
+   "e": 364.66
+  },
+  {
+   "w": "January",
+   "s": 364.66,
+   "e": 365.04
+  },
+  {
+   "w": "of",
+   "s": 365.04,
+   "e": 365.22
+  },
+  {
+   "w": "the",
+   "s": 365.22,
+   "e": 365.32
+  },
+  {
+   "w": "year",
+   "s": 365.32,
+   "e": 365.46
+  },
+  {
+   "w": "2000,",
+   "s": 365.46,
+   "e": 365.88
+  },
+  {
+   "w": "the",
+   "s": 366.32,
+   "e": 366.36
+  },
+  {
+   "w": "agency's",
+   "s": 366.36,
+   "e": 366.84
+  },
+  {
+   "w": "headquarters",
+   "s": 366.84,
+   "e": 367.0
+  },
+  {
+   "w": "computer",
+   "s": 367.0,
+   "e": 367.44
+  },
+  {
+   "w": "network",
+   "s": 367.44,
+   "e": 367.68
+  },
+  {
+   "w": "went",
+   "s": 367.68,
+   "e": 367.96
+  },
+  {
+   "w": "down",
+   "s": 367.96,
+   "e": 368.16
+  },
+  {
+   "w": "for",
+   "s": 368.16,
+   "e": 368.34
+  },
+  {
+   "w": "about",
+   "s": 368.34,
+   "e": 368.46
+  },
+  {
+   "w": "three",
+   "s": 368.46,
+   "e": 368.72
+  },
+  {
+   "w": "days.",
+   "s": 368.72,
+   "e": 368.92
+  },
+  {
+   "w": "At",
+   "s": 369.69,
+   "e": 369.77
+  },
+  {
+   "w": "the",
+   "s": 369.77,
+   "e": 369.83
+  },
+  {
+   "w": "time,",
+   "s": 369.83,
+   "e": 370.17
+  },
+  {
+   "w": "the",
+   "s": 370.33,
+   "e": 370.45
+  },
+  {
+   "w": "agency",
+   "s": 370.45,
+   "e": 370.63
+  },
+  {
+   "w": "said",
+   "s": 370.63,
+   "e": 370.99
+  },
+  {
+   "w": "the",
+   "s": 370.99,
+   "e": 371.11
+  },
+  {
+   "w": "outage",
+   "s": 371.11,
+   "e": 371.25
+  },
+  {
+   "w": "did",
+   "s": 371.25,
+   "e": 371.53
+  },
+  {
+   "w": "not",
+   "s": 371.53,
+   "e": 371.67
+  },
+  {
+   "w": "affect",
+   "s": 371.67,
+   "e": 371.93
+  },
+  {
+   "w": "intelligence",
+   "s": 371.93,
+   "e": 372.11
+  },
+  {
+   "w": "collection,",
+   "s": 372.11,
+   "e": 372.57
+  },
+  {
+   "w": "but",
+   "s": 373.17,
+   "e": 373.23
+  },
+  {
+   "w": "did",
+   "s": 373.23,
+   "e": 373.33
+  },
+  {
+   "w": "affect",
+   "s": 373.33,
+   "e": 373.57
+  },
+  {
+   "w": "the",
+   "s": 373.57,
+   "e": 373.71
+  },
+  {
+   "w": "processing",
+   "s": 373.71,
+   "e": 374.03
+  },
+  {
+   "w": "of",
+   "s": 374.03,
+   "e": 374.25
+  },
+  {
+   "w": "intelligence.",
+   "s": 374.25,
+   "e": 374.43
+  },
+  {
+   "w": "It",
+   "s": 375.11,
+   "e": 375.15
+  },
+  {
+   "w": "took",
+   "s": 375.15,
+   "e": 375.27
+  },
+  {
+   "w": "about",
+   "s": 375.27,
+   "e": 375.45
+  },
+  {
+   "w": "72",
+   "s": 375.45,
+   "e": 375.79
+  },
+  {
+   "w": "hours",
+   "s": 375.79,
+   "e": 376.21
+  },
+  {
+   "w": "and",
+   "s": 376.21,
+   "e": 376.43
+  },
+  {
+   "w": "roughly",
+   "s": 376.43,
+   "e": 376.67
+  },
+  {
+   "w": "$1",
+   "s": 376.67,
+   "e": 376.85
+  },
+  {
+   "w": ".5",
+   "s": 376.85,
+   "e": 377.13
+  },
+  {
+   "w": "million",
+   "s": 377.13,
+   "e": 377.33
+  },
+  {
+   "w": "to",
+   "s": 377.33,
+   "e": 377.79
+  },
+  {
+   "w": "bring",
+   "s": 377.79,
+   "e": 377.89
+  },
+  {
+   "w": "the",
+   "s": 377.89,
+   "e": 378.01
+  },
+  {
+   "w": "system",
+   "s": 378.01,
+   "e": 378.17
+  },
+  {
+   "w": "back.",
+   "s": 378.17,
+   "e": 378.45
+  },
+  {
+   "w": "An",
+   "s": 379.2,
+   "e": 379.28
+  },
+  {
+   "w": "NSA",
+   "s": 379.28,
+   "e": 379.52
+  },
+  {
+   "w": "spokeswoman",
+   "s": 379.52,
+   "e": 379.94
+  },
+  {
+   "w": "said",
+   "s": 379.94,
+   "e": 380.38
+  },
+  {
+   "w": "the",
+   "s": 380.38,
+   "e": 380.48
+  },
+  {
+   "w": "cause",
+   "s": 380.48,
+   "e": 380.68
+  },
+  {
+   "w": "was",
+   "s": 380.68,
+   "e": 380.86
+  },
+  {
+   "w": "not",
+   "s": 380.86,
+   "e": 381.0
+  },
+  {
+   "w": "a",
+   "s": 381.0,
+   "e": 381.1
+  },
+  {
+   "w": "virus",
+   "s": 381.1,
+   "e": 381.42
+  },
+  {
+   "w": "and",
+   "s": 381.42,
+   "e": 381.7
+  },
+  {
+   "w": "not",
+   "s": 381.7,
+   "e": 381.84
+  },
+  {
+   "w": "the",
+   "s": 381.84,
+   "e": 381.96
+  },
+  {
+   "w": "year",
+   "s": 381.96,
+   "e": 382.1
+  },
+  {
+   "w": "2008",
+   "s": 382.1,
+   "e": 382.36
+  },
+  {
+   "w": "problem.",
+   "s": 382.36,
+   "e": 383.1
+  },
+  {
+   "w": "The",
+   "s": 383.83,
+   "e": 383.93
+  },
+  {
+   "w": "Los",
+   "s": 383.93,
+   "e": 384.07
+  },
+  {
+   "w": "Angeles",
+   "s": 384.07,
+   "e": 384.33
+  },
+  {
+   "w": "Times",
+   "s": 384.33,
+   "e": 384.67
+  },
+  {
+   "w": "later",
+   "s": 384.67,
+   "e": 384.89
+  },
+  {
+   "w": "reported",
+   "s": 384.89,
+   "e": 385.25
+  },
+  {
+   "w": "that",
+   "s": 385.25,
+   "e": 385.45
+  },
+  {
+   "w": "the",
+   "s": 385.45,
+   "e": 385.53
+  },
+  {
+   "w": "director,",
+   "s": 385.53,
+   "e": 385.73
+  },
+  {
+   "w": "Michael",
+   "s": 386.01,
+   "e": 386.13
+  },
+  {
+   "w": "Hayden,",
+   "s": 386.13,
+   "e": 386.39
+  },
+  {
+   "w": "blamed",
+   "s": 386.57,
+   "e": 386.67
+  },
+  {
+   "w": "a",
+   "s": 386.67,
+   "e": 386.85
+  },
+  {
+   "w": "software",
+   "s": 386.85,
+   "e": 387.05
+  },
+  {
+   "w": "anomaly",
+   "s": 387.05,
+   "e": 387.45
+  },
+  {
+   "w": "in",
+   "s": 387.45,
+   "e": 387.73
+  },
+  {
+   "w": "a",
+   "s": 387.73,
+   "e": 387.79
+  },
+  {
+   "w": "complex",
+   "s": 387.79,
+   "e": 388.09
+  },
+  {
+   "w": "network",
+   "s": 388.09,
+   "e": 388.49
+  },
+  {
+   "w": "running",
+   "s": 388.49,
+   "e": 388.73
+  },
+  {
+   "w": "near",
+   "s": 388.73,
+   "e": 388.95
+  },
+  {
+   "w": "its",
+   "s": 388.95,
+   "e": 389.07
+  },
+  {
+   "w": "capacity.",
+   "s": 389.07,
+   "e": 389.39
+  },
+  {
+   "w": "26",
+   "s": 390.3,
+   "e": 390.54
+  },
+  {
+   "w": "years",
+   "s": 390.54,
+   "e": 390.84
+  },
+  {
+   "w": "apart,",
+   "s": 390.84,
+   "e": 391.14
+  },
+  {
+   "w": "the",
+   "s": 391.44,
+   "e": 391.46
+  },
+  {
+   "w": "two",
+   "s": 391.46,
+   "e": 391.6
+  },
+  {
+   "w": "incidents",
+   "s": 391.6,
+   "e": 391.86
+  },
+  {
+   "w": "share",
+   "s": 391.86,
+   "e": 392.18
+  },
+  {
+   "w": "a",
+   "s": 392.18,
+   "e": 392.3
+  },
+  {
+   "w": "lesson,",
+   "s": 392.3,
+   "e": 392.54
+  },
+  {
+   "w": "even",
+   "s": 392.8,
+   "e": 392.94
+  },
+  {
+   "w": "the",
+   "s": 392.94,
+   "e": 393.04
+  },
+  {
+   "w": "most",
+   "s": 393.04,
+   "e": 393.16
+  },
+  {
+   "w": "secret",
+   "s": 393.16,
+   "e": 393.36
+  },
+  {
+   "w": "networks",
+   "s": 393.36,
+   "e": 393.62
+  },
+  {
+   "w": "in",
+   "s": 393.62,
+   "e": 393.86
+  },
+  {
+   "w": "the",
+   "s": 393.86,
+   "e": 393.92
+  },
+  {
+   "w": "world",
+   "s": 393.92,
+   "e": 394.1
+  },
+  {
+   "w": "are",
+   "s": 394.1,
+   "e": 394.24
+  },
+  {
+   "w": "still",
+   "s": 394.24,
+   "e": 394.42
+  },
+  {
+   "w": "networks.",
+   "s": 394.42,
+   "e": 394.64
+  },
+  {
+   "w": "They",
+   "s": 394.9,
+   "e": 394.94
+  },
+  {
+   "w": "run",
+   "s": 394.94,
+   "e": 395.06
+  },
+  {
+   "w": "on",
+   "s": 395.06,
+   "e": 395.16
+  },
+  {
+   "w": "software,",
+   "s": 395.16,
+   "e": 395.42
+  },
+  {
+   "w": "they",
+   "s": 395.74,
+   "e": 395.76
+  },
+  {
+   "w": "get",
+   "s": 395.76,
+   "e": 395.88
+  },
+  {
+   "w": "updated,",
+   "s": 395.88,
+   "e": 396.14
+  },
+  {
+   "w": "and",
+   "s": 396.42,
+   "e": 396.48
+  },
+  {
+   "w": "updates",
+   "s": 396.48,
+   "e": 396.74
+  },
+  {
+   "w": "sometimes",
+   "s": 396.74,
+   "e": 397.02
+  },
+  {
+   "w": "fail.",
+   "s": 397.02,
+   "e": 397.34
+  },
+  {
+   "w": "That",
+   "s": 398.07,
+   "e": 398.23
+  },
+  {
+   "w": "is",
+   "s": 398.23,
+   "e": 398.35
+  },
+  {
+   "w": "the",
+   "s": 398.35,
+   "e": 398.45
+  },
+  {
+   "w": "uncomfortable",
+   "s": 398.45,
+   "e": 398.85
+  },
+  {
+   "w": "thread",
+   "s": 398.85,
+   "e": 399.31
+  },
+  {
+   "w": "running",
+   "s": 399.31,
+   "e": 399.63
+  },
+  {
+   "w": "through",
+   "s": 399.63,
+   "e": 399.83
+  },
+  {
+   "w": "this",
+   "s": 399.83,
+   "e": 399.99
+  },
+  {
+   "w": "whole",
+   "s": 399.99,
+   "e": 400.15
+  },
+  {
+   "w": "week.",
+   "s": 400.15,
+   "e": 400.35
+  },
+  {
+   "w": "Almost",
+   "s": 400.91,
+   "e": 400.91
+  },
+  {
+   "w": "every",
+   "s": 400.91,
+   "e": 401.21
+  },
+  {
+   "w": "official",
+   "s": 401.21,
+   "e": 401.65
+  },
+  {
+   "w": "explanation",
+   "s": 401.65,
+   "e": 402.15
+  },
+  {
+   "w": "involves",
+   "s": 402.15,
+   "e": 402.47
+  },
+  {
+   "w": "a",
+   "s": 402.47,
+   "e": 402.63
+  },
+  {
+   "w": "change.",
+   "s": 402.63,
+   "e": 402.79
+  },
+  {
+   "w": "An",
+   "s": 403.41,
+   "e": 403.41
+  },
+  {
+   "w": "upgrade,",
+   "s": 403.41,
+   "e": 403.69
+  },
+  {
+   "w": "a",
+   "s": 404.21,
+   "e": 404.21
+  },
+  {
+   "w": "patch,",
+   "s": 404.21,
+   "e": 404.49
+  },
+  {
+   "w": "a",
+   "s": 404.95,
+   "e": 404.95
+  },
+  {
+   "w": "new",
+   "s": 404.95,
+   "e": 405.05
+  },
+  {
+   "w": "router,",
+   "s": 405.05,
+   "e": 405.25
+  },
+  {
+   "w": "a",
+   "s": 405.53,
+   "e": 405.55
+  },
+  {
+   "w": "new",
+   "s": 405.55,
+   "e": 405.65
+  },
+  {
+   "w": "software",
+   "s": 405.65,
+   "e": 405.85
+  },
+  {
+   "w": "release.",
+   "s": 405.85,
+   "e": 406.25
+  },
+  {
+   "w": "Systems",
+   "s": 406.87,
+   "e": 406.87
+  },
+  {
+   "w": "broke",
+   "s": 406.87,
+   "e": 407.15
+  },
+  {
+   "w": "while",
+   "s": 407.15,
+   "e": 407.33
+  },
+  {
+   "w": "people",
+   "s": 407.33,
+   "e": 407.55
+  },
+  {
+   "w": "were",
+   "s": 407.55,
+   "e": 407.69
+  },
+  {
+   "w": "trying",
+   "s": 407.69,
+   "e": 407.89
+  },
+  {
+   "w": "to",
+   "s": 407.89,
+   "e": 408.03
+  },
+  {
+   "w": "improve",
+   "s": 408.03,
+   "e": 408.21
+  },
+  {
+   "w": "them.",
+   "s": 408.21,
+   "e": 408.49
+  },
+  {
+   "w": "Chris",
+   "s": 409.24,
+   "e": 409.4
+  },
+  {
+   "w": "Kreps,",
+   "s": 409.4,
+   "e": 409.8
+  },
+  {
+   "w": "the",
+   "s": 409.98,
+   "e": 410.04
+  },
+  {
+   "w": "former",
+   "s": 410.04,
+   "e": 410.22
+  },
+  {
+   "w": "director",
+   "s": 410.22,
+   "e": 410.54
+  },
+  {
+   "w": "of",
+   "s": 410.54,
+   "e": 410.82
+  },
+  {
+   "w": "the",
+   "s": 410.82,
+   "e": 410.9
+  },
+  {
+   "w": "Cybersecurity",
+   "s": 410.9,
+   "e": 411.48
+  },
+  {
+   "w": "and",
+   "s": 411.48,
+   "e": 411.68
+  },
+  {
+   "w": "Infrastructure",
+   "s": 411.68,
+   "e": 411.96
+  },
+  {
+   "w": "Security",
+   "s": 411.96,
+   "e": 412.44
+  },
+  {
+   "w": "Agency,",
+   "s": 412.44,
+   "e": 412.96
+  },
+  {
+   "w": "made",
+   "s": 413.3,
+   "e": 413.36
+  },
+  {
+   "w": "that",
+   "s": 413.36,
+   "e": 413.54
+  },
+  {
+   "w": "point",
+   "s": 413.54,
+   "e": 413.76
+  },
+  {
+   "w": "on",
+   "s": 413.76,
+   "e": 413.92
+  },
+  {
+   "w": "an",
+   "s": 413.92,
+   "e": 414.04
+  },
+  {
+   "w": "end.",
+   "s": 414.04,
+   "e": 414.18
+  },
+  {
+   "w": "Anytime",
+   "s": 414.5,
+   "e": 414.78
+  },
+  {
+   "w": "you",
+   "s": 414.78,
+   "e": 414.94
+  },
+  {
+   "w": "push",
+   "s": 414.94,
+   "e": 415.1
+  },
+  {
+   "w": "a",
+   "s": 415.1,
+   "e": 415.22
+  },
+  {
+   "w": "patch",
+   "s": 415.22,
+   "e": 415.5
+  },
+  {
+   "w": "or",
+   "s": 415.5,
+   "e": 415.66
+  },
+  {
+   "w": "roll",
+   "s": 415.66,
+   "e": 415.8
+  },
+  {
+   "w": "out",
+   "s": 415.8,
+   "e": 415.94
+  },
+  {
+   "w": "an",
+   "s": 415.94,
+   "e": 416.04
+  },
+  {
+   "w": "update,",
+   "s": 416.04,
+   "e": 416.28
+  },
+  {
+   "w": "he",
+   "s": 416.48,
+   "e": 416.5
+  },
+  {
+   "w": "said,",
+   "s": 416.5,
+   "e": 416.72
+  },
+  {
+   "w": "it",
+   "s": 416.96,
+   "e": 417.0
+  },
+  {
+   "w": "can",
+   "s": 417.0,
+   "e": 417.1
+  },
+  {
+   "w": "destabilize",
+   "s": 417.1,
+   "e": 417.72
+  },
+  {
+   "w": "the",
+   "s": 417.72,
+   "e": 417.84
+  },
+  {
+   "w": "system.",
+   "s": 417.84,
+   "e": 418.08
+  },
+  {
+   "w": "Krebs",
+   "s": 418.829,
+   "e": 419.029
+  },
+  {
+   "w": "said",
+   "s": 419.029,
+   "e": 419.229
+  },
+  {
+   "w": "organizations",
+   "s": 419.229,
+   "e": 419.649
+  },
+  {
+   "w": "are",
+   "s": 419.649,
+   "e": 420.129
+  },
+  {
+   "w": "now",
+   "s": 420.129,
+   "e": 420.269
+  },
+  {
+   "w": "finding",
+   "s": 420.269,
+   "e": 420.609
+  },
+  {
+   "w": "and",
+   "s": 420.609,
+   "e": 420.809
+  },
+  {
+   "w": "patching",
+   "s": 420.809,
+   "e": 421.169
+  },
+  {
+   "w": "software",
+   "s": 421.169,
+   "e": 421.449
+  },
+  {
+   "w": "flaws",
+   "s": 421.449,
+   "e": 421.789
+  },
+  {
+   "w": "at",
+   "s": 421.789,
+   "e": 422.069
+  },
+  {
+   "w": "a",
+   "s": 422.069,
+   "e": 422.129
+  },
+  {
+   "w": "much",
+   "s": 422.129,
+   "e": 422.269
+  },
+  {
+   "w": "faster",
+   "s": 422.269,
+   "e": 422.669
+  },
+  {
+   "w": "pace",
+   "s": 422.669,
+   "e": 422.829
+  },
+  {
+   "w": "than",
+   "s": 422.829,
+   "e": 423.009
+  },
+  {
+   "w": "before,",
+   "s": 423.009,
+   "e": 423.249
+  },
+  {
+   "w": "partly",
+   "s": 424.009,
+   "e": 424.009
+  },
+  {
+   "w": "with",
+   "s": 424.009,
+   "e": 424.189
+  },
+  {
+   "w": "the",
+   "s": 424.189,
+   "e": 424.269
+  },
+  {
+   "w": "help",
+   "s": 424.269,
+   "e": 424.409
+  },
+  {
+   "w": "of",
+   "s": 424.409,
+   "e": 424.549
+  },
+  {
+   "w": "artificial",
+   "s": 424.549,
+   "e": 424.789
+  },
+  {
+   "w": "intelligence.",
+   "s": 424.789,
+   "e": 425.389
+  },
+  {
+   "w": "Moving",
+   "s": 426.159,
+   "e": 426.399
+  },
+  {
+   "w": "that",
+   "s": 426.399,
+   "e": 426.599
+  },
+  {
+   "w": "fast,",
+   "s": 426.599,
+   "e": 426.919
+  },
+  {
+   "w": "he",
+   "s": 427.079,
+   "e": 427.119
+  },
+  {
+   "w": "argued,",
+   "s": 427.119,
+   "e": 427.399
+  },
+  {
+   "w": "means",
+   "s": 427.699,
+   "e": 427.799
+  },
+  {
+   "w": "some",
+   "s": 427.799,
+   "e": 428.079
+  },
+  {
+   "w": "services",
+   "s": 428.079,
+   "e": 428.399
+  },
+  {
+   "w": "will",
+   "s": 428.399,
+   "e": 428.619
+  },
+  {
+   "w": "stumble.",
+   "s": 428.619,
+   "e": 428.859
+  },
+  {
+   "w": "He",
+   "s": 429.319,
+   "e": 429.359
+  },
+  {
+   "w": "said",
+   "s": 429.359,
+   "e": 429.539
+  },
+  {
+   "w": "he",
+   "s": 429.539,
+   "e": 429.679
+  },
+  {
+   "w": "expects",
+   "s": 429.679,
+   "e": 429.879
+  },
+  {
+   "w": "more",
+   "s": 429.879,
+   "e": 430.199
+  },
+  {
+   "w": "disruptions",
+   "s": 430.199,
+   "e": 430.399
+  },
+  {
+   "w": "in",
+   "s": 430.399,
+   "e": 430.839
+  },
+  {
+   "w": "the",
+   "s": 430.839,
+   "e": 430.879
+  },
+  {
+   "w": "coming",
+   "s": 430.879,
+   "e": 430.999
+  },
+  {
+   "w": "months.",
+   "s": 430.999,
+   "e": 431.279
+  },
+  {
+   "w": "He",
+   "s": 432.01,
+   "e": 432.13
+  },
+  {
+   "w": "also",
+   "s": 432.13,
+   "e": 432.31
+  },
+  {
+   "w": "pointed",
+   "s": 432.31,
+   "e": 432.65
+  },
+  {
+   "w": "to",
+   "s": 432.65,
+   "e": 432.85
+  },
+  {
+   "w": "age.",
+   "s": 432.85,
+   "e": 433.05
+  },
+  {
+   "w": "During",
+   "s": 433.69,
+   "e": 433.69
+  },
+  {
+   "w": "the",
+   "s": 433.69,
+   "e": 433.83
+  },
+  {
+   "w": "fey",
+   "s": 433.83,
+   "e": 434.07
+  },
+  {
+   "w": "work,",
+   "s": 434.07,
+   "e": 434.25
+  },
+  {
+   "w": "he",
+   "s": 434.41,
+   "e": 434.41
+  },
+  {
+   "w": "noted,",
+   "s": 434.41,
+   "e": 434.63
+  },
+  {
+   "w": "decades",
+   "s": 434.91,
+   "e": 435.03
+  },
+  {
+   "w": "-old",
+   "s": 435.03,
+   "e": 435.41
+  },
+  {
+   "w": "equipment",
+   "s": 435.41,
+   "e": 435.63
+  },
+  {
+   "w": "was",
+   "s": 435.63,
+   "e": 435.89
+  },
+  {
+   "w": "being",
+   "s": 435.89,
+   "e": 436.03
+  },
+  {
+   "w": "connected",
+   "s": 436.03,
+   "e": 436.33
+  },
+  {
+   "w": "to",
+   "s": 436.33,
+   "e": 436.55
+  },
+  {
+   "w": "modern",
+   "s": 436.55,
+   "e": 436.69
+  },
+  {
+   "w": "fiber,",
+   "s": 436.69,
+   "e": 436.99
+  },
+  {
+   "w": "and",
+   "s": 437.47,
+   "e": 437.57
+  },
+  {
+   "w": "the",
+   "s": 437.57,
+   "e": 437.65
+  },
+  {
+   "w": "old",
+   "s": 437.65,
+   "e": 437.85
+  },
+  {
+   "w": "and",
+   "s": 437.85,
+   "e": 437.95
+  },
+  {
+   "w": "new",
+   "s": 437.95,
+   "e": 438.07
+  },
+  {
+   "w": "technology",
+   "s": 438.07,
+   "e": 438.47
+  },
+  {
+   "w": "did",
+   "s": 438.47,
+   "e": 438.69
+  },
+  {
+   "w": "not",
+   "s": 438.69,
+   "e": 438.83
+  },
+  {
+   "w": "get",
+   "s": 438.83,
+   "e": 438.97
+  },
+  {
+   "w": "along.",
+   "s": 438.97,
+   "e": 439.13
+  },
+  {
+   "w": "Secretary",
+   "s": 439.92,
+   "e": 440.22
+  },
+  {
+   "w": "Duffy",
+   "s": 440.22,
+   "e": 440.6
+  },
+  {
+   "w": "has",
+   "s": 440.6,
+   "e": 440.88
+  },
+  {
+   "w": "said",
+   "s": 440.88,
+   "e": 441.02
+  },
+  {
+   "w": "the",
+   "s": 441.02,
+   "e": 441.14
+  },
+  {
+   "w": "air",
+   "s": 441.14,
+   "e": 441.28
+  },
+  {
+   "w": "traffic",
+   "s": 441.28,
+   "e": 441.52
+  },
+  {
+   "w": "system",
+   "s": 441.52,
+   "e": 441.86
+  },
+  {
+   "w": "was",
+   "s": 441.86,
+   "e": 442.02
+  },
+  {
+   "w": "neglected",
+   "s": 442.02,
+   "e": 442.32
+  },
+  {
+   "w": "for",
+   "s": 442.32,
+   "e": 442.62
+  },
+  {
+   "w": "decades.",
+   "s": 442.62,
+   "e": 442.8
+  },
+  {
+   "w": "The",
+   "s": 443.61,
+   "e": 443.69
+  },
+  {
+   "w": "administration",
+   "s": 443.69,
+   "e": 443.95
+  },
+  {
+   "w": "has",
+   "s": 443.95,
+   "e": 444.39
+  },
+  {
+   "w": "asked",
+   "s": 444.39,
+   "e": 444.51
+  },
+  {
+   "w": "Congress",
+   "s": 444.51,
+   "e": 444.81
+  },
+  {
+   "w": "for",
+   "s": 444.81,
+   "e": 445.05
+  },
+  {
+   "w": "$50",
+   "s": 445.05,
+   "e": 445.35
+  },
+  {
+   "w": ".1",
+   "s": 445.35,
+   "e": 445.75
+  },
+  {
+   "w": "billion",
+   "s": 445.75,
+   "e": 445.89
+  },
+  {
+   "w": "to",
+   "s": 445.89,
+   "e": 446.45
+  },
+  {
+   "w": "modernize",
+   "s": 446.45,
+   "e": 446.91
+  },
+  {
+   "w": "the",
+   "s": 446.91,
+   "e": 447.03
+  },
+  {
+   "w": "air",
+   "s": 447.03,
+   "e": 447.13
+  },
+  {
+   "w": "traffic",
+   "s": 447.13,
+   "e": 447.39
+  },
+  {
+   "w": "system",
+   "s": 447.39,
+   "e": 447.73
+  },
+  {
+   "w": "and",
+   "s": 447.73,
+   "e": 447.89
+  },
+  {
+   "w": "improve",
+   "s": 447.89,
+   "e": 448.13
+  },
+  {
+   "w": "airports.",
+   "s": 448.13,
+   "e": 448.47
+  },
+  {
+   "w": "10",
+   "s": 448.97,
+   "e": 449.07
+  },
+  {
+   "w": ".1",
+   "s": 449.07,
+   "e": 449.47
+  },
+  {
+   "w": "billion",
+   "s": 449.47,
+   "e": 449.67
+  },
+  {
+   "w": "of",
+   "s": 449.67,
+   "e": 449.87
+  },
+  {
+   "w": "that",
+   "s": 449.87,
+   "e": 450.01
+  },
+  {
+   "w": "would",
+   "s": 450.01,
+   "e": 450.15
+  },
+  {
+   "w": "go",
+   "s": 450.15,
+   "e": 450.29
+  },
+  {
+   "w": "to",
+   "s": 450.29,
+   "e": 450.39
+  },
+  {
+   "w": "the",
+   "s": 450.39,
+   "e": 450.45
+  },
+  {
+   "w": "air",
+   "s": 450.45,
+   "e": 450.55
+  },
+  {
+   "w": "traffic",
+   "s": 450.55,
+   "e": 450.81
+  },
+  {
+   "w": "control",
+   "s": 450.81,
+   "e": 451.01
+  },
+  {
+   "w": "system",
+   "s": 451.01,
+   "e": 451.39
+  },
+  {
+   "w": "itself.",
+   "s": 451.39,
+   "e": 451.71
+  },
+  {
+   "w": "Itself.",
+   "s": 452.47,
+   "e": 452.59
+  },
+  {
+   "w": "There",
+   "s": 453.339,
+   "e": 453.459
+  },
+  {
+   "w": "is",
+   "s": 453.459,
+   "e": 453.579
+  },
+  {
+   "w": "also",
+   "s": 453.579,
+   "e": 453.879
+  },
+  {
+   "w": "a",
+   "s": 453.879,
+   "e": 453.979
+  },
+  {
+   "w": "question",
+   "s": 453.979,
+   "e": 454.239
+  },
+  {
+   "w": "of",
+   "s": 454.239,
+   "e": 454.439
+  },
+  {
+   "w": "people.",
+   "s": 454.439,
+   "e": 454.699
+  },
+  {
+   "w": "The",
+   "s": 455.259,
+   "e": 455.279
+  },
+  {
+   "w": "Cybersecurity",
+   "s": 455.279,
+   "e": 456.039
+  },
+  {
+   "w": "and",
+   "s": 456.039,
+   "e": 456.259
+  },
+  {
+   "w": "Infrastructure",
+   "s": 456.259,
+   "e": 456.519
+  },
+  {
+   "w": "Security",
+   "s": 456.519,
+   "e": 457.139
+  },
+  {
+   "w": "Agency,",
+   "s": 457.139,
+   "e": 457.739
+  },
+  {
+   "w": "the",
+   "s": 458.079,
+   "e": 458.219
+  },
+  {
+   "w": "Federal",
+   "s": 458.219,
+   "e": 458.419
+  },
+  {
+   "w": "Government's",
+   "s": 458.419,
+   "e": 459.019
+  },
+  {
+   "w": "Lead",
+   "s": 459.019,
+   "e": 459.179
+  },
+  {
+   "w": "Civilian",
+   "s": 459.179,
+   "e": 459.739
+  },
+  {
+   "w": "Cyber",
+   "s": 459.739,
+   "e": 459.939
+  },
+  {
+   "w": "Defense",
+   "s": 459.939,
+   "e": 460.179
+  },
+  {
+   "w": "Agency,",
+   "s": 460.179,
+   "e": 460.819
+  },
+  {
+   "w": "lost",
+   "s": 461.159,
+   "e": 461.359
+  },
+  {
+   "w": "around",
+   "s": 461.359,
+   "e": 461.639
+  },
+  {
+   "w": "1",
+   "s": 461.639,
+   "e": 461.839
+  },
+  {
+   "w": ",000",
+   "s": 461.839,
+   "e": 462.099
+  },
+  {
+   "w": "employees",
+   "s": 462.099,
+   "e": 462.499
+  },
+  {
+   "w": "in",
+   "s": 462.499,
+   "e": 462.719
+  },
+  {
+   "w": "2025,",
+   "s": 462.719,
+   "e": 463.579
+  },
+  {
+   "w": "according",
+   "s": 463.799,
+   "e": 464.039
+  },
+  {
+   "w": "to",
+   "s": 464.039,
+   "e": 464.199
+  },
+  {
+   "w": "Axios.",
+   "s": 464.199,
+   "e": 464.619
+  },
+  {
+   "w": "That",
+   "s": 465.369,
+   "e": 465.509
+  },
+  {
+   "w": "was",
+   "s": 465.509,
+   "e": 465.629
+  },
+  {
+   "w": "close",
+   "s": 465.629,
+   "e": 465.849
+  },
+  {
+   "w": "to",
+   "s": 465.849,
+   "e": 466.089
+  },
+  {
+   "w": "a",
+   "s": 466.089,
+   "e": 466.169
+  },
+  {
+   "w": "third",
+   "s": 466.169,
+   "e": 466.429
+  },
+  {
+   "w": "of",
+   "s": 466.429,
+   "e": 466.669
+  },
+  {
+   "w": "its",
+   "s": 466.669,
+   "e": 466.789
+  },
+  {
+   "w": "workforce.",
+   "s": 466.789,
+   "e": 467.109
+  },
+  {
+   "w": "The",
+   "s": 467.899,
+   "e": 467.979
+  },
+  {
+   "w": "agency",
+   "s": 467.979,
+   "e": 468.199
+  },
+  {
+   "w": "announced",
+   "s": 468.199,
+   "e": 468.519
+  },
+  {
+   "w": "plans",
+   "s": 468.519,
+   "e": 468.839
+  },
+  {
+   "w": "this",
+   "s": 468.839,
+   "e": 469.139
+  },
+  {
+   "w": "year",
+   "s": 469.139,
+   "e": 469.359
+  },
+  {
+   "w": "to",
+   "s": 469.359,
+   "e": 469.599
+  },
+  {
+   "w": "hire",
+   "s": 469.599,
+   "e": 469.739
+  },
+  {
+   "w": "more",
+   "s": 469.739,
+   "e": 469.979
+  },
+  {
+   "w": "than",
+   "s": 469.979,
+   "e": 470.139
+  },
+  {
+   "w": "300",
+   "s": 470.139,
+   "e": 470.419
+  },
+  {
+   "w": "people.",
+   "s": 470.419,
+   "e": 471.019
+  },
+  {
+   "w": "Credge",
+   "s": 471.809,
+   "e": 471.989
+  },
+  {
+   "w": "told",
+   "s": 471.989,
+   "e": 472.209
+  },
+  {
+   "w": "Kennan",
+   "s": 472.209,
+   "e": 472.569
+  },
+  {
+   "w": "that",
+   "s": 472.569,
+   "e": 472.909
+  },
+  {
+   "w": "most",
+   "s": 472.909,
+   "e": 473.129
+  },
+  {
+   "w": "of",
+   "s": 473.129,
+   "e": 473.229
+  },
+  {
+   "w": "this",
+   "s": 473.229,
+   "e": 473.349
+  },
+  {
+   "w": "week's",
+   "s": 473.349,
+   "e": 473.609
+  },
+  {
+   "w": "failures",
+   "s": 473.609,
+   "e": 473.789
+  },
+  {
+   "w": "would",
+   "s": 473.789,
+   "e": 474.089
+  },
+  {
+   "w": "have",
+   "s": 474.089,
+   "e": 474.169
+  },
+  {
+   "w": "happened",
+   "s": 474.169,
+   "e": 474.449
+  },
+  {
+   "w": "even",
+   "s": 474.449,
+   "e": 474.689
+  },
+  {
+   "w": "with",
+   "s": 474.689,
+   "e": 474.909
+  },
+  {
+   "w": "a",
+   "s": 474.909,
+   "e": 474.989
+  },
+  {
+   "w": "fully",
+   "s": 474.989,
+   "e": 475.169
+  },
+  {
+   "w": "staffed",
+   "s": 475.169,
+   "e": 475.429
+  },
+  {
+   "w": "agency",
+   "s": 475.429,
+   "e": 475.989
+  },
+  {
+   "w": "because",
+   "s": 475.989,
+   "e": 476.389
+  },
+  {
+   "w": "the",
+   "s": 476.389,
+   "e": 476.509
+  },
+  {
+   "w": "patches",
+   "s": 476.509,
+   "e": 476.729
+  },
+  {
+   "w": "were",
+   "s": 476.729,
+   "e": 476.949
+  },
+  {
+   "w": "pushed",
+   "s": 476.949,
+   "e": 477.109
+  },
+  {
+   "w": "by",
+   "s": 477.109,
+   "e": 477.289
+  },
+  {
+   "w": "private",
+   "s": 477.289,
+   "e": 477.469
+  },
+  {
+   "w": "companies",
+   "s": 477.469,
+   "e": 477.829
+  },
+  {
+   "w": "themselves.",
+   "s": 477.829,
+   "e": 478.229
+  },
+  {
+   "w": "So,",
+   "s": 478.999,
+   "e": 479.119
+  },
+  {
+   "w": "where",
+   "s": 479.339,
+   "e": 479.499
+  },
+  {
+   "w": "does",
+   "s": 479.499,
+   "e": 479.619
+  },
+  {
+   "w": "this",
+   "s": 479.619,
+   "e": 479.759
+  },
+  {
+   "w": "leave",
+   "s": 479.759,
+   "e": 479.959
+  },
+  {
+   "w": "us?",
+   "s": 479.959,
+   "e": 480.159
+  },
+  {
+   "w": "Let's",
+   "s": 480.619,
+   "e": 480.859
+  },
+  {
+   "w": "separate",
+   "s": 480.859,
+   "e": 481.099
+  },
+  {
+   "w": "what",
+   "s": 481.099,
+   "e": 481.399
+  },
+  {
+   "w": "is",
+   "s": 481.399,
+   "e": 481.499
+  },
+  {
+   "w": "confirmed",
+   "s": 481.499,
+   "e": 481.839
+  },
+  {
+   "w": "from",
+   "s": 481.839,
+   "e": 482.139
+  },
+  {
+   "w": "what",
+   "s": 482.139,
+   "e": 482.279
+  },
+  {
+   "w": "is",
+   "s": 482.279,
+   "e": 482.379
+  },
+  {
+   "w": "not.",
+   "s": 482.379,
+   "e": 482.599
+  },
+  {
+   "w": "Confirmed,",
+   "s": 483.349,
+   "e": 483.769
+  },
+  {
+   "w": "the",
+   "s": 484.129,
+   "e": 484.249
+  },
+  {
+   "w": "ENSAW's",
+   "s": 484.249,
+   "e": 484.649
+  },
+  {
+   "w": "internal",
+   "s": 484.649,
+   "e": 484.889
+  },
+  {
+   "w": "network",
+   "s": 484.889,
+   "e": 485.229
+  },
+  {
+   "w": "suffered",
+   "s": 485.229,
+   "e": 485.589
+  },
+  {
+   "w": "a",
+   "s": 485.589,
+   "e": 485.589
+  },
+  {
+   "w": "disruption",
+   "s": 485.589,
+   "e": 485.949
+  },
+  {
+   "w": "on",
+   "s": 485.949,
+   "e": 486.349
+  },
+  {
+   "w": "Tuesday.",
+   "s": 486.349,
+   "e": 486.569
+  },
+  {
+   "w": "The",
+   "s": 487.169,
+   "e": 487.189
+  },
+  {
+   "w": "agency",
+   "s": 487.189,
+   "e": 487.409
+  },
+  {
+   "w": "says",
+   "s": 487.409,
+   "e": 487.729
+  },
+  {
+   "w": "it",
+   "s": 487.729,
+   "e": 487.849
+  },
+  {
+   "w": "happened",
+   "s": 487.849,
+   "e": 488.049
+  },
+  {
+   "w": "during",
+   "s": 488.049,
+   "e": 488.289
+  },
+  {
+   "w": "scheduled",
+   "s": 488.289,
+   "e": 488.589
+  },
+  {
+   "w": "maintenance,",
+   "s": 488.589,
+   "e": 489.029
+  },
+  {
+   "w": "and",
+   "s": 489.409,
+   "e": 489.429
+  },
+  {
+   "w": "that",
+   "s": 489.429,
+   "e": 489.549
+  },
+  {
+   "w": "mission",
+   "s": 489.549,
+   "e": 489.729
+  },
+  {
+   "w": "critical",
+   "s": 489.729,
+   "e": 490.069
+  },
+  {
+   "w": "work",
+   "s": 490.069,
+   "e": 490.329
+  },
+  {
+   "w": "continued.",
+   "s": 490.329,
+   "e": 490.649
+  },
+  {
+   "w": "Officials",
+   "s": 491.089,
+   "e": 491.169
+  },
+  {
+   "w": "say",
+   "s": 491.169,
+   "e": 491.529
+  },
+  {
+   "w": "they",
+   "s": 491.529,
+   "e": 491.689
+  },
+  {
+   "w": "have",
+   "s": 491.689,
+   "e": 491.809
+  },
+  {
+   "w": "seen",
+   "s": 491.809,
+   "e": 491.949
+  },
+  {
+   "w": "no",
+   "s": 491.949,
+   "e": 492.169
+  },
+  {
+   "w": "evidence",
+   "s": 492.169,
+   "e": 492.349
+  },
+  {
+   "w": "of",
+   "s": 492.349,
+   "e": 492.649
+  },
+  {
+   "w": "a",
+   "s": 492.649,
+   "e": 492.689
+  },
+  {
+   "w": "cyber",
+   "s": 492.689,
+   "e": 492.869
+  },
+  {
+   "w": "attack.",
+   "s": 492.869,
+   "e": 493.209
+  },
+  {
+   "w": "Also",
+   "s": 493.939,
+   "e": 494.179
+  },
+  {
+   "w": "confirmed,",
+   "s": 494.179,
+   "e": 494.519
+  },
+  {
+   "w": "the",
+   "s": 494.899,
+   "e": 494.999
+  },
+  {
+   "w": "flight",
+   "s": 494.999,
+   "e": 495.119
+  },
+  {
+   "w": "ground",
+   "s": 495.119,
+   "e": 495.399
+  },
+  {
+   "w": "stop",
+   "s": 495.399,
+   "e": 495.639
+  },
+  {
+   "w": "has",
+   "s": 495.639,
+   "e": 495.819
+  },
+  {
+   "w": "been",
+   "s": 495.819,
+   "e": 495.979
+  },
+  {
+   "w": "tied",
+   "s": 495.979,
+   "e": 496.119
+  },
+  {
+   "w": "to",
+   "s": 496.119,
+   "e": 496.299
+  },
+  {
+   "w": "a",
+   "s": 496.299,
+   "e": 496.379
+  },
+  {
+   "w": "router",
+   "s": 496.379,
+   "e": 496.539
+  },
+  {
+   "w": "during",
+   "s": 496.539,
+   "e": 496.919
+  },
+  {
+   "w": "an",
+   "s": 496.919,
+   "e": 497.019
+  },
+  {
+   "w": "upgrade.",
+   "s": 497.019,
+   "e": 497.299
+  },
+  {
+   "w": "Microsoft",
+   "s": 497.739,
+   "e": 497.819
+  },
+  {
+   "w": "says",
+   "s": 497.819,
+   "e": 498.239
+  },
+  {
+   "w": "it",
+   "s": 498.239,
+   "e": 498.359
+  },
+  {
+   "w": "saw",
+   "s": 498.359,
+   "e": 498.479
+  },
+  {
+   "w": "no",
+   "s": 498.479,
+   "e": 498.699
+  },
+  {
+   "w": "malicious",
+   "s": 498.699,
+   "e": 498.959
+  },
+  {
+   "w": "activity,",
+   "s": 498.959,
+   "e": 499.519
+  },
+  {
+   "w": "Chase",
+   "s": 499.859,
+   "e": 499.939
+  },
+  {
+   "w": "pointed",
+   "s": 499.939,
+   "e": 500.239
+  },
+  {
+   "w": "to",
+   "s": 500.239,
+   "e": 500.439
+  },
+  {
+   "w": "its",
+   "s": 500.439,
+   "e": 500.559
+  },
+  {
+   "w": "own",
+   "s": 500.559,
+   "e": 500.719
+  },
+  {
+   "w": "software",
+   "s": 500.719,
+   "e": 501.019
+  },
+  {
+   "w": "release.",
+   "s": 501.019,
+   "e": 501.339
+  },
+  {
+   "w": "reported",
+   "s": 502.089,
+   "e": 502.369
+  },
+  {
+   "w": "but",
+   "s": 502.369,
+   "e": 502.629
+  },
+  {
+   "w": "not",
+   "s": 502.629,
+   "e": 502.749
+  },
+  {
+   "w": "independently",
+   "s": 502.749,
+   "e": 503.109
+  },
+  {
+   "w": "confirmed,",
+   "s": 503.109,
+   "e": 503.569
+  },
+  {
+   "w": "the",
+   "s": 504.069,
+   "e": 504.129
+  },
+  {
+   "w": "code",
+   "s": 504.129,
+   "e": 504.309
+  },
+  {
+   "w": "gray",
+   "s": 504.309,
+   "e": 504.509
+  },
+  {
+   "w": "schedule,",
+   "s": 504.509,
+   "e": 504.849
+  },
+  {
+   "w": "work",
+   "s": 505.149,
+   "e": 505.249
+  },
+  {
+   "w": "moving",
+   "s": 505.249,
+   "e": 505.389
+  },
+  {
+   "w": "to",
+   "s": 505.389,
+   "e": 505.629
+  },
+  {
+   "w": "other",
+   "s": 505.629,
+   "e": 505.769
+  },
+  {
+   "w": "sites,",
+   "s": 505.769,
+   "e": 505.989
+  },
+  {
+   "w": "the",
+   "s": 506.389,
+   "e": 506.409
+  },
+  {
+   "w": "Phi",
+   "s": 506.409,
+   "e": 506.529
+  },
+  {
+   "w": "by",
+   "s": 506.529,
+   "e": 506.649
+  },
+  {
+   "w": "System",
+   "s": 506.649,
+   "e": 506.869
+  },
+  {
+   "w": "staying",
+   "s": 506.869,
+   "e": 507.169
+  },
+  {
+   "w": "online,",
+   "s": 507.169,
+   "e": 507.429
+  },
+  {
+   "w": "and",
+   "s": 507.849,
+   "e": 507.969
+  },
+  {
+   "w": "the",
+   "s": 507.969,
+   "e": 508.049
+  },
+  {
+   "w": "patching",
+   "s": 508.049,
+   "e": 508.349
+  },
+  {
+   "w": "detail",
+   "s": 508.349,
+   "e": 508.549
+  },
+  {
+   "w": "in",
+   "s": 508.549,
+   "e": 508.809
+  },
+  {
+   "w": "the",
+   "s": 508.809,
+   "e": 508.889
+  },
+  {
+   "w": "Wall",
+   "s": 508.889,
+   "e": 508.989
+  },
+  {
+   "w": "Street",
+   "s": 508.989,
+   "e": 509.209
+  },
+  {
+   "w": "Journal's",
+   "s": 509.209,
+   "e": 509.549
+  },
+  {
+   "w": "account.",
+   "s": 509.549,
+   "e": 509.709
+  },
+  {
+   "w": "and",
+   "s": 510.479,
+   "e": 510.579
+  },
+  {
+   "w": "still",
+   "s": 510.579,
+   "e": 510.819
+  },
+  {
+   "w": "unknown",
+   "s": 510.819,
+   "e": 511.019
+  },
+  {
+   "w": "how",
+   "s": 511.019,
+   "e": 511.739
+  },
+  {
+   "w": "long",
+   "s": 511.739,
+   "e": 511.999
+  },
+  {
+   "w": "the",
+   "s": 511.999,
+   "e": 512.159
+  },
+  {
+   "w": "ENSA",
+   "s": 512.159,
+   "e": 512.339
+  },
+  {
+   "w": "network",
+   "s": 512.339,
+   "e": 512.599
+  },
+  {
+   "w": "was",
+   "s": 512.599,
+   "e": 512.779
+  },
+  {
+   "w": "down,",
+   "s": 512.779,
+   "e": 512.979
+  },
+  {
+   "w": "exactly",
+   "s": 513.299,
+   "e": 513.539
+  },
+  {
+   "w": "which",
+   "s": 513.539,
+   "e": 513.919
+  },
+  {
+   "w": "update",
+   "s": 513.919,
+   "e": 514.079
+  },
+  {
+   "w": "caused",
+   "s": 514.079,
+   "e": 514.439
+  },
+  {
+   "w": "it,",
+   "s": 514.439,
+   "e": 514.679
+  },
+  {
+   "w": "why",
+   "s": 514.879,
+   "e": 514.999
+  },
+  {
+   "w": "the",
+   "s": 514.999,
+   "e": 515.139
+  },
+  {
+   "w": "Fae",
+   "s": 515.139,
+   "e": 515.299
+  },
+  {
+   "w": "Router",
+   "s": 515.299,
+   "e": 515.439
+  },
+  {
+   "w": "failed,",
+   "s": 515.439,
+   "e": 515.759
+  },
+  {
+   "w": "and",
+   "s": 516.199,
+   "e": 516.239
+  },
+  {
+   "w": "what",
+   "s": 516.239,
+   "e": 516.359
+  },
+  {
+   "w": "Microsoft's",
+   "s": 516.359,
+   "e": 516.919
+  },
+  {
+   "w": "final",
+   "s": 516.919,
+   "e": 517.119
+  },
+  {
+   "w": "report",
+   "s": 517.119,
+   "e": 517.399
+  },
+  {
+   "w": "will",
+   "s": 517.399,
+   "e": 517.599
+  },
+  {
+   "w": "say,",
+   "s": 517.599,
+   "e": 517.819
+  },
+  {
+   "w": "nobody",
+   "s": 517.979,
+   "e": 518.179
+  },
+  {
+   "w": "has",
+   "s": 518.179,
+   "e": 518.459
+  },
+  {
+   "w": "shown",
+   "s": 518.459,
+   "e": 518.679
+  },
+  {
+   "w": "that",
+   "s": 518.679,
+   "e": 518.839
+  },
+  {
+   "w": "these",
+   "s": 518.839,
+   "e": 518.959
+  },
+  {
+   "w": "events",
+   "s": 518.959,
+   "e": 519.179
+  },
+  {
+   "w": "are",
+   "s": 519.179,
+   "e": 519.379
+  },
+  {
+   "w": "connected.",
+   "s": 519.379,
+   "e": 519.579
+  },
+  {
+   "w": "Lawmakers",
+   "s": 520.349,
+   "e": 520.669
+  },
+  {
+   "w": "are",
+   "s": 520.669,
+   "e": 520.909
+  },
+  {
+   "w": "already",
+   "s": 520.909,
+   "e": 521.189
+  },
+  {
+   "w": "asking",
+   "s": 521.189,
+   "e": 521.529
+  },
+  {
+   "w": "questions.",
+   "s": 521.529,
+   "e": 521.969
+  },
+  {
+   "w": "Senate",
+   "s": 522.349,
+   "e": 522.509
+  },
+  {
+   "w": "Democrats",
+   "s": 522.509,
+   "e": 522.809
+  },
+  {
+   "w": "wrote",
+   "s": 522.809,
+   "e": 523.169
+  },
+  {
+   "w": "to",
+   "s": 523.169,
+   "e": 523.329
+  },
+  {
+   "w": "Secretary",
+   "s": 523.329,
+   "e": 523.569
+  },
+  {
+   "w": "Duffy",
+   "s": 523.569,
+   "e": 523.929
+  },
+  {
+   "w": "that",
+   "s": 523.929,
+   "e": 524.249
+  },
+  {
+   "w": "identifying",
+   "s": 524.249,
+   "e": 524.529
+  },
+  {
+   "w": "the",
+   "s": 524.529,
+   "e": 524.869
+  },
+  {
+   "w": "device",
+   "s": 524.869,
+   "e": 525.029
+  },
+  {
+   "w": "that",
+   "s": 525.029,
+   "e": 525.229
+  },
+  {
+   "w": "failed",
+   "s": 525.229,
+   "e": 525.449
+  },
+  {
+   "w": "does",
+   "s": 525.449,
+   "e": 525.769
+  },
+  {
+   "w": "not",
+   "s": 525.769,
+   "e": 525.889
+  },
+  {
+   "w": "establish",
+   "s": 525.889,
+   "e": 526.089
+  },
+  {
+   "w": "why",
+   "s": 526.089,
+   "e": 526.449
+  },
+  {
+   "w": "it",
+   "s": 526.449,
+   "e": 526.569
+  },
+  {
+   "w": "failed.",
+   "s": 526.569,
+   "e": 526.789
+  },
+  {
+   "w": "That",
+   "s": 527.109,
+   "e": 527.189
+  },
+  {
+   "w": "sentence",
+   "s": 527.189,
+   "e": 527.409
+  },
+  {
+   "w": "could",
+   "s": 527.409,
+   "e": 527.689
+  },
+  {
+   "w": "apply",
+   "s": 527.689,
+   "e": 527.849
+  },
+  {
+   "w": "to",
+   "s": 527.849,
+   "e": 528.049
+  },
+  {
+   "w": "the",
+   "s": 528.049,
+   "e": 528.129
+  },
+  {
+   "w": "whole",
+   "s": 528.129,
+   "e": 528.289
+  },
+  {
+   "w": "week.",
+   "s": 528.289,
+   "e": 528.529
+  },
+  {
+   "w": "For",
+   "s": 529.279,
+   "e": 529.339
+  },
+  {
+   "w": "now,",
+   "s": 529.339,
+   "e": 529.499
+  },
+  {
+   "w": "the",
+   "s": 529.699,
+   "e": 529.799
+  },
+  {
+   "w": "most",
+   "s": 529.799,
+   "e": 529.899
+  },
+  {
+   "w": "likely",
+   "s": 529.899,
+   "e": 530.199
+  },
+  {
+   "w": "explanation,",
+   "s": 530.199,
+   "e": 530.539
+  },
+  {
+   "w": "according",
+   "s": 531.079,
+   "e": 531.239
+  },
+  {
+   "w": "to",
+   "s": 531.239,
+   "e": 531.399
+  },
+  {
+   "w": "every",
+   "s": 531.399,
+   "e": 531.559
+  },
+  {
+   "w": "official",
+   "s": 531.559,
+   "e": 531.879
+  },
+  {
+   "w": "on",
+   "s": 531.879,
+   "e": 531.979
+  },
+  {
+   "w": "the",
+   "s": 531.979,
+   "e": 532.059
+  },
+  {
+   "w": "record,",
+   "s": 532.059,
+   "e": 532.279
+  },
+  {
+   "w": "is",
+   "s": 532.499,
+   "e": 532.639
+  },
+  {
+   "w": "not",
+   "s": 532.639,
+   "e": 532.799
+  },
+  {
+   "w": "a",
+   "s": 532.799,
+   "e": 532.879
+  },
+  {
+   "w": "foreign",
+   "s": 532.879,
+   "e": 533.059
+  },
+  {
+   "w": "hacker.",
+   "s": 533.059,
+   "e": 533.259
+  },
+  {
+   "w": "It",
+   "s": 533.579,
+   "e": 533.619
+  },
+  {
+   "w": "is",
+   "s": 533.619,
+   "e": 533.699
+  },
+  {
+   "w": "the",
+   "s": 533.699,
+   "e": 533.799
+  },
+  {
+   "w": "risky,",
+   "s": 533.799,
+   "e": 534.019
+  },
+  {
+   "w": "unglamorous",
+   "s": 534.299,
+   "e": 534.679
+  },
+  {
+   "w": "work",
+   "s": 534.679,
+   "e": 534.899
+  },
+  {
+   "w": "of",
+   "s": 534.899,
+   "e": 535.039
+  },
+  {
+   "w": "updating",
+   "s": 535.039,
+   "e": 535.279
+  },
+  {
+   "w": "old",
+   "s": 535.279,
+   "e": 535.479
+  },
+  {
+   "w": "systems",
+   "s": 535.479,
+   "e": 535.659
+  },
+  {
+   "w": "while",
+   "s": 535.659,
+   "e": 535.979
+  },
+  {
+   "w": "they",
+   "s": 535.979,
+   "e": 536.079
+  },
+  {
+   "w": "are",
+   "s": 536.079,
+   "e": 536.139
+  },
+  {
+   "w": "still",
+   "s": 536.139,
+   "e": 536.279
+  },
+  {
+   "w": "running.",
+   "s": 536.279,
+   "e": 536.439
+  },
+  {
+   "w": "that",
+   "s": 537.189,
+   "e": 537.309
+  },
+  {
+   "w": "may",
+   "s": 537.309,
+   "e": 537.449
+  },
+  {
+   "w": "be",
+   "s": 537.449,
+   "e": 537.569
+  },
+  {
+   "w": "reassuring,",
+   "s": 537.569,
+   "e": 537.969
+  },
+  {
+   "w": "it",
+   "s": 538.389,
+   "e": 538.509
+  },
+  {
+   "w": "may",
+   "s": 538.509,
+   "e": 538.589
+  },
+  {
+   "w": "also",
+   "s": 538.589,
+   "e": 538.769
+  },
+  {
+   "w": "be",
+   "s": 538.769,
+   "e": 538.949
+  },
+  {
+   "w": "the",
+   "s": 538.949,
+   "e": 539.029
+  },
+  {
+   "w": "bigger",
+   "s": 539.029,
+   "e": 539.229
+  },
+  {
+   "w": "warning.",
+   "s": 539.229,
+   "e": 539.529
+  },
+  {
+   "w": "If",
+   "s": 540.259,
+   "e": 540.399
+  },
+  {
+   "w": "routine",
+   "s": 540.399,
+   "e": 540.559
+  },
+  {
+   "w": "maintenance",
+   "s": 540.559,
+   "e": 540.979
+  },
+  {
+   "w": "can",
+   "s": 540.979,
+   "e": 541.259
+  },
+  {
+   "w": "disrupt",
+   "s": 541.259,
+   "e": 541.519
+  },
+  {
+   "w": "the",
+   "s": 541.519,
+   "e": 541.719
+  },
+  {
+   "w": "ENS's",
+   "s": 541.719,
+   "e": 541.939
+  },
+  {
+   "w": "own",
+   "s": 541.939,
+   "e": 542.119
+  },
+  {
+   "w": "network",
+   "s": 542.119,
+   "e": 542.299
+  },
+  {
+   "w": "even",
+   "s": 542.299,
+   "e": 542.699
+  },
+  {
+   "w": "briefly,",
+   "s": 542.699,
+   "e": 542.979
+  },
+  {
+   "w": "the",
+   "s": 543.459,
+   "e": 543.479
+  },
+  {
+   "w": "question",
+   "s": 543.479,
+   "e": 543.739
+  },
+  {
+   "w": "is",
+   "s": 543.739,
+   "e": 543.899
+  },
+  {
+   "w": "not",
+   "s": 543.899,
+   "e": 544.039
+  },
+  {
+   "w": "only",
+   "s": 544.039,
+   "e": 544.199
+  },
+  {
+   "w": "who",
+   "s": 544.199,
+   "e": 544.439
+  },
+  {
+   "w": "might",
+   "s": 544.439,
+   "e": 544.639
+  },
+  {
+   "w": "attack",
+   "s": 544.639,
+   "e": 544.879
+  },
+  {
+   "w": "these",
+   "s": 544.879,
+   "e": 545.039
+  },
+  {
+   "w": "systems,",
+   "s": 545.039,
+   "e": 545.339
+  },
+  {
+   "w": "but",
+   "s": 545.579,
+   "e": 545.619
+  },
+  {
+   "w": "how",
+   "s": 545.619,
+   "e": 545.799
+  },
+  {
+   "w": "well",
+   "s": 545.799,
+   "e": 545.979
+  },
+  {
+   "w": "they",
+   "s": 545.979,
+   "e": 546.099
+  },
+  {
+   "w": "hold",
+   "s": 546.099,
+   "e": 546.259
+  },
+  {
+   "w": "up",
+   "s": 546.259,
+   "e": 546.399
+  },
+  {
+   "w": "on",
+   "s": 546.399,
+   "e": 546.499
+  },
+  {
+   "w": "their",
+   "s": 546.499,
+   "e": 546.619
+  },
+  {
+   "w": "own.",
+   "s": 546.619,
+   "e": 546.779
+  },
+  {
+   "w": "Do",
+   "s": 547.529,
+   "e": 547.609
+  },
+  {
+   "w": "you",
+   "s": 547.609,
+   "e": 547.689
+  },
+  {
+   "w": "think",
+   "s": 547.689,
+   "e": 547.829
+  },
+  {
+   "w": "the",
+   "s": 547.829,
+   "e": 547.949
+  },
+  {
+   "w": "failures",
+   "s": 547.949,
+   "e": 548.149
+  },
+  {
+   "w": "this",
+   "s": 548.149,
+   "e": 548.429
+  },
+  {
+   "w": "week",
+   "s": 548.429,
+   "e": 548.629
+  },
+  {
+   "w": "are",
+   "s": 548.629,
+   "e": 548.849
+  },
+  {
+   "w": "a",
+   "s": 548.849,
+   "e": 548.909
+  },
+  {
+   "w": "coincidence",
+   "s": 548.909,
+   "e": 549.189
+  },
+  {
+   "w": "or",
+   "s": 549.189,
+   "e": 549.769
+  },
+  {
+   "w": "a",
+   "s": 549.769,
+   "e": 549.829
+  },
+  {
+   "w": "warning?",
+   "s": 549.829,
+   "e": 550.089
+  },
+  {
+   "w": "Tell",
+   "s": 550.349,
+   "e": 550.429
+  },
+  {
+   "w": "us",
+   "s": 550.429,
+   "e": 550.549
+  },
+  {
+   "w": "in",
+   "s": 550.549,
+   "e": 550.649
+  },
+  {
+   "w": "the",
+   "s": 550.649,
+   "e": 550.729
+  },
+  {
+   "w": "comments.",
+   "s": 550.729,
+   "e": 550.969
+  },
+  {
+   "w": "We",
+   "s": 551.719,
+   "e": 551.839
+  },
+  {
+   "w": "will",
+   "s": 551.839,
+   "e": 551.939
+  },
+  {
+   "w": "keep",
+   "s": 551.939,
+   "e": 552.099
+  },
+  {
+   "w": "following",
+   "s": 552.099,
+   "e": 552.439
+  },
+  {
+   "w": "the",
+   "s": 552.439,
+   "e": 552.619
+  },
+  {
+   "w": "story",
+   "s": 552.619,
+   "e": 552.919
+  },
+  {
+   "w": "as",
+   "s": 552.919,
+   "e": 553.199
+  },
+  {
+   "w": "the",
+   "s": 553.199,
+   "e": 553.319
+  },
+  {
+   "w": "investigations",
+   "s": 553.319,
+   "e": 553.759
+  },
+  {
+   "w": "continue.",
+   "s": 553.759,
+   "e": 554.359
+  },
+  {
+   "w": "All",
+   "s": 554.699,
+   "e": 554.799
+  },
+  {
+   "w": "sources",
+   "s": 554.799,
+   "e": 555.059
+  },
+  {
+   "w": "for",
+   "s": 555.059,
+   "e": 555.319
+  },
+  {
+   "w": "this",
+   "s": 555.319,
+   "e": 555.439
+  },
+  {
+   "w": "report",
+   "s": 555.439,
+   "e": 555.739
+  },
+  {
+   "w": "are",
+   "s": 555.739,
+   "e": 555.999
+  },
+  {
+   "w": "linked",
+   "s": 555.999,
+   "e": 556.159
+  },
+  {
+   "w": "in",
+   "s": 556.159,
+   "e": 556.339
+  },
+  {
+   "w": "the",
+   "s": 556.339,
+   "e": 556.419
+  },
+  {
+   "w": "description.",
+   "s": 556.419,
+   "e": 556.639
+  }
+ ]
+}

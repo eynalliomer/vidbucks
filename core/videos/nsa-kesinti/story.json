@@ -1,0 +1,66 @@
+{
+ "title": "NSA network outage: what we know",
+ "idea": "A six-day run of US tech failures ends at the NSA; every official cause is an upgrade, not an attack",
+ "device": "timeline of five failures + known/unknown board",
+ "format": "16:9, ~12-13 min, English voice-over (Chatterbox), no burned-in subtitles (SRT delivered)",
+ "style": "dark newsroom: black/navy, red accent, condensed type, licensed photos with camera moves, our own infographics",
+ "length_s": 653,
+ "beats": [
+  {
+   "t": 0,
+   "title": "Cold open",
+   "what": "Network nodes going dark, NSA Net label; Fort Meade at night; 'Six days. Five failures.'",
+   "bridge": "glitch into chapter 1",
+   "sound": "low drone, a hit as nodes fail"
+  },
+  {
+   "t": 25.3,
+   "title": "1 \u00b7 What happened at Fort Meade",
+   "what": "Chapter card; NSA HQ photos; '6 sources' counter; map pin Fort Meade; Code Gray; NSA statement card",
+   "bridge": "bars",
+   "sound": "impact on card, ticks under counter"
+  },
+  {
+   "t": 106.8,
+   "title": "2 \u00b7 What caused it",
+   "what": "'Inward, not outward'; 4-of-6 counter; patching; WSJ and White House quote cards; 'No evidence is not proof'; Five Eyes",
+   "bridge": "tiles",
+   "sound": "whoosh per card, quiet under quotes"
+  },
+  {
+   "t": 179.1,
+   "title": "3 \u00b7 Six days of failures",
+   "what": "Timeline Thu 12 \u2192 Tue 17; Microsoft 24 h; FAA 9,000+ / 6,500 counters; El Dorado map; 17-of-22 grid; copper\u2192fiber; Duffy, Bedford, HPE cards; banks, United; four stated causes",
+   "bridge": "glitch",
+   "sound": "rising pulse, stamp per cause"
+  },
+  {
+   "t": 365.2,
+   "title": "4 \u00b7 Why everyone suspected an attack",
+   "what": "Pentagon; Salt Typhoon card; Iran advisory; Sanner quote; 'Sometimes there is no pattern' network",
+   "bridge": "bars",
+   "sound": "darker bed"
+  },
+  {
+   "t": 421.6,
+   "title": "5 \u00b7 It happened before (2000)",
+   "what": "Old NSA aerial in black and white; 2000 vs 2026 comparison; 'Not a virus. Not Y2K.'; Hayden 'software anomaly'",
+   "bridge": "tiles",
+   "sound": "typewriter ticks, archive tone"
+  },
+  {
+   "t": 465.4,
+   "title": "6 \u00b7 The upgrade problem",
+   "what": "Every explanation involves a change; Krebs points; copper vs fiber; $50.1B / $10.1B; CISA ~1,000 left, ~1/3, 300+ hires",
+   "bridge": "glitch",
+   "sound": "pulse returns"
+  },
+  {
+   "t": 560.0,
+   "title": "7 \u00b7 What we know",
+   "what": "Boards: confirmed (green), reported (amber), still unknown (red); Senate letter; closing question; sources in description",
+   "bridge": "flash to end",
+   "sound": "quiet, final hit on last line"
+  }
+ ]
+}

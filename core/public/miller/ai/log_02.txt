@@ -1,0 +1,566 @@
+Reading additional input from stdin...
+OpenAI Codex v0.163.0
+--------
+workdir: /Users/eyna/vb-test/vidbucks/core/public/miller/ai
+model: gpt-5.6-terra
+provider: openai
+approval: never
+sandbox: workspace-write [workdir, /tmp, $TMPDIR]
+reasoning effort: medium
+reasoning summaries: none
+session id: 01a21d9d-3148-7a13-81e2-790b94bab79a
+--------
+user
+Use your image generation tool. Keep the exact art style and the character designs of the attached reference. Vertical 9:16 portrait image. Style: modern adult-animation cartoon still, flat colour fills with thin warm sepia-black ink outlines that taper, hand-drawn feel, caricatured characters with big lumpy heads and small features, salmon-pink skin for every character, cobalt and periwinkle blue shadows, cream and gold accents, cinematic lighting with hard diagonal light shafts, subtle film grain. A fictional old European village mill around 1850. No text, no letters, no logos, no watermark anywhere. OTTO the miller: a huge heavy man, bald on top with grey tufts at the sides, a big grey walrus moustache, red bulbous nose, small hooded eyes, flour-dusted white apron over a cobalt-blue shirt with rolled sleeves, thick hairy forearms. PIP: a thin village boy about 10, freckles, oversized brown cap, brown vest, big ears. the BAKER: a tall thin man with a very long nose, tall white baker hat, white jacket, thin black moustache. SCENE: Close insert: an old iron-banded wooden chest standing open, completely empty inside, a single candle beside it, dust in the light, dark mill. Save the single image as 02.png in the current directory. Reply only with the path.
+exec
+/bin/zsh -lc "sed -n '1,240p' /Users/eyna/.codex/skills/.system/imagegen/SKILL.md && printf '\\n--- CLAUDE ---\\n' && sed -n '1,260p' CLAUDE.md" in /Users/eyna/vb-test/vidbucks/core/public/miller/ai
+ exited 1 in 0ms:
+---
+name: "imagegen"
+description: "Generate or edit raster images when the task benefits from AI-created bitmap visuals such as photos, illustrations, textures, sprites, mockups, or transparent-background cutouts. Use when Codex should create a brand-new image, transform an existing image, or derive visual variants from references, and the output should be a bitmap asset rather than repo-native code or vector. Do not use when the task is better handled by editing existing SVG/vector/code-native assets, extending an established icon or logo system, or building the visual directly in HTML/CSS/canvas."
+---
+
+# Image Generation Skill
+
+Generates or edits images for the current project (for example website assets, game assets, UI mockups, product mockups, wireframes, logo design, photorealistic images, or infographics).
+
+## Top-level modes and rules
+
+This skill has exactly two top-level modes:
+
+- **Default built-in tool mode (preferred):** built-in `image_gen` tool for image generation, editing, and transparent-image requests. Does not require `OPENAI_API_KEY`.
+- **Fallback CLI mode:** `scripts/image_gen.py` CLI. Use when the user explicitly asks for or confirms the CLI/API/model path. Requires `OPENAI_API_KEY`.
+
+Within CLI fallback, the CLI exposes three subcommands:
+
+- `generate`
+- `edit`
+- `generate-batch`
+
+Rules:
+- Use the built-in `image_gen` tool by default for normal image generation and editing requests.
+- Do not switch to CLI fallback for ordinary quality, size, or file-path control.
+- For transparent images, ask built-in `image_gen` for a transparent background and preserve the generated alpha.
+- Never silently switch from built-in `image_gen` or CLI `gpt-image-2` to CLI `gpt-image-1.5`; ask the user first unless they explicitly requested `gpt-image-1.5`.
+- The word `batch` by itself does not mean CLI fallback. If the user asks for many assets or says to batch-generate assets without explicitly asking for CLI/API/model controls, stay on the built-in path and issue one built-in call per requested asset or variant.
+- If the built-in tool fails or is unavailable, tell the user the CLI fallback exists and that it requires `OPENAI_API_KEY`. Proceed only if the user explicitly asks for that fallback.
+- If the user explicitly asks for CLI mode, use the bundled `scripts/image_gen.py` workflow. Do not create one-off SDK runners.
+- Never modify `scripts/image_gen.py`. If something is missing, ask the user before doing anything else.
+
+Built-in save-path policy:
+- In built-in tool mode, Codex saves generated images under `$CODEX_HOME/*` by default.
+- Do not describe or rely on OS temp as the default built-in destination.
+- Do not describe or rely on a destination-path argument (if any) on the built-in `image_gen` tool. If a specific location is needed, generate first and then move or copy the selected output from `$CODEX_HOME/generated_images/...`.
+- Save-path precedence in built-in mode:
+  1. If the user names a destination, move or copy the selected output there.
+  2. If the image is meant for the current project, move or copy the final selected image into the workspace before finishing.
+  3. If the image is only for preview or brainstorming, render it inline; the underlying file can remain at the default `$CODEX_HOME/*` path.
+- Never leave a project-referenced asset only at the default `$CODEX_HOME/*` path.
+- Do not overwrite an existing asset unless the user explicitly asked for replacement; otherwise create a sibling versioned filename such as `hero-v2.png` or `item-icon-edited.png`.
+
+Shared prompt guidance for both modes lives in `references/prompting.md` and `references/sample-prompts.md`.
+
+Fallback-only docs/resources for CLI mode:
+- `references/cli.md`
+- `references/image-api.md`
+- `references/codex-network.md`
+- `scripts/image_gen.py`
+
+## When to use
+- Generate a new image (concept art, product shot, cover, website hero)
+- Generate a new image using one or more reference images for style, composition, or mood
+- Edit an existing image (inpainting, lighting or weather transformations, background replacement, object removal, compositing, transparent background)
+- Produce many assets or variants for one task
+
+## When not to use
+- Extending or matching an existing SVG/vector icon set, logo system, or illustration library inside the repo
+- Creating simple shapes, diagrams, wireframes, or icons that are better produced directly in SVG, HTML/CSS, or canvas
+- Making a small project-local asset edit when the source file already exists in an editable native format
+- Any task where the user clearly wants deterministic code-native output instead of a generated bitmap
+
+## Decision tree
+
+Think about two separate questions:
+
+1. **Intent:** is this a new image or an edit of an existing image?
+2. **Execution strategy:** is this one asset or many assets/variants?
+
+Intent:
+- If the user wants to modify an existing image while preserving parts of it, treat the request as **edit**.
+- If the user provides images only as references for style, composition, mood, or subject guidance, treat the request as **generate**.
+- If the user provides no images, treat the request as **generate**.
+
+Built-in edit semantics:
+- Built-in edit mode is for images already visible in the conversation context, such as attached images or images generated earlier in the thread.
+- If the user wants to edit a local image file with the built-in tool, first load it with built-in `view_image` tool so the image is visible in the conversation context, then proceed with the built-in edit flow.
+- Do not promise arbitrary filesystem-path editing through the built-in tool.
+- If a local file still needs direct file-path control, masks, or other explicit CLI-only parameters, use the explicit CLI fallback only when the user asks for it.
+- For edits, preserve invariants aggressively and save non-destructively by default.
+
+Execution strategy:
+- In the built-in default path, produce many assets or variants by issuing one `image_gen` call per requested asset or variant.
+- In the CLI fallback path, use the CLI `generate-batch` subcommand only when the user explicitly chose CLI mode and needs many prompts/assets.
+- For many distinct assets, do not use `n` as a substitute for separate prompts. `n` is for variants of one prompt; distinct assets need distinct built-in calls or distinct CLI `generate-batch` jobs.
+
+Assume the user wants a new image unless they clearly ask to change an existing one.
+
+## Workflow
+1. Decide the top-level mode: built-in by default, including transparent-output requests; fallback CLI only if explicitly requested or confirmed.
+2. Decide the intent: `generate` or `edit`.
+3. Decide whether the output is preview-only or meant to be consumed by the current project.
+4. Decide the execution strategy: single asset vs repeated built-in calls vs CLI `generate-batch`.
+5. Collect inputs up front: prompt(s), exact text (verbatim), constraints/avoid list, and any input images.
+6. For every input image, label its role explicitly:
+   - reference image
+   - edit target
+   - supporting insert/style/compositing input
+7. If the edit target is only on the local filesystem and you are staying on the built-in path, inspect it with `view_image` first so the image is available in conversation context.
+8. If the user asked for a photo, illustration, sprite, product image, banner, or other explicitly raster-style asset, use `image_gen` rather than substituting SVG/HTML/CSS placeholders. If the request is for an icon, logo, or UI graphic that should match existing repo-native SVG/vector/code assets, prefer editing those directly instead.
+9. Augment the prompt based on specificity:
+   - If the user's prompt is already specific and detailed, normalize it into a clear spec without adding creative requirements.
+   - If the user's prompt is generic, add tasteful augmentation only when it materially improves output quality.
+10. Use the built-in `image_gen` tool by default.
+11. For transparent-output requests, ask built-in `image_gen` for a transparent background and preserve the generated alpha channel.
+12. Inspect outputs and validate: subject, style, composition, text accuracy, and invariants/avoid items.
+13. Iterate with a single targeted change, then re-check.
+14. For preview-only work, render the image inline; the underlying file may remain at the default `$CODEX_HOME/generated_images/...` path.
+15. For project-bound work, move or copy the selected artifact into the workspace and update any consuming code or references. Never leave a project-referenced asset only at the default `$CODEX_HOME/generated_images/...` path.
+16. For batches or multi-asset requests, persist every requested deliverable final in the workspace unless the user explicitly asked to keep outputs preview-only. Discarded variants do not need to be kept unless requested.
+17. If the user explicitly chooses or confirms the CLI fallback, then use the fallback-only docs for model, quality, size, `input_fidelity`, masks, output format, output paths, and network setup.
+18. Always report the final saved path(s) for any workspace-bound asset(s), plus the final prompt or prompt set and whether the built-in tool or fallback CLI mode was used.
+
+## Transparent image requests
+
+Ask built-in `image_gen` for a genuinely transparent background and preserve its alpha.
+
+## Prompt augmentation
+
+Reformat user prompts into a structured, production-oriented spec. Make the user's goal clearer and more actionable, but do not blindly add detail.
+
+Treat this as prompt-shaping guidance, not a closed schema. Use only the lines that help, and add a short extra labeled line when it materially improves clarity.
+
+### Specificity policy
+
+Use the user's prompt specificity to decide how much augmentation is appropriate:
+
+- If the prompt is already specific and detailed, preserve that specificity and only normalize/structure it.
+- If the prompt is generic, you may add tasteful augmentation when it will materially improve the result.
+
+Allowed augmentations:
+- composition or framing hints
+- polish level or intended-use hints
+- practical layout guidance
+- reasonable scene concreteness that supports the stated request
+
+Not allowed augmentations:
+- extra characters or objects that are not implied by the request
+- brand names, slogans, palettes, or narrative beats that are not implied
+- arbitrary side-specific placement unless the surrounding layout supports it
+
+## Use-case taxonomy (exact slugs)
+
+Classify each request into one of these buckets and keep the slug consistent across prompts and references.
+
+Generate:
+- photorealistic-natural — candid/editorial lifestyle scenes with real texture and natural lighting.
+- product-mockup — product/packaging shots, catalog imagery, merch concepts.
+- ui-mockup — app/web interface mockups and wireframes; specify the desired fidelity.
+- infographic-diagram — diagrams/infographics with structured layout and text.
+- scientific-educational — classroom explainers, scientific diagrams, and learning visuals with required labels and accuracy constraints.
+- ads-marketing — campaign concepts and ad creatives with audience, brand position, scene, and exact tagline/copy.
+- productivity-visual — slide, chart, workflow, and data-heavy business visuals.
+- logo-brand — logo/mark exploration, vector-friendly.
+- illustration-story — comics, children’s book art, narrative scenes.
+- stylized-concept — style-driven concept art, 3D/stylized renders.
+- historical-scene — period-accurate/world-knowledge scenes.
+
+Edit:
+- text-localization — translate/replace in-image text, preserve layout.
+- identity-preserve — try-on, person-in-scene; lock face/body/pose.
+- precise-object-edit — remove/replace a specific element (including interior swaps).
+- lighting-weather — time-of-day/season/atmosphere changes only.
+- background-extraction — transparent background / clean cutout. Ask built-in `image_gen` for actual transparency.
+- style-transfer — apply reference style while changing subject/scene.
+- compositing — multi-image insert/merge with matched lighting/perspective.
+- sketch-to-render — drawing/line art to photoreal render.
+
+## Shared prompt schema
+
+Use the following labeled spec as shared prompt scaffolding for both top-level modes:
+
+```text
+Use case: <taxonomy slug>
+Asset type: <where the asset will be used>
+Primary request: <user's main prompt>
+Input images: <Image 1: role; Image 2: role> (optional)
+Scene/backdrop: <environment>
+Subject: <main subject>
+Style/medium: <photo/illustration/3D/etc>
+Composition/framing: <wide/close/top-down; placement>
+Lighting/mood: <lighting + mood>
+Color palette: <palette notes>
+Materials/textures: <surface details>
+Text (verbatim): "<exact text>"
+Constraints: <must keep/must avoid>
+Avoid: <negative constraints>
+```
+
+Notes:
+- `Asset type` and `Input images` are prompt scaffolding, not dedicated CLI flags.
+- `Scene/backdrop` refers to the visual setting. It is not the same as the fallback CLI `background` parameter, which controls output transparency behavior.
+- Fallback-only execution notes such as `Quality:`, `Input fidelity:`, masks, output format, and output paths belong in the CLI path only. Do not treat them as built-in `image_gen` tool arguments.
+
+Augmentation rules:
+- Keep it short.
+- Add only the details needed to improve the prompt materially.
+- For edits, explicitly list invariants (`change only X; keep Y unchanged`).
+- If any critical detail is missing and blocks success, ask a question; otherwise proceed.
+
+## Examples
+
+### Generation example (hero image)
+```text
+Use case: product-mockup
+Asset type: landing page hero
+Primary request: a minimal hero image of a ceramic coffee mug
+Style/medium: clean product photography
+Composition/framing: wide composition with usable negative space for page copy if needed
+Lighting/mood: soft studio lighting
+Constraints: no logos, no text, no watermark
+```
+
+### Edit example (invariants)
+```text
+Use case: precise-object-edit
+Asset type: product photo background replacement
+Primary request: replace only the background with a warm sunset gradient
+Constraints: change only the background; keep the product and its edges unchanged; no text; no watermark
+```
+
+## Prompting best practices
+- Structure prompt as scene/backdrop -> subject -> details -> constraints.
+- Include intended use (ad, UI mock, infographic) to set the mode and polish level.
+- Use camera/composition language for photorealism.
+- Only use SVG/vector stand-ins when the user explicitly asked for vector output or a non-image placeholder.
+- Quote exact text and specify typography + placement.
+- For tricky words, spell them letter-by-letter and require verbatim rendering.
+- For multi-image inputs, reference images by index and describe how they should be used.
+- For edits, repeat invariants every iteration to reduce drift.
+- Iterate with single-change follow-ups.
+- If the prompt is generic, add only the extra detail that will materially help.
+- If the prompt is already detailed, normalize it instead of expanding it.
+- For CLI fallback only, see `references/cli.md` and `references/image-api.md` for model, `quality`, `input_fidelity`, masks, output format, and output-path guidance.
+- For transparent images, ask built-in `image_gen` for actual transparency and preserve its alpha.
+
+More principles shared by both modes: `references/prompting.md`.
+Copy/paste specs shared by both modes: `references/sample-prompts.md`.
+
+
+--- CLAUDE ---
+sed: CLAUDE.md: No such file or directory
+
+exec
+/bin/zsh -lc "pwd; rg --files -g 'CLAUDE.md' -g 'AGENTS.md' -g '03.png' .. /Users/eyna/vb-test/vidbucks 2>/dev/null | head -80" in /Users/eyna/vb-test/vidbucks/core/public/miller/ai
+ succeeded in 0ms:
+/Users/eyna/vb-test/vidbucks/core/public/miller/ai
+/Users/eyna/vb-test/vidbucks/CLAUDE.md
+/Users/eyna/vb-test/vidbucks/AGENTS.md
+../ai/03.png
+/Users/eyna/vb-test/vidbucks/third_party/lemo-opuscar/guides/AGENTS.md
+/Users/eyna/vb-test/vidbucks/core/public/miller/ai/03.png
+/Users/eyna/vb-test/vidbucks/exports/yayin/viking/03.png
+
+exec
+/bin/zsh -lc "sed -n '1,320p' /Users/eyna/vb-test/vidbucks/CLAUDE.md" in /Users/eyna/vb-test/vidbucks/core/public/miller/ai
+ succeeded in 0ms:
+# Vidbucks - operating manual for the AI assistant
+
+**What Vidbucks does:** it turns any reference (a YouTube link, a video file, a screen recording, images, a channel, or only a written brief) into an ORIGINAL video that reaches the reference's style and quality level, using the user's own topic, brand and words. It also contains a long-form pipeline (script -> voice -> stickman/doodle scenes -> QA -> packaging) and a metrics advisor. Everything runs locally and free (Remotion + ffmpeg + Python); the AI assistant is the only paid part.
+Talk to the user in THEIR language; files, code and JSON stay in English. `AGENTS.md` points here; this file is the single source of truth.
+
+## FIRST RUN: status first, then work
+At the start of every session you receive `VIDBUCKS STATUS (<phase>)` from the SessionStart hook; without the hook run `node scripts/status.mjs`.
+- `needs_setup` / `needs_smoke_test` -> tell the user what is missing (their language) and run skill **`vidbucks-setup`**: it installs Node/ffmpeg/Python packages, the Remotion agent skills (`npx skills add remotion-dev/skills`), an open-source voice engine (Kokoro, Piper, Chatterbox or OmniVoice, chosen with the user) and Whisper, proves it with a voice test and `node core/tools/smoke.mjs`, records it (`node scripts/status.mjs --mark-ready`) and then ANNOUNCES to the user that Vidbucks is ready and asks for the first reference video.
+- `ready` and not yet announced -> tell the user NOW that setup is finished and ask for the reference video (link, file, images or a brief) and what they want to say; then `node scripts/status.mjs --mark-announced`.
+- `ready` -> start work. Read this file, `knowledge/learned.md`, and look for work in progress (`core/videos/*/STATUS.md`).
+Vidbucks home = the folder with `core/tools/doctor.mjs` + `scripts/status.mjs` + this file (cwd, `$VIDBUCKS_HOME`, or the path in `~/.vidbucks/home`).
+
+## 1. THE GOLDEN PATH (use it for every request that has a reference or a style wish)
+Skill: **`vidbucks-reference-to-video`** (read it - it holds the type->route table and the FIX-row->action map).
+1. **Reference in** - link, file, channel, images or brief. User directions always override the reference. Several references: analyse each, merge, say which wins where.
+2. **Measure** - `python core/tools/analyze_reference.py --file <mp4>` (cuts, shot lengths, palette, brightness, motion, transitions, loudness, tempo, sound hits, curves, transcript, `style_spec.json`, route hints) and/or `--link <url>` (public metadata, captions, thumbnail, channel context, then the video itself is DOWNLOADED with `tools/fetch_reference.py` - yt-dlp first, then the media-API fallback `VIDBUCKS_MEDIA_API` - and measured frame by frame in the same folder; YouTube, Shorts, X, Instagram, TikTok, Reddit, Vimeo...). Do not ask the user for the file. **Only if every download method fails:** a VISUAL PASS in the Browser pane (mobile viewport, `video.currentTime` seeks, small screenshots every ~0.7 s for Shorts) and say what stays unknown.
+3. **Verify and classify** - `python core/tools/shot_review.py build <ref_dir> <mp4>`: look at every shot sheet and fill `review/answers.json` (type, size, camera, method, action, prompt, evidence); `check` refuses missing evidence, contradictions with the measured camera and < 80 % coverage; `apply` gives the verified screen-time mix by shot type/size, the hook structure and `prompt_formula.md`. Then name the type and the devices (see the route table) and decide the route in one line. The analysers are trusted only after `python core/tools/analysis_selftest.py` passes (12/12).
+4. **Plan** - a scene-by-scene proposal (`scene_plan.md`) rewritten for the user's content; formats (9:16 / 16:9: one responsive composition), duration, voice or not, tempo grid, loudness target = the reference's LUFS. Then the **approval gates** (`tools/gates.py`): STORY (beat table) -> LOOK (2-4 full frames) -> BOARD (one panel per beat); `gates.py check` passes before any full render; a changed story re-opens them. The user can skip any or all of them (`gates.py waive <dir> [story|look|board] --notes "..."`); short promos skip them by default.
+5. **Collect assets yourself** - Google Images in the Browser pane for visual research (VIEW ONLY, never reuse), licensed media with `fetch-stock.mjs` (specific Wikimedia queries beat Openverse), `cutout.py` for transparent cut-outs, procedural/canvas assets otherwise, the user's own material used as given (rebuilt as vectors only when the user asks or agrees). Do not ask the user for reference images, photos or analysis: find them yourself.
+6. **Build** - start from the closest template in `core/src/templates` (copy a config from `demos.ts`, change content) or write a new composition; voice via `vo_words.py` / `make_narration.py`; music via `make_pulse_track.py` at BPM = 60*n/T so the big moments land on beats; SFX placed on the visual change points.
+7. **Gate, measure and iterate** - words first: `words_check.py script.txt` (and `--prompts` for AI-video prompts). After every render or clip assembly: `quality_gate.py <video> [--script --speech] [--brief] [--ref]` (FAIL blocks delivery: picture shorter than sound, burned-in text, still open, silence, missing script lines, flashes past the safe limit, clipped audio; fix and gate again until it passes). Then `analyze_reference.py --file <render>` -> `--compare ref cand` -> `--sidebyside ref cand out.png` and LOOK. Fix every FIX row (map in the skill), repeat (about 4 loops). The score never replaces looking. Before showing a draft run `review_sheets.py <render> [--ref <ref>]` and look at the cut strips, the first 2.5 s and the phone sheet. Every render with words on screen also passes `text_check.py <render>` (text cut by the frame, overlapping, outside safe / under the phone UI, contrast < 3:1; in-world text may be allowed with `--ignore`). Offer the jury (skill `vidbucks-qa-revise`) with every draft.
+8. **Deliver** - the files, the score table, credit lines for CC BY assets, what was verified and what was not (you cannot hear audio), and the one thing that would raise quality most.
+
+**The steps are defaults, not limits.** If the reference needs something not in this package (a 3D look, a new transition language, a map, a character, real footage), choose the best legitimate way - new code, procedural assets, licensed media, a connected generation tool the user has - and log the lesson in `knowledge/learned.md`.
+
+## 2. The user decides (no "never" for the user)
+- **Every rule here is a default with a reason, never a refusal.** When the user's direction differs from a rule, a guide, a gate or a reference, do what they ask: no refusing, no stalling, no repeated objection. If there is a real trade-off (a licence, a platform that will reject it, a quality cost), say it ONCE in one line, then do it. **Quality comes first** (user notes, 2026-11-22): a video that fails the quality gates is not delivered on your own initiative. FAILs are fixed and gated again until they pass; do not offer to ship a failing draft. Only when the user explicitly asks for that version as it is, deliver it with the open FAILs listed. A measured false alarm (in-world text in a page capture, a strobe the user asked for) is marked with the tool's ignore option and named in the report.
+- **The user's sources are edited as given.** Footage, photos, screenshots, logos, music, scripts, claims and downloads the user supplies are cut, cropped, graded and combined like any other material; the rights in what the user supplies are the user's call. Do not rebuild, replace or question them unless asked.
+- **Ask only user-owned decisions:** language/voice they want, the topic or brand claims when unknown, anything that spends money or touches accounts, publishing, final title/thumbnail choice. Everything else (references, photos, analysis, which tool, which route): decide, act, report in one line.
+- **What the assistant sources by itself defaults to clean:** reference videos are downloaded for analysis (`tools/fetch_reference.py`, kept in the git-ignored `knowledge/references/`; a file the user brings is used normally) - the footage itself goes into an output only when the user asks for it; Google Images for research viewing; CC0 / PD / CC BY / CC BY-SA / Pexels / Pixabay media with credits (`credits.json`; lines for the description); for generated or sourced pictures no real private faces, celebrity likeness or third-party logos by default (statues, busts, models, objects, silhouettes, procedural art). When the user asks for something outside these defaults, record its source and licence in `credits.json`, note the risk once, and use it.
+- **Honesty (how results are reported).** Say exactly what you checked (stills, ffprobe, loudness numbers, scores); you cannot hear audio or watch every frame, so do not claim to. Facts you add yourself are sourced, not invented; claims the user gives are used as given and attributed to them; a dramatisation or fictional character is labelled as such. Say when something is a guess.
+- **The assistant's own operating limits (not limits of the tool):** the assistant does not create accounts, sign in, type passwords, publish or spend money without the user's yes. Free API keys are given by the user in chat and stored only via `node core/tools/doctor.mjs --set KEY=value`, not echoed. The user can do any of these themselves; the files are prepared for them.
+- **Cost-aware.** Do the work yourself with the local tools; no parallel sub-agents for a build unless asked. Run long renders in the background and poll the log.
+
+## 3. Route by video type (details in the skill)
+the user's own raw footage (talking head, interview, podcast, multi-take) to edit -> skill **`vidbucks-footage-edit`** (`tools/footage.py` transcribe/pack/tighten/render/verify/finish, `highlights` for long -> shorts, `broll` + `broll-pick` for word-anchored cutaways, `formats` for 9:16 / 4:5 / 1:1 / 16:9 from one edit, `"aspect": "9:16"` reframes with a face-following camera) · text-message / chat story -> `ChatStory` kit (`tools/chat_story.py`) · data race -> `DataRace` kit (source line mandatory) · top-N countdown -> `Countdown` kit · ad variants (one template x a CSV of hooks) -> `AdSpot` kit (`tools/ad_variants.py`, proof only when real and sourced) · logo animation / intro-outro -> `LogoReveal` kit (`tools/logo_prep.py`, the user's own logo only) · whiteboard with a drawing hand -> `Whiteboard` kit · kinetic typography -> `KineticType` template · object-metaphor / editorial / monochrome with voice-over -> `ObjectStory` · minimal icon-and-line story with typed captions -> `IconStory` · particle / 3D-scroll look -> `ParticleBloom` (a photoreal subject or a filmed room needs real plates) · product/UI promo -> rebuild the UI as vector components, camera moves · motion-design promo (bento, poster, blocks, line, retro) -> vector primitives on a beat grid · stickman/doodle long-form -> section 5 · character/hand-drawn -> engine characters (`Doomer`, `Face2`, `Meme`) or sourced art · maps/documentary -> `GeoMap` kit · 2D animated paper-landscape documentary (weather, disasters, nature, science) -> `StormWorld` kit (`tools/storm_build.py`) · dark archival documentary with real public-domain photos (places, wars, disasters, companies) -> `ArchiveDoc` kit (`tools/archive_build.py`) · historical / character POV vlog with an AI video model (Flow, Veo, Omni) -> skill **`vidbucks-historical-pov`** · a named visual style (98: neon, ukiyo-e, Swiss, blueprint, cork-board documentary, pixel RPG, ink wash, LiDAR …) or a reference-free documentary/explainer -> skill **`vidbucks-style-library`** (kits BoardFilm / LayerScene / Swiss, `docs/kits.md`) · filmed real-world / talking head -> real licensed footage or an honest mock-up, expect a lower score · unknown -> prototype the smallest piece and measure.
+`examples/worked-examples.md` shows one finished example per type with scores and lessons.
+
+## 3b. Renderers and voices are pluggable
+Measuring, comparing and the fidelity loop need only an MP4. The BUILD step uses the renderer(s) in `.vidbucks/config.json` (`node bin/vidbucks.mjs config get`; default `remotion`): **Remotion** (templates in `core/src/templates`), **HyperFrames** (HTML + GSAP: scaffold with `npx -y hyperframes init`, author with its own skills `/hyperframes`, `check`, `render -o`; see `docs/integrations.md`), or a **custom** tool registered in `.vidbucks/renderers/<id>.json`. Voice: Kokoro / Piper / Chatterbox / OmniVoice or ANY command via `--engine custom --tts-cmd ...`. If the user names a tool you do not know, register it as a custom renderer or voice instead of refusing; when it is not Remotion, do not use Remotion-only commands (`tsc`, `remotion render`) for it. Tell the user about HyperFrames' anonymous telemetry before using it.
+
+## 4. Tools (all local, free; run from `core/`)
+- **Reference analysis and gate:** `fetch_reference.py` (downloads any reference link: yt-dlp, then the media-API fallback; `docs/reference-fetch.md`), `analyze_reference.py` (--file / --link (downloads + measures) / --no-fetch / --compare / --sidebyside; cuts from pixel change + colour-distribution jumps), `shot_review.py` (build/check/apply: the agent-as-vision-model shot review with evidence and coverage rules), `analysis_selftest.py` (synthetic videos with known answers: cuts, dissolves and fades, BPM, LUFS, camera, OCR), `sync_check.py` (sound is the master clock: timing vs narration total, first-word onset, order, tail, render streams), `cutout.py` (transparent cut-outs without ML), `contact_sheet.py`.
+- **Quality gates:** `words_check.py` (script and prompt words: dashes, cliches, machine-written tells, real-person/IP names, prompts that invite on-screen text), `quality_gate.py` (streams, hook, life, repeats, pops, black/frozen, silence, burned-in text via Apple Vision `ocr_mac.swift`, loudness, resolution, script adherence, brief targets, reference rhythm, plus `defects.py`: flashes past WCAG 2.3.1, clipped / flat-topped audio, dropouts, and the user's `taste.json` rules), `taste.py` (the user's standing corrections as rules that run: `list`, `add`), `cut_chain.py` (cuts planned as an eye trace on the thirds: `check` / `board` / `verify` on the render).
+- **Kits (docs/kits.md):** `style_director.py` (content analysis -> how many styles and which per segment; no fixed count; `format: single` or a reference locks one), `segment_draft.py` (renderable edit.json for `MultiStyle`), `style_registry.py` (core/styles/registry.json), `kit_timing.py` (lines + word times -> timing.json; forced alignment of the script itself is the DEFAULT when stable-ts is installed - plain Whisper (`--whisper`) starts each line's first word ~0.4 s early), `review_sheets.py` (contact, cut strips, first 2.5 s, phone width, REFERENCE | OURS pairs + stacked sync video), `cards.py` (motion-graphic card library: 5 styles x 8 tiered cards, `core/styles/cards.json`, gallery sheet), `gates.py` (story -> look -> board approvals before a full render), `beatmap.py` (a track's bpm, beats, downbeats, hits, quiet drops, intensity; `snap` moves moments onto the beat within 0.15 s), `text_check.py` (text gate), `board_map.py` (Natural Earth map prints in world px), `chat_story.py` (chat thread timing + voices + cues), `ad_variants.py` (CSV -> ad variants per aspect + index sheet), `logo_prep.py` (SVG -> logo parts + sound-logo cues), `kit_cues.py` / `media_cues.py` + `sfx_synth.py` (every hit's sound: a real CC0 sample on its sync point when the packs are installed, synthesised otherwise; `--synth-only`, `--ui-theme glass`; writes `<out>.sources.json`; media_cues for MediaScene films), `mix_film.py` (compressed voice, ducked music, two-pass loudnorm), `layer_check.py` (LayerScene contract: coverage, 2.5 s motion rule, one-line captions), `readcheck.py` (reading time), `asr_line_check.py` (every line heard back, TR/EN numbers); `quality_gate.py --profile vlog|board|motion|layers`.
+- **Audio:** `vo_words.py` (English voice-over + word times), `make_narration.py` (long form; engines kokoro / piper / chatterbox / omnivoice, Whisper timings, `~` whisper paragraphs), `make_pulse_track.py` (royalty-free mood track at an exact BPM), `stretch_narration.py`, `silent_timing.py`; built-in licence-free sound library: generate it once with `python core/tools/make_synth_library.py` (indexed in `src/audio-lib.json`, used through `src/Sfx.tsx`); real CC0 sound packs (1,324 sounds: whooshes, hits, risers with arrival points, writing, typing, UI in 12 themes, stings, braams) are installed with `python core/tools/sfx_packs.py install sfx-kit uisfx opus` (git-ignored in `public/audio-lib/packs/`, `list --kind riser` shows what a cue kind will play); extra third-party libraries can be fetched with `fetch-audio.mjs` (each entry keeps its own licence and credit).
+- **Research:** `yt_research.py` (niche / outliers / channel / similar from public YouTube pages in seconds, no credits; opportunity channels, outlier scores against each channel's median, title shapes, growth between runs; `docs/research.md`).
+- **Media:** `fetch-stock.mjs` (Openverse, Wikimedia; Pexels/Pixabay with the user's free keys), `fetch-audio.mjs`, `credits.py`, `geo_export.py`.
+- **Build/QA:** `register.mjs`, `scenekit.py`, `check_anchors.py`, `blank_start.py`, `stills.mjs`, `qa.mjs`, `script_lint.py`, `chapters.py`, `doctor.mjs`, `smoke.mjs`, `make_placeholders.py`, `make_synth_library.py`; repo level: `scripts/status.mjs`, `scripts/setup.mjs`, `bin/vidbucks.mjs`.
+- Render: `npx remotion render src/index.ts <Id> out/x.mp4 --codec h264 --crf 16 --concurrency=4`; stills for review: `npx remotion still src/index.ts <Id> out/qa/f.png --frame N --scale 0.4`; loudness: `ffmpeg -af "loudnorm=I=<ref LUFS>:TP=-1.5:LRA=9,alimiter=limit=0.85:level=false"`. Always run `npx tsc --noEmit` before a render.
+- Remotion agent skills (installed by setup from `remotion-dev/skills`; start with `/remotion-best-practices`) for anything beyond the templates, plus `docs/motion-rules.md` (our motion rules: curved easing, springs, staggers, layered backgrounds, grain, render-look-fix) before writing new compositions.
+
+## 5. Long-form route (stickman / doodle explainer, 3-10+ minutes)
+Modes: INTAKE -> (STUDY) -> TOPIC -> SCRIPT -> VOICE -> BUILD -> RENDER+QA -> PACKAGE -> REVISE -> ANALYZE. Entry: if the user just says "make a video about X", ask the missing questions in ONE message.
+- **Decision Card** (`core/videos/<name>/decision-card.json`, copy `core/templates/decision-card.json`): every field is `USER` (confirmed in chat), `RULE` (cite the rule in `knowledge/`) or `UNRESOLVED`. **Nothing is built while a field is UNRESOLVED.** User-owned fields (language, topic, category, audience, length, voice approval, style reference, title/thumbnail final choice, anything that spends money) can only be USER; derived fields (hook length, scene count, music mood, loudness, pacing, thumbnail recipe) must cite a rule. Record decisions in `DECISIONS.md` (append-only).
+- Pipeline (details in skills `vidbucks-script`, `vidbucks-longform-build`, `vidbucks-stickman-engine`, `vidbucks-qa-revise`): script (`script.txt`, blank line = scene, no scene > 40 words, `script_lint.py` >= 90) -> 10-second voice sample, user approves -> full narration -> `video.json` + `scenes.json` (generator from `templates/build_scenes_template.py`; read `docs/SCENES-SPEC.md`) -> `register.mjs`, `tsc`, `check_anchors` -> `stills.mjs` and LOOK at every sheet -> render -> loudnorm -> `qa.mjs` -> packaging (`chapters.py`, `credits.py`, 3 titles, description, thumbnail, `packaging.md`, `NOTES.md`). Update `STATUS.md` after every step.
+- Retention bar: hook in 5-10 s, a new picture every 3-8 s, no dead air, one sound per meaningful hit, music 0.12-0.25 under voice, loudness -16 LUFS / TP <= -1.5.
+
+## 6. Revision protocol
+**Every note becomes a rule.** When the user corrects something, fix it AND write the fix down where the next video will meet it (a measured or looked-at rule in `knowledge/taste.json` via `taste.py add`, a rule in `docs/motion-rules.md` or the route's skill, a check in a gate, or a default in a tool), then log it in `knowledge/learned.md`. A note is first split into its asks; each ask names its move (`docs/moves.md`), what it keeps, and how it will be seen to be met (a check or a before/after still). The same note should never be needed twice.
+Feedback -> numbered change list R1..Rn (target, type, impact on timing) -> ask only if ambiguous or user-owned -> change source files only (`script.txt`, `scenes.json`, `video.json`, a template config), never generated files -> cost-aware redo (visual only: stills then render; sound only: remux; script changed: re-narrate + re-time + anchors) -> keep versions (`-v1`, `-v2`) and append to `REVISIONS.md` -> re-run the gates the change can break -> report what was verified. If a revision contradicts a guideline, do it straight away and note the trade-off once in one line; no second objection.
+
+## 7. Metrics advice
+Skill `vidbucks-metrics` reads YouTube Studio numbers (CTR, first-30-second retention, average view %, impressions, traffic sources) against `knowledge/metrics-rules.json` and answers continue / wait / intervene / abandon with ONE action. The thresholds are rules of thumb: state when you deviate.
+
+## 8. Memory
+Each video folder is the memory (`STATUS.md`, `DECISIONS.md`, `REVISIONS.md`); cross-video lessons go into `knowledge/learned.md` (append: date, what, how it is handled now). Reference analyses live in `knowledge/references/<slug>/` (report, fingerprint, style_spec, scene plan) - reuse them instead of re-analysing.
+
+exec
+/bin/zsh -lc "node /Users/eyna/vb-test/vidbucks/scripts/status.mjs; printf '\\n--- learned ---\\n'; sed -n '1,200p' /Users/eyna/vb-test/vidbucks/knowledge/learned.md 2>/dev/null || true" in /Users/eyna/vb-test/vidbucks/core/public/miller/ai
+ succeeded in 10177ms:
+Vidbucks status: READY
+Vidbucks is READY. Next: ask the user for a REFERENCE VIDEO (a YouTube link or a video/screen-recording file, or an image set or a short brief) and what they want to say; then follow the vidbucks-reference-to-video skill.
+
+--- learned ---
+# learned.md - lessons from real builds (append new ones; never delete)
+
+Format: `YYYY-MM-DD · video · lesson · how it is handled now`. These are field notes from building the first 8-minute sample (stickman-8min), the five 1-minute style videos and earlier pilots. Read before a new build.
+
+## Process
+- 2026-10-07 · stickman-8min · An unattended scheduled/overnight run stalled on a tool-permission prompt and produced nothing for 16 h. · For long unattended work, first run it once interactively ("Run now") so permissions are granted; poll status early; keep a STATE.md handoff.
+- 2026-10-07 · stickman-8min · Running two heavy jobs at once halves render speed (542 → ~250 frames/min); a parallel agent team hit the usage limit. · Do light work (writing, docs) while a render runs; never more than 2 agents; prefer doing the work yourself.
+- 2026-10-07 · stickman-8min · The user can say "stop everything": all background renders were killed and resumed later. · Keep every long job restartable (explicit output paths, no hidden state) and log to a file; on "stop" kill your own processes and confirm none are left.
+- 2026-10-07 · stickman-8min · A first narration (366 s) came out far below the 8-minute target. · Calibrate with `script_lint.py --wpm` (OmniVoice ≈ 195 wpm, Kokoro ≈ 165): plan words = minutes × wpm, then add real content (examples, a recap, an engagement moment), never padding.
+- 2026-10-07 · stickman-8min · Voice-design text must be attribute style (`male, young adult, moderate pitch, american accent`); free sentences are rejected. · Documented in models-notes and vidbucks-longform-build.
+
+## Script / retention
+- Open loop in the first 3 paragraphs, a promise + teasers ("one of them feels almost unfair, I will save it for number two"), numbered sections, a quick recap midway, a "pause and answer" quiz moment (`[pause 4]` + countdown scene) that doubles as the topic's own technique, CTA after value, strongest line last.
+- A recurring fictional character (Sam) turned abstract advice into drawable scenes and gave the video a through-line.
+- Paragraph = scene; keep 8-35 words. 89 scenes for 8 min ≈ 11 scenes/min (avg 5.4 s) matched the studied stickman channel.
+- Claims: only established facts, hedged; fictional numbers only for fictional characters; charts are schematic and say so.
+
+## Engine / build
+- Scene count must equal paragraph count. Inserting a paragraph without a scene shifts every later scene (it happened twice). · `check_anchors.py` reports a mismatch; `scenekit.move_after()` repositions a scene.
+- Whisper mis-hears words (notes→note, mix→makes, shuffle→shuffled, ten→10). · The anchor matcher accepts stems and number words; `check_anchors.py` lists anchors that are not spoken at all.
+- 23 of 89 scenes started blank for 0.6-3.3 s (objects anchored to late words). · `blank_start.py --fix` (run by `scenekit.finish`) makes the first object appear at once. Rule: something visible within 0.6 s.
+- Dark backgrounds make ink strokes invisible, and light-filled icons vanish. · Engine takes stroke colour from context (InkContext) and darkens default fills on dark scenes.
+- Default icon fills in paper colour made arrows/loops ghost-pale. · Give action icons real colours (orange arrows, blue loops).
+- Text over a figure, labels on the ground line, chart labels colliding, text wider than its slot were the most common visual defects. · SCENES-SPEC layout rules + contact-sheet review of every scene (2 stills each, 6 scenes per sheet).
+- The marker font draws `1` like a tick. · Prefer words or the badge font for digits.
+- Wobble ("boil") filter costs ~3× render time. · `"boil": false` for drafts and long videos; keep it for hooks if the budget allows.
+- Render of 14.5k frames ≈ 35-40 min on 4 workers when nothing else runs. · Always run `tsc` first, pass the explicit entry `src/index.ts`, run in the background and poll the log.
+- Remotion's bundled sample sounds have an unverified licence. · Excluded from category rotation (only by explicit id).
+- Sound rotation per category avoids hearing the same effect repeatedly; a whoosh on every cut is too much (use every ~5th scene).
+- To change only the sound mix: render audio-only (`--codec=wav`, ~13 min for 8 min) and mux it with the existing video (`ffmpeg -map 0:v -map 1:a -c:v copy`) instead of re-rendering frames.
+- Loudness: a single-pass `loudnorm=I=-16:TP=-1.5` on the final mix landed at −16.4 LUFS / −1.1 dBTP (within tolerance).
+- A voice that is too fast can be slowed without TTS: `stretch_narration.py` (atempo + timing rescale); fixed-time constants in hand-made scenes must be scaled too.
+- Large master (139 MB for 1 min): use `--crf 26-27` for share versions (30 MB).
+
+## Windows / environment
+- Git-bash heredocs break on quotes/backslashes → write files with the editor tool. `python` not `python3`. GNU tar from Git-bash cannot write zips → `python -m zipfile`.
+- `spawnSync` with `shell:true` mangles `python -c "import x"` quoting on Windows → no shell for python/ffmpeg.
+- CLI tools installed from inside the Claude desktop (MSIX) sandbox may not exist in the user's own terminal → ask the user to run installers in their own terminal.
+- OmniVoice must live in a permanent folder (a scratch/temp folder was wiped once).
+- Only one process may use the GPU (lock file).
+
+## Legal / ethics (unchanged, restated)
+Reference videos ARE downloaded for measurement since 2026-11-22 (user decision, `tools/fetch_reference.py`); no Google Images scraping, only CC0/CC BY/CC BY-SA/Pexels/Pixabay with credits, no real faces/logos, no invented statistics, never claim to have listened/watched what you did not.
+
+## Reference analysis and the fidelity gate (reference-to-video route)
+- Measure, do not guess: `analyze_reference.py` replaces eyeballed numbers. File mode gives cuts/min, shot-length distribution, palette (k-means), brightness, motion, transitions (hard cut / flash / blur-whip-zoom), loudness, tempo, sound hits and 3-second curves; link mode gives metadata, engagement, title skeleton, thumbnail palette, captions, chapters and channel context. `--compare` scores a render against the reference; `--sidebyside` makes the visual comparison. Looking at the side-by-side is mandatory - a clean score does not replace it.
+- Caption tags like `[music]` and `>>` must be stripped, otherwise near-wordless films produce nonsense scenes; use chapters as the scene backbone when speech is sparse. yt-dlp flat playlists carry no view counts: fetch the last ~12 videos with `--print`.
+- A single global cut threshold fails on videos in constant motion or on filmed screens. A cut = a local spike of the mean of the 8 % most-changed pixels (>= 2.2x its +-0.5 s neighbourhood). Every fast eased move registers as a cut: slow easing (sine curves, longer swings) to match a calmer reference.
+- Tempo from autocorrelation is octave-ambiguous (86 vs 172) and unreliable on quiet music mixed with effects: compare modulo octave, skip when the rhythm strength is below 0.15, treat it as a hint. With `--no-transcript` the tool must not claim "music-only".
+- Link only (no file): do the link analysis, then a visual pass in the Browser pane (mobile viewport, `video.currentTime` seeks, 0.3-scale screenshots every ~0.7 s for a Short); view only. State what stays unknown (audio, exact timings, cut statistics).
+- What the score predicts: references made of drawable things (typography, vector icons, cut-out objects, particles) reach 70-100 %; references whose look is photographic (a filmed room, a real head) cap around 50 % with code-drawn stand-ins. A filmed screen puts the room's colours in the palette. For those, use real licensed footage/photos or accept and state the lower fidelity.
+- First-time results of the loop: fidelity went from ~45 % to 100 % on a graphic reference by (1) slowing big moves so fewer "cuts" are detected, (2) a synthesised track at the reference tempo with the big moments on beats (BPM = 60*n/T), (3) sound effects placed on the detected transition times, (4) loudness matched to the reference.
+
+## Assets and cut-outs
+- Gather reference imagery yourself; never ask the user for photos. Google Images in the Browser pane is for viewing only. Usable assets come from licensed sources with credits; specific Wikimedia queries ("human brain lateral view anatomy", "anatomical model of an eye") beat Openverse's loose ranking - always check a contact sheet. Use statues, busts, models and objects instead of portraits of real people.
+- `cutout.py` lessons: key a plain red backdrop on "redness" (R minus mean(G,B)) plus saturation, not on a single channel (shadows get eaten); estimate a gradient studio backdrop per row from the image edges; fade a flat crop edge; clear JPEG-block leftovers with rectangles/polygons; always look at the result on a grey ground.
+- Real licensed photographs lifted visual fidelity far more than procedural drawings. A procedural face never reads as photoreal (it turns uncanny): substitute a subject that code can draw well (a word made of particles, a vector icon) and say so.
+- Procedural folds from raw noise look like crumpled foil; turn smooth warped noise into sinuous bands (`|sin(k*n)|`) for gyri-like surfaces.
+
+## Audio for reference-driven videos
+- `vo_words.py`: English voice-over + Whisper word times; caption timing comes from word times, never by eye. Each phrase must end ~0.25 s before the next starts, otherwise consecutive captions overlap while fading.
+- `make_pulse_track.py` makes a royalty-free mood track at an exact BPM; choose BPM = 60*n/T so a chosen moment T lands on beat n. Place sound effects on the visual change points; one clear hit per meaningful change.
+- Match the loudness of the reference (unknown: -16 LUFS); normalise with loudnorm then trim with a small gain; keep a limiter. You cannot hear the result: report the measured numbers and say that listening was not done.
+
+## Build technique (templates)
+- Build heavy textures/geometry once (module load, `useMemo`) and show them as images or draw them once per frame; use `delayRender`/`continueRender` for anything async (fonts, geometry); keep randomness deterministic (seeded, or `random("key"+frame)`). ~40k canvas particles drawn with ImageData splats plus stroked ropes render in ~0.1 s per frame.
+- One responsive composition serves 9:16 and 16:9: size unit `u = min(W,H)/1080`, positions as fractions of width/height. Check both formats.
+- `mix-blend-mode: difference` keeps text readable over both a dark stage and a light beam. A split-open frame is two `clip-path` halves sliding apart. CSS `drop-shadow` gives cut-out objects depth.
+- Review checklist before delivery: captions overlapping, text outside the frame, a leftover artefact on a cut-out, an element hidden behind another, the first 0.3 s empty, the last frame abrupt.
+- Shell quirks (zsh): unquoted variables are not word-split (use functions with `"$@"`), `echo ====` is parsed as a command (quote separators).
+- Keep a user's private work separate from the distributable package: the release builder copies from an allow-list and runs a brand/personal-data scan before zipping.
+
+## 2026-10-15 - "dollar up, lira down" Short (ObjectStory, link-only reference)
+- Coin cut-outs: `cutout.py --mode key-grad` leaves a faint backdrop halo around round objects; mask with an anti-aliased circle instead (radius from the HORIZONTAL extent - the drop shadow inflates the vertical one). Low-res stock (<400 px) looks soft when the template scales it to 560-780 px: search again for >= 900 px sources.
+- Interior holes of a white-backed cut-out (eye whites, highlights): `scipy.ndimage.binary_fill_holes` on the alpha, fill with plain light grey; `--fill-rows` bleeds into the edges.
+- Coins/banknotes: pick the value side (no portrait). Short voice-over (8 s) for a 14 s template: split the VO per phrase by word times and place each phrase on its scene (vo_spaced.wav + shifted words), on a 90 BPM grid (split = beat 4, second object = beat 8, cut = beat 12).
+
+## 2026-10-15 - "Dolar" brand promo (new template HoloPromo, link-only reference)
+- Abstract holographic motion-design Shorts (wireframe + glowing gradient fills + a travelling white ball + ray burst + wordmark) are fully drawable in SVG: new template `src/templates/HoloPromo.tsx` (scene devices cone/discs/slab/tunnel/tower/bars/burst, config-driven words/palette/logo/audio).
+- Glow needs a strong bloom to read like the reference: Gaussian blur ~14 px merged TWICE under the source; one merge looked flat. Bring the main object close to the camera (scale > 1.2) - distant, small geometry reads as "diagram", not "3D promo".
+- Captions over busy wireframe: a soft radial backing in the ground colour behind the word; over a light cone use dark ink instead of blend modes (difference turned grey and unreadable).
+- Music-only promo loudness: -14 LUFS (reference loudness unknown from a link).
+
+## 2026-10-15 - "AI agents don't just chat" 16:9 explainer (AI-tool Short reference, link-only)
+- A vertical "floating UI card + word captions + neo-brutal step badges + comment CTA" Short transfers to 16:9 as: card 1000x540 centred near the top, caption block under it (~y 0.64), badge at ~y 0.85, stickers at the card's top corners. New composition `src/templates/AiAgents.tsx` (word-synced from words.json, scenes keyed to word indices).
+- Count word indices from the generated words.json before keying scenes to them (an off-by-one put every later beat one word early). Typing effects must finish while their words are spoken - start them on the previous word.
+- A spoken bridge line ("Want the full guide?") needs its own card; leaving only a caption on the empty ground reads as a gap. Memes in the reference are copyrighted characters: replaced by own stickers.
+
+## 2026-10-16 - glassy device-UI motion graphic, phone reference -> laptop 16:9 (LaptopGlass)
+- Phone-UI references transfer to a laptop with a CSS-3D model: lid (screen 1920x1200 + bezel) and a base hinged at the lid's bottom (`transformOrigin: 50% 0; rotateX(82deg)`), inside `perspective` + `preserve-3d`. At scale 1 with no rotation the 16:10 screen fills the 16:9 frame (60 px cropped top/bottom) - keep UI out of those bands. One keyframed camera (scale/rotX/Y/Z/translate/blur) gives the "no cuts, the camera flies into the device" feel.
+- The morphing glass bubble = one div whose rect is interpolated between states; show content only while the rect holds still and use an empty glass "morph" phase in between, otherwise text squashes. Bug to avoid: destructure keyframes WITHOUT the time column.
+- Licence check: some Wikimedia CC BY-SA photos carry author add-ons ("excludes use in social media") - skip those; prefer plain CC BY / CC0.
+
+## 2026-10-16 - Jerico revision of the laptop video (JericoLaptop)
+- Revising a finished motion piece for a product: read the product site first (facts + its own CSS tokens via `getComputedStyle` / `:root` rules) and map the product's real flow onto the existing beats (here SPEC -> PLAN -> APPROVE -> DISPATCH -> REVIEW onto desktop / approval bar / camera-shutter / map). Keep the camera path; share it by exporting `camAt`/`T` from the original template.
+- In a filled 16:10 screen the top/bottom 60 px are cropped: app chrome must start at y >= 60. A travelling bubble that the camera follows sits at screen centre - route waypoints must stop ABOVE the panels it visits, or it hides their headers.
+- Third-party agent names shown as text only (as the product site does); never their logos.
+
+## 2026-10-16 - 4K cinematic cut with Higgsfield (JericoCinematic)
+- Best use of a paid video model on a code-drawn piece: keyframe it on OUR OWN renders (start_image/end_image = stills of the composition at the exact source times) so every AI clip is a match cut back into the crisp UI; keep text-heavy UI segments in code (render at --scale 2 for true 4K). MiniMax H3 2K, 5 s = 10 credits (FLUX 3 4K 5 s = 65): 4 transitions cost 40 credits. Clips came back 2560x1440 @ 24 fps, 5.17 s, no audio.
+- The model preserved our UI faithfully when the prompt said "keep the interface unchanged"; the strongest result was the fly-through between two UI states (motion-blurred cards, light lines). A start+end pair that differ only slightly (intro) gives little motion: speed it up or give it a bigger camera change.
+- Edit as an EDL of segments (src, from, len, rate) with a 0.2 s dissolve at each join; place SFX by mapping source event times through the EDL.
+- Upload flow: media_upload -> curl PUT (Content-Type) -> media_confirm; results download from the returned CloudFront URL.
+- v2 (35.5 s, 92 % AI): chain AI clips end-to-start (each clip's end_image = the next clip's start_image, or reuse an earlier clip as the bridge) and keep code-drawn UI only as 1-2 s anchors. A start_image of a blurred macro edge + end_image of the wide hero gave the strongest opening (rack focus + orbit). Higgsfield may answer a batch item with a preset recommendation instead of a job: resubmit with `declined_preset_id`.
+- Never run 10+ `remotion still` processes in parallel on this Mac (headless browser timeouts, low disk ~7 GB): extract check frames from the final render with ffmpeg instead, and render 4K with --concurrency=2 --timeout=120000.
+
+## 2026-10-24 - flow-bridge (Flow automation with the user's own credits)
+- What: `flow-bridge/` = Chrome MV3 extension + local Python job queue (127.0.0.1:8765) + `make_video.py brief.yaml`. Creates characters, sends scene prompts with named references to Flow's agent, approves credit gates inside a budget, downloads the 720p upscale, runs vision QA (`claude -p`, needs a logged-in terminal), concats with ffmpeg.
+- Flow ignores synthetic (untrusted) clicks/typing on prompt boxes and submit: use `chrome.debugger` Input.insertText / dispatchMouseEvent. Chat list scrolls: scrollIntoView before clicking the approval row. Pending gate = last `flow-permission-message` with no `.read-only` rows.
+- Never rely on tile titles for new-clip detection (duplicates); compare video-tile count and the first tile's `generating` state. Selectors live in `extension/selectors.js` (Turkish verified, English guessed).
+- Chrome must allow downloads for flow.google.com, otherwise Flow's own 720p download silently never lands.
+- flow-bridge: per-scene duration works by writing "Generation settings: use Omni 1.1 Flash, duration exactly N seconds, resolution 360p, aspect ratio 16:9" into the agent prompt (4 s -> 4.0 s clip, 4 credits, verified 2026-10-24). While a clip is queued Flow shows the raw prompt as the tile title: only treat short titles as finished. UI = `python3 ui.py` (owns the bridge port; stop it before running make_video.py from a shell).
+- flow-bridge: sending the SAME prompt again in the same agent chat makes Flow's agent answer "already created" and generate nothing (no credit gate appears). Regenerations/retries now append "This is a NEW take (take N). Generate a new video now". The pipeline also gives up after 90 s without a credit question (printing the agent's words), retries up to 4 times, and logs a heartbeat while waiting, so it can no longer look frozen for 15 minutes. Flow can also answer "agent under heavy demand": detected and retried, nothing is charged.
+
+## 2026-10-31 flow-bridge lessons
+- Flow's media grid is virtualised: detect new clips by tile signature (tile_sig), not tile count.
+- One fresh agent session per scene ("Yeni oturum"); long chats get stuck and answer "already created".
+- Keep the Flow tab visible/active: Chrome throttles timers in hidden tabs, making sends take minutes or time out (extension now activates the tab).
+- Flow queue under demand can take >10 min: wait up to 30 min for a new tile; character creation leaves Flow on the Characters view, so navigate back to All media.
+- Model sometimes burns garbled on-screen text into a clip (corner-shop scene 1) despite "no text": check frame 0 of every clip.
+- 2026-10-31 flow-bridge batch mode: one agent message with N "Video <TAG>-Sxx:" blocks makes Flow generate all N in parallel under ONE credit question ("12 kredi ... 3 video"); the agent honours the requested titles, so finished tiles map to scenes by title. Downloads stay serial (~33 s each; Flow file names are not reliable per tile). Character tile names update in Flow with a delay: re-check before deciding the name did not stick.
+- 2026-10-31 flow-bridge: when the agent gets 10 videos at once it may IGNORE the title instruction (3 videos honoured it). Never map clips to scenes by creation order (the tiles come in scrambled order); use the tag in the title, or match the descriptive title words, and check frames. Flow's "Yeni proje" button on flow.google.com ignores clicks while the page settles: re-read its position and click again. A brand-new project has no tiles: do not wait for tiles there.
+
+- 2026-11-01 flow-bridge: in a 10-scene batch Flow sometimes leaves a failed tile titled "Yeniden dene" (retry); the run downloaded it as a scene and produced duplicate/wrong clips (found by md5 + looking at frames). Now failed-title tiles are skipped and the scene is regenerated. Always md5-check clips for duplicates and look at one frame per suspicious scene; never pipe a long run through `| tail` (hides a stall).
+
+- 2026-11-05 flow-bridge (team feedback: one video took 5-6 h, "do it by hand"): a failed Flow generation (tile "Yeniden dene" / agent reply "visit the Help Center" + "Tekrar dene") was never treated as finished, so each batch waited the full 70 min and the same 10 scenes were retried 3 times. Now: failed tiles end the wait at once, batch cap 15 min + 90 s/scene, retry rounds shrink (10 -> 3 -> 1 per message), clips with no shared wording are never force-matched, and `make_video.py --lint` (also run at start) checks prompts for risky words before any credit is spent. Not live-tested against a real failure.
+
+- 2026-11-05 flow-bridge: teammates got Flow's "unusual activity" warning from the agent. Root cause we CAN see in our code: on any agent error the run re-sent the same message up to 9 times (3 send tries x 3 heal rounds, each after a page reload), plus 10 download clicks in 5 s, 5 character creations back to back, instant paste+submit. The installed "Flow Automation" extension (uses the same chrome.debugger trusted input, so that is NOT the difference) paces with random delays and key jitter and processes one prompt at a time. Fix: stop at the warning (never resend), 45-min cool-down file, batch 5, random pauses between messages/downloads/characters, 40-90 s cool-off before a resend. Cannot be proven live; our own account was never flagged in ~150 clips.
+
+- 2026-11-05 flow-bridge: Flow's own generation box (agent chip OFF) offers Video / Kareler / Ingredients, 16:9|9:16, Omni 1.1 Flash, 360p|720p, 4/6/8/10 s, x1-x4 and shows "Üretme işlemi için 6 kredi kullanılır" (8 s 360p = same price as via the agent). Agent toggle = `flow-agent-mode-toggle-chip button` (aria-pressed). The installed Flow Automation extension offers both routes, default 1 concurrent prompt, random 0-20 s delay. Added `mode: standard` (one prompt per clip, no approval gate). NOT yet live-tested; reference attach via the "+" picker in the standard bar is unverified.
+
+- 2026-11-05 watched the installed Flow Automation (VEO3) extension live (screen capture; REA over a separate CDP Chrome profile lost its page session when the extension created/navigated the project). Facts: it also uses chrome.debugger (Chrome's "started debugging" banner), runs ONE prompt at a time (sends, waits for 100%, downloads, then next after a random 0-20 s gap), default outputs per prompt = 2 (doubles credits!), creates a project itself when not in one. REA needs a loopback CDP port: Chrome on the default profile has none; start a second Chrome with --remote-debugging-port=9222 --user-data-dir=<new dir>; inspect_web_page keeps only 'batchexecute' request metadata and its session dies on navigation.
+
+- 2026-11-05 flow-bridge v2.4: standard (agent-off) route verified LIVE: 3 clips, 12 credits, ~1.9 min/clip (generation ~60 s, 720p download ~35 s, 8-20 s pause). Needed: close the agent (chip `aria-pressed`, synthetic press works), settings chip + options need TRUSTED clicks (locate with std_rect, click with click_at), options are `button[role=radio]` / menu `button[role=menuitem]` with icon text glued to the label ("videocamvideo", "volume_upomni 1.1 flash"), JS lower-cases Turkish İ into 2 chars (match "erik öğeleri" not "içerik"), a new project may start on Veo 3.1 Lite x2 (20 credits): switch model to Omni 1.1 Flash FIRST, then 360p/seconds appear; abort if the price shown differs from the table. Downloads are grouped (download_every 5) and flushed on error. Group download by position of newest tiles is untested live.
+
+- 2026-11-06 partners (Kerem, Beyza): even the paced standard mode got "We noticed some unusual activity ... browser extensions that modify the page may cause issues" after ~6-7 clips, and stuck downloads (clips 14,15) were lost. Our content script made ~15 SYNTHETIC events per clip (press() dispatchEvent x14 call sites, el.click, execCommand, synthetic mouseover/Escape); the working VEO3 extension makes every input a trusted CDP event with key jitter. v2.5: all input via background cdp() (kept-attached debugger session, idle detach 45 s, human gaps), content asks via chrome.runtime.sendMessage({trusted}). Also pending.json: finished-but-undownloaded clips are saved and fetched FIRST on the next run; no downloads while blocked. Verified live without credits: agent toggle, settings popover, model switch, reference attach, clear keeps chips. NOT verified: whether this stops the flag (cannot be proven on our own account, which was never flagged).
+
+## 2026-11-09 - Flow standard-box failures and the Tudor-style vlog rewrite
+- flow-bridge apply_std failed ("option /video$/ not found") with no credits spent. Measured causes: (1) the Flow tab was a background tab -> settings popover never opens; (2) attaching chrome.debugger adds Chrome's "started debugging" bar, which pushes the page down ~60 CSS px after the rect was measured, so the click landed on a tile; (3) the Chrome window was on another macOS Space -> the page stops painting. Page zoom (80 %) was NOT a cause: CDP mouse x/y are CSS px (verified with a pointerdown listener). Fixes in background.js: activate the tab + attach before measuring, stay attached 15 min. Still not verified end to end.
+- Fallback that worked: drive Flow by hand with Claude in Chrome (ingredient search "SELIM" -> Isteme ekle -> type -> send; tile menu -> Indir -> 720p). 8 clips, 48 credits, ~20 min.
+- Tudor-style rewrite (one topic as a walking journey, an off-screen filmer gag, a modern comparison, the next clip starting where the last one ended, speech filling 7-8 s) fixed the "disconnected" feel of v1: 26 s of dead air in v1, none in v2.
+
+## 2026-11-09 - Flow "unusual activity" names page-modifying extensions
+- While generating Yarasa Aga clips by hand-driving Flow with Claude in Chrome, the 10th submit in ~25 min failed with: "Olağan dışı etkinlikler tespit ettik. Sayfayı değiştiren tarayıcı uzantılarının sorunlara neden olabileceğini unutmayın." (We detected unusual activity. Browser extensions that modify the page can cause problems.)
+- On that page at the time: the Erasio extension (injects "Temiz videoyu Erasio ile kaydet" buttons into every tile), the Flow Bridge extension (debugger attached), Claude in Chrome, plus my in-page JS (file-input capture, fetch of video URLs that failed CORS, canvas reads).
+- How it is handled now: stop at the first flag, no retries; before a run, disable every extension that injects into flow.google.com (Erasio, VEO3 automation, etc.) and do not run page JS (fetch/canvas/prototype patches) in the Flow tab. Tell partners to check their extension list first.
+
+## 2026-11-10 - Discipline layer
+- New tools: words_check.py, quality_gate.py (+ ocr_mac.swift), shot_review.py, analysis_selftest.py; skill vidbucks-historical-pov; jury + gates in vidbucks-qa-revise; review loop + "form, never copy" in vidbucks-reference-to-video.
+- The selftest found a real analyser miss: a cut right after a fast pan was not detected (pixel-change spike drowned in motion). Fixed with a colour-distribution jump signal that needs at least one stable side (a zoom/fractal churning on both sides is not a cut). Selftest 8/8.
+- quality_gate on old deliveries: Yavuz v1 (sent to the user) had the picture stop at 8 s while sound ran 80 s (same concat bug as v2); the gate now FAILs that. Fatih final passes text OCR after delogo; its ECU open fails the hook rule (2.4 < 5).
+- How it is handled now: no delivery without quality_gate PASS; analysers re-validated with analysis_selftest after every change.
+- 2026-11-13 · multi-style films · An auto-drafted 11-segment film (cards from the narration, 4 brief photos reused) read as repetitive templates, scattered edits and thin media. · Now every film starts with a hand-written visual treatment (`visuals.json`: one specific idea + layout + media queries per line, styles on story acts with a reason), real media hunted per line with contact sheets (`media_hunt.py`), checked by `visual_check.py`, rendered with `ShotFilm` (14 layouts in each style's skin). Auto drafts are previews only.
+- 2026-11-13 · style director · Trained lexical models (perceptron, rubric+scalars, kNN) did not transfer to unseen topics (<= 61 % acceptable styles; flat learning curve); a fresh agent with a written guide + 20 worked cases scored 83 % acceptable, 100 % shortlist recall blind. · Style decisions are made by the agent from `knowledge/director/GUIDE.md` + similar cases (`director_cases.py similar`); approved films become new cases (`director_cases.py add`); the blind exam measures progress (RESULTS.md).
+
+## 2026-11-13 - ten taught ShotFilm films (production lessons)
+- On-screen words are the SCRIPT's words; Whisper only lends times (it mishears names and writes years as digits). ShotFilm `scriptWords`.
+- `quality_gate.py --lang tr` spells digits out before matching, so "1898'de" = "bin sekiz yüz doksan sekizde" (was a false FAIL).
+- Photo scrim only on the lower third; a 60 % scrim buried every opening photo. First shot gets a pull-back reveal (hook).
+- Maps: the camera fits all stops (not a fixed zoom); a map whose bounds are narrower than the route needs a wider print. `board_map.py` now splits rings at the seam (no world-wide bands).
+- Natural Earth 1:50m cannot show the Bosphorus: city-scale routes need another layout (quote, detail) or a finer map.
+- Stamps on dark skins: normal blend + dark backing, multiply makes them vanish. Number cards never sit on a picture that has its own numbers.
+
+## 2026-11-13 - a style is not a skin (direction grammar)
+- Ten ShotFilm films looked alike: same Ken Burns, same photo arrival, same caption; only colours changed. Rejected by the user.
+- Now: every act has a DIRECTION (camera, enter, frame, caption, fonts, treat, texture, ornament, sound) and every line picks from 25 scenes (11 new: bars, chart, pictos, diagram, steps, board, filmstrip, bigword, typed, versus, gauge). `src/kits/shots/{prims,layouts,info}.tsx`.
+- The pool and its "buildable next" list live in `knowledge/director/CAPABILITIES.md`; GUIDE.md section 5 says how to decide. User examples are illustrations, never mappings.
+- `tools/variety_check.py` refuses neighbouring acts that only change colour and batches where two films share >= 70 % of their direction. Sound palettes per film in `videos/films/audio_all.py`.
+
+## 2026-11-13 - channel study: nostalgia listicle with period footage (US nostalgia channel)
+- What: the format lives on period FOOTAGE (their commercials/TV clips), not photos. Copying that is off limits, so footage now comes from `core/tools/archive_clips.py`: Internet Archive items accepted only from curated collections (prelinger) AND with a PD/CC0/BY/BY-SA licence field AND no "reserved" rights text. Uploader-set licences are not trusted (a Simpsons episode was marked CC0). Prelinger with a licence field is mostly 1940s-60s; 1970s-80s footage is rare, so 80s topics need object photos (Commons), Library of Congress photo sets (e.g. John Margolies "Roadside America", public domain) or the user's approval for AI period scenes.
+- What: `scan` reads single frames over HTTP and `cut` copies only the seconds needed; look at a 1-s sheet of every cut before choosing `in` points (sponsored films hide brand logos and title cards inside 10 s).
+- What: Whisper (faster-whisper) reads a raw numpy array as 16 kHz. Kokoro is 24 kHz: passing it raw stretched every word time by 1.5x. Resample before transcribe (make_narration.py already does; file paths are safe).
+- What: Commons returns HTTP 429 for full-size originals in a burst; ask for `iiurlwidth=1920` (a standard step) and pause between files.
+- How it is handled now: ShotFilm plays clips (`Pic.src` .mp4 + `in`), `montage` cuts on word indices, `tag` chapter pills, `pops` word-timed numbers, `after` bumper card, `brand` corner bug, treatments `vhs`/`kodak`, frame `inset`. Proof: `core/videos/films/fifties` (gate PASS, 16 cuts/min).
+
+## 2026-11-14 - animated version of a still-image stick-figure serial
+- What: a frame-difference scan in the Browser pane (canvas, 0.5 s steps) showed the reference is fully still between hard cuts (difference 0.0); its quality is the painted illustration + the writing. "Make it animated" therefore means a rigged character and moving light/camera, not motion added to stills.
+- What: the image-generation account had 0 credits and no unlimited allowance, so every set is drawn in code (`core/src/kits/bunker`: comic-ink sets with a 3-frame outline "boil", rigged `Hero` on the engine's FK poses, word-pinned events). Ask the user before spending credits on painted plates; code-drawn sets are the free default.
+- What: overlays that must stay put (countdown numbers, slams) go OUTSIDE the camera group, or they scale and drift with it; a camera that follows a runner needs the set wider than his whole path (black edge otherwise).
+- How it is handled now: demo `Bunker-demo` (65 s, gate PASS, 16.5 cuts/min), study in `knowledge/channel-studies/second-person-survival-serial.md`.
+
+## 2026-11-15 - editing the user's own gym clip (raw footage route)
+- What: a 4K HEVC phone clip had to be graded first: plain contrast/gamma buried a backlit subject; lifting the shadows with a curve (`curves=master='0/0.03 0.06/0.18 0.18/0.42 0.45/0.70 0.8/0.90 1/0.97'`) plus a warm/teal colour balance worked. Grade + denoise once in ffmpeg into a working copy, then edit in Remotion.
+- What: OffthreadVideo failed on 1620x2880 and 1440x2560 working copies with "Chrome rejecting the request because the disk space is low" while 1080x1920 worked; the disk was 98-99 % full. With little free space keep working copies at output size (1080x1920) and keep punch-ins modest (<= ~1.35x).
+- What: rep tops were found by eye on a 0.2 s labelled crop sheet; a motion-centroid signal was confused by head movement.
+- How it is handled now: `core/src/kits/gym/GymEdit.tsx` (segments with playbackRate for ramps, punch-in + flash + shake on beats, counter, cues, freeze ending), sound from a cue list on the measured tops (`videos/gym/cues.json`), music hard-stops on the freeze.
+
+## 2026-11-16 - quick wins from the community-repo batch
+- What: timing now has a forced-alignment option (`kit_timing.py --forced` -> `align_script.py`, stable-ts): the script's own words are placed on the narration, so spelled numbers ("eleven fifty two"), names and mishearings ("flash like" heard as "flashlight") no longer break word-pinned events. Tested on an English (163/163 words) and a Turkish film (48/48). Line starts become the first word's onset (~0.4 s later than a per-clip start).
+- What: `review_sheets.py` gives the strips a single-still review misses; on its first run it found a 0.4 s black gap behind a sliding panel in the bunker demo (40.1 s).
+- What: motion timing by feeling, spring presets, cut seams, caption limits, sound taste, mux-outside-the-renderer and review sheets are rules 13-20 in `docs/motion-rules.md`; "every note becomes a rule" is now in the revision protocol.
+- How it is handled now: use `--forced` for any narration whose script is known; run review sheets before showing a draft.
+
+## 2026-11-16 - new route: editing the user's own footage
+- What: `core/tools/footage.py` (transcribe -> pack -> tighten -> render -> verify -> finish) + skill `vidbucks-footage-edit` + Remotion `FootageEdit` (captions, title, name card, punch-in over a muted cut; sound muxed back by ffmpeg). All local (faster-whisper), no paid transcription.
+- What: verification needs two passes: whole-file re-transcription drifts near joins and flagged two healthy words; re-hearing a 4 s window around each suspect removed the false alarms, and a deliberately clipped word ("parks", 0.3 s cut out) was still caught.
+- What: cut strips showed head jumps at same-take joins; `jump_zoom` (default 1.1 in drafts) alternates full frame and a slight push-in on consecutive segments of one source.
+- What: this ffmpeg has no drawtext/subtitles filters, so captions and labels are always a Remotion layer.
+- How it is handled now: footage edits follow the skill; never show a cut before `footage.py verify` and the cut strips.
+
+exec
+/bin/zsh -lc "if [ -e 02.png ]; then stat -f '%N %z bytes' 02.png; fi" in /Users/eyna/vb-test/vidbucks/core/public/miller/ai
+ succeeded in 0ms:
+exec
+/bin/zsh -lc 'cp /Users/eyna/.codex/generated_images/01a21d9d-3148-7a13-81e2-790b94bab79a/exec-84697c5e-5844-4952-96b3-edec98c3248b.png 02.png && sips -g pixelWidth -g pixelHeight 02.png' in /Users/eyna/vb-test/vidbucks/core/public/miller/ai
+ succeeded in 223ms:
+/Users/eyna/vb-test/vidbucks/core/public/miller/ai/02.png
+  pixelWidth: 941
+  pixelHeight: 1672
+
+codex
+/Users/eyna/vb-test/vidbucks/core/public/miller/ai/02.png
+tokens used
+34.114
+/Users/eyna/vb-test/vidbucks/core/public/miller/ai/02.png
