@@ -27,8 +27,8 @@ def font(sz):
     return ImageFont.load_default()
 
 def state(pd):
-    p = pd / "gates.json"; return json.loads(p.read_text()) if p.exists() else {g: {"status": "open"} for g in ORDER}
-def save(pd, s): (pd / "gates.json").write_text(json.dumps(s, indent=1, ensure_ascii=False))
+    p = pd / "gates.json"; return json.loads(p.read_text(encoding="utf-8")) if p.exists() else {g: {"status": "open"} for g in ORDER}
+def save(pd, s): (pd / "gates.json").write_text(json.dumps(s, indent=1, ensure_ascii=False), encoding="utf-8")
 def story_hash(pd): return hashlib.sha1((pd / "story.json").read_bytes()).hexdigest()[:12]
 
 def reopen_if_changed(pd, s):
@@ -42,15 +42,15 @@ def still(comp, frame, out, props=None, scale=0.5):
     subprocess.run(cmd, cwd=CORE, check=True)
 
 def cmd_story(a):
-    pd = pathlib.Path(a.dir); S = json.loads((pd / "story.json").read_text())
+    pd = pathlib.Path(a.dir); S = json.loads((pd / "story.json").read_text(encoding="utf-8"))
     rows = ["| # | time | beat | what we see / hear | bridge to next | sound |", "|---|---|---|---|---|---|"]
     for i, b in enumerate(S["beats"], 1):
         rows.append(f"| {i} | {b['t']:.1f}s | {b.get('title', '')} | {b.get('what', '')} | {b.get('bridge', '')} | {b.get('sound', '')} |")
     head = [f"# {S.get('title', 'Story')}", "", f"**Idea:** {S.get('idea', '')}", f"**Device:** {S.get('device', '')}",
             f"**Format / style / length:** {S.get('format', '')} · {S.get('style', '')} · {S.get('length_s', '?')} s" + (f" · {S['bpm']} BPM" if S.get("bpm") else ""), ""]
-    (pd / "STORY.md").write_text("\n".join(head + rows) + "\n\nApprove / change beats / different angle?\n")
+    (pd / "STORY.md").write_text("\n".join(head + rows) + "\n\nApprove / change beats / different angle?\n", encoding="utf-8")
     s = state(pd); s["story"] = {"status": "shown", "hash": story_hash(pd), "at": datetime.datetime.now().isoformat(timespec="seconds")}; save(pd, s)
-    print((pd / "STORY.md").read_text())
+    print((pd / "STORY.md").read_text(encoding="utf-8"))
 
 def sheet(paths, labels, out, cols, title=None):
     ims = [Image.open(p).convert("RGB") for p in paths]; w, h = ims[0].size; pad = 12; top = 60 if title else 0
@@ -74,7 +74,7 @@ def cmd_look(a):
 def cmd_board(a):
     pd = pathlib.Path(a.dir); s = reopen_if_changed(pd, state(pd))
     if s["look"]["status"] not in ("approved", "waived"): print("note: the look gate is not approved yet (drawing the board anyway)")
-    S = json.loads((pd / "story.json").read_text()); fps = 30; outs, labs = [], []
+    S = json.loads((pd / "story.json").read_text(encoding="utf-8")); fps = 30; outs, labs = [], []
     ends = [b["t"] for b in S["beats"][1:]] + [S.get("length_s", S["beats"][-1]["t"] + 4)]
     for i, (b, e) in enumerate(zip(S["beats"], ends), 1):
         t = b.get("key", b["t"] + 0.6 * (e - b["t"]))           # 60 % into the beat: after its action has happened

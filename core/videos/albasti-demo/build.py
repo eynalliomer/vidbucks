@@ -2,7 +2,7 @@
    python videos/albasti-demo/build.py   (needs videos/albasti-demo/timing.json from make_narration.py)"""
 import json, pathlib
 V = pathlib.Path(__file__).parent
-T = json.loads((V / "timing.json").read_text())
+T = json.loads((V / "timing.json").read_text(encoding="utf-8"))
 P = [(p["start"], p["end"]) for p in T["paras"]]
 words = T.get("words", [])
 LEAD, TAIL = 0.3, 1.1                               # picture before the first word, hold after the last
@@ -35,7 +35,7 @@ kirk = word_at(["kırk", "40"], P[3][0]); hum = word_at(["lohusa", "humm"], P[6]
 if kirk: shots[3]["keywordAt"] = round(o(kirk) - shots[3]["at"], 2)
 if hum: shots[8]["keywordAt"] = round(o(hum) - shots[8]["at"] - 0.3, 2)
 props = {"cfg": {"duration": dur, "shots": shots, "audio": "videos/albasti-demo/mix.m4a", "trans": 0.3}}
-(V / "props.json").write_text(json.dumps(props, ensure_ascii=False, indent=1))
+(V / "props.json").write_text(json.dumps(props, ensure_ascii=False, indent=1), encoding="utf-8")
 # sound: one hit per meaningful change (real CC0 samples via sfx_synth.py)
 kapi = word_at("kapı", P[3][0]) or P[3][0] + 1.2
 cues = [{"kind": "swell", "t": 0.0, "gain": 0.25, "dur": 2.5}]
@@ -44,5 +44,5 @@ cues += [{"kind": "thud", "sample": "kit-foley-wood-touch", "t": round(o(kapi) +
 cues += [{"kind": "reverse", "t": round(shots[4]["at"] - 0.9, 2), "gain": 0.35, "dur": 0.9}, {"kind": "braam", "t": shots[4]["at"], "gain": 0.6}]
 cues += [{"kind": "whoosh", "t": round(shots[5]["at"] - 0.25, 2), "gain": 0.15, "dur": 0.6}, {"kind": "splash", "t": round(o(suya) + 0.05, 2), "gain": 0.25}]
 cues += [{"kind": "heartbeat", "t": round(shots[8]["at"] + 0.3, 2), "gain": 0.3}]
-(V / "cues.json").write_text(json.dumps(cues, indent=1))
+(V / "cues.json").write_text(json.dumps(cues, indent=1), encoding="utf-8")
 print(f"{len(shots)} shots, {dur}s; cues {len(cues)}; lead {LEAD}s")

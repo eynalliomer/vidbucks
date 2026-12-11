@@ -57,11 +57,11 @@ for r in rows:
     if not p["hook"] or not p["product"]: print(f"  [{vid}] skipped: hook and product are required"); continue
     for asp in a.aspects.split(","):
         W, H = SIZES[asp.strip()]; tag = f"{vid}_{asp.replace(':', 'x')}"
-        pj = out / f"{tag}.props.json"; pj.write_text(json.dumps({**p, "size": [W, H]}, ensure_ascii=False, indent=1))
+        pj = out / f"{tag}.props.json"; pj.write_text(json.dumps({**p, "size": [W, H]}, ensure_ascii=False, indent=1), encoding="utf-8")
         if a.dry_run: print(f"  {tag}: props written"); continue
         silent, cj, sfx, bed, mix, final = out / f"{tag}.silent.mp4", out / f"{tag}.cues.json", out / f"{tag}.sfx.wav", out / f"{tag}.bed.wav", out / f"{tag}.mix.m4a", out / f"{tag}.mp4"
         sh(["npx", "remotion", "render", "src/index.ts", "AdSpot", str(silent), f"--props={pj}", "--codec", "h264", "--crf", "18", "--concurrency=4", "--log", "error"])
-        cj.write_text(json.dumps(cues(p)))
+        cj.write_text(json.dumps(cues(p)), encoding="utf-8")
         sh([PY, "tools/sfx_synth.py", "--cues", str(cj), "--duration", "15", "--out", str(sfx)])
         sh([PY, "tools/make_pulse_track.py", "--bpm", "120", "--dur", "15", "--mood", "bright", "--out", str(bed)])
         sh(["ffmpeg", "-v", "error", "-y", "-i", str(bed), "-i", str(sfx), "-filter_complex", "[0:a]volume=0.45[m];[m][1:a]amix=inputs=2:normalize=0,loudnorm=I=-14:TP=-1.5:LRA=7,volume=1.5dB,alimiter=limit=0.84:level=false", "-ar", "48000", "-c:a", "aac", "-b:a", "160k", str(mix)])

@@ -77,7 +77,7 @@ def sheet(video, s, e, out):
     im.save(out, quality=85)
 
 def build(ref, video):
-    fp = json.load(open(os.path.join(ref, "fingerprint.json")))
+    fp = json.load(open(os.path.join(ref, "fingerprint.json"), encoding="utf-8"))
     shots = fp["shots"]; words = fp.get("words", [])
     kinds = {round(t["t"], 2): t["kind"] for t in fp.get("transition_list", [])}
     rd = os.path.join(ref, "review"); os.makedirs(os.path.join(rd, "shots"), exist_ok=True)
@@ -94,15 +94,15 @@ def build(ref, video):
         tasks.append({"id": sid, "start": s["start"], "end": s["end"], "dur": s["dur"], "sheet": img, "cut_in": cut_in, "measured": {"camera": cam, "brightness": s.get("brightness"), "motion": s.get("motion"), "palette": s.get("palette")}, "words": said,
                       "priority": "high" if s["dur"] >= 4 or k <= 3 else "normal"})
         answers.append({"id": sid, "shot_type": "", "size": "", "camera": "", "method": "", "subject": "", "action": "", "place": "", "light": "", "on_screen_text": "", "prompt": "", "confidence": None, "evidence": ""})
-    json.dump({"video": os.path.abspath(video), "how_to": __doc__.split("How the agent fills")[1].split("`check`")[0].strip(), "tasks": tasks}, open(os.path.join(rd, "tasks.json"), "w"), indent=1, ensure_ascii=False)
+    json.dump({"video": os.path.abspath(video), "how_to": __doc__.split("How the agent fills")[1].split("`check`")[0].strip(), "tasks": tasks}, open(os.path.join(rd, "tasks.json"), "w", encoding="utf-8"), indent=1, ensure_ascii=False)
     ap = os.path.join(rd, "answers.json")
-    if not os.path.exists(ap): json.dump(answers, open(ap, "w"), indent=1, ensure_ascii=False)
+    if not os.path.exists(ap): json.dump(answers, open(ap, "w", encoding="utf-8"), indent=1, ensure_ascii=False)
     hi = sum(1 for t in tasks if t["priority"] == "high")
     print(f"REVIEW {len(tasks)} shots ({hi} high priority) -> {rd}/tasks.json; look at review/shots/*.jpg and fill review/answers.json, then: shot_review.py check {ref}")
 
 def load(ref):
     rd = os.path.join(ref, "review")
-    return json.load(open(os.path.join(rd, "tasks.json"))), json.load(open(os.path.join(rd, "answers.json"))), rd
+    return json.load(open(os.path.join(rd, "tasks.json"), encoding="utf-8")), json.load(open(os.path.join(rd, "answers.json"), encoding="utf-8")), rd
 
 def check(ref, quiet=False):
     T, A, rd = load(ref)
@@ -167,7 +167,7 @@ def apply(ref):
            "takes": len(takes), "take_len_median_s": round(float(np.median([x["dur"] for x in takes])), 2) if takes else None, "camera_judged_by_eye": len(judged),
            "adjacent_repeats": rep, "hook": {"type": hook["type"], "size": hook["size"], "dur": round(hook["dur"], 2), "action": hook["action"]} if hook else None,
            "burned_text_shots": [a["id"] for _, a in rows if a.get("on_screen_text")], "warnings": warns}
-    fpp = os.path.join(ref, "fingerprint.json"); fp = json.load(open(fpp)); fp["review"] = res; json.dump(fp, open(fpp, "w"), indent=1, ensure_ascii=False)
+    fpp = os.path.join(ref, "fingerprint.json"); fp = json.load(open(fpp, encoding="utf-8")); fp["review"] = res; json.dump(fp, open(fpp, "w", encoding="utf-8"), indent=1, ensure_ascii=False)
     L = [f"# Verified shot review - {os.path.basename(T['video'])}", "", f"Coverage {cov:.0%} of the runtime; {res['takes']} takes (median {res['take_len_median_s']} s) from {len(rows)} edit-shots; camera agreement (measured vs judged by eye, {res['camera_judged_by_eye']} shots) {res['camera_agreement']}", "",
          "## Screen time", "- by type: " + ", ".join(f"{k} {v:.0%}" for k, v in res["screen_time_by_type"].items()),
          "- by size: " + ", ".join(f"{k} {v:.0%}" for k, v in res["screen_time_by_size"].items()), "- method: " + ", ".join(f"{k} {v:.0%}" for k, v in res["method_mix"].items()),

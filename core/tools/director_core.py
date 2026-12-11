@@ -92,7 +92,7 @@ def places():
                    "königsberg", "alaska", "pasifik", "yeni", "zelanda", "prusya", "rus", "galata"}
         for fn, key in (("countries50.geojson", "NAME"), ("places50.geojson", "NAME"), ("marine50.geojson", "name")):
             try:
-                g = json.loads((ROOT / "data" / "naturalearth" / fn).read_text())
+                g = json.loads((ROOT / "data" / "naturalearth" / fn).read_text(encoding="utf-8"))
                 _PLACES |= {fold(f["properties"].get(key) or "") for f in g["features"] if f["properties"].get(key)}
             except Exception:
                 pass
@@ -171,7 +171,7 @@ class Model:
         global _REG
         self.p = {**DEFAULT, **(params or {})}
         self.lib = library if library is not None else []
-        if registry is None and _REG is None: _REG = json.loads((ROOT / "styles" / "registry.json").read_text())
+        if registry is None and _REG is None: _REG = json.loads((ROOT / "styles" / "registry.json").read_text(encoding="utf-8"))
         reg = registry or _REG
         self.cands = [s for s in reg if s.get("renderer") in self.p["renderers"] and s["readiness"] in ("native", "skin")]
 
@@ -278,4 +278,4 @@ class Model:
 
 def load_params():
     p = ROOT / "styles" / "director_params.json"
-    return json.loads(p.read_text()) if p.exists() else {}
+    return json.loads(p.read_text(encoding="utf-8")) if p.exists() else {}

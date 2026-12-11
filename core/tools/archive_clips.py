@@ -128,9 +128,9 @@ def cmd_cut(a):
     rec = {"file": a.out, "title": md.get("title"), "year": md.get("year"), "creator": md.get("creator") or md.get("sponsor") or "unknown",
            "license": lic, "user_ok": bool(risk), "source": "Internet Archive / " + ",".join(coll), "page": page, "in": a.at, "dur": a.dur}
     cp = a.credits or os.path.join(os.path.dirname(a.out), "credits.json")
-    data = json.load(open(cp)) if os.path.exists(cp) else []
+    data = json.load(open(cp, encoding="utf-8")) if os.path.exists(cp) else []
     data = [d for d in data if d.get("file") != a.out] + [rec]
-    json.dump(data, open(cp, "w"), indent=1, ensure_ascii=False)
+    json.dump(data, open(cp, "w", encoding="utf-8"), indent=1, ensure_ascii=False)
     print(f"{a.out}  <- {md.get('title')} ({md.get('year')}) {a.at:.1f}+{a.dur:.1f}s  [{lic}]")
 
 

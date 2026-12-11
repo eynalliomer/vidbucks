@@ -24,19 +24,19 @@ ap.add_argument("--extra", action="store_true", help="add as a second/third pict
 ap.add_argument("--label", default=None)
 ap.add_argument("--from-line", type=int, default=None, help="take the candidate from another line's sheet (same subject found there)")
 a = ap.parse_args()
-VP = pathlib.Path(a.visuals); V = json.loads(VP.read_text()); base = VP.parent
+VP = pathlib.Path(a.visuals); V = json.loads(VP.read_text(encoding="utf-8")); base = VP.parent
 cand_root = base / "media" / "cands"
 env = dict(os.environ)
 envf = ROOT / ".env"
 if envf.exists():
-    for ln in envf.read_text().splitlines():
+    for ln in envf.read_text(encoding="utf-8").splitlines():
         if "=" in ln and not ln.strip().startswith("#"): k, v = ln.split("=", 1); env.setdefault(k.strip(), v.strip())
 sources = ["wikimedia", "openverse"] + [s for s, k in (("pexels", "PEXELS_API_KEY"), ("pixabay", "PIXABAY_API_KEY")) if env.get(k)]
 rows = {r["line"]: r for r in V["lines"]}
 
 
 def save():
-    VP.write_text(json.dumps(V, ensure_ascii=False, indent=1))
+    VP.write_text(json.dumps(V, ensure_ascii=False, indent=1), encoding="utf-8")
 
 
 if a.cmd == "hunt":
@@ -50,7 +50,7 @@ if a.cmd == "hunt":
             for src in sources:
                 subprocess.run(["node", str(ROOT / "tools" / "fetch-stock.mjs"), "--q", q, "--type", m.get("type", "image"), "--n", str(m.get("n", a.n)),
                                 "--source", src, "--out", str(d)], env=env, capture_output=True, text=True, timeout=240)
-        cred = json.loads((d / "credits.json").read_text()) if (d / "credits.json").exists() else []
+        cred = json.loads((d / "credits.json").read_text(encoding="utf-8")) if (d / "credits.json").exists() else []
         seen, keep = set(), []
         for c in cred:
             f = d / c["file"]
@@ -60,7 +60,7 @@ if a.cmd == "hunt":
             except Exception: continue
             if h in seen or w < m.get("min_width", a.min_width): continue
             seen.add(h); c["w"], c["h"] = w, hh; keep.append(c)
-        (d / "candidates.json").write_text(json.dumps(keep, ensure_ascii=False, indent=1))
+        (d / "candidates.json").write_text(json.dumps(keep, ensure_ascii=False, indent=1), encoding="utf-8")
         if not keep:
             print(f"L{r['line']:02d}: no usable candidate for {m['queries']} -> refine the queries or mark fallback: procedural"); continue
         tw, th, cols = 420, 280, 4; rows_n = (len(keep) + cols - 1) // cols
@@ -75,7 +75,7 @@ if a.cmd == "hunt":
         print(f"L{r['line']:02d}: {len(keep)} candidates -> {d / 'sheet.jpg'}")
 elif a.cmd == "pick":
     from PIL import Image
-    r = rows[a.line]; d = cand_root / f"L{(a.from_line or a.line):02d}"; keep = json.loads((d / "candidates.json").read_text()); c = keep[a.index]
+    r = rows[a.line]; d = cand_root / f"L{(a.from_line or a.line):02d}"; keep = json.loads((d / "candidates.json").read_text(encoding="utf-8")); c = keep[a.index]
     pub = ROOT / "public" / V["public_dir"]; pub.mkdir(parents=True, exist_ok=True)
     n_extra = len(r.get("extra", [])) if a.extra else 0
     src = d / c["file"]; dst = pub / (f"L{a.line:02d}x{n_extra + 1}.jpg" if a.extra else f"L{a.line:02d}.jpg")
@@ -90,9 +90,9 @@ elif a.cmd == "pick":
     if a.extra: r.setdefault("extra", []).append(info)
     else: r["picked"] = info
     save()
-    cr = base / "media" / "credits.json"; allc = json.loads(cr.read_text()) if cr.exists() else []
+    cr = base / "media" / "credits.json"; allc = json.loads(cr.read_text(encoding="utf-8")) if cr.exists() else []
     allc = [x for x in allc if x.get("src") != info["src"]] + [{"line": a.line, **info}]
-    cr.write_text(json.dumps(allc, ensure_ascii=False, indent=1))
+    cr.write_text(json.dumps(allc, ensure_ascii=False, indent=1), encoding="utf-8")
     print(f"L{a.line:02d}{' extra' if a.extra else ''} <- #{a.index} {c['title'][:50]} ({c['license']}) -> {dst}")
 else:
     for r in V["lines"]:

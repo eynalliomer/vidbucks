@@ -19,7 +19,7 @@ ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDe
 ap.add_argument("--timing", required=True); ap.add_argument("--audio", required=True); ap.add_argument("--video")
 ap.add_argument("--lead", type=float, help="seconds the narration is delayed on the video timeline (default: timing.json lead)")
 a = ap.parse_args()
-T = json.loads(pathlib.Path(a.timing).read_text()); lead = a.lead if a.lead is not None else float(T.get("lead", 0.0))
+T = json.loads(pathlib.Path(a.timing).read_text(encoding="utf-8")); lead = a.lead if a.lead is not None else float(T.get("lead", 0.0))
 rows = []
 def add(sev, check, msg): rows.append((sev, check, msg))
 

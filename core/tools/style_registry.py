@@ -82,7 +82,7 @@ out = []
 for d in sorted(LEMO.iterdir()):
     j = d / "style.json"
     if not j.exists() or d.name.startswith("_"): continue
-    s = json.loads(j.read_text()); slug = d.name; cat = s.get("category_en", "")
+    s = json.loads(j.read_text(encoding="utf-8")); slug = d.name; cat = s.get("category_en", "")
     base = 0.35 if slug in EXTRA else 1.0          # a style with its own profile keeps only a trace of its category
     suits = {k: v * base for k, v in CAT.get(cat, {}).items()}
     for k, v in EXTRA.get(slug, {}).items(): suits[k] = max(suits.get(k, 0), v)
@@ -122,6 +122,6 @@ for mid, name, suits, dark in [("crosshatch-ink", "Crosshatch Ink (boiling line,
                 "source": "vidbucks", "renderer": "media", "preset": {"medium": MEDIUM_OF[mid]},
                 "readiness": "native"})
 dst = ROOT / "styles" / "registry.json"; dst.parent.mkdir(exist_ok=True)
-dst.write_text(json.dumps(out, ensure_ascii=False, indent=1))
+dst.write_text(json.dumps(out, ensure_ascii=False, indent=1), encoding="utf-8")
 from collections import Counter
 print(f"{len(out)} styles -> {dst}", dict(Counter(e["readiness"] for e in out)))

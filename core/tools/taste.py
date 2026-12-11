@@ -97,10 +97,10 @@ def main():
             how = "measured" if r.get("check", "look") in MEASURED else "looked at"
             print(f"{r.get('id'):28} {how:9} {r.get('check', 'look'):14} {r['text']}")
         return
-    f = pathlib.Path(a.file); d = json.loads(f.read_text()) if f.exists() else {"rules": []}
+    f = pathlib.Path(a.file); d = json.loads(f.read_text(encoding="utf-8")) if f.exists() else {"rules": []}
     d["rules"] = [r for r in d["rules"] if r.get("id") != a.id] + [{"id": a.id, "text": a.text, "check": a.check, "values": json.loads(a.values),
                   "severity": a.severity, "since": datetime.date.today().isoformat(), "from": a.src}]
-    f.write_text(json.dumps(d, indent=1, ensure_ascii=False) + "\n"); print(f"{a.id}: saved in {f}")
+    f.write_text(json.dumps(d, indent=1, ensure_ascii=False) + "\n", encoding="utf-8"); print(f"{a.id}: saved in {f}")
 
 
 if __name__ == "__main__":

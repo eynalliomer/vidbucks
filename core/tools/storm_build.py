@@ -21,7 +21,7 @@ ap.add_argument("plan"); ap.add_argument("--timing"); ap.add_argument("--out", r
 ap.add_argument("--audio", help="narration or mix inside public/, written into props as cfg.audio")
 ap.add_argument("--size", help="WxH, e.g. 1080x1920")
 a = ap.parse_args()
-plan = json.loads(pathlib.Path(a.plan).read_text())
+plan = json.loads(pathlib.Path(a.plan).read_text(encoding="utf-8"))
 shots = plan["shots"]
 
 fit_shots(shots, a.timing)
@@ -31,7 +31,7 @@ cfg["shots"] = shots
 if a.audio: cfg["audio"] = a.audio
 props = {"cfg": cfg}
 if a.size: w, h = a.size.lower().split("x"); props["size"] = [int(w), int(h)]
-pathlib.Path(a.out).write_text(json.dumps(props, indent=1, ensure_ascii=False))
+pathlib.Path(a.out).write_text(json.dumps(props, indent=1, ensure_ascii=False), encoding="utf-8")
 length = sum(s["dur"] for s in shots)
 print(f"{len(shots)} shots, {length:.2f}s -> {a.out}")
 
@@ -80,6 +80,6 @@ if a.cues:
         elif k == "number": c("ticks", T, 0.3, 1.1); c("impact", T + 1.1, 0.45)
         T += d
     cues = sorted([x for x in cues if x["t"] >= 0], key=lambda x: x["t"])
-    pathlib.Path(a.cues).write_text(json.dumps(cues, indent=0))
+    pathlib.Path(a.cues).write_text(json.dumps(cues, indent=0), encoding="utf-8")
     from collections import Counter
     print(f"{len(cues)} cues -> {a.cues}", dict(Counter(x['kind'] for x in cues)))

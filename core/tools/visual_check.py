@@ -14,7 +14,7 @@ WARN when: the same picture is used on more than two lines · every act uses the
 import argparse, collections, json, pathlib, re, sys
 
 ap = argparse.ArgumentParser(); ap.add_argument("visuals"); ap.add_argument("--timing"); a = ap.parse_args()
-V = json.loads(pathlib.Path(a.visuals).read_text())
+V = json.loads(pathlib.Path(a.visuals).read_text(encoding="utf-8"))
 F, Wn = [], []
 GENERIC = {"text", "title", "card", "image", "photo", "picture", "background", "graphic", "visual", "slide", "words", "metin", "başlık", "kart", "görsel", "fotoğraf", "arka", "plan", "yazı"}
 NEEDS_PIC = {"photo", "detail", "split", "compare", "document", "stamp", "collage"}

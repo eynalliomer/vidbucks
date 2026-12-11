@@ -4,7 +4,7 @@
 import json, pathlib, re, sys, numpy as np, soundfile as sf
 from kokoro import KPipeline
 from faster_whisper import WhisperModel
-D = pathlib.Path(__file__).parent; lines = [p.strip() for p in re.split(r"\n\s*\n", (D / "script.txt").read_text()) if p.strip()]
+D = pathlib.Path(__file__).parent; lines = [p.strip() for p in re.split(r"\n\s*\n", (D / "script.txt").read_text(encoding="utf-8")) if p.strip()]
 pipe = KPipeline(lang_code="a"); sr = 24000; out = []; LEAD = 0.3; GAP = {}
 wm = WhisperModel("small", device="cpu", compute_type="int8"); pos = 0.0; tl = []
 for i, l in enumerate(lines):
@@ -16,5 +16,5 @@ for i, l in enumerate(lines):
     gap = GAP.get(i, 0.32) if i < len(lines) - 1 else 0
     out += [au, np.zeros(int(sr * gap), dtype=np.float32)]; pos += dur + gap
 sf.write(D / "narration.wav", np.concatenate(out), sr)
-json.dump({"duration": round(LEAD + pos + 1.0, 3), "lead": LEAD, "lang": "en", "lines": tl}, open(D / "timing.json", "w"), indent=1)
+json.dump({"duration": round(LEAD + pos + 1.0, 3), "lead": LEAD, "lang": "en", "lines": tl}, open(D / "timing.json", "w", encoding="utf-8"), indent=1)
 print("seconds", round(pos, 1)); [print(x["id"], x["start"], x["end"], len(x["words"]), len(x["text"].split())) for x in tl]

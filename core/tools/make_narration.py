@@ -333,5 +333,5 @@ for sp in spans:
         fx_full[a0:a1] = 0; seg = y[: len(fx_full) - a0]; fx_full[a0:a0 + len(seg)] += seg
 if fx_full is not full and any(sp.get("voice") for sp in spans):
     sf.write(os.path.join(PUB, "narration_clean.wav"), full, SR); sf.write(wav, fx_full, SR)
-json.dump({"duration": round(len(full) / SR, 3), "paras": spans, "sentences": sents, "words": words}, open(os.path.join(VID, "timing.json"), "w"), indent=1)
+json.dump({"duration": round(len(full) / SR, 3), "paras": spans, "sentences": sents, "words": words}, open(os.path.join(VID, "timing.json"), "w", encoding="utf-8"), indent=1)
 print(f"DONE {len(full) / SR:.1f}s, {len(words)} words, {len(sents)} sentences -> {os.path.join(VID, 'timing.json')}")

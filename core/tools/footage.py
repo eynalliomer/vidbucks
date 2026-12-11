@@ -24,7 +24,9 @@ than a camera operator would, so the vertical cut keeps the speaker in frame wit
 Layout (all outputs in <videos_dir>/edit/, sources untouched):
   transcripts/<name>.json   word times (faster-whisper, verbatim, cached by size+mtime)
   takes_packed.md           phrase lines "[start-end] text" per source; phrases break on silence >= 0.5 s
-  edl.json                  {"sources": {"id": "path"}, "segments": [{"src", "start", "end", "beat"?, "why"?, "zoom"?}], "pad": [0.05, 0.08], "fade": 0.03, "jump_zoom": 1.1}
+  edl.json                  {"sources": {"id": "path"}, "segments": [{"src", "start", "end", "beat"?, "why"?, "zoom"?, "grade"?}], "pad": [0.05, 0.08], "fade": 0.03, "jump_zoom": 1.1, "grade"?: "auto"}
+                            grade "auto" = a gentle per-segment correction (+-8 %, no colour shift); any other string is an ffmpeg filter
+Phone footage: rotated clips are sized by their displayed shape and HLG/PQ (HDR) sources are tonemapped to Rec.709.
   cut.mp4 + cut.json        the render and its output-timeline words (captions and overlays read cut.json)
 Rules the render enforces: every edge snaps to a word boundary (never inside a word), padded 30-200 ms but never
 into a neighbouring word; 30 ms audio fades at every join; ONE encode for the whole cut (per-segment encodes drift
@@ -35,13 +37,45 @@ VIDEO_EXT = {".mp4", ".mov", ".mkv", ".m4v", ".webm", ".avi"}
 FILLERS = {"um", "uh", "erm", "uhm", "hmm", "mm", "ah", "eh", "ee", "ıı", "şey", "yani"}
 
 def sh(cmd, **k): return subprocess.run(cmd, check=True, capture_output=True, text=True, **k)
+HDR_TRANSFERS = {"smpte2084", "arib-std-b67"}       # PQ (HDR10) and HLG (iPhone default)
 def probe(p):
-    j = json.loads(sh(["ffprobe", "-v", "error", "-show_entries", "format=duration:stream=codec_type,width,height,r_frame_rate", "-of", "json", str(p)]).stdout)
+    """duration, DISPLAYED size (a phone clip stored landscape with a 90/270 rotation reads as portrait, the way ffmpeg
+    autorotates it in every filter), fps, and whether the transfer is HDR (needs tonemapping to SDR)"""
+    j = json.loads(sh(["ffprobe", "-v", "error", "-show_entries", "format=duration:stream=codec_type,width,height,r_frame_rate,color_transfer:stream_tags=rotate:stream_side_data=rotation", "-of", "json", str(p)]).stdout)
     v = next((s for s in j["streams"] if s.get("codec_type") == "video"), {}); n, d = (v.get("r_frame_rate") or "30/1").split("/")
-    return {"duration": float(j["format"]["duration"]), "w": v.get("width"), "h": v.get("height"), "fps": float(n) / float(d)}
+    rot = next((sd.get("rotation") for sd in v.get("side_data_list") or [] if sd.get("rotation") is not None), None)
+    if rot is None: rot = (v.get("tags") or {}).get("rotate", 0)
+    w, h = v.get("width"), v.get("height")
+    try: quarter = int(round(float(rot))) % 180 == 90
+    except (TypeError, ValueError): quarter = False
+    if quarter and w and h: w, h = h, w
+    return {"duration": float(j["format"]["duration"]), "w": w, "h": h, "fps": float(n) / float(d), "rotation": rot, "hdr": v.get("color_transfer") in HDR_TRANSFERS}
+
+# HDR -> SDR: an HLG/PQ source only converted to 8-bit keeps its HDR look in an SDR file (washed out or blown out once a
+# player or upload re-encodes it). Tonemap to Rec.709 first. Chain from browser-use/video-use (MIT), render.py.
+TONEMAP = "zscale=t=linear:npl=100,format=gbrpf32le,zscale=p=bt709,tonemap=tonemap=hable:desat=0,zscale=t=bt709:m=bt709:r=tv,format=yuv420p"
+def has_filter(name):
+    try: return f" {name} " in sh(["ffmpeg", "-hide_banner", "-filters"]).stdout
+    except (subprocess.CalledProcessError, FileNotFoundError): return False
+
+def auto_grade(src, s, e):
+    """a gentle per-segment correction (never a look): lift a dark clip, add a little contrast to a flat one, ease
+    saturation toward neutral. Every value is clamped to about +-8 %, no colour shift. Rules after browser-use/video-use
+    grade.py (MIT), measured here with numpy on a few frames. Returns an eq= filter or ''."""
+    import numpy as np
+    d = max(0.4, e - s); fr = gray_frames(src, max(0.5, 5 / d), 160, start=s, dur=d).astype(np.float32) / 255
+    if not len(fr): return ""
+    y = fr @ np.array([0.2126, 0.7152, 0.0722], np.float32)
+    y_mean = float(y.mean()); y_range = float(np.percentile(y, 98) - np.percentile(y, 2)); sat = float((fr.max(-1) - fr.min(-1)).mean())
+    contrast = 1.08 - 0.05 * min(1, max(0, (y_range - 0.50) / 0.15)) if y_range < 0.65 else 1.03
+    gamma = 1.10 - 0.08 * min(1, max(0, (y_mean - 0.30) / 0.12)) if y_mean < 0.42 else (0.97 if y_mean > 0.60 else 1.0)
+    satk = 1.04 if sat < 0.18 else (0.96 if sat > 0.38 else 0.98)
+    contrast, gamma, satk = min(1.08, max(0.94, contrast)), min(1.10, max(0.94, gamma)), min(1.06, max(0.94, satk))
+    parts = [f"{k}={v:.3f}" for k, v in (("contrast", contrast), ("gamma", gamma), ("saturation", satk)) if abs(v - 1) > 0.005]
+    return "eq=" + ":".join(parts) if parts else ""
 def sources(vd): return sorted(p for p in vd.iterdir() if p.suffix.lower() in VIDEO_EXT and p.is_file())
 def edit_dir(vd): d = vd / "edit"; d.mkdir(exist_ok=True); return d
-def load_tr(vd, name): return json.loads((edit_dir(vd) / "transcripts" / f"{name}.json").read_text())
+def load_tr(vd, name): return json.loads((edit_dir(vd) / "transcripts" / f"{name}.json").read_text(encoding="utf-8"))
 def norm(w): return re.sub(r"[^\w]", "", w.lower())
 
 # ------------------------------------------------------------------ transcribe
@@ -50,7 +84,7 @@ def cmd_transcribe(a):
     for src in sources(vd):
         out = td / f"{src.stem}.json"; st = src.stat()
         if out.exists():
-            old = json.loads(out.read_text())
+            old = json.loads(out.read_text(encoding="utf-8"))
             if old.get("size") == st.st_size and old.get("mtime") == int(st.st_mtime): print("cached", src.name); continue
         wav = td / f"{src.stem}.16k.wav"
         sh(["ffmpeg", "-v", "error", "-y", "-i", str(src), "-vn", "-ac", "1", "-ar", "16000", str(wav)])
@@ -61,7 +95,7 @@ def cmd_transcribe(a):
                                       initial_prompt="Umm, uh, let me think, like, hmm. Okay, so, uh.")   # keeps fillers verbatim
         words = [{"w": w.word.strip(), "s": round(w.start, 3), "e": round(w.end, 3), "p": round(w.probability, 3)} for s in segs for w in s.words if w.word.strip()]
         wav.unlink(missing_ok=True)
-        out.write_text(json.dumps({"source": src.name, "size": st.st_size, "mtime": int(st.st_mtime), "lang": info.language, **probe(src), "words": words}, ensure_ascii=False))
+        out.write_text(json.dumps({"source": src.name, "size": st.st_size, "mtime": int(st.st_mtime), "lang": info.language, **probe(src), "words": words}, ensure_ascii=False), encoding="utf-8")
         print(f"transcribed {src.name}: {len(words)} words")
 
 # ------------------------------------------------------------------ phrases + packed view
@@ -80,7 +114,7 @@ def cmd_pack(a):
         lines.append(f"## {src.stem}  (duration {T['duration']:.1f}s, {len(ph)} phrases, {len(T['words'])} words)")
         for p in ph: lines.append(f"  [{p[0]['s']:07.2f}-{p[-1]['e']:07.2f}] " + " ".join(w["w"] for w in p))
         lines.append("")
-    (edit_dir(vd) / "takes_packed.md").write_text("\n".join(lines)); print(edit_dir(vd) / "takes_packed.md")
+    (edit_dir(vd) / "takes_packed.md").write_text("\n".join(lines), encoding="utf-8"); print(edit_dir(vd) / "takes_packed.md")
 
 # ------------------------------------------------------------------ first-draft EDL: keep phrases, drop dead air (and optionally fillers/retakes)
 def cmd_tighten(a):
@@ -105,7 +139,7 @@ def cmd_tighten(a):
         else: merged.append(dict(s))
     edl = {"sources": srcs, "segments": merged, "pad": [0.05, 0.08], "fade": 0.03, "keep_gap": a.keep_gap, "jump_zoom": 1.1,
            "note": "first draft from silences; read takes_packed.md, reorder/drop segments by story beat, then render"}
-    out = edit_dir(vd) / "edl.json"; out.write_text(json.dumps(edl, indent=1, ensure_ascii=False))
+    out = edit_dir(vd) / "edl.json"; out.write_text(json.dumps(edl, indent=1, ensure_ascii=False), encoding="utf-8")
     total = sum(s["end"] - s["start"] for s in merged)
     print(f"{out}: {len(merged)} segments, ~{total:.1f}s kept")
 
@@ -301,7 +335,7 @@ def cmd_highlights(a):
     rows.sort(key=lambda r: -r["score"])
     lines = ["# Highlight candidates (best first)", "", "| score | src | time | text |", "|---|---|---|---|"]
     lines += [f"| {r['score']:.2f} | {r['src']} | {r['start']:.1f}-{r['end']:.1f} | {r['text'][:110]} |" for r in rows[:30]]
-    (ed / "highlights.md").write_text("\n".join(lines) + "\n")
+    (ed / "highlights.md").write_text("\n".join(lines) + "\n", encoding="utf-8")
     used = []
     for n in range(a.count):
         pick, total = [], 0.0
@@ -316,7 +350,7 @@ def cmd_highlights(a):
         srcs = {r["src"]: str(next(p for p in sources(vd) if p.stem == r["src"]).relative_to(vd)) for r in pick}
         edl = {"sources": srcs, "segments": [{"src": r["src"], "start": r["start"], "end": r["end"], "why": f"score {r['score']}", "quote": r["text"][:80]} for r in pick],
                "pad": [0.05, 0.08], "fade": 0.03, "aspect": a.aspect, "jump_zoom": 1.0, "note": "auto highlights; reorder for a hook first, check every pick reads on its own"}
-        out = ed / ("edl_short.json" if n == 0 else f"edl_short{n + 1}.json"); out.write_text(json.dumps(edl, indent=1, ensure_ascii=False))
+        out = ed / ("edl_short.json" if n == 0 else f"edl_short{n + 1}.json"); out.write_text(json.dumps(edl, indent=1, ensure_ascii=False), encoding="utf-8")
         print(f"{out}: {len(pick)} moments, {total:.1f}s")
     print(ed / "highlights.md")
 
@@ -346,8 +380,8 @@ def phrase_chunks(text, lang):
     return [(w, text.find(w)) for w in sorted(words, key=len, reverse=True)[:3]]
 
 def cmd_broll(a):
-    vd = pathlib.Path(a.dir); ed = edit_dir(vd); cut = pathlib.Path(a.cut) if a.cut else ed / "cut.mp4"; meta = json.loads(cut.with_suffix(".json").read_text())
-    E = json.loads((ed / "edl.json").read_text()) if (ed / "edl.json").exists() else {}
+    vd = pathlib.Path(a.dir); ed = edit_dir(vd); cut = pathlib.Path(a.cut) if a.cut else ed / "cut.mp4"; meta = json.loads(cut.with_suffix(".json").read_text(encoding="utf-8"))
+    E = json.loads((ed / "edl.json").read_text(encoding="utf-8")) if (ed / "edl.json").exists() else {}
     words, dur = meta["words"], meta["duration"]; vertical = meta["size"][1] > meta["size"][0]
     mode = a.mode if a.mode != "auto" else ("split" if vertical else "full")
     gap = {"light": 20.0, "medium": 12.0, "heavy": 8.0}[a.density]; target = max(1, round(dur / gap))
@@ -380,11 +414,11 @@ def cmd_broll(a):
     slots.sort(key=lambda c: c["at"])
     for i, sl in enumerate(slots): sl["id"] = i + 1; sl["mode"] = mode
     name = re.sub(r"[^a-z0-9]+", "-", vd.name.lower()).strip("-") or "edit"
-    (ed / "broll.json").write_text(json.dumps({"mode": mode, "density": a.density, "era": a.era, "slots": slots}, indent=1, ensure_ascii=False))
+    (ed / "broll.json").write_text(json.dumps({"mode": mode, "density": a.density, "era": a.era, "slots": slots}, indent=1, ensure_ascii=False), encoding="utf-8")
     era = f" {a.era}" if a.era else ""
     vis = {"public_dir": f"edits/{name}/broll", "acts": [], "lines": [{"line": sl["id"], "shot": "photo", "idea": f"B-roll for '{sl['word']}': {sl['text']}",
            "media": {"queries": [sl["query"] + era, sl["query"], sl["word"] + era], "type": a.type, "n": 4, "need": True}} for sl in slots]}
-    (ed / "broll_visuals.json").write_text(json.dumps(vis, indent=1, ensure_ascii=False))
+    (ed / "broll_visuals.json").write_text(json.dumps(vis, indent=1, ensure_ascii=False), encoding="utf-8")
     print(f"{ed / 'broll.json'}: {len(slots)} slots ({a.density}, {mode}) over {dur:.0f}s")
     for sl in slots: print(f"  slot {sl['id']}: {sl['at']:6.2f}s +{sl['dur']:.1f}s  '{sl['query']}'  <- \"{sl['text'][:60]}\"")
     print(f"next: python tools/media_hunt.py hunt --visuals {ed / 'broll_visuals.json'}   (then pick per slot, then finish)")
@@ -392,7 +426,7 @@ def cmd_broll(a):
 def cmd_broll_pick(a):
     """use your own footage, an archive clip (tools/archive_clips.py) or any licensed file for a slot"""
     import shutil
-    vd = pathlib.Path(a.dir); ed = edit_dir(vd); vp = ed / "broll_visuals.json"; V = json.loads(vp.read_text())
+    vd = pathlib.Path(a.dir); ed = edit_dir(vd); vp = ed / "broll_visuals.json"; V = json.loads(vp.read_text(encoding="utf-8"))
     src = pathlib.Path(a.src); core = pathlib.Path(__file__).resolve().parents[1]; pub = core / "public" / V["public_dir"]; pub.mkdir(parents=True, exist_ok=True)
     dst = pub / f"S{a.slot:02d}{src.suffix.lower()}"; shutil.copy(src, dst)
     m = probe(dst) if src.suffix.lower() in VIDEO_EXT else None
@@ -402,7 +436,7 @@ def cmd_broll_pick(a):
     else: w, h = m["w"], m["h"]
     line = next(l for l in V["lines"] if l["line"] == a.slot)
     line["picked"] = {"src": f"{V['public_dir']}/{dst.name}", "aspect": round(w / h, 3), "in": a.at, "title": a.title or src.name, "license": a.license, "creator": a.creator}
-    line["media"]["need"] = False; vp.write_text(json.dumps(V, indent=1, ensure_ascii=False)); print(f"slot {a.slot} <- {dst.name} ({w}x{h}, in {a.at}s, {a.license})")
+    line["media"]["need"] = False; vp.write_text(json.dumps(V, indent=1, ensure_ascii=False), encoding="utf-8"); print(f"slot {a.slot} <- {dst.name} ({w}x{h}, in {a.at}s, {a.license})")
 
 def cmd_formats(a):
     """one edit, every shape: render + finish per aspect from the same EDL, then a side-by-side sheet at the same moments"""
@@ -415,7 +449,7 @@ def cmd_formats(a):
     from PIL import Image, ImageDraw
     times = [float(x) for x in a.times.split(",")] if a.times else None
     if not times:
-        d = json.loads((ed / f"cut_{a.aspects.split(',')[0].replace(':', 'x')}.json").read_text())["duration"]; times = [round(d * k / 5, 1) for k in range(1, 5)]
+        d = json.loads((ed / f"cut_{a.aspects.split(',')[0].replace(':', 'x')}.json").read_text(encoding="utf-8"))["duration"]; times = [round(d * k / 5, 1) for k in range(1, 5)]
     rows = []
     for t in times:
         tiles = []
@@ -444,12 +478,15 @@ def snap(seg, words, pad):
     return round(a, 3), round(b, 3), inside
 
 def cmd_render(a):
-    vd = pathlib.Path(a.dir); ed = edit_dir(vd); E = json.loads((pathlib.Path(a.edl) if a.edl else ed / "edl.json").read_text())
+    vd = pathlib.Path(a.dir); ed = edit_dir(vd); E = json.loads((pathlib.Path(a.edl) if a.edl else ed / "edl.json").read_text(encoding="utf-8"))
     pad, fade = E.get("pad", [0.05, 0.08]), E.get("fade", 0.03)
     ids = list(dict.fromkeys(s["src"] for s in E["segments"])); inputs = []
     for i in ids:
         p = pathlib.Path(E["sources"][i]); p = p if p.is_absolute() else (ed.parent / p); inputs += ["-i", str(p)]
     base = probe(pathlib.Path(inputs[1])); fps = E.get("fps") or round(base["fps"])
+    info = [probe(pathlib.Path(inputs[2 * n + 1])) for n in range(len(ids))]
+    can_tm = has_filter("zscale") and has_filter("tonemap")
+    if any(m["hdr"] for m in info) and not can_tm: print("WARN: HDR source but this ffmpeg has no zscale/tonemap (libzimg): colours will look washed out. Install a full ffmpeg build (Windows: winget install Gyan.FFmpeg).", file=sys.stderr)
     ASPECT_SIZE = {"9:16": [1080, 1920], "1:1": [1080, 1080], "4:5": [1080, 1350], "16:9": [1920, 1080]}
     asp = a.aspect or E.get("aspect"); W, H = (ASPECT_SIZE[asp] if a.aspect else None) or E.get("size") or (ASPECT_SIZE[asp] if asp else [base["w"], base["h"]])
     if asp and abs(base["w"] / base["h"] - W / H) < 0.02: asp = None          # same shape as the source: no reframe needed
@@ -467,11 +504,15 @@ def cmd_render(a):
         if asp:                                        # reframe: a virtual camera that follows the subject
             srcp = pathlib.Path(inputs[2 * n + 1]); cw, ch, keys = camera_track(srcp, s, e, asp, words)
             rf = f",crop={cw}:{ch}:x='{piecewise(keys)}':y=(ih-{ch})/2"; seg["_keys"] = keys
-        fc.append(f"[{n}:v]trim=start={s}:end={e},setpts=PTS-STARTPTS,fps={fps}{rf}{zf},scale={W}:{H}:force_original_aspect_ratio=decrease,pad={W}:{H}:(ow-iw)/2:(oh-ih)/2,setsar=1[v{k}]")
+        tm = TONEMAP + "," if info[n]["hdr"] and can_tm else ""
+        g = seg.get("grade", E.get("grade"))                       # "auto" | an ffmpeg filter string | absent
+        gf = auto_grade(pathlib.Path(inputs[2 * n + 1]), s, e) if g == "auto" else (g or "")
+        if gf: seg["_grade"] = gf; gf = "," + gf
+        fc.append(f"[{n}:v]trim=start={s}:end={e},setpts=PTS-STARTPTS,{tm}fps={fps}{rf}{zf}{gf},scale={W}:{H}:force_original_aspect_ratio=decrease,pad={W}:{H}:(ow-iw)/2:(oh-ih)/2,setsar=1[v{k}]")
         fc.append(f"[{n}:a]atrim=start={s}:end={e},asetpts=PTS-STARTPTS,aresample=48000,afade=t=in:st=0:d={fade},afade=t=out:st={max(0, d - fade):.3f}:d={fade}[a{k}]")
         cat.append(f"[v{k}][a{k}]")
         for w in inside: out_words.append({"w": w["w"], "s": round(w["s"] - s + t_out, 3), "e": round(w["e"] - s + t_out, 3), "seg": k})
-        plan.append({"seg": k, "src": seg["src"], "in": s, "out": e, "at": round(t_out, 3), "beat": seg.get("beat"), **({"camera": seg["_keys"]} if "_keys" in seg else {})}); t_out += d
+        plan.append({"seg": k, "src": seg["src"], "in": s, "out": e, "at": round(t_out, 3), "beat": seg.get("beat"), **({"camera": seg["_keys"]} if "_keys" in seg else {}), **({"grade": seg["_grade"]} if "_grade" in seg else {}), **({"tonemap": True} if info[n]["hdr"] and can_tm else {})}); t_out += d
     fc.append("".join(cat) + f"concat=n={len(cat)}:v=1:a=1[v][a0]")
     fc.append(f"[a0]loudnorm=I={a.lufs}:TP=-1.5:LRA=11[a]" if a.lufs else "[a0]anull[a]")
     out = pathlib.Path(a.out) if a.out else ed / ("preview.mp4" if a.preview else "cut.mp4")
@@ -480,12 +521,12 @@ def cmd_render(a):
            "-c:a", "aac", "-b:a", "192k", "-movflags", "+faststart", str(out)]
     sh(cmd)
     meta = {"video": out.name, "duration": round(t_out, 3), "fps": fps, "size": [W, H], "segments": plan, "words": out_words}
-    out.with_suffix(".json").write_text(json.dumps(meta, indent=1, ensure_ascii=False))
+    out.with_suffix(".json").write_text(json.dumps(meta, indent=1, ensure_ascii=False), encoding="utf-8")
     print(f"{out}  {t_out:.2f}s, {len(plan)} segments, {len(out_words)} words (output-timeline words in {out.with_suffix('.json').name})")
 
 # ------------------------------------------------------------------ verify: every word whole, duration, loudness, sheets
 def cmd_verify(a):
-    vd = pathlib.Path(a.dir); ed = edit_dir(vd); cut = pathlib.Path(a.cut) if a.cut else ed / "cut.mp4"; meta = json.loads(cut.with_suffix(".json").read_text())
+    vd = pathlib.Path(a.dir); ed = edit_dir(vd); cut = pathlib.Path(a.cut) if a.cut else ed / "cut.mp4"; meta = json.loads(cut.with_suffix(".json").read_text(encoding="utf-8"))
     from faster_whisper import WhisperModel
     wav = ed / "verify.16k.wav"; sh(["ffmpeg", "-v", "error", "-y", "-i", str(cut), "-vn", "-ac", "1", "-ar", "16000", str(wav)])
     segs, _ = WhisperModel(a.model, device="cpu", compute_type="int8").transcribe(str(wav), language=a.lang, word_timestamps=True, condition_on_previous_text=False)
@@ -521,8 +562,8 @@ def cmd_verify(a):
 # ------------------------------------------------------------------ finish: captions + overlays over the cut, sound muxed back
 def cmd_finish(a):
     import shutil
-    vd = pathlib.Path(a.dir); ed = edit_dir(vd); cut = pathlib.Path(a.cut) if a.cut else ed / "cut.mp4"; meta = json.loads(cut.with_suffix(".json").read_text())
-    E = json.loads((pathlib.Path(a.edl) if a.edl else ed / "edl.json").read_text()); core = pathlib.Path(__file__).resolve().parents[1]
+    vd = pathlib.Path(a.dir); ed = edit_dir(vd); cut = pathlib.Path(a.cut) if a.cut else ed / "cut.mp4"; meta = json.loads(cut.with_suffix(".json").read_text(encoding="utf-8"))
+    E = json.loads((pathlib.Path(a.edl) if a.edl else ed / "edl.json").read_text(encoding="utf-8")); core = pathlib.Path(__file__).resolve().parents[1]
     name = (re.sub(r"[^a-z0-9]+", "-", vd.name.lower()).strip("-") or "edit") + ("" if cut.stem == "cut" else "-" + cut.stem); pub = core / "public" / "edits" / name; pub.mkdir(parents=True, exist_ok=True)
     shutil.copy(cut, pub / "cut.mp4")
     def when(o):                       # overlay time: "at" seconds on the output, or "word": text of the first matching word (+ "nth")
@@ -539,7 +580,7 @@ def cmd_finish(a):
                 times.append(round(hit, 3) if hit is not None else None)
             o["itemTimes"] = [x if x is not None else o["at"] + 0.5 + i for i, x in enumerate(times)]
     if (ed / "broll.json").exists() and (ed / "broll_visuals.json").exists():
-        B = json.loads((ed / "broll.json").read_text()); BV = {l["line"]: l for l in json.loads((ed / "broll_visuals.json").read_text())["lines"]}
+        B = json.loads((ed / "broll.json").read_text(encoding="utf-8")); BV = {l["line"]: l for l in json.loads((ed / "broll_visuals.json").read_text(encoding="utf-8"))["lines"]}
         for sl in B["slots"]:
             pk = BV.get(sl["id"], {}).get("picked")
             if pk:
@@ -555,14 +596,14 @@ def cmd_finish(a):
                 ov.append({"kind": "broll", "at": sl["at"], "dur": sl["dur"], "mode": mode, "src": pk["src"], "aspect": pk.get("aspect", 1.5), "in": pk.get("in", 0), "fit": fit})
         lines = ["# B-roll credits", ""] + [f"- {l['picked'].get('title', '')} - {l['picked'].get('creator', '') or 'unknown'} - {l['picked'].get('license', '')} {l['picked'].get('page', '')}".rstrip()
                                           for l in BV.values() if l.get("picked")]
-        (ed / "CREDITS.md").write_text("\n".join(lines) + "\n")
+        (ed / "CREDITS.md").write_text("\n".join(lines) + "\n", encoding="utf-8")
     # music: analysed, big moments snapped onto its beats (<= 0.15 s; small ones <= 0.10 s), mixed ducked under the voice
     M = E.get("music")
     if M:
         sys.path.insert(0, str(pathlib.Path(__file__).parent)); import beatmap as BM
         mp = pathlib.Path(M["src"]); mp = mp if mp.is_absolute() else (core / mp if (core / mp).exists() else ed.parent / mp)
         y = BM.load(mp, M.get("start", 0), meta["duration"] + 1); B = BM.analyze(y, bpm_fixed=M.get("bpm"))
-        (ed / "beats.json").write_text(json.dumps(B))
+        (ed / "beats.json").write_text(json.dumps(B), encoding="utf-8")
         if M.get("snap", True):
             big = {"broll", "title", "card"}
             ev = [{"id": i, "t": o["at"], "size": "big" if o["kind"] in big and o.get("card") not in ("label", "lower", "list", "versus") else "small"} for i, o in enumerate(ov)]
@@ -570,7 +611,7 @@ def cmd_finish(a):
                 if e2["on"]: ov[e2["id"]]["at"] = e2["t"]; ov[e2["id"]]["snapped"] = e2["on"]
         print(f"music {mp.name}: {B['bpm']} BPM [{B['confidence'].split(' ')[0]}], {sum(1 for o in ov if o.get('snapped'))}/{len(ov)} overlays on the beat")
     props = {"video": f"edits/{name}/cut.mp4", "words": meta["words"], "duration": meta["duration"], "fps": meta["fps"], "size": meta["size"], "captions": a.captions, "overlays": ov}
-    pp = ed / "finish.props.json"; pp.write_text(json.dumps(props, ensure_ascii=False))
+    pp = ed / "finish.props.json"; pp.write_text(json.dumps(props, ensure_ascii=False), encoding="utf-8")
     silent = ed / "finish.silent.mp4"; out = pathlib.Path(a.out) if a.out else ed / ("final.mp4" if cut.stem == "cut" else f"{cut.stem}_final.mp4")
     subprocess.run(["npx", "remotion", "render", "src/index.ts", "FootageEdit", str(silent.resolve()), f"--props={pp.resolve()}", "--codec", "h264", "--crf", "17", "--concurrency=4", "--log", "error"], cwd=core, check=True)
     audio = cut

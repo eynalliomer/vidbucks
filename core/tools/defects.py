@@ -145,4 +145,4 @@ if __name__ == "__main__":
     R = find(a.video, not a.no_video, not a.no_audio)
     for row in findings(R): print(f"{row[0]} {row[1]}: {row[2]} -> {row[3]}")
     if not findings(R): print("no flash, clipping or dropout found")
-    if a.json: json.dump(R, open(a.json, "w"), indent=1)
+    if a.json: json.dump(R, open(a.json, "w", encoding="utf-8"), indent=1)

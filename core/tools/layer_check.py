@@ -12,7 +12,7 @@ import argparse, json, pathlib, subprocess, sys
 
 ap = argparse.ArgumentParser(); ap.add_argument("manifest"); ap.add_argument("--audio"); ap.add_argument("--max-still", type=float, default=2.5)
 a = ap.parse_args()
-p = json.loads(pathlib.Path(a.manifest).read_text())
+p = json.loads(pathlib.Path(a.manifest).read_text(encoding="utf-8"))
 fails, warns = [], []
 F = fails.append; Wn = warns.append
 shots = p["shots"]

@@ -17,7 +17,7 @@ ap = argparse.ArgumentParser()
 ap.add_argument("plan"); ap.add_argument("--timing"); ap.add_argument("--out", required=True); ap.add_argument("--cues")
 ap.add_argument("--audio"); ap.add_argument("--size"); ap.add_argument("--public", default=str(pathlib.Path(__file__).resolve().parent.parent / "public"))
 a = ap.parse_args()
-plan = json.loads(pathlib.Path(a.plan).read_text())
+plan = json.loads(pathlib.Path(a.plan).read_text(encoding="utf-8"))
 shots = fit_shots(plan["shots"], a.timing)
 pub = pathlib.Path(a.public)
 missing = [p for s in shots for p in [s.get("src"), s.get("bg"), s.get("mapSrc"), (s.get("locator") or {}).get("mapSrc"), *[it.get("src") for it in s.get("items", []) if isinstance(it, dict)]] if p and not (pub / p).exists()]
@@ -28,7 +28,7 @@ cfg["shots"] = shots
 if a.audio: cfg["audio"] = a.audio
 props = {"cfg": cfg}
 if a.size: w, h = a.size.lower().split("x"); props["size"] = [int(w), int(h)]
-pathlib.Path(a.out).write_text(json.dumps(props, indent=1, ensure_ascii=False))
+pathlib.Path(a.out).write_text(json.dumps(props, indent=1, ensure_ascii=False), encoding="utf-8")
 print(f"{len(shots)} shots, {sum(s['dur'] for s in shots):.2f}s -> {a.out}")
 
 if a.cues:
@@ -68,6 +68,6 @@ if a.cues:
         elif k == "quote": c("swell", T + 0.2, 0.2, 1.0)
         T += d
     cues.sort(key=lambda x: x["t"])
-    pathlib.Path(a.cues).write_text(json.dumps(cues, indent=0))
+    pathlib.Path(a.cues).write_text(json.dumps(cues, indent=0), encoding="utf-8")
     from collections import Counter
     print(f"{len(cues)} cues -> {a.cues}", dict(Counter(x['kind'] for x in cues)))

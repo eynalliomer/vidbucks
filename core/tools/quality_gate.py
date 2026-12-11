@@ -189,9 +189,9 @@ def gate(path, a):
         R["hook"] = round(hook, 1)
         b0 = float(g[: int(1 / STEP)].mean())
         PR = PROFILES[getattr(a, "profile", "vlog")]
-        if hook < PR["hook"]: add("FAIL", "hook", f"first 2 s barely move (change {hook:.1f} < {PR['hook']}, profile {getattr(a, "profile", "vlog")})", "open on an action: the subject does something on frame 1, the camera moves with it", 0)
+        if hook < PR["hook"]: add("FAIL", "hook", f"first 2 s barely move (change {hook:.1f} < {PR['hook']}, profile {getattr(a, 'profile', 'vlog')})", "open on an action: the subject does something on frame 1, the camera moves with it", 0)
         if b0 < 18: add("WARN", "hook", "opens dark/black", "no fade from black; start on the picture", 0)
-        if still > PR["still_fail"]: add("FAIL", "life", f"{still:.0%} of the video is near-still (profile {getattr(a, "profile", "vlog")})", "give every shot an action and camera life (walk, turn, reveal); reference Tudor Short = 36 %")
+        if still > PR["still_fail"]: add("FAIL", "life", f"{still:.0%} of the video is near-still (profile {getattr(a, 'profile', 'vlog')})", "give every shot an action and camera life (walk, turn, reveal); reference Tudor Short = 36 %")
         elif still > PR["still_warn"]: add("WARN", "life", f"{still:.0%} of the video is near-still", "add movement or cut the held moments")
     fr, fps = AR.read_frames(path, fps=15 if dur < 240 else 8)        # same settings as analyze_reference: both tools must count the same cuts
     cuts, cd, _ = AR.detect_cuts(fr, fps)

@@ -153,7 +153,7 @@ def entry(pack, eid, rel, cat, kinds, tags, meta, src_url, commit, extra=None):
 
 
 def install_sfxkit(src, commit):
-    data = json.loads((src / "sounds.json").read_text()); rev = {}
+    data = json.loads((src / "sounds.json").read_text(encoding="utf-8")); rev = {}
     for k, ids in SFXKIT_KINDS.items():
         for i in ids: rev.setdefault(i, []).append(k)
     out = []
@@ -200,7 +200,7 @@ def install_opus(src, commit):
 
 
 def load_index():
-    return json.loads(INDEX.read_text()) if INDEX.exists() else []
+    return json.loads(INDEX.read_text(encoding="utf-8")) if INDEX.exists() else []
 
 
 def main():
@@ -220,13 +220,13 @@ def main():
         print(f"{len(by)} kinds have real samples:", " ".join(sorted(by))); return
     if a.cmd == "remove":
         for p in a.packs: shutil.rmtree(OUT / p, ignore_errors=True)
-        idx = [e for e in idx if e["pack"] not in a.packs]; INDEX.write_text(json.dumps(idx, indent=1)); print("removed", ", ".join(a.packs)); return
+        idx = [e for e in idx if e["pack"] not in a.packs]; INDEX.write_text(json.dumps(idx, indent=1), encoding="utf-8"); print("removed", ", ".join(a.packs)); return
     OUT.mkdir(parents=True, exist_ok=True)
     for p in a.packs:
         tmp = None
         src = pathlib.Path(a.src) if a.src else fetch(p, pathlib.Path(tmp := tempfile.mkdtemp(prefix=f"vb-{p}-")) / "repo")
         lic = src / PACKS[p]["licence_file"]
-        if not lic.exists() or ("CC0" not in lic.read_text(errors="ignore") and "Creative Commons Zero" not in lic.read_text(errors="ignore")):
+        if not lic.exists() or ("CC0" not in lic.read_text(errors="ignore", encoding="utf-8") and "Creative Commons Zero" not in lic.read_text(errors="ignore", encoding="utf-8")):
             sys.exit(f"{p}: licence file {lic.name} missing or not CC0 - not installing")
         commit = sh("git", "rev-parse", "HEAD", cwd=src)
         shutil.rmtree(OUT / p, ignore_errors=True)
@@ -235,7 +235,7 @@ def main():
         shutil.copy2(lic, OUT / p / f"LICENSE-{p}.txt")
         if tmp: shutil.rmtree(tmp, ignore_errors=True)
         print(f"{p}: {len(new)} sounds, {sum(1 for e in new if e['kinds'])} mapped to cue kinds, commit {commit[:8]}, {PACKS[p]['license']}")
-    INDEX.write_text(json.dumps(idx, indent=1))
+    INDEX.write_text(json.dumps(idx, indent=1), encoding="utf-8")
     print(f"index: {INDEX.relative_to(ROOT)} ({len(idx)} entries)")
 
 

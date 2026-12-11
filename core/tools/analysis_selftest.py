@@ -100,7 +100,7 @@ def main():
         row("cuts recall", "1.00", f"{rec:.2f}", rec >= 0.99, f"found {', '.join(f'{c:.2f}' for c in ct)}")
         row("cuts precision", "1.00", f"{prec:.2f}", prec >= 0.99)
         out, fp, _ = AR.analyze_file(v, "", False)
-        kinds = {round(t["t"], 1): t["kind"] for t in fp["transitions"] and json.load(open(os.path.join(out, "fingerprint.json")))["transition_list"]}
+        kinds = {round(t["t"], 1): t["kind"] for t in fp["transitions"] and json.load(open(os.path.join(out, "fingerprint.json"), encoding="utf-8"))["transition_list"]}
         shutil.rmtree(out, ignore_errors=True)
         seam_ok = all(any(abs(k - s_) <= 0.1 and v_.startswith("jump") for k, v_ in kinds.items()) for s_ in SEAMS)
         false_seam = [k for k, v_ in kinds.items() if v_.startswith("jump") and all(abs(k - s_) > 0.1 for s_ in SEAMS)]

@@ -53,6 +53,6 @@ lines, k = [], 0
 for i, (p, n) in enumerate(zip(paras, counts)):
     ws = out_words[k:k + n]; k += n
     lines.append({"id": i + 1, "text": p, "start": ws[0][1], "end": ws[-1][2], "words": ws})
-json.dump({"duration": round(dur + a.lead + a.tail, 3), "lead": a.lead, "lang": a.lang, "aligner": "forced", "lines": lines}, open(a.out, "w"), indent=1, ensure_ascii=False)
+json.dump({"duration": round(dur + a.lead + a.tail, 3), "lead": a.lead, "lang": a.lang, "aligner": "forced", "lines": lines}, open(a.out, "w", encoding="utf-8"), indent=1, ensure_ascii=False)
 print(f"timing: {a.out}  ({len(lines)} lines, {len(out_words)} words, {dur + a.lead + a.tail:.2f}s)")
 for L in lines: print(f"  {L['id']:>3} {L['start']:7.2f}-{L['end']:7.2f}  {L['text'][:60]}")

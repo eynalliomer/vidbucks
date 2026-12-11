@@ -374,5 +374,5 @@ if __name__ == "__main__":
     only = sys.argv[1] if len(sys.argv) > 1 else ""
     if only != "--music-only": build_sfx()
     if only != "--sfx-only": build_music()
-    json.dump(INDEX, open(os.path.join(ROOT, "library-synth.json" if not only else f"library-synth{only.replace('--','_')}.json"), "w"), indent=1)
+    json.dump(INDEX, open(os.path.join(ROOT, "library-synth.json" if not only else f"library-synth{only.replace('--','_')}.json"), "w", encoding="utf-8"), indent=1)
     print("synth entries:", len(INDEX))

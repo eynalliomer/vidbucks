@@ -236,7 +236,7 @@ def run(args):
                 log("   Flow:", " ".join(txt.split())[:200])
             status[sid] = state
             pause(8, 20)
-    (HERE / "out" / name / "driver_status.json").write_text(json.dumps(status, indent=1))
+    (HERE / "out" / name / "driver_status.json").write_text(json.dumps(status, indent=1), encoding="utf-8")
     clips = [out / f"s{s['id']:02d}.mp4" for s in brief["scenes"]]
     if all(c.exists() for c in clips):
         sys.path.insert(0, str(HERE))

@@ -17,12 +17,12 @@ ap.add_argument("--subtitle-cps", type=float, default=20, help="captions synced 
 a = ap.parse_args()
 items = []
 if a.captions:
-    for c in json.loads(pathlib.Path(a.captions).read_text())["captions"]: items.append((c["text"], c["start"], c["end"], "sub"))
+    for c in json.loads(pathlib.Path(a.captions).read_text(encoding="utf-8"))["captions"]: items.append((c["text"], c["start"], c["end"], "sub"))
 if a.timing:
-    t = json.loads(pathlib.Path(a.timing).read_text()); ls = t["lines"]
+    t = json.loads(pathlib.Path(a.timing).read_text(encoding="utf-8")); ls = t["lines"]
     for i, l in enumerate(ls): items.append((l["text"], l["start"], ls[i + 1]["start"] if i + 1 < len(ls) else t["duration"], False))
 if a.texts:
-    for x in json.loads(pathlib.Path(a.texts).read_text()): items.append((x["text"], x["start"], x["end"], x.get("pass", False)))
+    for x in json.loads(pathlib.Path(a.texts).read_text(encoding="utf-8")): items.append((x["text"], x["start"], x["end"], x.get("pass", False)))
 bad = 0
 for text, s, e, skip in items:
     cjk = sum(1 for ch in text if "CJK" in unicodedata.name(ch, ""))

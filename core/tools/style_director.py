@@ -23,9 +23,9 @@ ap.add_argument("--switch-cost", type=float, default=0.45, help="higher = fewer 
 ap.add_argument("--min-seg", type=float, default=6.0, help="seconds a segment runs before the content may change style")
 ap.add_argument("--explain", action="store_true")
 a = ap.parse_args()
-T = json.loads(pathlib.Path(a.timing).read_text())
-B = json.loads(pathlib.Path(a.brief).read_text()) if a.brief else {}
-REG = json.loads((ROOT / "styles" / "registry.json").read_text())
+T = json.loads(pathlib.Path(a.timing).read_text(encoding="utf-8"))
+B = json.loads(pathlib.Path(a.brief).read_text(encoding="utf-8")) if a.brief else {}
+REG = json.loads((ROOT / "styles" / "registry.json").read_text(encoding="utf-8"))
 
 fold = lambda s: unicodedata.normalize("NFC", s.replace("İ", "i").replace("I", "ı").lower())
 LEX = {  # English + Turkish cue words (stems); extend freely
@@ -51,12 +51,12 @@ LEXW = {k: set(fold(v).split()) for k, v in LEX.items()}
 PLACES = {fold(k) for k in B.get("places", {})}
 try:
     import json as _j
-    geo = _j.loads((ROOT / "data" / "naturalearth" / "countries50.geojson").read_text())
+    geo = _j.loads((ROOT / "data" / "naturalearth" / "countries50.geojson").read_text(encoding="utf-8"))
     PLACES |= {fold(f["properties"].get("NAME", "")) for f in geo["features"]}
 except Exception: pass
 for fn, key in (("places50.geojson", "NAME"), ("marine50.geojson", "name")):
     try:
-        g = _j.loads((ROOT / "data" / "naturalearth" / fn).read_text())
+        g = _j.loads((ROOT / "data" / "naturalearth" / fn).read_text(encoding="utf-8"))
         PLACES |= {fold(f["properties"].get(key) or "") for f in g["features"] if f["properties"].get(key)}
     except Exception: pass
 PLACES |= {"akdeniz", "karadeniz", "ege", "atlas", "istanbul", "gelibolu", "topkapı", "anadolu", "boğaz"}
@@ -183,7 +183,7 @@ for k, sg in enumerate(segs):
     prev = st
 out = {"duration": T["duration"], "styles_used": sorted({p["style"] for p in plan}), "switch_cost": a.switch_cost, "min_seg": a.min_seg,
        "format": B.get("format", "auto"), "locked_style": B.get("style"), "segments": plan, "lines": info}
-pathlib.Path(a.out).write_text(json.dumps(out, ensure_ascii=False, indent=1))
+pathlib.Path(a.out).write_text(json.dumps(out, ensure_ascii=False, indent=1), encoding="utf-8")
 print(f"{len(plan)} segment(s), {len(out['styles_used'])} style(s): {', '.join(out['styles_used'])} -> {a.out}")
 for p in plan:
     print(f"  {p['id']} {p['start']:6.2f}-{p['end']:6.2f}  lines {p['lines'][0]}-{p['lines'][-1]}  {p['style']:<22} {p['transition']['kind'] if p['transition'] else '-':<6} {p['reason']}")

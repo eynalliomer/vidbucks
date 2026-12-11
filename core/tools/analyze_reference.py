@@ -196,7 +196,7 @@ def plan_scenes(items, total, lang, chapters=None, shots=None):
                 devs = [{"device": "illustrate", "suggestion": "show the described action as a picture that DOES what the line says (no text-only scene)", "engine_hint": "stick + 1-2 props"}]
             else:
                 seq = {"first": "establish the chapter's picture", "mid": "vary it: new angle/place/time of day, same thread, raise the stakes a notch", "last": "land it: the picture that closes the chapter and hands over to the next", "single": "one clear picture with a small change over time"}[it.get("seq", "single")]
-                devs = [{"device": "visual beat", "suggestion": f"no words{' - chapter \"' + chap + '\"' if chap else ''}: {seq} (a prop changes state, camera moves)", "engine_hint": "set piece + camera move"}]
+                devs = [{"device": "visual beat", "suggestion": "no words" + (' - chapter "' + chap + '"' if chap else '') + f": {seq} (a prop changes state, camera moves)", "engine_hint": "set piece + camera move"}]
         wpm = it["words"] / max(0.5, t1 - t0) * 60 if it["speech"] else 0
         note, trans, energy = ROLE_NOTES[role]
         kw = key_words(text, lang) if it["speech"] else []
@@ -679,7 +679,7 @@ def analyze_file(path, lang, want_tr, out=None):
         fp["cut_cross_check"] = {"second_detector": "PySceneDetect AdaptiveDetector", "ours": len(cut_t), "theirs": len(sdc), "agree": len(agree),
                                  "only_ours": [{"t": round(c, 2), "kind": next((x["kind"] for x in trans if abs(x["t"] - c) <= 0.05), "?")} for c in cut_t if c not in agree], "only_theirs": [x for x in sdc if all(abs(x - c) > 0.15 for c in cut_t)],
                                  "note": "look at these times on the shot sheets. Ours-only edit points are usually content swaps on a shared background (graphics, seams), dissolves or flashes - the second detector compares whole frames and counts only full shot changes; theirs-only points may be misses"}
-    json.dump(dict(fp, shots=shots, transition_list=trans), open(os.path.join(out, "fingerprint.json"), "w"), indent=1, ensure_ascii=False)
+    json.dump(dict(fp, shots=shots, transition_list=trans), open(os.path.join(out, "fingerprint.json"), "w", encoding="utf-8"), indent=1, ensure_ascii=False)
     write_style_spec(out, fp, shots)
     json.dump(plan, open(os.path.join(out, "scene_plan.json"), "w", encoding="utf-8"), indent=1, ensure_ascii=False)
     open(os.path.join(out, "scene_plan.md"), "w", encoding="utf-8").write(plan_markdown(plan, os.path.basename(path)))
@@ -749,11 +749,11 @@ def write_style_spec(out, fp, shots):
             "approach_hint": approach_hints(fp),
             "needs_human_eye": ["typeface character (wide/condensed/serif/hand), weight and size relative to frame", "what each transition looks like (name the devices)", "how text/objects enter and exit (easing feel, overshoot)",
                                 "illustration / photo / UI language", "sound design vocabulary (impact, whoosh, click) - listen is impossible, infer from hit times"]}
-    json.dump(spec, open(os.path.join(out, "style_spec.json"), "w"), indent=1, ensure_ascii=False)
+    json.dump(spec, open(os.path.join(out, "style_spec.json"), "w", encoding="utf-8"), indent=1, ensure_ascii=False)
 
 # ------------------------------------------------------------------ compare (quality gate)
 def compare(ref_path, cand_path):
-    r = json.load(open(ref_path)); c = json.load(open(cand_path))
+    r = json.load(open(ref_path, encoding="utf-8")); c = json.load(open(cand_path, encoding="utf-8"))
     rows = []
     def add(name, rv, cv, tol, kind="rel"):
         if rv is None or cv is None: return
@@ -841,9 +841,9 @@ def link_then_file(a):
     for f in ("report.md", "fingerprint.json"):
         if os.path.exists(os.path.join(out, f)): os.replace(os.path.join(out, f), os.path.join(out, "link_" + f))
     out, ffp, fplan = analyze_file(vid, (a.lang or (fp.get("transcript_lang") or "")).split("-")[0].lower(), not a.no_transcript, out=out)
-    fpp = os.path.join(out, "fingerprint.json"); full = json.load(open(fpp))
+    fpp = os.path.join(out, "fingerprint.json"); full = json.load(open(fpp, encoding="utf-8"))
     full["link"] = fp; full["source"] = {k: m[k] for k in ("url", "method", "files", "duration_s", "width", "height", "fetched_at") if k in m}
-    json.dump(full, open(fpp, "w"), indent=1, ensure_ascii=False)
+    json.dump(full, open(fpp, "w", encoding="utf-8"), indent=1, ensure_ascii=False)
     with open(os.path.join(out, "report.md"), "a", encoding="utf-8") as r:
         r.write(f"\n\n## Source\n- downloaded with {m['method']} from {a.link} -> `source/{m['files'][0]}`\n"
                 "- link metadata, captions and channel context: `link_report.md`\n")

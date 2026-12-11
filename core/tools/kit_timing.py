@@ -36,7 +36,7 @@ if len(paras) == 1: paras = [l.strip() for l in raw.splitlines() if l.strip()]
 fold = lambda s: "".join(c for c in unicodedata.normalize("NFC", s.replace("İ", "i").replace("I", "ı").lower()) if c.isalnum())
 
 if a.words:
-    W = json.loads(pathlib.Path(a.words).read_text())
+    W = json.loads(pathlib.Path(a.words).read_text(encoding="utf-8"))
     W = W.get("words", W) if isinstance(W, dict) else W
     words = [((w.get("w") or w.get("word")).strip(), w["start"], w["end"]) for w in W]
 else:
@@ -76,6 +76,6 @@ for k, L in enumerate(lines):          # a line Whisper missed: interpolate betw
 out = {"duration": round(dur + a.lead + a.tail, 3), "lead": a.lead, "lang": a.lang, "lines": lines}
 if a.bpm: out["bpm"] = a.bpm
 pathlib.Path(a.out).parent.mkdir(parents=True, exist_ok=True)
-pathlib.Path(a.out).write_text(json.dumps(out, ensure_ascii=False, indent=1))
+pathlib.Path(a.out).write_text(json.dumps(out, ensure_ascii=False, indent=1), encoding="utf-8")
 print(f"{len(lines)} lines, {len(words)} words, duration {out['duration']} s -> {a.out}")
 for L in lines: print(f"  {L['id']:>3} {L['start']:7.2f}-{L['end']:7.2f}  {L['text'][:60]}")

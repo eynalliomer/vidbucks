@@ -64,6 +64,8 @@ for (const id of selected) {
   const [cmd, ...args] = reg.detect; const r = run(cmd, args, { timeout: 120000 });
   add(`renderer:${id}`, "required", r.status === 0, r.status === 0 ? `${reg.name} - ${(r.stdout || "").trim().split("\n")[0].slice(0, 40)}` : `${reg.name} not available`, reg.install);
 }
+const utf8User = process.env.PYTHONUTF8 === "1" && !process.env.VIDBUCKS_UTF8_DEFAULTED;
+if (win) add("python-utf8", "recommended", utf8User, utf8User ? "PYTHONUTF8=1 (UTF-8 console + files)" : "Windows console code page can crash Python tools on Turkish/non-ASCII text", 'setx PYTHONUTF8 1   (then reopen the terminal)');
 add("py:numpy+soundfile+PIL", "required", mod("numpy") && mod("soundfile") && mod("PIL"), "numpy, soundfile, pillow (analysis, audio, cut-outs)", "pip install numpy soundfile pillow scipy");
 add("py:faster_whisper", "required", mod("faster_whisper"), "Whisper word timestamps (captions, voice-over timing)", 'pip install faster-whisper "av<16"');
 

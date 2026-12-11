@@ -105,7 +105,7 @@ CONTINUOUS = {"marker", "pencil", "chalk", "keys", "ticks", "scribble", "highlig
 DUR_FIT = CONTINUOUS | {"riser", "reverse", "whoosh", "faller", "swell", "tension", "zip"}
 PACKDIR = pathlib.Path(__file__).resolve().parent.parent / "public"
 INDEX = PACKDIR / "audio-lib" / "packs" / "index.json"
-LIBX = [] if a.synth_only or not INDEX.exists() else json.loads(INDEX.read_text())
+LIBX = [] if a.synth_only or not INDEX.exists() else json.loads(INDEX.read_text(encoding="utf-8"))
 try:
     import importlib.util as _iu; _sp = _iu.spec_from_file_location("sfx_packs", pathlib.Path(__file__).with_name("sfx_packs.py")); _m = _iu.module_from_spec(_sp); _sp.loader.exec_module(_m)
     ORDER = _m.SFXKIT_KINDS
@@ -154,7 +154,7 @@ def tile(x, d):
     return out[:n]
 
 
-cues = json.loads(pathlib.Path(a.cues).read_text())
+cues = json.loads(pathlib.Path(a.cues).read_text(encoding="utf-8"))
 buf = np.zeros((int((a.duration + 3) * SR), 2)); used = []
 for c in cues:
     e = choose(c) if LIBX else None
@@ -181,5 +181,5 @@ buf = buf[: int(a.duration * SR)]
 buf /= max(1.0, np.abs(buf).max() / 0.95)
 sf.write(a.out, buf.astype(np.float32), SR)
 real = sum(1 for u in used if u["sample"])
-pathlib.Path(str(a.out) + ".sources.json").write_text(json.dumps({"license_note": "pack samples are CC0 (no attribution required); synth sounds are our own", "cues": used}, indent=1))
+pathlib.Path(str(a.out) + ".sources.json").write_text(json.dumps({"license_note": "pack samples are CC0 (no attribution required); synth sounds are our own", "cues": used}, indent=1), encoding="utf-8")
 print(f"sfx: {a.out} ({len(cues)} cues, {a.duration:.1f}s; {real} real samples, {len(used) - real} synthesised)")

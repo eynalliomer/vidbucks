@@ -8,7 +8,7 @@ import json, pathlib, sys
 
 def fit_shots(shots, timing_path=None, min_dur=1.2):
     if timing_path:
-        tm = json.loads(pathlib.Path(timing_path).read_text())
+        tm = json.loads(pathlib.Path(timing_path).read_text(encoding="utf-8"))
         start = {ln["id"]: ln["start"] for ln in tm["lines"]}
         total, prev = tm["duration"], 0.0
         for i, s in enumerate(shots):
