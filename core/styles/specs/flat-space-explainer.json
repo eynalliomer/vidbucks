@@ -1,0 +1,51 @@
+{
+ "id": "flat-space-explainer",
+ "name": "Scale Zoom Explainer",
+ "family": "graphic",
+ "category": "Graphic & Type",
+ "spec_version": 1,
+ "look": {
+  "palette": {
+   "bg": "#0b1026",
+   "ink": "#f4f4f9",
+   "accent": "#ff9f1c",
+   "accent2": "#2ec4b6",
+   "highlight": "#e71d36"
+  },
+  "dark": true,
+  "texture": "flat vector, simple stars"
+ },
+ "type": {
+  "display": "Rubik",
+  "text": "Rubik",
+  "rule": "type is the hero: one display face, strict sizes, a visible grid"
+ },
+ "motion": {
+  "persona": "confident",
+  "camera": "zoom out by orders of magnitude",
+  "shot_len_s": [
+   1.5,
+   4
+  ],
+  "transitions": [
+   "cut on the beat",
+   "graphic wipe",
+   "match cut on a shape"
+  ]
+ },
+ "signature": "a scale ladder: the same object compared at each zoom step",
+ "sound": "tight hits and risers on the grid of the music",
+ "rules": [
+  "one lead element per frame",
+  "big moments on downbeats (beatmap.py)",
+  "one wow moment per film"
+ ],
+ "avoid": [
+  "photoreal planets",
+  "clutter"
+ ],
+ "qa": {
+  "profile": "motion"
+ },
+ "three": true
+}

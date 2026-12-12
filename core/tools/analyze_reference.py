@@ -2,7 +2,7 @@
 """analyze_reference.py - measure a reference video and propose a scene-by-scene plan.
 
   python tools/analyze_reference.py --link <any video url> [--lang en] [--no-channel] [--no-fetch]
-  python tools/analyze_reference.py --file <video.mp4>   [--lang en] [--no-transcript]
+  python tools/analyze_reference.py --file <video.mp4>   [--lang en] [--no-transcript] [--stems]
   python tools/analyze_reference.py --compare <reference/fingerprint.json> <candidate/fingerprint.json>
 
 LINK mode reads public metadata, captions and the thumbnail, then DOWNLOADS the video (tools/fetch_reference.py:
@@ -196,7 +196,7 @@ def plan_scenes(items, total, lang, chapters=None, shots=None):
                 devs = [{"device": "illustrate", "suggestion": "show the described action as a picture that DOES what the line says (no text-only scene)", "engine_hint": "stick + 1-2 props"}]
             else:
                 seq = {"first": "establish the chapter's picture", "mid": "vary it: new angle/place/time of day, same thread, raise the stakes a notch", "last": "land it: the picture that closes the chapter and hands over to the next", "single": "one clear picture with a small change over time"}[it.get("seq", "single")]
-                devs = [{"device": "visual beat", "suggestion": f"no words{' - chapter \"' + chap + '\"' if chap else ''}: {seq} (a prop changes state, camera moves)", "engine_hint": "set piece + camera move"}]
+                devs = [{"device": "visual beat", "suggestion": "no words" + (' - chapter "' + chap + '"' if chap else '') + f": {seq} (a prop changes state, camera moves)", "engine_hint": "set piece + camera move"}]
         wpm = it["words"] / max(0.5, t1 - t0) * 60 if it["speech"] else 0
         note, trans, energy = ROLE_NOTES[role]
         kw = key_words(text, lang) if it["speech"] else []
@@ -569,7 +569,7 @@ def whisper_words(path, lang):
         words = [(w.start, w.word.strip()) for s in segs for w in (s.words or []) if w.word.strip()]
         return words, info.language
 
-def analyze_file(path, lang, want_tr, out=None):
+def analyze_file(path, lang, want_tr, out=None, use_stems=False):
     name = os.path.splitext(os.path.basename(path))[0]
     out = out or os.path.join(REFS, slug(name)[:30] + "-file"); os.makedirs(out, exist_ok=True)
     pr = probe(path)
@@ -638,12 +638,18 @@ def analyze_file(path, lang, want_tr, out=None):
           "shot_len_p10_s": round(float(np.percentile(lens, 10)), 2), "shot_len_p90_s": round(float(np.percentile(lens, 90)), 2), "cut_threshold": round(thr, 1), "roi_yxyx": list(roi) if roi else None, "roi_note": "measurements use only the changing region of the frame" if roi else "full frame",
           "palette": pal, "brightness_mean": round(float(bright.mean()), 3), "dark_frame_ratio": round(float((bright < 0.25).mean()), 3), "light_frame_ratio": round(float((bright > 0.7).mean()), 3),
           "motion_mean": round(float(motion.mean()), 4), "motion_p90": round(float(np.percentile(motion, 90)), 4)}
+    voice_src, music_src = path, path
+    if pr["has_audio"] and use_stems:                    # voice and music measured apart (tools/separate.py, Demucs)
+        import separate
+        st = separate.stems(path, os.path.join(out, "stems"))
+        if st: voice_src, music_src = st; fp["stems"] = {"voice": os.path.relpath(st[0], out), "music": os.path.relpath(st[1], out)}
+        else: fp["stems"] = "not separated (pip install demucs)"
     if pr["has_audio"]:
-        y, sr = audio_mono(path)
+        y, sr = audio_mono(music_src)
         fp["loudness"] = loudness(path); fp["beat"] = beat_analysis(y, sr, cut_t)
     ws, lg = ([], None)
     if want_tr:
-        ws, lg = whisper_words(path, lang)
+        ws, lg = whisper_words(voice_src, lang)
     words = tokenize_words(ws)
     lang_short = "tr" if lg == "tr" else "en"
     plan = []
@@ -679,7 +685,7 @@ def analyze_file(path, lang, want_tr, out=None):
         fp["cut_cross_check"] = {"second_detector": "PySceneDetect AdaptiveDetector", "ours": len(cut_t), "theirs": len(sdc), "agree": len(agree),
                                  "only_ours": [{"t": round(c, 2), "kind": next((x["kind"] for x in trans if abs(x["t"] - c) <= 0.05), "?")} for c in cut_t if c not in agree], "only_theirs": [x for x in sdc if all(abs(x - c) > 0.15 for c in cut_t)],
                                  "note": "look at these times on the shot sheets. Ours-only edit points are usually content swaps on a shared background (graphics, seams), dissolves or flashes - the second detector compares whole frames and counts only full shot changes; theirs-only points may be misses"}
-    json.dump(dict(fp, shots=shots, transition_list=trans), open(os.path.join(out, "fingerprint.json"), "w"), indent=1, ensure_ascii=False)
+    json.dump(dict(fp, shots=shots, transition_list=trans), open(os.path.join(out, "fingerprint.json"), "w", encoding="utf-8"), indent=1, ensure_ascii=False)
     write_style_spec(out, fp, shots)
     json.dump(plan, open(os.path.join(out, "scene_plan.json"), "w", encoding="utf-8"), indent=1, ensure_ascii=False)
     open(os.path.join(out, "scene_plan.md"), "w", encoding="utf-8").write(plan_markdown(plan, os.path.basename(path)))
@@ -749,11 +755,11 @@ def write_style_spec(out, fp, shots):
             "approach_hint": approach_hints(fp),
             "needs_human_eye": ["typeface character (wide/condensed/serif/hand), weight and size relative to frame", "what each transition looks like (name the devices)", "how text/objects enter and exit (easing feel, overshoot)",
                                 "illustration / photo / UI language", "sound design vocabulary (impact, whoosh, click) - listen is impossible, infer from hit times"]}
-    json.dump(spec, open(os.path.join(out, "style_spec.json"), "w"), indent=1, ensure_ascii=False)
+    json.dump(spec, open(os.path.join(out, "style_spec.json"), "w", encoding="utf-8"), indent=1, ensure_ascii=False)
 
 # ------------------------------------------------------------------ compare (quality gate)
 def compare(ref_path, cand_path):
-    r = json.load(open(ref_path)); c = json.load(open(cand_path))
+    r = json.load(open(ref_path, encoding="utf-8")); c = json.load(open(cand_path, encoding="utf-8"))
     rows = []
     def add(name, rv, cv, tol, kind="rel"):
         if rv is None or cv is None: return
@@ -841,9 +847,9 @@ def link_then_file(a):
     for f in ("report.md", "fingerprint.json"):
         if os.path.exists(os.path.join(out, f)): os.replace(os.path.join(out, f), os.path.join(out, "link_" + f))
     out, ffp, fplan = analyze_file(vid, (a.lang or (fp.get("transcript_lang") or "")).split("-")[0].lower(), not a.no_transcript, out=out)
-    fpp = os.path.join(out, "fingerprint.json"); full = json.load(open(fpp))
+    fpp = os.path.join(out, "fingerprint.json"); full = json.load(open(fpp, encoding="utf-8"))
     full["link"] = fp; full["source"] = {k: m[k] for k in ("url", "method", "files", "duration_s", "width", "height", "fetched_at") if k in m}
-    json.dump(full, open(fpp, "w"), indent=1, ensure_ascii=False)
+    json.dump(full, open(fpp, "w", encoding="utf-8"), indent=1, ensure_ascii=False)
     with open(os.path.join(out, "report.md"), "a", encoding="utf-8") as r:
         r.write(f"\n\n## Source\n- downloaded with {m['method']} from {a.link} -> `source/{m['files'][0]}`\n"
                 "- link metadata, captions and channel context: `link_report.md`\n")
@@ -853,6 +859,7 @@ def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--link"); ap.add_argument("--file"); ap.add_argument("--lang", default="")
     ap.add_argument("--no-channel", action="store_true"); ap.add_argument("--no-transcript", action="store_true")
+    ap.add_argument("--stems", action="store_true", help="file mode: separate voice and music first (Demucs): beat on the music, transcript on the voice")
     ap.add_argument("--no-fetch", action="store_true", help="link mode: metadata and captions only, no video download")
     ap.add_argument("--height", type=int, default=1080, help="link mode: max download height")
     ap.add_argument("--compare", nargs=2); ap.add_argument("--sidebyside", nargs=3, metavar=("REF_MP4", "CAND_MP4", "OUT_PNG"))
@@ -860,7 +867,7 @@ def main():
     if a.compare: compare(*a.compare); return
     if a.sidebyside: sidebyside(*a.sidebyside); return
     if a.link: out, fp, plan = link_then_file(a)
-    elif a.file: out, fp, plan = analyze_file(a.file, a.lang, not a.no_transcript)
+    elif a.file: out, fp, plan = analyze_file(a.file, a.lang, not a.no_transcript, use_stems=a.stems)
     else: ap.error("give --link, --file or --compare"); return
     print("OUT", out); print(open(os.path.join(out, "report.md"), encoding="utf-8").read())
 

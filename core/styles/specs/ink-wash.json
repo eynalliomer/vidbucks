@@ -1,0 +1,51 @@
+{
+ "id": "ink-wash",
+ "name": "Chinese Ink Wash",
+ "family": "illustration",
+ "category": "Traditional Crafts",
+ "spec_version": 1,
+ "look": {
+  "palette": {
+   "bg": "#f2efe6",
+   "ink": "#111111",
+   "accent": "#8c2f39",
+   "accent2": "#4a4e4d",
+   "highlight": "#d9d4c7"
+  },
+  "dark": true,
+  "texture": "ink bleed, rice paper, empty space"
+ },
+ "type": {
+  "display": "Ma Shan Zheng",
+  "text": "Noto Serif",
+  "rule": "one hand-made display face for titles; captions small and quiet; never more than two sizes on a frame"
+ },
+ "motion": {
+  "persona": "calm",
+  "camera": "slow vertical scroll, long holds",
+  "shot_len_s": [
+   3,
+   6
+  ],
+  "transitions": [
+   "cut",
+   "paper/page turn",
+   "iris to a detail"
+  ]
+ },
+ "signature": "a single brush stroke that blooms into the scene",
+ "sound": "soft foley, paper and pencil sounds, light music bed",
+ "rules": [
+  "the drawing medium shows its process (strokes, fills, texture) at least once per scene",
+  "hold landed frames 15-25 frames before the next change",
+  "no photos inside an illustrated world unless framed as a picture in the scene"
+ ],
+ "avoid": [
+  "bright colours",
+  "dense layouts"
+ ],
+ "qa": {
+  "profile": "layers"
+ },
+ "three": false
+}

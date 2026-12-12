@@ -78,9 +78,9 @@ from faster_whisper import WhisperModel
 model = WhisperModel(a.model, device="cpu", compute_type="int8")
 jobs = []
 if a.lines:
-    for l in json.loads(pathlib.Path(a.lines).read_text()): jobs.append((l["id"], l.get("asr") or l["text"], str(pathlib.Path(a.dir) / f"{l['id']}.wav")))
+    for l in json.loads(pathlib.Path(a.lines).read_text(encoding="utf-8")): jobs.append((l["id"], l.get("asr") or l["text"], str(pathlib.Path(a.dir) / f"{l['id']}.wav")))
 else:
-    T = json.loads(pathlib.Path(a.timing).read_text()); tmp = tempfile.mkdtemp(); lead = T.get("lead", 0) if a.audio_offset is None else a.audio_offset
+    T = json.loads(pathlib.Path(a.timing).read_text(encoding="utf-8")); tmp = tempfile.mkdtemp(); lead = T.get("lead", 0) if a.audio_offset is None else a.audio_offset
     for l in T["lines"]:
         f = f"{tmp}/{l['id']}.wav"
         subprocess.run(["ffmpeg", "-v", "error", "-y", "-ss", str(max(0, l["start"] - lead - 0.15)), "-to", str(l["end"] - lead + 0.25), "-i", a.audio, f], check=True)

@@ -1,0 +1,51 @@
+{
+ "id": "art-deco",
+ "name": "Art Deco",
+ "family": "graphic",
+ "category": "Graphic & Type",
+ "spec_version": 1,
+ "look": {
+  "palette": {
+   "bg": "#0d1b1e",
+   "ink": "#e8d8a8",
+   "accent": "#c9a227",
+   "accent2": "#1f5c5a",
+   "highlight": "#f4ecd0"
+  },
+  "dark": true,
+  "texture": "brushed gold leaf lines, fine sunburst rays"
+ },
+ "type": {
+  "display": "Poiret One",
+  "text": "Josefin Sans",
+  "rule": "type is the hero: one display face, strict sizes, a visible grid"
+ },
+ "motion": {
+  "persona": "confident",
+  "camera": "symmetrical vertical reveals, slow tilt up a facade",
+  "shot_len_s": [
+   1.5,
+   4
+  ],
+  "transitions": [
+   "cut on the beat",
+   "graphic wipe",
+   "match cut on a shape"
+  ]
+ },
+ "signature": "a fan of gold rays that opens behind each title",
+ "sound": "tight hits and risers on the grid of the music",
+ "rules": [
+  "one lead element per frame",
+  "big moments on downbeats (beatmap.py)",
+  "one wow moment per film"
+ ],
+ "avoid": [
+  "rounded friendly shapes",
+  "asymmetric clutter"
+ ],
+ "qa": {
+  "profile": "motion"
+ },
+ "three": false
+}

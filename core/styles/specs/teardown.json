@@ -1,0 +1,50 @@
+{
+ "id": "teardown",
+ "name": "Exploded Teardown",
+ "family": "illustration",
+ "category": "Line Diagrams",
+ "spec_version": 1,
+ "look": {
+  "palette": {
+   "bg": "#f4f4f5",
+   "ink": "#18181b",
+   "accent": "#ef4444",
+   "accent2": "#3b82f6",
+   "highlight": "#eab308"
+  },
+  "dark": false,
+  "texture": "parts on a mat, labels, tools"
+ },
+ "type": {
+  "display": "Space Grotesk",
+  "text": "IBM Plex Mono",
+  "rule": "one hand-made display face for titles; captions small and quiet; never more than two sizes on a frame"
+ },
+ "motion": {
+  "persona": "calm",
+  "camera": "top-down, parts lift away",
+  "shot_len_s": [
+   3,
+   6
+  ],
+  "transitions": [
+   "cut",
+   "paper/page turn",
+   "iris to a detail"
+  ]
+ },
+ "signature": "a device taken apart layer by layer with labelled parts",
+ "sound": "soft foley, paper and pencil sounds, light music bed",
+ "rules": [
+  "the drawing medium shows its process (strokes, fills, texture) at least once per scene",
+  "hold landed frames 15-25 frames before the next change",
+  "no photos inside an illustrated world unless framed as a picture in the scene"
+ ],
+ "avoid": [
+  "fake internals"
+ ],
+ "qa": {
+  "profile": "layers"
+ },
+ "three": false
+}

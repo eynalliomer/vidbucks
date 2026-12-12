@@ -88,5 +88,5 @@ if a.ref:
                     "[1:v]scale=960:540:force_original_aspect_ratio=decrease,pad=960:540:(ow-iw)/2:(oh-ih)/2,setsar=1[b];[a][b]vstack=inputs=2:shortest=1[v]",
                     "-map", "[v]", "-map", "1:a?", "-c:v", "libx264", "-crf", "23", "-preset", "veryfast", "-c:a", "aac", "-shortest", str(OUT / "stacked.mp4")])
     report["reference"] = str(R)
-json.dump(report, open(OUT / "review.json", "w"), indent=1)
+json.dump(report, open(OUT / "review.json", "w", encoding="utf-8"), indent=1)
 print(f"review -> {OUT}/  contact, cuts ({len(cuts)} cuts, {report['cuts_per_min']}/min, median shot {report['shot_median_s']} s), first, phone" + (", pairs, stacked" if a.ref else ""))

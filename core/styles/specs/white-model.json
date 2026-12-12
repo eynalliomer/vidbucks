@@ -1,0 +1,49 @@
+{
+ "id": "white-model",
+ "name": "Projection-Mapped Model",
+ "family": "data",
+ "category": "Data & Maps",
+ "spec_version": 1,
+ "look": {
+  "palette": {
+   "bg": "#f2f2f0",
+   "ink": "#2b2b2b",
+   "accent": "#e63946",
+   "accent2": "#457b9d",
+   "highlight": "#f1faee"
+  },
+  "dark": false,
+  "texture": "white architectural models, soft shadows"
+ },
+ "type": {
+  "display": "Space Grotesk",
+  "text": "Inter",
+  "rule": "tabular figures, a condensed sans for labels, a source line on every chart"
+ },
+ "motion": {
+  "persona": "confident",
+  "camera": "slow orbit around the model",
+  "shot_len_s": [
+   3,
+   6
+  ],
+  "transitions": [
+   "cut",
+   "camera move inside the same chart or map"
+  ]
+ },
+ "signature": "an all-white model where one colour marks the change",
+ "sound": "ticks under counting numbers, soft whooshes for moves",
+ "rules": [
+  "every number is sourced or marked 'illustrative'",
+  "build the chart while the voice reads it",
+  "hold the result >= 0.6 s"
+ ],
+ "avoid": [
+  "textured materials"
+ ],
+ "qa": {
+  "profile": "motion"
+ },
+ "three": true
+}

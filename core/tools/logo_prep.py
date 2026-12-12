@@ -91,10 +91,10 @@ walk(root, [1, 0, 0, 1, 0, 0], {})
 for p in parts:
     if (p["fill"] or "").startswith("url("): print("warning: gradient fill replaced by its first stop is not supported; set a flat colour", file=sys.stderr); p["fill"] = "#888888"
 L = {"viewBox": vb, "parts": parts, "wordmark": a.wordmark, "tagline": a.tagline, "style": a.style}
-pathlib.Path(a.out).parent.mkdir(parents=True, exist_ok=True); pathlib.Path(a.out).write_text(json.dumps(L, indent=1))
+pathlib.Path(a.out).parent.mkdir(parents=True, exist_ok=True); pathlib.Path(a.out).write_text(json.dumps(L, indent=1), encoding="utf-8")
 print(f"logo: {len(parts)} parts, viewBox {vb} -> {a.out}")
 if a.cues:   # sound logo: a riser into the land, one impact, a bright tail
     land = {"draw": 1.9, "assemble": 1.5, "mask": 1.4}.get(a.style, 1.8)
     C = [{"kind": "riser", "t": max(0, land - 1.2), "gain": 0.35, "dur": 1.2}, {"kind": "impact", "t": land, "gain": 0.6}, {"kind": "chime", "t": land + 0.05, "gain": 0.4}]
     if a.wordmark: C.append({"kind": "tap", "t": land + 0.5, "gain": 0.25})
-    pathlib.Path(a.cues).write_text(json.dumps(C)); print(f"cues -> {a.cues}")
+    pathlib.Path(a.cues).write_text(json.dumps(C), encoding="utf-8"); print(f"cues -> {a.cues}")

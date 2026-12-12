@@ -1,0 +1,50 @@
+{
+ "id": "printed-long-take",
+ "name": "Scratchboard Long Take",
+ "family": "print",
+ "category": "Print & Printmaking",
+ "spec_version": 1,
+ "look": {
+  "palette": {
+   "bg": "#f4efe6",
+   "ink": "#222222",
+   "accent": "#b5651d",
+   "accent2": "#3e5641",
+   "highlight": "#e0c097"
+  },
+  "dark": false,
+  "texture": "printed ink, paper fibre"
+ },
+ "type": {
+  "display": "Libre Caslon Text",
+  "text": "Lora",
+  "rule": "a period-appropriate display face plus a plain text face"
+ },
+ "motion": {
+  "persona": "confident",
+  "camera": "one long continuous pan through a printed panorama",
+  "shot_len_s": [
+   2.5,
+   5
+  ],
+  "transitions": [
+   "cut",
+   "layer slide",
+   "paper reveal"
+  ]
+ },
+ "signature": "a single long take across a printed landscape",
+ "sound": "paper, press and stamp hits, period music",
+ "rules": [
+  "limited inks (2-4) per frame",
+  "texture of the print process stays visible",
+  "misregistration or grain is a style, not noise: keep it consistent"
+ ],
+ "avoid": [
+  "cuts"
+ ],
+ "qa": {
+  "profile": "motion"
+ },
+ "three": false
+}

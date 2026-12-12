@@ -1,0 +1,51 @@
+{
+ "id": "text-flash-cuts",
+ "name": "Text Flash Cuts",
+ "family": "graphic",
+ "category": "Graphic & Type",
+ "spec_version": 1,
+ "look": {
+  "palette": {
+   "bg": "#000000",
+   "ink": "#ffffff",
+   "accent": "#ff1f1f",
+   "accent2": "#b0b0b0",
+   "highlight": "#ffffff"
+  },
+  "dark": true,
+  "texture": "black frames, hard type"
+ },
+ "type": {
+  "display": "Anton",
+  "text": "Inter",
+  "rule": "type is the hero: one display face, strict sizes, a visible grid"
+ },
+ "motion": {
+  "persona": "confident",
+  "camera": "hard cuts on beats",
+  "shot_len_s": [
+   1.5,
+   4
+  ],
+  "transitions": [
+   "cut on the beat",
+   "graphic wipe",
+   "match cut on a shape"
+  ]
+ },
+ "signature": "single words flashing in time with hits",
+ "sound": "tight hits and risers on the grid of the music",
+ "rules": [
+  "one lead element per frame",
+  "big moments on downbeats (beatmap.py)",
+  "one wow moment per film"
+ ],
+ "avoid": [
+  "long sentences",
+  "flashes past safe limits (defects.py)"
+ ],
+ "qa": {
+  "profile": "motion"
+ },
+ "three": false
+}

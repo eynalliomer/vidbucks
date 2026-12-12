@@ -1,0 +1,50 @@
+{
+ "id": "vintage-collage",
+ "name": "Vintage Engraving Collage",
+ "family": "print",
+ "category": "Print & Printmaking",
+ "spec_version": 1,
+ "look": {
+  "palette": {
+   "bg": "#efe6d5",
+   "ink": "#2a2522",
+   "accent": "#b5452f",
+   "accent2": "#3f6c7a",
+   "highlight": "#e8c07d"
+  },
+  "dark": false,
+  "texture": "cut-out paper, old print, tape"
+ },
+ "type": {
+  "display": "Playfair Display",
+  "text": "Lora",
+  "rule": "a period-appropriate display face plus a plain text face"
+ },
+ "motion": {
+  "persona": "confident",
+  "camera": "one camera over a collage, pushes",
+  "shot_len_s": [
+   2.5,
+   5
+  ],
+  "transitions": [
+   "cut",
+   "layer slide",
+   "paper reveal"
+  ]
+ },
+ "signature": "cut-out pieces sliding together on aged paper",
+ "sound": "paper, press and stamp hits, period music",
+ "rules": [
+  "limited inks (2-4) per frame",
+  "texture of the print process stays visible",
+  "misregistration or grain is a style, not noise: keep it consistent"
+ ],
+ "avoid": [
+  "digital gloss"
+ ],
+ "qa": {
+  "profile": "motion"
+ },
+ "three": false
+}

@@ -1,0 +1,50 @@
+{
+ "id": "silkscreen-poster",
+ "name": "Silkscreen Travel Poster",
+ "family": "print",
+ "category": "Print & Printmaking",
+ "spec_version": 1,
+ "look": {
+  "palette": {
+   "bg": "#f4ede1",
+   "ink": "#22223b",
+   "accent": "#f25c54",
+   "accent2": "#4ea8de",
+   "highlight": "#f7b267"
+  },
+  "dark": false,
+  "texture": "flat screen-printed layers, paper grain"
+ },
+ "type": {
+  "display": "Abril Fatface",
+  "text": "Work Sans",
+  "rule": "a period-appropriate display face plus a plain text face"
+ },
+ "motion": {
+  "persona": "confident",
+  "camera": "slow poster pans, layer parallax",
+  "shot_len_s": [
+   2.5,
+   5
+  ],
+  "transitions": [
+   "cut",
+   "layer slide",
+   "paper reveal"
+  ]
+ },
+ "signature": "a travel-poster composition with three flat inks",
+ "sound": "paper, press and stamp hits, period music",
+ "rules": [
+  "limited inks (2-4) per frame",
+  "texture of the print process stays visible",
+  "misregistration or grain is a style, not noise: keep it consistent"
+ ],
+ "avoid": [
+  "gradients"
+ ],
+ "qa": {
+  "profile": "motion"
+ },
+ "three": false
+}

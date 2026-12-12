@@ -1,0 +1,50 @@
+{
+ "id": "countdown",
+ "name": "Live Countdown Split-screen",
+ "family": "documentary",
+ "category": "Edit & Documentary",
+ "spec_version": 1,
+ "look": {
+  "palette": {
+   "bg": "#0e0e10",
+   "ink": "#ffffff",
+   "accent": "#ff3d00",
+   "accent2": "#00b0ff",
+   "highlight": "#ffd600"
+  },
+  "dark": false,
+  "texture": "bold flat panels"
+ },
+ "type": {
+  "display": "Anton",
+  "text": "Inter",
+  "rule": "lower thirds and dates; one serif or condensed sans"
+ },
+ "motion": {
+  "persona": "premium",
+  "camera": "slam per rank, whip slides between ranks",
+  "shot_len_s": [
+   2.5,
+   6
+  ],
+  "transitions": [
+   "cut",
+   "J/L cut on voice",
+   "slow dissolve only between eras"
+  ]
+ },
+ "signature": "a big rank number that slams in before each item",
+ "sound": "voice first, ambience, music ducked under speech",
+ "rules": [
+  "dates, names and numbers are sourced",
+  "cut on the voice, not on a timer",
+  "archival treatments are labelled as archival"
+ ],
+ "avoid": [
+  "slow reveals"
+ ],
+ "qa": {
+  "profile": "vlog"
+ },
+ "three": false
+}

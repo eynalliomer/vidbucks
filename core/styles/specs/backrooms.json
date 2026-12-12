@@ -1,0 +1,51 @@
+{
+ "id": "backrooms",
+ "name": "Liminal Found Footage",
+ "family": "film",
+ "category": "Film & Tape",
+ "spec_version": 1,
+ "look": {
+  "palette": {
+   "bg": "#c9b97a",
+   "ink": "#3b3523",
+   "accent": "#e8dca0",
+   "accent2": "#8c7d45",
+   "highlight": "#fff7cc"
+  },
+  "dark": true,
+  "texture": "VHS noise, fluorescent flicker, damp carpet yellow"
+ },
+ "type": {
+  "display": "Courier Prime",
+  "text": "Courier Prime",
+  "rule": "period title cards or typewriter faces"
+ },
+ "motion": {
+  "persona": "premium",
+  "camera": "handheld walk through identical rooms, slow push",
+  "shot_len_s": [
+   1.5,
+   5
+  ],
+  "transitions": [
+   "hard cut",
+   "flicker or frame-burn between scenes",
+   "intertitle"
+  ]
+ },
+ "signature": "a corridor that repeats a little wrong each time",
+ "sound": "projector, tape hiss, period music",
+ "rules": [
+  "the film-stock artefacts stay below the flash limit (defects.py)",
+  "intertitles readable for >= 1.5 s",
+  "no modern UI inside a period frame"
+ ],
+ "avoid": [
+  "clear explanations",
+  "bright saturated colour"
+ ],
+ "qa": {
+  "profile": "vlog"
+ },
+ "three": false
+}

@@ -1,0 +1,50 @@
+{
+ "id": "data-physical",
+ "name": "Data Physicalization",
+ "family": "data",
+ "category": "Data & Maps",
+ "spec_version": 1,
+ "look": {
+  "palette": {
+   "bg": "#f4f1ea",
+   "ink": "#1f2937",
+   "accent": "#2a9d8f",
+   "accent2": "#e76f51",
+   "highlight": "#e9c46a"
+  },
+  "dark": false,
+  "texture": "paper and wood blocks, soft daylight"
+ },
+ "type": {
+  "display": "Space Grotesk",
+  "text": "Inter",
+  "rule": "tabular figures, a condensed sans for labels, a source line on every chart"
+ },
+ "motion": {
+  "persona": "confident",
+  "camera": "macro moves over stacked blocks",
+  "shot_len_s": [
+   3,
+   6
+  ],
+  "transitions": [
+   "cut",
+   "camera move inside the same chart or map"
+  ]
+ },
+ "signature": "data as physical objects (stacks, jars, coins) that grow",
+ "sound": "ticks under counting numbers, soft whooshes for moves",
+ "rules": [
+  "every number is sourced or marked 'illustrative'",
+  "build the chart while the voice reads it",
+  "hold the result >= 0.6 s"
+ ],
+ "avoid": [
+  "fake precision",
+  "3D bar clichés"
+ ],
+ "qa": {
+  "profile": "motion"
+ },
+ "three": true
+}

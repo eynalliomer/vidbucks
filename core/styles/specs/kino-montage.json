@@ -1,0 +1,50 @@
+{
+ "id": "kino-montage",
+ "name": "Constructivist Montage",
+ "family": "documentary",
+ "category": "Edit & Documentary",
+ "spec_version": 1,
+ "look": {
+  "palette": {
+   "bg": "#efe6d2",
+   "ink": "#121212",
+   "accent": "#c1121f",
+   "accent2": "#2b2d42",
+   "highlight": "#ffffff"
+  },
+  "dark": false,
+  "texture": "bold diagonals, red/black, film grain"
+ },
+ "type": {
+  "display": "Russo One",
+  "text": "Roboto Condensed",
+  "rule": "lower thirds and dates; one serif or condensed sans"
+ },
+ "motion": {
+  "persona": "premium",
+  "camera": "diagonal cuts, rhythmic montage",
+  "shot_len_s": [
+   2.5,
+   6
+  ],
+  "transitions": [
+   "cut",
+   "J/L cut on voice",
+   "slow dissolve only between eras"
+  ]
+ },
+ "signature": "diagonal type slashes cut on the beat",
+ "sound": "voice first, ambience, music ducked under speech",
+ "rules": [
+  "dates, names and numbers are sourced",
+  "cut on the voice, not on a timer",
+  "archival treatments are labelled as archival"
+ ],
+ "avoid": [
+  "soft pastel looks"
+ ],
+ "qa": {
+  "profile": "vlog"
+ },
+ "three": false
+}

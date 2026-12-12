@@ -123,7 +123,7 @@ F["curie"] = ([
 for slug, (acts, lines) in F.items():
     d = ROOT / "videos/films" / slug; d.mkdir(parents=True, exist_ok=True)
     V = {"public_dir": f"films/{slug}", "acts": acts, "lines": lines}
-    (d / "visuals.json").write_text(json.dumps(V, ensure_ascii=False, indent=1))
+    (d / "visuals.json").write_text(json.dumps(V, ensure_ascii=False, indent=1), encoding="utf-8")
     for name, args in MAPS.get(slug, []):
         subprocess.run([sys.executable, str(ROOT / "tools/board_map.py"), "--name", name, *args, "--out", str(ROOT / "public/films" / slug / f"map_{name}.json")], check=True, capture_output=True)
     print(slug, len(lines), "lines", [n for n, _ in MAPS.get(slug, [])])

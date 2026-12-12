@@ -16,8 +16,8 @@ LIB = []
 Model = lambda p=None: _Model(p, library=LIB)
 
 GOLD = sorted((ROOT.parent / "knowledge" / "director" / "gold").glob("*.json"))
-DATA = [json.loads(p.read_text()) for p in GOLD]                                         # the exam (never trained on in "exam")
-TRAIN = [json.loads(p.read_text()) for p in sorted((ROOT.parent / "knowledge" / "director" / "train").glob("*.json"))]
+DATA = [json.loads(p.read_text(encoding="utf-8")) for p in GOLD]                                         # the exam (never trained on in "exam")
+TRAIN = [json.loads(p.read_text(encoding="utf-8")) for p in sorted((ROOT.parent / "knowledge" / "director" / "train").glob("*.json"))]
 ap = argparse.ArgumentParser(); ap.add_argument("cmd", choices=["eval", "cv", "train", "exam", "score"]); ap.add_argument("--pred"); ap.add_argument("--style-learn", action="store_true"); ap.add_argument("--folds", type=int, default=5)
 ap.add_argument("--epochs", type=int, default=12); ap.add_argument("--lr", type=float, default=0.25); ap.add_argument("--save", action="store_true")
 ap.add_argument("--from-scratch", action="store_true", help="start from defaults, not the saved params")
@@ -140,7 +140,7 @@ elif a.cmd == "cv":
     mean = lambda L: {k: round(statistics.mean(x[k] for x in L), 3) for k in L[0]}
     print("BASELINE held-out", mean(base_test)); print("TRAINED  held-out", mean(test)); print("TRAINED  train   ", mean(train))
 elif a.cmd == "score":
-    P = json.loads(pathlib.Path(a.pred).read_text()); rows = []
+    P = json.loads(pathlib.Path(a.pred).read_text(encoding="utf-8")); rows = []
     for g in DATA:
         pr = P[g["slug"]]; n = len(g["lines"])
         ps, gs = line_styles(pr["acts"], n), line_styles(g["acts"], n)
@@ -178,11 +178,11 @@ elif a.cmd == "exam":
     print("learned scalars", {k: p[k] for k in ("knn_w", "knn_k", "knn_pow", "switch_cost", "min_lines", "topic_w", "bookend", "repeat_penalty", "w_reg", "w_era", "suits_w", "era_carry")})
     for g, r in zip(DATA, rs): print(f"  {g['slug']:<10} style {r['style']:.2f} ok {r['style_ok']:.2f} f1 {r['bound_f1']:.2f} lay {r['layout_ok']:.2f}  pred " + " | ".join(f"{x['lines'][0]}-{x['lines'][-1]}:{x['style']}" for x in r['pred']['acts']))
     if a.save:
-        out = ROOT / "styles" / "director_params.json"; out.write_text(json.dumps({k: v for k, v in p.items() if k in DEFAULT}, ensure_ascii=False, indent=1)); print("saved", out)
+        out = ROOT / "styles" / "director_params.json"; out.write_text(json.dumps({k: v for k, v in p.items() if k in DEFAULT}, ensure_ascii=False, indent=1), encoding="utf-8"); print("saved", out)
 else:
     p = fit(DATA + TRAIN, start)
     s, _ = summary(Model(p), DATA); print("TRAINED on all", s, "objective", round(objective(s), 3))
     if a.save:
         out = ROOT / "styles" / "director_params.json"
         keep = {k: v for k, v in p.items() if k in DEFAULT}
-        out.write_text(json.dumps(keep, ensure_ascii=False, indent=1)); print("saved", out)
+        out.write_text(json.dumps(keep, ensure_ascii=False, indent=1), encoding="utf-8"); print("saved", out)

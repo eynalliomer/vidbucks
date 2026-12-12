@@ -24,7 +24,7 @@ a = ap.parse_args()
 cache = ROOT / "data" / "naturalearth" / "countries50.geojson"
 if not cache.exists():
     cache.parent.mkdir(parents=True, exist_ok=True); print("download", SRC); urllib.request.urlretrieve(SRC, cache)
-geo = json.loads(cache.read_text())
+geo = json.loads(cache.read_text(encoding="utf-8"))
 R = math.radians
 
 
@@ -78,5 +78,5 @@ for p in a.place:
     x, y = project(lo, la); places[n] = [round(x * a.K), round(y * a.K)]
 out = {"regions": regions, "places": places, "bounds": [round(min(xs)), round(min(ys)), round(max(xs)), round(max(ys))]}
 pathlib.Path(a.out).parent.mkdir(parents=True, exist_ok=True)
-pathlib.Path(a.out).write_text(json.dumps(out, ensure_ascii=False))
+pathlib.Path(a.out).write_text(json.dumps(out, ensure_ascii=False), encoding="utf-8")
 print(f"{len(regions)} regions, places {places}, bounds {out['bounds']} -> {a.out} ({os.path.getsize(a.out) // 1024} KB)")

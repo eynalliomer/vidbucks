@@ -1,0 +1,51 @@
+{
+ "id": "blueprint",
+ "name": "Blueprint",
+ "family": "illustration",
+ "category": "Line Diagrams",
+ "spec_version": 1,
+ "look": {
+  "palette": {
+   "bg": "#0b3a66",
+   "ink": "#e6f1ff",
+   "accent": "#8fc1ff",
+   "accent2": "#ffd166",
+   "highlight": "#ffffff"
+  },
+  "dark": true,
+  "texture": "grid, chalk-blue line, dimension arrows"
+ },
+ "type": {
+  "display": "Share Tech Mono",
+  "text": "IBM Plex Mono",
+  "rule": "one hand-made display face for titles; captions small and quiet; never more than two sizes on a frame"
+ },
+ "motion": {
+  "persona": "calm",
+  "camera": "orthographic pans, section cut reveals",
+  "shot_len_s": [
+   3,
+   6
+  ],
+  "transitions": [
+   "cut",
+   "paper/page turn",
+   "iris to a detail"
+  ]
+ },
+ "signature": "dimension lines that measure the part as it is named",
+ "sound": "soft foley, paper and pencil sounds, light music bed",
+ "rules": [
+  "the drawing medium shows its process (strokes, fills, texture) at least once per scene",
+  "hold landed frames 15-25 frames before the next change",
+  "no photos inside an illustrated world unless framed as a picture in the scene"
+ ],
+ "avoid": [
+  "colour fills",
+  "organic shapes"
+ ],
+ "qa": {
+  "profile": "layers"
+ },
+ "three": false
+}

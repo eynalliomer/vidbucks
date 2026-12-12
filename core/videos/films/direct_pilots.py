@@ -2,8 +2,8 @@
 caption, type and sound from its content; lines become the scene that carries their information."""
 import json, pathlib
 F = pathlib.Path(__file__).resolve().parent
-def load(s): return json.loads((F / s / "visuals.json").read_text())
-def save(s, V): (F / s / "visuals.json").write_text(json.dumps(V, ensure_ascii=False, indent=1))
+def load(s): return json.loads((F / s / "visuals.json").read_text(encoding="utf-8"))
+def save(s, V): (F / s / "visuals.json").write_text(json.dumps(V, ensure_ascii=False, indent=1), encoding="utf-8")
 def line(V, n): return next(l for l in V["lines"] if l["line"] == n)
 def setl(V, n, shot, idea, data=None, direction=None, keep_pic=True):
     l = line(V, n); l["shot"] = shot; l["idea"] = idea; l["data"] = data or {}

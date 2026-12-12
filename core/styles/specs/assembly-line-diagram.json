@@ -1,0 +1,51 @@
+{
+ "id": "assembly-line-diagram",
+ "name": "Assembly-Line Diagram",
+ "family": "illustration",
+ "category": "Line Diagrams",
+ "spec_version": 1,
+ "look": {
+  "palette": {
+   "bg": "#f6f4ef",
+   "ink": "#1d1d1b",
+   "accent": "#e4572e",
+   "accent2": "#2e86ab",
+   "highlight": "#f2c14e"
+  },
+  "dark": false,
+  "texture": "clean vector, dotted flow lines"
+ },
+ "type": {
+  "display": "Archivo",
+  "text": "Inter",
+  "rule": "one hand-made display face for titles; captions small and quiet; never more than two sizes on a frame"
+ },
+ "motion": {
+  "persona": "calm",
+  "camera": "a lateral track along the line, station by station",
+  "shot_len_s": [
+   3,
+   6
+  ],
+  "transitions": [
+   "cut",
+   "paper/page turn",
+   "iris to a detail"
+  ]
+ },
+ "signature": "a token moving through numbered stations while each one acts",
+ "sound": "soft foley, paper and pencil sounds, light music bed",
+ "rules": [
+  "the drawing medium shows its process (strokes, fills, texture) at least once per scene",
+  "hold landed frames 15-25 frames before the next change",
+  "no photos inside an illustrated world unless framed as a picture in the scene"
+ ],
+ "avoid": [
+  "perspective",
+  "decorative noise"
+ ],
+ "qa": {
+  "profile": "layers"
+ },
+ "three": false
+}

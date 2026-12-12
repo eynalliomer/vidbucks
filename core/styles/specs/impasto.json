@@ -1,0 +1,50 @@
+{
+ "id": "impasto",
+ "name": "Impasto Oil Painting",
+ "family": "illustration",
+ "category": "Painting & Illustration",
+ "spec_version": 1,
+ "look": {
+  "palette": {
+   "bg": "#f1e7d8",
+   "ink": "#2b2118",
+   "accent": "#c84630",
+   "accent2": "#386641",
+   "highlight": "#f2cc8f"
+  },
+  "dark": false,
+  "texture": "thick oil paint strokes"
+ },
+ "type": {
+  "display": "Playfair Display",
+  "text": "Lora",
+  "rule": "one hand-made display face for titles; captions small and quiet; never more than two sizes on a frame"
+ },
+ "motion": {
+  "persona": "calm",
+  "camera": "slow pans across canvas texture",
+  "shot_len_s": [
+   3,
+   6
+  ],
+  "transitions": [
+   "cut",
+   "paper/page turn",
+   "iris to a detail"
+  ]
+ },
+ "signature": "paint strokes that move as if still wet",
+ "sound": "soft foley, paper and pencil sounds, light music bed",
+ "rules": [
+  "the drawing medium shows its process (strokes, fills, texture) at least once per scene",
+  "hold landed frames 15-25 frames before the next change",
+  "no photos inside an illustrated world unless framed as a picture in the scene"
+ ],
+ "avoid": [
+  "flat vector"
+ ],
+ "qa": {
+  "profile": "layers"
+ },
+ "three": false
+}

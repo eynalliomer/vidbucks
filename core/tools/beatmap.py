@@ -117,11 +117,11 @@ def main():
         y = load(a.track, a.start, a.dur)
         fixed = float(a.bpm) if "-" not in a.bpm else None; rng = tuple(map(float, a.bpm.split("-"))) if "-" in a.bpm else (70, 180)
         R = analyze(y, rng, fixed); R.update({"track": str(a.track), "start": a.start, "duration": round(len(y) / SR, 2)})
-        if a.out: json.dump(R, open(a.out, "w"), indent=1)
+        if a.out: json.dump(R, open(a.out, "w", encoding="utf-8"), indent=1)
         print(f"[{R['confidence'].split(' ')[0]}] bpm {R['bpm']} (period {R['period']}s, first beat {R['offset']}s, strength {R['rhythm_strength']}), {len(R['beats'])} beats, {len(R['downbeats'])} bars, {len(R['hits'])} hits, loudest {R['loudest']}s, {len(R['quiet'])} quiet drops")
     else:
-        B = json.load(open(a.beats)); E = json.load(open(a.events)); S = snap(B, E)
-        if a.out: json.dump(S, open(a.out, "w"), indent=1)
+        B = json.load(open(a.beats, encoding="utf-8")); E = json.load(open(a.events, encoding="utf-8")); S = snap(B, E)
+        if a.out: json.dump(S, open(a.out, "w", encoding="utf-8"), indent=1)
         for s in S: print(f"  {s.get('id', '?'):>8}  {s['t'] - s['moved']:7.2f} -> {s['t']:7.2f}  ({s['on'] or 'stays'})")
 
 if __name__ == "__main__":

@@ -36,8 +36,10 @@ Measured on 10 unseen topics (blind fresh agent): 83 % acceptable styles, 100 % 
 (`knowledge/director/RESULTS.md`). Watch the known misses: keep a one-line hook or closing act when the story has one.
 
 ## 1. Let the content decide the style(s) - no fixed count
-The catalogue is `core/styles/registry.json` (115 styles: the 98 style prompts in `third_party/lemo-opuscar/styles/`
-(CC BY-NC 4.0, © Lemomo - read as direction, never paste their text into deliverables) plus Vidbucks' own templates).
+The catalogue is `core/styles/registry.json` (117 entries: 98 styles with Vidbucks' own spec in `core/styles/specs/<id>.json`
+plus Vidbucks' own templates and kits). Read a style's direction with `python tools/style_spec.py show <id>`: palette
+roles, fonts, texture, camera, the signature device, the family's motion grammar, rules, what to avoid, the gate profile
+and whether a three.js scene (ThreeStage kit) suits it. Family grammar: `core/styles/specs/_families.json`.
 Each entry says what content it suits, its look family, and how it renders today: `native` (its own kit/preset),
 `skin` (a related kit in its palette/type/texture, flagged as an approximation), `author` (LayerScene art you write),
 `build` (no kit yet - build one, section 2), `config` (a Vidbucks template you fill).

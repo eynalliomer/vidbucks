@@ -1,0 +1,50 @@
+{
+ "id": "watercolor",
+ "name": "Watercolor Brush",
+ "family": "illustration",
+ "category": "Painting & Illustration",
+ "spec_version": 1,
+ "look": {
+  "palette": {
+   "bg": "#fbf8f3",
+   "ink": "#2f3e46",
+   "accent": "#e76f51",
+   "accent2": "#52796f",
+   "highlight": "#f4a261"
+  },
+  "dark": false,
+  "texture": "wet edges, paper texture, pigment blooms"
+ },
+ "type": {
+  "display": "Cormorant Garamond",
+  "text": "Lora",
+  "rule": "one hand-made display face for titles; captions small and quiet; never more than two sizes on a frame"
+ },
+ "motion": {
+  "persona": "calm",
+  "camera": "slow drifts, soft dissolves",
+  "shot_len_s": [
+   3,
+   6
+  ],
+  "transitions": [
+   "cut",
+   "paper/page turn",
+   "iris to a detail"
+  ]
+ },
+ "signature": "colour that blooms into a shape on wet paper",
+ "sound": "soft foley, paper and pencil sounds, light music bed",
+ "rules": [
+  "the drawing medium shows its process (strokes, fills, texture) at least once per scene",
+  "hold landed frames 15-25 frames before the next change",
+  "no photos inside an illustrated world unless framed as a picture in the scene"
+ ],
+ "avoid": [
+  "hard outlines"
+ ],
+ "qa": {
+  "profile": "layers"
+ },
+ "three": false
+}

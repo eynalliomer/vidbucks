@@ -1,0 +1,51 @@
+{
+ "id": "visual-investigation",
+ "name": "Visual Investigation",
+ "family": "documentary",
+ "category": "Edit & Documentary",
+ "spec_version": 1,
+ "look": {
+  "palette": {
+   "bg": "#0e1012",
+   "ink": "#e5e7eb",
+   "accent": "#ef4444",
+   "accent2": "#3b82f6",
+   "highlight": "#facc15"
+  },
+  "dark": true,
+  "texture": "evidence boards, timestamps, map pins"
+ },
+ "type": {
+  "display": "IBM Plex Sans Condensed",
+  "text": "IBM Plex Mono",
+  "rule": "lower thirds and dates; one serif or condensed sans"
+ },
+ "motion": {
+  "persona": "premium",
+  "camera": "slow pushes, frame-by-frame steps",
+  "shot_len_s": [
+   2.5,
+   6
+  ],
+  "transitions": [
+   "cut",
+   "J/L cut on voice",
+   "slow dissolve only between eras"
+  ]
+ },
+ "signature": "a frame with timestamp and a circled detail, matched to a map pin",
+ "sound": "voice first, ambience, music ducked under speech",
+ "rules": [
+  "dates, names and numbers are sourced",
+  "cut on the voice, not on a timer",
+  "archival treatments are labelled as archival"
+ ],
+ "avoid": [
+  "unsourced claims",
+  "drama music overload"
+ ],
+ "qa": {
+  "profile": "vlog"
+ },
+ "three": false
+}

@@ -11,6 +11,8 @@ Checkpoints (FAIL blocks delivery, WARN needs a look):
   4 tail       the last line ends before the audio's last speech + 0.3 s (a cut-off or a stale timing file)
   5 render     (with --video) picture and sound streams of the delivered file match each other within 2 frames,
                and the file is as long as the timing (within 0.5 s)
+  6 offset     (with --video) the narration found inside the file's sound by cross-correlation sits at the lead:
+               within 10 ms OK, within 1.5 frames WARN, more FAIL (encoder priming / mux shift; the fix is printed)
 Exit 1 on any FAIL. Run it after every re-voice, re-time or re-render."""
 import argparse, json, pathlib, subprocess, sys
 import numpy as np
@@ -19,7 +21,7 @@ ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDe
 ap.add_argument("--timing", required=True); ap.add_argument("--audio", required=True); ap.add_argument("--video")
 ap.add_argument("--lead", type=float, help="seconds the narration is delayed on the video timeline (default: timing.json lead)")
 a = ap.parse_args()
-T = json.loads(pathlib.Path(a.timing).read_text()); lead = a.lead if a.lead is not None else float(T.get("lead", 0.0))
+T = json.loads(pathlib.Path(a.timing).read_text(encoding="utf-8")); lead = a.lead if a.lead is not None else float(T.get("lead", 0.0))
 rows = []
 def add(sev, check, msg): rows.append((sev, check, msg))
 
@@ -28,6 +30,21 @@ def probe(path, stream):
     j = json.loads(r.stdout or "{}"); s = j.get("streams") or [{}]
     d = s[0].get("duration") or (j.get("format") or {}).get("duration")
     return float(d) if d else None
+
+def audio_offset(video, audio, lead, sr=8000, win=20.0):
+    """seconds at which `audio` starts inside the video's sound track (cross-correlation over the first `win` s of
+    speech; robust to music under the voice). None when it cannot tell."""
+    def pcm(path, ss=0.0, t=None):
+        cmd = ["ffmpeg", "-v", "error", "-ss", f"{ss}", "-i", path] + (["-t", f"{t}"] if t else []) + ["-vn", "-ac", "1", "-ar", str(sr), "-f", "f32le", "-"]
+        return np.frombuffer(subprocess.run(cmd, capture_output=True).stdout, np.float32)
+    ref = pcm(audio, 0, win)
+    if len(ref) < sr: return None
+    full = pcm(video, 0, win + lead + 2)
+    if len(full) < len(ref): return None
+    n = 1 << int(np.ceil(np.log2(len(full) + len(ref))))
+    c = np.fft.irfft(np.fft.rfft(full - full.mean(), n) * np.conj(np.fft.rfft(ref - ref.mean(), n)), n)[: len(full)]
+    k = int(np.argmax(c)); peak = c[k] / (np.sqrt((ref ** 2).sum() * (full[k:k + len(ref)] ** 2).sum()) + 1e-9)
+    return k / sr if peak > 0.3 else None
 
 SR = 16000
 y = np.frombuffer(subprocess.run(["ffmpeg", "-v", "error", "-i", a.audio, "-ac", "1", "-ar", str(SR), "-f", "f32le", "-"], capture_output=True).stdout, np.float32)
@@ -75,6 +92,15 @@ if a.video:
     else:
         add("OK" if abs(v - s) <= 2 * fr else "FAIL", "render", f"picture {v:.3f} s, sound {s:.3f} s ({(v - s) * 1000:+.0f} ms)")
         add("OK" if abs(v - T.get("duration", v)) <= 0.5 else "WARN", "render", f"file {v:.2f} s vs timing {T.get('duration')} s")
+        # 6 offset: where the narration really sits inside the delivered sound. The encoder's priming samples (AAC adds
+        # ~1024-2112 at the start) or a muxer can shift the whole track by about a frame; sound effects placed on exact
+        # frames then land late on every hit. Measured by cross-correlating the narration with the file's audio.
+        lag = audio_offset(a.video, a.audio, lead)
+        if lag is not None:
+            ms = (lag - lead) * 1000
+            add("OK" if abs(ms) <= 10 else ("WARN" if abs(ms) <= 1000 / 30 * 1.5 else "FAIL"), "offset",
+                f"narration sits at {lag:.3f} s in the file, expected {lead:.3f} s ({ms:+.0f} ms)" + ("" if abs(ms) <= 10 else
+                f": the render shifts the sound; shift the audio by {-ms:.0f} ms at mux (ffmpeg -itsoffset {-ms / 1000:.3f} on the audio input) or subtract it from every cue time once"))
 n = {k: sum(1 for r in rows if r[0] == k) for k in ("FAIL", "WARN")}
 print(f"SYNC {'FAIL' if n['FAIL'] else 'PASS'}  fail={n['FAIL']} warn={n['WARN']}")
 for sev, c, m in rows: print(f"  {sev:4} {c:7} {m}")

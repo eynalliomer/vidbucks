@@ -31,14 +31,14 @@ def vec(lines, topic):
 
 
 if a.cmd == "add":
-    V = json.loads(pathlib.Path(a.visuals).read_text()); T = json.loads(pathlib.Path(a.timing).read_text())
+    V = json.loads(pathlib.Path(a.visuals).read_text(encoding="utf-8")); T = json.loads(pathlib.Path(a.timing).read_text(encoding="utf-8"))
     text = {l["id"]: l["text"] for l in T["lines"]}
     case = {"slug": a.slug or pathlib.Path(a.visuals).parent.name, "topic": a.topic, "lang": T.get("lang", "tr"), "format": "auto",
             "lines": [text[l["line"]] for l in V["lines"]],
             "acts": [{"lines": [V["lines"].index(next(x for x in V["lines"] if x["line"] == ln)) + 1 for ln in ac["lines"]], "style": ac["style"], "ok": ac.get("ok", []), "why": ac.get("why", "")} for ac in V["acts"]],
             "layouts": [{"best": l["shot"], "ok": []} for l in V["lines"]], "ideas": [l["idea"] for l in V["lines"]], "approved": True}
     CASES.mkdir(parents=True, exist_ok=True); out = CASES / f"{case['slug']}.json"
-    out.write_text(json.dumps(case, ensure_ascii=False, indent=1)); print("case added:", out)
+    out.write_text(json.dumps(case, ensure_ascii=False, indent=1), encoding="utf-8"); print("case added:", out)
 elif a.cmd == "similar":
     raw = pathlib.Path(a.script).read_text(encoding="utf-8")
     import re
@@ -46,10 +46,10 @@ elif a.cmd == "similar":
     if len(lines) == 1: lines = [l.strip() for l in raw.splitlines() if l.strip()]
     q = vec(lines, a.topic); rows = []
     for f in sorted(CASES.glob("*.json")):
-        c = json.loads(f.read_text()); v = vec(c["lines"], c["topic"])
+        c = json.loads(f.read_text(encoding="utf-8")); v = vec(c["lines"], c["topic"])
         rows.append((sum(q.get(k, 0) * x for k, x in v.items()), c))
     for s, c in sorted(rows, key=lambda r: -r[0])[: a.k]:
         print(f"{s:.2f}  {c['slug']:<12} {c['topic'][:40]:<40} " + " | ".join(f"{x['lines'][0]}-{x['lines'][-1]}:{x['style']}" for x in c["acts"]))
 else:
     for f in sorted(CASES.glob("*.json")):
-        c = json.loads(f.read_text()); print(f"{c['slug']:<12} {'approved' if c.get('approved') else 'taught':<9} {c['topic']}")
+        c = json.loads(f.read_text(encoding="utf-8")); print(f"{c['slug']:<12} {'approved' if c.get('approved') else 'taught':<9} {c['topic']}")

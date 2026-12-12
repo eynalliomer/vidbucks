@@ -23,7 +23,7 @@ run = lambda *c: subprocess.run([sys.executable, *c], cwd=C, check=True, capture
 if __name__ == "__main__":
     slugs = sys.argv[1:] or sorted(d.name for d in F.iterdir() if (d / "visuals.json").exists())
     for s in slugs:
-        d = F / s; V = json.loads((d / "visuals.json").read_text()); T = json.loads((d / "timing.json").read_text()); snd = V.get("sound", {})
+        d = F / s; V = json.loads((d / "visuals.json").read_text(encoding="utf-8")); T = json.loads((d / "timing.json").read_text(encoding="utf-8")); snd = V.get("sound", {})
         start = {l["id"]: l["start"] for l in T["lines"]}; act_of = {ln: a for a in V["acts"] for ln in a["lines"]}
         pal_of = lambda a: (a.get("direction") or {}).get("sound") or snd.get("palette") or STYLE_PAL.get(a["style"], "soft")
         cues, prev = [], None
@@ -40,7 +40,7 @@ if __name__ == "__main__":
             for pp in L.get("pops") or []: k2, g2 = P.get("number", P["_default"]); cues.append({"kind": "impact" if k2 == "ticks" else k2, "t": round(wt(pp["word"]) - 0.03, 3), "gain": 0.45})
             if L.get("tag"): cues.append({"kind": "whoosh", "t": round(t + 0.35, 3), "gain": 0.35})
             if L.get("after"): cues.append({"kind": "swell", "t": round(TL["end"] + 0.1, 3), "gain": 0.5, "dur": 2.0})
-        (d / "cues.json").write_text(json.dumps(cues, indent=0))
+        (d / "cues.json").write_text(json.dumps(cues, indent=0), encoding="utf-8")
         dur = T["duration"]; main = pal_of(V["acts"][0]) if len(V["acts"]) == 1 else max((pal_of(a) for a in V["acts"]), key=lambda p: sum(len(a["lines"]) for a in V["acts"] if pal_of(a) == p))
         mood, bpm = snd.get("mood", MOOD[main][0]), snd.get("bpm", MOOD[main][1])
         run("tools/sfx_synth.py", "--cues", str(d / "cues.json"), "--duration", f"{dur:.2f}", "--out", str(d / "sfx.wav"))

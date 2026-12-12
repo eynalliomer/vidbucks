@@ -11,7 +11,7 @@ Using a card: in a footage EDL overlay {"kind": "card", "card": "<id>", "style":
 Adding a style: append to "styles" (palette bg/panel/fg/dim/accent[/accent2], fonts from FONT in shots/prims.tsx,
 motion confident|snappy|calm|playful, texture grain|grid|glow|halftone, suits), run `gallery` and look."""
 import argparse, json, pathlib, subprocess
-C = pathlib.Path(__file__).resolve().parents[1]; R = json.loads((C / "styles/cards.json").read_text())
+C = pathlib.Path(__file__).resolve().parents[1]; R = json.loads((C / "styles/cards.json").read_text(encoding="utf-8"))
 ap = argparse.ArgumentParser(); ap.add_argument("cmd", choices=["list", "suggest", "gallery"]); ap.add_argument("--topic", default=""); ap.add_argument("--out", default="out/qa/cards_gallery.png")
 a = ap.parse_args()
 if a.cmd == "list":

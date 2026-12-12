@@ -1,0 +1,51 @@
+{
+ "id": "engraving",
+ "name": "Copperplate Engraving",
+ "family": "print",
+ "category": "Print & Printmaking",
+ "spec_version": 1,
+ "look": {
+  "palette": {
+   "bg": "#f3ecdc",
+   "ink": "#1c1a17",
+   "accent": "#8b2e16",
+   "accent2": "#3d5a6c",
+   "highlight": "#fffaf0"
+  },
+  "dark": false,
+  "texture": "line engraving hatching, aged paper"
+ },
+ "type": {
+  "display": "IM Fell English",
+  "text": "EB Garamond",
+  "rule": "a period-appropriate display face plus a plain text face"
+ },
+ "motion": {
+  "persona": "confident",
+  "camera": "slow pans over a plate, inset magnifications",
+  "shot_len_s": [
+   2.5,
+   5
+  ],
+  "transitions": [
+   "cut",
+   "layer slide",
+   "paper reveal"
+  ]
+ },
+ "signature": "an engraved plate with numbered callouts and a Latin-style caption",
+ "sound": "paper, press and stamp hits, period music",
+ "rules": [
+  "limited inks (2-4) per frame",
+  "texture of the print process stays visible",
+  "misregistration or grain is a style, not noise: keep it consistent"
+ ],
+ "avoid": [
+  "colour photos",
+  "modern UI"
+ ],
+ "qa": {
+  "profile": "motion"
+ },
+ "three": false
+}

@@ -15,7 +15,7 @@ def _letters(s):
 
 class Clock:
     def __init__(self, timing):
-        self.t = timing if isinstance(timing, dict) else json.loads(pathlib.Path(timing).read_text())
+        self.t = timing if isinstance(timing, dict) else json.loads(pathlib.Path(timing).read_text(encoding="utf-8"))
         self.lines = {l["id"]: l for l in self.t["lines"]}
         self.beat = 60 / self.t.get("bpm", 120)
 

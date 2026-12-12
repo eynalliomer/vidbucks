@@ -174,9 +174,10 @@ BoardFilm card via a new item type (all kits take time from `useCurrentFrame`, s
 The kits re-implement, in Vidbucks' own code, the architectures of three open engines that were installed, read and
 pushed with a one-minute film each (study notes: `.vidbucks/research/`, not in the repo): a Python/Skia "board film"
 engine (one camera, items that cue their own sounds), a declarative layer-manifest runtime with a strict motion and
-caption contract, and the Lemo-Opuscar style library (a style = a written prompt + a hand-built engine; reading-time and
-speech checks; a page rendered as a pure function of time). Lemo-Opuscar's style documents ship unchanged, with credit
-and under their own non-commercial licence, in `third_party/lemo-opuscar/` (see its README).
+caption contract, and the Lemo-Opuscar style library (a style = a written direction + a hand-built engine; reading-time and
+speech checks; a page rendered as a pure function of time). Since 2026-12-12 every style's direction is Vidbucks' own
+structured spec (`core/styles/specs/<id>.json`, `tools/style_spec.py`); only Lemo-Opuscar's MIT metadata (names, categories,
+uses) is kept, with credit, in `core/styles/catalog/` (see its README). Their non-commercial style documents are no longer in the repo.
 
 ## StormWorld (2D paper-landscape documentary: weather, disasters, nature, science, history of places)
 `src/kits/storm/StormWorld.tsx`, composition `StormWorld`, props `{ cfg: { shots, trans?, audio? }, size? }` (16:9 or 9:16; in portrait the inserts render on a 16:9 box scaled to the width). Plan + timing -> props + cues: `python tools/storm_build.py storm.json --timing timing.json --out props.json --cues cues.json --audio <public path>`; shots name the narration `line` they start on (or carry a `dur`).
@@ -192,3 +193,12 @@ Look: real licensed photos and footage (public-domain government archives on Wik
 Map storytelling: `map` takes `cam [{ t, place | at, z }]` (fly and zoom between places), `routes [{ from, to, at, dur, bend, icon ship|plane|arrow|none, color, label }]` (curved routes that draw on with a moving icon), `pinsAt [{ place, at, label }]` (pulsing pins with label pills), `zones [{ place, r, at }]` (dashed rings), `labels`, `regionLabels`, `highlight` regions, `theme` paper|dark, `grid`, `inset` (locator map with the current view box). Stock footage: `montage` (several clips/photos in one line, hard cuts or `flash`), `split` (2-3 panels, stacked in portrait), and on any shot `fx` (grain, scratches, dust, flicker, weave, leak, letterbox, frame, burn) and `locator { mapSrc, place, label, zoom }` (a corner map card that says where the footage is). Wikimedia public-domain video comes in as 720p transcodes via `fetch-stock.mjs --type video --source wikimedia`.
 Shots: `media` (photo or clip, `move { from, to }` as [zoom, x, y], `grade` none|bw|sepia|faded, `trim`), `print` (framed print, `name`, optional `quote` beside it), `chapter`, `number` (counts up, "~3,000"), `quote`, `doc` (typed memo, `stamp`), `table` (records, `redact` rows, `highlight` + `tag`, camera pans to the row), `bars`, `calendar` (`days`, `highlight`), `map` (`mapSrc` from `tools/board_map.py` or inline `map`, `highlight` regions, `route` [A, B] + `distance`, `pins`), `compare`, `place` (native-script name card). Any shot: `date`, `caption`, `credit`, `in` cut|dissolve|black.
 Rules: only licensed media with credits; no identifiable faces of private people (ships, places, aerials, objects, documents, memorials instead); quotes from real people only when sourced, otherwise say they are illustrative; numbers say "illustrative" unless sourced.
+
+## ThreeStage (three.js scenes in a style's palette)
+`src/kits/three/ThreeStage.tsx`, demo `src/kits/three/demo.ts`, composition `Tpl-ThreeStage`. A config lists objects (box, sphere,
+torus, cone, cylinder, ico for low-poly, plane), each with a palette ROLE from a style spec (bg, ink, accent, accent2,
+highlight), a material (matte, glass, metal, glow, flat, wire), an optional spin and entrance time, plus an orbit camera
+and an optional title. Styles marked `"three": true` in `core/styles/specs/` suit it (glass-product, lowpoly-island,
+white-model, memphis-diorama, hologram-hud, lidar-survey, brick-toy, tilt-shift ...). Built on three.js (MIT) through
+@remotion/three and @react-three/fiber. WebGL is needed: `--gl=angle` with a GPU, `--gl=swangle` on CPU.
+

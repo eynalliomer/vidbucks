@@ -234,7 +234,7 @@ def api_refine(videos):
 def _env_key():
     p = ROOT / "core" / ".env"
     if p.exists():
-        m = re.search(r"^YOUTUBE_API_KEY=(.+)$", p.read_text(), re.M)
+        m = re.search(r"^YOUTUBE_API_KEY=(.+)$", p.read_text(encoding="utf-8"), re.M)
         return m.group(1).strip() if m else None
 
 
@@ -333,13 +333,13 @@ def save(slug, title, channels, videos, notes, extra_md=""):
     for v in videos:
         if v["id"] in growth: v["views_per_day_since_last_run"] = growth[v["id"]]
     ck = ["title", "handle", "id", "subs", "median_views", "recent10_median", "views_per_sub", "outliers_3x", "best_score", "age_days", "joined", "country", "uploads_per_week", "avg_minutes", "shorts_share", "total_views", "video_count", "opportunity"]
-    with open(d / "channels.csv", "w", newline="") as f:
+    with open(d / "channels.csv", "w", newline="", encoding="utf-8") as f:
         w = csv.DictWriter(f, ck, extrasaction="ignore"); w.writeheader(); w.writerows(channels)
     vk = ["title", "channel", "channel_id", "id", "views", "score", "vpd", "published", "duration", "views_per_day_since_last_run", "query"]
-    with open(d / "videos.csv", "w", newline="") as f:
+    with open(d / "videos.csv", "w", newline="", encoding="utf-8") as f:
         w = csv.DictWriter(f, vk, extrasaction="ignore"); w.writeheader(); w.writerows(videos)
-    (d / "data.json").write_text(json.dumps({"title": title, "fetched": stamp, "notes": notes, "channels": channels, "videos": videos}, ensure_ascii=False, indent=1))
-    (d / "report.md").write_text(extra_md)
+    (d / "data.json").write_text(json.dumps({"title": title, "fetched": stamp, "notes": notes, "channels": channels, "videos": videos}, ensure_ascii=False, indent=1), encoding="utf-8")
+    (d / "report.md").write_text(extra_md, encoding="utf-8")
     return d
 
 
@@ -482,7 +482,7 @@ def run_fresh(a):
     """breakout channels: opened in the last N days and already pulling views. Search many seed phrases for videos uploaded
     this week/month (sorted by views), then keep the channels whose join date is recent."""
     t0 = time.time()
-    seeds = [q.strip() for q in (open(a.seeds).read().splitlines() if a.seeds and os.path.exists(a.seeds) else (a.seeds or "").split(",")) if q.strip() and not q.startswith("#")]
+    seeds = [q.strip() for q in (open(a.seeds, encoding="utf-8").read().splitlines() if a.seeds and os.path.exists(a.seeds) else (a.seeds or "").split(",")) if q.strip() and not q.startswith("#")]
     jobs = [(q, per) for q in seeds for per in a.periods.split(",")]
     found = []
     with cf.ThreadPoolExecutor(8) as ex:

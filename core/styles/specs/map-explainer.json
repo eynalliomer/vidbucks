@@ -1,0 +1,50 @@
+{
+ "id": "map-explainer",
+ "name": "3D Map Explainer",
+ "family": "data",
+ "category": "Data & Maps",
+ "spec_version": 1,
+ "look": {
+  "palette": {
+   "bg": "#f3efe6",
+   "ink": "#1f2a33",
+   "accent": "#c0392b",
+   "accent2": "#2e86ab",
+   "highlight": "#f39c12"
+  },
+  "dark": false,
+  "texture": "paper map, soft relief"
+ },
+ "type": {
+  "display": "Oswald",
+  "text": "Source Sans 3",
+  "rule": "tabular figures, a condensed sans for labels, a source line on every chart"
+ },
+ "motion": {
+  "persona": "confident",
+  "camera": "camera flies between places, routes draw on",
+  "shot_len_s": [
+   3,
+   6
+  ],
+  "transitions": [
+   "cut",
+   "camera move inside the same chart or map"
+  ]
+ },
+ "signature": "a route or border that draws while the voice explains it",
+ "sound": "ticks under counting numbers, soft whooshes for moves",
+ "rules": [
+  "every number is sourced or marked 'illustrative'",
+  "build the chart while the voice reads it",
+  "hold the result >= 0.6 s"
+ ],
+ "avoid": [
+  "unsourced borders",
+  "3D globes"
+ ],
+ "qa": {
+  "profile": "motion"
+ },
+ "three": false
+}

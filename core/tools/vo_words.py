@@ -30,5 +30,5 @@ from faster_whisper import WhisperModel
 m = WhisperModel("small", device="cpu", compute_type="int8")
 segs, _ = m.transcribe(wav, language=a.lang, word_timestamps=True)
 words = [{"w": w.word.strip(), "start": round(w.start, 3), "end": round(w.end, 3)} for s in segs for w in s.words]
-json.dump(words, open(os.path.join(a.out, "words.json"), "w"), indent=1)
+json.dump(words, open(os.path.join(a.out, "words.json"), "w", encoding="utf-8"), indent=1)
 print("duration", round(len(au) / 24000, 2), "words", len(words)); print(" ".join(f"{x['w']}@{x['start']}" for x in words))

@@ -1,0 +1,50 @@
+{
+ "id": "news-package",
+ "name": "Broadcast News Package",
+ "family": "documentary",
+ "category": "Edit & Documentary",
+ "spec_version": 1,
+ "look": {
+  "palette": {
+   "bg": "#0b1d33",
+   "ink": "#ffffff",
+   "accent": "#d7263d",
+   "accent2": "#1b98e0",
+   "highlight": "#f2c14e"
+  },
+  "dark": true,
+  "texture": "broadcast bars, ticker"
+ },
+ "type": {
+  "display": "Oswald",
+  "text": "Roboto",
+  "rule": "lower thirds and dates; one serif or condensed sans"
+ },
+ "motion": {
+  "persona": "premium",
+  "camera": "cuts on sentences, map inserts",
+  "shot_len_s": [
+   2.5,
+   6
+  ],
+  "transitions": [
+   "cut",
+   "J/L cut on voice",
+   "slow dissolve only between eras"
+  ]
+ },
+ "signature": "a lower third and a ticker framing each fact",
+ "sound": "voice first, ambience, music ducked under speech",
+ "rules": [
+  "dates, names and numbers are sourced",
+  "cut on the voice, not on a timer",
+  "archival treatments are labelled as archival"
+ ],
+ "avoid": [
+  "unsourced claims"
+ ],
+ "qa": {
+  "profile": "vlog"
+ },
+ "three": false
+}

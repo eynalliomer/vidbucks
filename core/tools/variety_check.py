@@ -12,7 +12,7 @@ acts have in common (camera, enter, frame, caption, font, palette, the top-3 sce
 Variety is not decoration: a film may still be one act in one direction - the check is about films looking like each other."""
 import collections, itertools, json, pathlib, re, sys
 ROOT = pathlib.Path(__file__).resolve().parent.parent
-src = (ROOT / "src/kits/shots/ShotFilm.tsx").read_text()
+src = (ROOT / "src/kits/shots/ShotFilm.tsx").read_text(encoding="utf-8")
 SD = {m.group(1): json.loads("[" + m.group(2) + "]") for m in re.finditer(r'"?([a-z0-9-]+)"?: \[("[a-z]+"(?:, "[a-z]+")*)\]', src.split("STYLE_DIRECTION")[1].split("};")[0])}
 sys.path.insert(0, str(ROOT / "videos/films"))
 try: from audio_all import STYLE_PAL
@@ -26,7 +26,7 @@ def act_dir(V, a):
 
 
 def film(path):
-    V = json.loads(pathlib.Path(path).read_text()); acts = [(a, act_dir(V, a)) for a in V["acts"]]; shots = [l["shot"] for l in V["lines"]]
+    V = json.loads(pathlib.Path(path).read_text(encoding="utf-8")); acts = [(a, act_dir(V, a)) for a in V["acts"]]; shots = [l["shot"] for l in V["lines"]]
     main = max(acts, key=lambda p: len(p[0]["lines"]))[1]
     return {"name": pathlib.Path(path).parent.name, "acts": acts, "shots": shots, "main": main, "top": [s for s, _ in collections.Counter(shots).most_common(3)], "styles": [a["style"] for a in V["acts"]]}
 

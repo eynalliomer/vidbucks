@@ -21,5 +21,5 @@ for i, d in enumerate(durs):
     t += d
 os.makedirs(os.path.join(ROOT, "public", "videos", name), exist_ok=True)
 sf.write(os.path.join(ROOT, "public", "videos", name, "narration.wav"), np.zeros(int(t * 24000), np.float32), 24000)
-json.dump({"duration": round(t, 3), "paras": paras, "sentences": [], "words": []}, open(os.path.join(ROOT, "videos", name, "timing.json"), "w"), indent=1)
+json.dump({"duration": round(t, 3), "paras": paras, "sentences": [], "words": []}, open(os.path.join(ROOT, "videos", name, "timing.json"), "w", encoding="utf-8"), indent=1)
 print(f"{len(durs)} scenes, {t:.1f} s")

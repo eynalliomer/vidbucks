@@ -164,7 +164,7 @@ def fetch(url, out=None, height=1080, audio_only=False, force=False, quiet=False
     os.makedirs(out, exist_ok=True)
     meta_p = os.path.join(out, "source.json")
     if not force and os.path.exists(meta_p):
-        m = json.load(open(meta_p))
+        m = json.load(open(meta_p, encoding="utf-8"))
         if m.get("url") == url and m.get("files") and all(playable(os.path.join(out, f)) for f in m["files"]):
             quiet or print(f"cached: {os.path.join(out, m['files'][0])}")
             return dict(m, dir=out)
@@ -180,7 +180,7 @@ def fetch(url, out=None, height=1080, audio_only=False, force=False, quiet=False
             m = {"url": url, "method": name, "files": [os.path.basename(main)] + [os.path.basename(p) for p in paths if p != main],
                  **info, "fetched_at": time.strftime("%Y-%m-%dT%H:%M:%S%z"),
                  "use": "local measurement of form; reuse in an output is the user's call"}
-            json.dump(m, open(meta_p, "w"), indent=1)
+            json.dump(m, open(meta_p, "w", encoding="utf-8"), indent=1)
             quiet or print(f"OK {name}: {main} ({info.get('duration_s')} s, {info.get('width')}x{info.get('height')})")
             return dict(m, dir=out)
         except Exception as e:

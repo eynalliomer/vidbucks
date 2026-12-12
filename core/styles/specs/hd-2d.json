@@ -1,0 +1,51 @@
+{
+ "id": "hd-2d",
+ "name": "2.5D Pixel Art",
+ "family": "illustration",
+ "category": "Games",
+ "spec_version": 1,
+ "look": {
+  "palette": {
+   "bg": "#1a1423",
+   "ink": "#f5ecd7",
+   "accent": "#e09f3e",
+   "accent2": "#335c67",
+   "highlight": "#9e2a2b"
+  },
+  "dark": false,
+  "texture": "pixel sprites in a lit 3D diorama, tilt-shift blur"
+ },
+ "type": {
+  "display": "Pixelify Sans",
+  "text": "Nunito",
+  "rule": "one hand-made display face for titles; captions small and quiet; never more than two sizes on a frame"
+ },
+ "motion": {
+  "persona": "calm",
+  "camera": "diorama dolly with depth of field",
+  "shot_len_s": [
+   3,
+   6
+  ],
+  "transitions": [
+   "cut",
+   "paper/page turn",
+   "iris to a detail"
+  ]
+ },
+ "signature": "pixel characters lit by real light in a miniature 3D set",
+ "sound": "soft foley, paper and pencil sounds, light music bed",
+ "rules": [
+  "the drawing medium shows its process (strokes, fills, texture) at least once per scene",
+  "hold landed frames 15-25 frames before the next change",
+  "no photos inside an illustrated world unless framed as a picture in the scene"
+ ],
+ "avoid": [
+  "flat pixel only",
+  "photoreal"
+ ],
+ "qa": {
+  "profile": "layers"
+ },
+ "three": true
+}

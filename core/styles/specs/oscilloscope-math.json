@@ -1,0 +1,50 @@
+{
+ "id": "oscilloscope-math",
+ "name": "Oscilloscope Math",
+ "family": "light",
+ "category": "Light & Lines",
+ "spec_version": 1,
+ "look": {
+  "palette": {
+   "bg": "#020702",
+   "ink": "#9dff9d",
+   "accent": "#39ff14",
+   "accent2": "#ffcf33",
+   "highlight": "#ffffff"
+  },
+  "dark": true,
+  "texture": "phosphor traces, graticule grid"
+ },
+ "type": {
+  "display": "Share Tech Mono",
+  "text": "IBM Plex Mono",
+  "rule": "thin glowing sans; few words"
+ },
+ "motion": {
+  "persona": "calm",
+  "camera": "locked scope screen",
+  "shot_len_s": [
+   3,
+   7
+  ],
+  "transitions": [
+   "fade through dark",
+   "light trails carry into the next shot"
+  ]
+ },
+ "signature": "a live trace that draws the equation being explained",
+ "sound": "drones, shimmer, soft pulses",
+ "rules": [
+  "light is the only moving element most of the time",
+  "keep a dark base so the glow reads",
+  "no more than one bright flash per scene"
+ ],
+ "avoid": [
+  "photos",
+  "warm colours"
+ ],
+ "qa": {
+  "profile": "motion"
+ },
+ "three": false
+}

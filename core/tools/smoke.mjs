@@ -51,6 +51,9 @@ fs.writeFileSync(path.join(vdir, "scenes.json"), JSON.stringify([
   { bg: "blue", objs: [{ k: "badge", t: "1", x: 560, y: 450, size: 260, at: "start" }, { k: "icon", n: "brain", x: 1300, y: 450, size: 260, at: "engine" }] },
 ]));
 
+ok = run(PY, ["../scripts/doc_check.py"], "every tool and doc the manuals name exists (instruction integrity)") && ok;
+ok = run(PY, ["../scripts/utf8_lint.py"], "text files are read/written as UTF-8 (Windows code pages)") && ok;
+ok = run(PY, ["tools/style_spec.py", "validate"], "every style spec complete and linked from the registry") && ok;
 ok = run("node", ["tools/register.mjs"], "register video") && ok;
 ok = ok && run("npx", ["tsc", "--noEmit"], "typescript compiles");
 ok = ok && run(PY, ["tools/check_anchors.py", name], "anchors match the narration timing");

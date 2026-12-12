@@ -1,0 +1,49 @@
+{
+ "id": "transit-map",
+ "name": "Transit Map",
+ "family": "data",
+ "category": "Data & Maps",
+ "spec_version": 1,
+ "look": {
+  "palette": {
+   "bg": "#ffffff",
+   "ink": "#1f1f1f",
+   "accent": "#e32017",
+   "accent2": "#0098d4",
+   "highlight": "#ffd300"
+  },
+  "dark": false,
+  "texture": "45-degree lines, station dots"
+ },
+ "type": {
+  "display": "Barlow",
+  "text": "Barlow",
+  "rule": "tabular figures, a condensed sans for labels, a source line on every chart"
+ },
+ "motion": {
+  "persona": "confident",
+  "camera": "camera follows a line",
+  "shot_len_s": [
+   3,
+   6
+  ],
+  "transitions": [
+   "cut",
+   "camera move inside the same chart or map"
+  ]
+ },
+ "signature": "a route that draws itself along 45-degree lines with stations",
+ "sound": "ticks under counting numbers, soft whooshes for moves",
+ "rules": [
+  "every number is sourced or marked 'illustrative'",
+  "build the chart while the voice reads it",
+  "hold the result >= 0.6 s"
+ ],
+ "avoid": [
+  "geographic clutter"
+ ],
+ "qa": {
+  "profile": "motion"
+ },
+ "three": false
+}

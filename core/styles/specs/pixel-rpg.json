@@ -1,0 +1,50 @@
+{
+ "id": "pixel-rpg",
+ "name": "16-bit Pixel RPG",
+ "family": "illustration",
+ "category": "Games",
+ "spec_version": 1,
+ "look": {
+  "palette": {
+   "bg": "#14182e",
+   "ink": "#f4f4f4",
+   "accent": "#e0a458",
+   "accent2": "#5c946e",
+   "highlight": "#c1403d"
+  },
+  "dark": false,
+  "texture": "16-bit tiles, dialogue boxes"
+ },
+ "type": {
+  "display": "Press Start 2P",
+  "text": "Pixelify Sans",
+  "rule": "one hand-made display face for titles; captions small and quiet; never more than two sizes on a frame"
+ },
+ "motion": {
+  "persona": "calm",
+  "camera": "screen-by-screen map moves",
+  "shot_len_s": [
+   3,
+   6
+  ],
+  "transitions": [
+   "cut",
+   "paper/page turn",
+   "iris to a detail"
+  ]
+ },
+ "signature": "a dialogue box narrating while a sprite walks the map",
+ "sound": "soft foley, paper and pencil sounds, light music bed",
+ "rules": [
+  "the drawing medium shows its process (strokes, fills, texture) at least once per scene",
+  "hold landed frames 15-25 frames before the next change",
+  "no photos inside an illustrated world unless framed as a picture in the scene"
+ ],
+ "avoid": [
+  "smooth gradients"
+ ],
+ "qa": {
+  "profile": "layers"
+ },
+ "three": false
+}

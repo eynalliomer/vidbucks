@@ -1,0 +1,50 @@
+{
+ "id": "instruction-manual",
+ "name": "Instruction Manual Art",
+ "family": "illustration",
+ "category": "Line Diagrams",
+ "spec_version": 1,
+ "look": {
+  "palette": {
+   "bg": "#ffffff",
+   "ink": "#111111",
+   "accent": "#ff6b00",
+   "accent2": "#0066cc",
+   "highlight": "#ffd400"
+  },
+  "dark": false,
+  "texture": "line drawings, numbered steps, arrows"
+ },
+ "type": {
+  "display": "Barlow Condensed",
+  "text": "Barlow",
+  "rule": "one hand-made display face for titles; captions small and quiet; never more than two sizes on a frame"
+ },
+ "motion": {
+  "persona": "calm",
+  "camera": "static panels, step cuts",
+  "shot_len_s": [
+   3,
+   6
+  ],
+  "transitions": [
+   "cut",
+   "paper/page turn",
+   "iris to a detail"
+  ]
+ },
+ "signature": "numbered step panels with arrows and a check mark",
+ "sound": "soft foley, paper and pencil sounds, light music bed",
+ "rules": [
+  "the drawing medium shows its process (strokes, fills, texture) at least once per scene",
+  "hold landed frames 15-25 frames before the next change",
+  "no photos inside an illustrated world unless framed as a picture in the scene"
+ ],
+ "avoid": [
+  "text-heavy steps"
+ ],
+ "qa": {
+  "profile": "layers"
+ },
+ "three": false
+}

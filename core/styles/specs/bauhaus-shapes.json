@@ -1,0 +1,52 @@
+{
+ "id": "bauhaus-shapes",
+ "name": "Bauhaus Shapes",
+ "family": "graphic",
+ "category": "Graphic & Type",
+ "spec_version": 1,
+ "look": {
+  "palette": {
+   "bg": "#f1ede3",
+   "ink": "#141414",
+   "accent": "#d7263d",
+   "accent2": "#1b4fa0",
+   "highlight": "#f4c430"
+  },
+  "dark": false,
+  "texture": "flat primaries, paper grain at 3 %"
+ },
+ "type": {
+  "display": "Bebas Neue",
+  "text": "Work Sans",
+  "rule": "type is the hero: one display face, strict sizes, a visible grid"
+ },
+ "motion": {
+  "persona": "confident",
+  "camera": "static frame; shapes do the moving",
+  "shot_len_s": [
+   1.5,
+   4
+  ],
+  "transitions": [
+   "cut on the beat",
+   "graphic wipe",
+   "match cut on a shape"
+  ]
+ },
+ "signature": "circle, square and triangle that assemble into the idea",
+ "sound": "tight hits and risers on the grid of the music",
+ "rules": [
+  "one lead element per frame",
+  "big moments on downbeats (beatmap.py)",
+  "one wow moment per film"
+ ],
+ "avoid": [
+  "shadows",
+  "gradients",
+  "photos"
+ ],
+ "qa": {
+  "profile": "motion"
+ },
+ "three": false
+}

@@ -1,0 +1,50 @@
+{
+ "id": "thermal-camera",
+ "name": "Thermal Camera",
+ "family": "evidence",
+ "category": "Instruments & Evidence",
+ "spec_version": 1,
+ "look": {
+  "palette": {
+   "bg": "#000000",
+   "ink": "#ffffff",
+   "accent": "#ffcc00",
+   "accent2": "#ff2d55",
+   "highlight": "#5856d6"
+  },
+  "dark": true,
+  "texture": "heat palette, temperature scale"
+ },
+ "type": {
+  "display": "Share Tech Mono",
+  "text": "IBM Plex Mono",
+  "rule": "a sober serif or mono for labels; timestamps and sources always visible"
+ },
+ "motion": {
+  "persona": "calm",
+  "camera": "slow pans, spot readouts",
+  "shot_len_s": [
+   3,
+   7
+  ],
+  "transitions": [
+   "cut",
+   "push into a detail",
+   "slide between documents"
+  ]
+ },
+ "signature": "a heat map with a live temperature readout",
+ "sound": "low drones, paper, shutter clicks, restrained music",
+ "rules": [
+  "every claim on screen carries its source (facts_check.py)",
+  "magnify, circle or pin the detail the voice names",
+  "no drama music under facts that are not dramatic"
+ ],
+ "avoid": [
+  "natural colour"
+ ],
+ "qa": {
+  "profile": "board"
+ },
+ "three": false
+}

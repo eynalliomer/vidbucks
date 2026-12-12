@@ -1,0 +1,50 @@
+{
+ "id": "risograph",
+ "name": "Risograph Print",
+ "family": "print",
+ "category": "Print & Printmaking",
+ "spec_version": 1,
+ "look": {
+  "palette": {
+   "bg": "#f9f5ec",
+   "ink": "#2b2d42",
+   "accent": "#ff6b6b",
+   "accent2": "#00a6a6",
+   "highlight": "#ffd23f"
+  },
+  "dark": false,
+  "texture": "misregistered ink layers, grain"
+ },
+ "type": {
+  "display": "Space Grotesk",
+  "text": "Work Sans",
+  "rule": "a period-appropriate display face plus a plain text face"
+ },
+ "motion": {
+  "persona": "confident",
+  "camera": "flat slides, layer offsets",
+  "shot_len_s": [
+   2.5,
+   5
+  ],
+  "transitions": [
+   "cut",
+   "layer slide",
+   "paper reveal"
+  ]
+ },
+ "signature": "two ink colours that overprint and shift",
+ "sound": "paper, press and stamp hits, period music",
+ "rules": [
+  "limited inks (2-4) per frame",
+  "texture of the print process stays visible",
+  "misregistration or grain is a style, not noise: keep it consistent"
+ ],
+ "avoid": [
+  "perfect registration"
+ ],
+ "qa": {
+  "profile": "motion"
+ },
+ "three": false
+}

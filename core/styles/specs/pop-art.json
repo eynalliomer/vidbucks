@@ -1,0 +1,50 @@
+{
+ "id": "pop-art",
+ "name": "Pop Art",
+ "family": "print",
+ "category": "Print & Printmaking",
+ "spec_version": 1,
+ "look": {
+  "palette": {
+   "bg": "#fff200",
+   "ink": "#111111",
+   "accent": "#ff1f5a",
+   "accent2": "#00a6ed",
+   "highlight": "#ffffff"
+  },
+  "dark": false,
+  "texture": "Ben-Day dots, thick outlines"
+ },
+ "type": {
+  "display": "Bangers",
+  "text": "Roboto Condensed",
+  "rule": "a period-appropriate display face plus a plain text face"
+ },
+ "motion": {
+  "persona": "confident",
+  "camera": "punchy zooms, colour flips",
+  "shot_len_s": [
+   2.5,
+   5
+  ],
+  "transitions": [
+   "cut",
+   "layer slide",
+   "paper reveal"
+  ]
+ },
+ "signature": "a dotted close-up with a bold exclamation",
+ "sound": "paper, press and stamp hits, period music",
+ "rules": [
+  "limited inks (2-4) per frame",
+  "texture of the print process stays visible",
+  "misregistration or grain is a style, not noise: keep it consistent"
+ ],
+ "avoid": [
+  "muted palettes"
+ ],
+ "qa": {
+  "profile": "motion"
+ },
+ "three": false
+}

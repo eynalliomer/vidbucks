@@ -1,0 +1,50 @@
+{
+ "id": "marker-paper",
+ "name": "Marker on Paper",
+ "family": "illustration",
+ "category": "Sketch & Board",
+ "spec_version": 1,
+ "look": {
+  "palette": {
+   "bg": "#fffefa",
+   "ink": "#1c1c1c",
+   "accent": "#ff5a5f",
+   "accent2": "#3d9970",
+   "highlight": "#ffdc00"
+  },
+  "dark": false,
+  "texture": "marker strokes, highlighter"
+ },
+ "type": {
+  "display": "Kalam",
+  "text": "Inter",
+  "rule": "one hand-made display face for titles; captions small and quiet; never more than two sizes on a frame"
+ },
+ "motion": {
+  "persona": "calm",
+  "camera": "locked paper, small pushes",
+  "shot_len_s": [
+   3,
+   6
+  ],
+  "transitions": [
+   "cut",
+   "paper/page turn",
+   "iris to a detail"
+  ]
+ },
+ "signature": "a worked problem written step by step with circled answers",
+ "sound": "soft foley, paper and pencil sounds, light music bed",
+ "rules": [
+  "the drawing medium shows its process (strokes, fills, texture) at least once per scene",
+  "hold landed frames 15-25 frames before the next change",
+  "no photos inside an illustrated world unless framed as a picture in the scene"
+ ],
+ "avoid": [
+  "perfect type"
+ ],
+ "qa": {
+  "profile": "layers"
+ },
+ "three": false
+}

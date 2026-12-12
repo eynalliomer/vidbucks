@@ -1,0 +1,50 @@
+{
+ "id": "stick-explainer",
+ "name": "Stick-figure Explainer",
+ "family": "illustration",
+ "category": "Sketch & Board",
+ "spec_version": 1,
+ "look": {
+  "palette": {
+   "bg": "#ffffff",
+   "ink": "#111111",
+   "accent": "#ff5a36",
+   "accent2": "#2f80ed",
+   "highlight": "#f2c94c"
+  },
+  "dark": false,
+  "texture": "stick figures, simple props"
+ },
+ "type": {
+  "display": "Patrick Hand",
+  "text": "Inter",
+  "rule": "one hand-made display face for titles; captions small and quiet; never more than two sizes on a frame"
+ },
+ "motion": {
+  "persona": "calm",
+  "camera": "locked frame, small pushes",
+  "shot_len_s": [
+   3,
+   6
+  ],
+  "transitions": [
+   "cut",
+   "paper/page turn",
+   "iris to a detail"
+  ]
+ },
+ "signature": "stick figures acting out each idea",
+ "sound": "soft foley, paper and pencil sounds, light music bed",
+ "rules": [
+  "the drawing medium shows its process (strokes, fills, texture) at least once per scene",
+  "hold landed frames 15-25 frames before the next change",
+  "no photos inside an illustrated world unless framed as a picture in the scene"
+ ],
+ "avoid": [
+  "detailed people"
+ ],
+ "qa": {
+  "profile": "layers"
+ },
+ "three": false
+}

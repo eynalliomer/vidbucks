@@ -1,0 +1,50 @@
+{
+ "id": "microgame",
+ "name": "Microgame Frenzy",
+ "family": "illustration",
+ "category": "Games",
+ "spec_version": 1,
+ "look": {
+  "palette": {
+   "bg": "#1b1b2f",
+   "ink": "#f9f7f7",
+   "accent": "#e43f5a",
+   "accent2": "#3fc1c9",
+   "highlight": "#fce38a"
+  },
+  "dark": false,
+  "texture": "pixel art, chunky UI"
+ },
+ "type": {
+  "display": "Press Start 2P",
+  "text": "Pixelify Sans",
+  "rule": "one hand-made display face for titles; captions small and quiet; never more than two sizes on a frame"
+ },
+ "motion": {
+  "persona": "calm",
+  "camera": "fixed screen, game-like cuts",
+  "shot_len_s": [
+   3,
+   6
+  ],
+  "transitions": [
+   "cut",
+   "paper/page turn",
+   "iris to a detail"
+  ]
+ },
+ "signature": "the explanation played as a tiny game level",
+ "sound": "soft foley, paper and pencil sounds, light music bed",
+ "rules": [
+  "the drawing medium shows its process (strokes, fills, texture) at least once per scene",
+  "hold landed frames 15-25 frames before the next change",
+  "no photos inside an illustrated world unless framed as a picture in the scene"
+ ],
+ "avoid": [
+  "smooth realism"
+ ],
+ "qa": {
+  "profile": "layers"
+ },
+ "three": false
+}

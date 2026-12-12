@@ -22,7 +22,7 @@ p.add_argument("--tts", action="store_true"); p.add_argument("--voices", default
 p.add_argument("--pace", type=float, default=1.0, help="> 1 = faster thread (all gaps divided by it)")
 a = ap.parse_args()
 
-C = json.loads(pathlib.Path(a.chat).read_text())
+C = json.loads(pathlib.Path(a.chat).read_text(encoding="utf-8"))
 clamp = lambda x, lo, hi: max(lo, min(hi, x))
 SR = 24000
 voices = {}
@@ -67,7 +67,7 @@ if a.tts:
     ap_ = pathlib.Path(a.audio or pathlib.Path(a.out).with_name("voices.wav")); ap_.parent.mkdir(parents=True, exist_ok=True)
     sf.write(ap_, buf[: int(duration * SR)], SR); T["audio"] = ap_.name
 pathlib.Path(a.out).parent.mkdir(parents=True, exist_ok=True)
-pathlib.Path(a.out).write_text(json.dumps(T, ensure_ascii=False, indent=1))
+pathlib.Path(a.out).write_text(json.dumps(T, ensure_ascii=False, indent=1), encoding="utf-8")
 print(f"chat: {len(out)} messages, {duration:.1f} s -> {a.out}" + (f" (+ voices {T['audio']})" if a.tts else ""))
 
 if a.cues:   # one sound per visible action: composer keys, send, receive, reaction
@@ -81,4 +81,4 @@ if a.cues:   # one sound per visible action: composer keys, send, receive, react
         else:
             cues.append({"kind": "tap", "t": e["at"], "gain": 0.3})
         if e.get("reactAt"): cues.append({"kind": "chime", "t": e["reactAt"], "gain": 0.3})
-    pathlib.Path(a.cues).write_text(json.dumps(cues, indent=0)); print(f"cues: {len(cues)} -> {a.cues}")
+    pathlib.Path(a.cues).write_text(json.dumps(cues, indent=0), encoding="utf-8"); print(f"cues: {len(cues)} -> {a.cues}")

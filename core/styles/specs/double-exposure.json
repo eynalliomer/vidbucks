@@ -1,0 +1,51 @@
+{
+ "id": "double-exposure",
+ "name": "Double Exposure",
+ "family": "film",
+ "category": "Film & Tape",
+ "spec_version": 1,
+ "look": {
+  "palette": {
+   "bg": "#0f1115",
+   "ink": "#f2efe9",
+   "accent": "#d4a373",
+   "accent2": "#6d8b9a",
+   "highlight": "#ffffff"
+  },
+  "dark": true,
+  "texture": "two images blended through a silhouette"
+ },
+ "type": {
+  "display": "Playfair Display",
+  "text": "Lato",
+  "rule": "period title cards or typewriter faces"
+ },
+ "motion": {
+  "persona": "premium",
+  "camera": "slow dissolves inside a silhouette",
+  "shot_len_s": [
+   1.5,
+   5
+  ],
+  "transitions": [
+   "hard cut",
+   "flicker or frame-burn between scenes",
+   "intertitle"
+  ]
+ },
+ "signature": "a profile silhouette filled with the place or memory it is about",
+ "sound": "projector, tape hiss, period music",
+ "rules": [
+  "the film-stock artefacts stay below the flash limit (defects.py)",
+  "intertitles readable for >= 1.5 s",
+  "no modern UI inside a period frame"
+ ],
+ "avoid": [
+  "hard cuts",
+  "busy type"
+ ],
+ "qa": {
+  "profile": "vlog"
+ },
+ "three": false
+}

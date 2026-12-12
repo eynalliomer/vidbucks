@@ -30,7 +30,7 @@ if not exe: raise SystemExit("text_check needs Apple Vision OCR (macOS + swiftc)
 
 WORDS = set()
 if a.lang == "en" and os.path.exists("/usr/share/dict/words"):
-    WORDS = {w.strip().lower() for w in open("/usr/share/dict/words")}
+    WORDS = {w.strip().lower() for w in open("/usr/share/dict/words", encoding="utf-8")}
 def garbled(txt):
     import re
     toks = [t for t in re.findall(r"[A-Za-z']+", txt) if len(t) >= 5]
@@ -114,7 +114,7 @@ for s_ in issues:
     if s_["kind"] in ("CONTRAST", "CUT") and s_["sev"] == "FAIL" and s_["end"] - s_["start"] < 1.0 - 1e-6:
         s_["sev"] = "WARN"; s_["why"] += " (under 1 s: probably an entrance/exit; look)"
 fails = [s for s in issues if s["sev"] == "FAIL"]; warns = [s for s in issues if s["sev"] == "WARN"]
-json.dump({"video": str(V), "samples": len(files), "every": a.every, "fails": len(fails), "warns": len(warns), "issues": issues}, open(OUT / "report.json", "w"), indent=1, ensure_ascii=False)
+json.dump({"video": str(V), "samples": len(files), "every": a.every, "fails": len(fails), "warns": len(warns), "issues": issues}, open(OUT / "report.json", "w", encoding="utf-8"), indent=1, ensure_ascii=False)
 print(f"TEXT {'FAIL' if fails else 'PASS'}  fail={len(fails)} warn={len(warns)}  ({len(files)} frames every {a.every}s)" + (f"  -> {OUT}/flagged.jpg" if issues else ""))
 for s in sorted([i for i in issues if i["sev"] != "OK"], key=lambda s: (s["sev"] != "FAIL", s["start"]))[:25]:
     print(f"  {s['sev']:4} {s['kind']:8} {s['start']:6.1f}-{s['end']:6.1f}s  '{s['text'][:40]}'  {s['why']}")

@@ -11,6 +11,8 @@ Checks (FAIL blocks delivery, WARN is shown with a timecode and a fix):
   streams    video and audio cover the same time (a picture that stops while the sound runs on = FAIL)
   hook       something moves in the first 2 s (mean frame change), not a still or a fade from black
   life       share of near-still moments (0.25 s steps); every shot must change something (static shots listed)
+  settle     (motion/layers/board) every designed shot holds still >= 0.5 s once it lands (motion_check.py)
+  freeze     one part of the frame pixel-frozen >= 1 s while the rest moves (stuck overlay, frozen AI subject)
   repeats    adjacent shots with the same framing; one-frame pops/flashes; frozen and black stretches
   dead air   silences >= 1.2 s (ffmpeg silencedetect) and the longest one
   text       words burned into the picture (Apple Vision OCR on macOS; tesseract if installed; else "not checked")
@@ -19,6 +21,7 @@ Checks (FAIL blocks delivery, WARN is shown with a timecode and a fix):
   delivery   resolution (>= 720p), frame rate, duration vs brief
   script     (--script --speech) each script line found in the speech (Whisper), missing/changed lines listed
   brief      (--brief) duration range, aspect, max still share, cuts per minute range, loudness, required lines
+  facts      every number in on-screen text (OCR) is said, scripted, in the brief or in a --facts file (facts_check.py)
   reference  (--ref) cuts/min, median shot length, still share against a reference fingerprint
 
 Writes <video>.qa/report.md and report.json (or --out DIR). Exit 1 on any FAIL. Every number is measured; the gate
@@ -105,8 +108,10 @@ def burned_text(path, dur, every=1.0):
         else:
             for k, f in enumerate(files):
                 txt = run([tess, os.path.join(tmp, f), "-", "--psm", "11"]).stdout
-                for w in re.findall(r"[A-Za-zÇĞİÖŞÜçğıöşü0-9!?]{3,}", txt):
-                    hits.append({"t": round(k * every + every / 2, 1), "text": w, "box": None})
+                for ln in txt.splitlines():             # whole lines, so "73%" or "$4.2M" keep their sign for the facts check
+                    ln = " ".join(re.findall(r"[A-Za-zÇĞİÖŞÜçğıöşü0-9!?%$€£₺.,]+", ln))
+                    if len(re.sub(r"[^A-Za-zÇĞİÖŞÜçğıöşü0-9]", "", ln)) >= 2:
+                        hits.append({"t": round(k * every + every / 2, 1), "text": ln, "box": None})
     # merge the same text over consecutive seconds into spans
     spans = []
     for h in hits:
@@ -189,9 +194,9 @@ def gate(path, a):
         R["hook"] = round(hook, 1)
         b0 = float(g[: int(1 / STEP)].mean())
         PR = PROFILES[getattr(a, "profile", "vlog")]
-        if hook < PR["hook"]: add("FAIL", "hook", f"first 2 s barely move (change {hook:.1f} < {PR['hook']}, profile {getattr(a, "profile", "vlog")})", "open on an action: the subject does something on frame 1, the camera moves with it", 0)
+        if hook < PR["hook"]: add("FAIL", "hook", f"first 2 s barely move (change {hook:.1f} < {PR['hook']}, profile {getattr(a, 'profile', 'vlog')})", "open on an action: the subject does something on frame 1, the camera moves with it", 0)
         if b0 < 18: add("WARN", "hook", "opens dark/black", "no fade from black; start on the picture", 0)
-        if still > PR["still_fail"]: add("FAIL", "life", f"{still:.0%} of the video is near-still (profile {getattr(a, "profile", "vlog")})", "give every shot an action and camera life (walk, turn, reveal); reference Tudor Short = 36 %")
+        if still > PR["still_fail"]: add("FAIL", "life", f"{still:.0%} of the video is near-still (profile {getattr(a, 'profile', 'vlog')})", "give every shot an action and camera life (walk, turn, reveal); reference Tudor Short = 36 %")
         elif still > PR["still_warn"]: add("WARN", "life", f"{still:.0%} of the video is near-still", "add movement or cut the held moments")
     fr, fps = AR.read_frames(path, fps=15 if dur < 240 else 8)        # same settings as analyze_reference: both tools must count the same cuts
     cuts, cd, _ = AR.detect_cuts(fr, fps)
@@ -209,6 +214,11 @@ def gate(path, a):
         if e - s >= PROFILES[getattr(a, "profile", "vlog")]["static_s"] and ch < 1.2 and span < 6: statics.append((s, e))
         m = seg[len(seg) // 2] if len(seg) else None
         mids.append(None if m is None else (m - m.mean()) / (m.std() + 1e-6))
+    try:                                                                  # landed holds + parts of the frame stuck while the rest moves
+        import motion_check as MC
+        for sev, chk, msg, fix, t in MC.findings(gf, fps, shots, getattr(a, "profile", "vlog")): add(sev, chk, msg, fix, t)
+    except Exception as e:
+        add("INFO", "settle", f"settle / freeze not checked ({e})")
     for s, e in statics:
         add("WARN", "life", f"static shot {tc(s)}-{tc(e)} ({e - s:.1f} s): nothing changes", "give it an action or a camera move, or cut it shorter", s)
     for i in range(1, len(mids)):
@@ -290,6 +300,21 @@ def gate(path, a):
         for line in b.get("required_lines", []):
             if words and max((x["score"] for x in script_match([line], words)), default=0) < 0.75:
                 add("FAIL", "brief", f"required line missing: \"{line}\"", "regenerate the clip that carries it")
+    # invented figures: every number on screen must be said, scripted, in the brief or in a facts file (facts_check.py)
+    spans = R.get("burned_text")
+    if spans:
+        src = " ".join(w for _, w in words)
+        if a.script: src += " " + open(a.script, encoding="utf-8").read()
+        if a.brief:
+            import facts_check as FC
+            src += " " + FC.brief_text(a.brief)
+        for f in getattr(a, "facts", None) or []: src += " " + open(f, encoding="utf-8").read()
+        if src.strip():
+            import facts_check as FC
+            for b in FC.check(spans, src):
+                add("FAIL", "facts", f"number on screen with no source {tc(b['start'] or 0)}: {b['value']:g} in \"{b['text']}\"", "say it, cite it in the brief/--facts file, or take it off screen", b["start"])
+        else:
+            add("INFO", "facts", "on-screen numbers not checked (no --script, --speech, --brief or --facts)")
     # reference rhythm
     if a.ref:
         rf = json.load(open(a.ref, encoding="utf-8"))
@@ -330,7 +355,7 @@ def write(R, out):
 def main():
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     ap.add_argument("video"); ap.add_argument("--out"); ap.add_argument("--script"); ap.add_argument("--speech", action="store_true")
-    ap.add_argument("--brief"); ap.add_argument("--ref"); ap.add_argument("--lang", default=""); ap.add_argument("--lufs", type=float, default=TARGET_LUFS)
+    ap.add_argument("--brief"); ap.add_argument("--facts", action="append", help="a text file of sourced figures the screen may show (facts check)"); ap.add_argument("--ref"); ap.add_argument("--lang", default=""); ap.add_argument("--lufs", type=float, default=TARGET_LUFS)
     ap.add_argument("--no-ocr", action="store_true"); ap.add_argument("--allow-text", action="store_true", help="on-screen text is intended (captions, titles): report it as INFO")
     ap.add_argument("--json"); ap.add_argument("--taste", action="append", help="extra taste file(s) (a video's own taste.json); knowledge/taste.json is always read")
     ap.add_argument("--profile", default="vlog", choices=list(PROFILES), help="format profile: vlog (AI/filmed), board, motion, layers")

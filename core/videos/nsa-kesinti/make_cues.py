@@ -2,7 +2,7 @@
 # The sound follows the picture: the transition kind picks the join sound, each infographic announces its own hits.
 import json, os
 HERE = os.path.dirname(os.path.abspath(__file__))
-cfg = json.load(open(os.path.join(HERE, "shots.json")))
+cfg = json.load(open(os.path.join(HERE, "shots.json"), encoding="utf-8"))
 JOIN = {"luma": ("swell", 0.22), "push": ("whoosh", 0.32), "whip": ("whip", 0.42), "zoom": ("zoomin", 0.32), "diagonal": ("swipe", 0.3),
         "wave": ("whoosh", 0.28), "stack": ("slide", 0.32), "iris": ("swipe", 0.28), "flash": ("shutter", 0.32), "blob": ("swell", 0.25),
         "tiles": ("glitch", 0.3), "bars": ("glitch", 0.32), "glitch": ("glitch", 0.42)}
@@ -57,5 +57,5 @@ for i, s in enumerate(shots):
         cue("braam", t0 + 0.02, 0.6); cue("stinger", t0 + 0.5, 0.4)
     elif k in ("photo", "video") and s.get("tag"):
         cue("tap", t0 + 0.3, 0.18)
-json.dump(cues, open(os.path.join(HERE, "cues.json"), "w"), indent=0)
+json.dump(cues, open(os.path.join(HERE, "cues.json"), "w", encoding="utf-8"), indent=0)
 print(len(cues), "cues")

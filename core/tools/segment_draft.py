@@ -21,8 +21,8 @@ ap.add_argument("--plan", required=True); ap.add_argument("--timing", required=T
 ap.add_argument("--public-dir", default=None, help="folder under public/ for generated maps (default: the --out folder relative to public/)")
 ap.add_argument("--audio"); ap.add_argument("--width", type=int, default=1920); ap.add_argument("--height", type=int, default=1080); ap.add_argument("--fps", type=int, default=30)
 a = ap.parse_args()
-P = json.loads(pathlib.Path(a.plan).read_text()); T = json.loads(pathlib.Path(a.timing).read_text())
-B = json.loads(pathlib.Path(a.brief).read_text()) if a.brief else {}
+P = json.loads(pathlib.Path(a.plan).read_text(encoding="utf-8")); T = json.loads(pathlib.Path(a.timing).read_text(encoding="utf-8"))
+B = json.loads(pathlib.Path(a.brief).read_text(encoding="utf-8")) if a.brief else {}
 lines = {l["id"]: l for l in T["lines"]}; info = {x["id"]: x for x in P["lines"]}
 out_dir = pathlib.Path(a.out).parent; pub = a.public_dir or str(out_dir.resolve().relative_to((ROOT / "public").resolve()))
 fold = lambda s: unicodedata.normalize("NFC", s.replace("İ", "i").replace("I", "ı").lower())
@@ -212,7 +212,7 @@ for sg in P["segments"]:
                     "--lat", str(min(lats) - 15), str(max(lats) + 15), "--proj", "mercator", "--lon0", str(sum(lons) / len(lons)), "--K", "9000"]
             for n_, (la, lo) in places.items(): args += ["--place", f"{n_}={la},{lo}"]
             subprocess.run(args, check=True, capture_output=True)
-            mdat = json.loads(mp.read_text()); b = mdat["bounds"]; mw = b[2] - b[0]
+            mdat = json.loads(mp.read_text(encoding="utf-8")); b = mdat["bounds"]; mw = b[2] - b[0]
             dx = (len(sg["lines"]) - 1) * 2800 - (b[0] + mw / 2); dy = 5200 - b[1]        # map below the clusters
             for kk, v in mdat["places"].items(): mdat["places"][kk] = [v[0] + dx, v[1] + dy]
             mdat["bounds"] = [b[0] + dx, b[1] + dy, b[2] + dx, b[3] + dy]
@@ -328,7 +328,7 @@ for sg in P["segments"]:
 edit = {"width": a.width, "height": a.height, "fps": a.fps, "duration": T["duration"], "segments": segments, "maps": maps}
 if a.audio: edit["audio"] = {"src": a.audio}
 pathlib.Path(a.out).parent.mkdir(parents=True, exist_ok=True)
-pathlib.Path(a.out).write_text(json.dumps(edit, ensure_ascii=False))
+pathlib.Path(a.out).write_text(json.dumps(edit, ensure_ascii=False), encoding="utf-8")
 todo = [s["id"] for s in segments if s.get("todo")]
 print(f"edit: {len(segments)} segment(s) -> {a.out}" + (f"; to author: {todo}" if todo else ""))
 for s in segments: print(f"  {s['id']} {s['style']:<22} {s['renderer'] or '-':<6} {len((s.get('data') or {}).get('items', (s.get('data') or {}).get('cards', [])))} items")

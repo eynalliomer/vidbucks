@@ -1,0 +1,51 @@
+{
+ "id": "spy-titles",
+ "name": "60s Spy Title Sequence",
+ "family": "graphic",
+ "category": "Graphic & Type",
+ "spec_version": 1,
+ "look": {
+  "palette": {
+   "bg": "#0a0a0a",
+   "ink": "#f5f5f5",
+   "accent": "#c9a227",
+   "accent2": "#b00020",
+   "highlight": "#ffffff"
+  },
+  "dark": true,
+  "texture": "silhouettes, gun-barrel circles, gold"
+ },
+ "type": {
+  "display": "Cinzel",
+  "text": "Josefin Sans",
+  "rule": "type is the hero: one display face, strict sizes, a visible grid"
+ },
+ "motion": {
+  "persona": "confident",
+  "camera": "graphic cuts, slow reveals",
+  "shot_len_s": [
+   1.5,
+   4
+  ],
+  "transitions": [
+   "cut on the beat",
+   "graphic wipe",
+   "match cut on a shape"
+  ]
+ },
+ "signature": "silhouettes inside bold shapes, with credits sliding through",
+ "sound": "tight hits and risers on the grid of the music",
+ "rules": [
+  "one lead element per frame",
+  "big moments on downbeats (beatmap.py)",
+  "one wow moment per film"
+ ],
+ "avoid": [
+  "clutter",
+  "bright pastel"
+ ],
+ "qa": {
+  "profile": "motion"
+ },
+ "three": false
+}

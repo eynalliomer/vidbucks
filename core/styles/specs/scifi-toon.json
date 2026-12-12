@@ -1,0 +1,50 @@
+{
+ "id": "scifi-toon",
+ "name": "Sci-Fi Sitcom Toon",
+ "family": "illustration",
+ "category": "Cartoons",
+ "spec_version": 1,
+ "look": {
+  "palette": {
+   "bg": "#14213d",
+   "ink": "#fefae0",
+   "accent": "#fca311",
+   "accent2": "#2ec4b6",
+   "highlight": "#e63946"
+  },
+  "dark": false,
+  "texture": "clean cartoon sci-fi, rim light"
+ },
+ "type": {
+  "display": "Righteous",
+  "text": "Nunito",
+  "rule": "one hand-made display face for titles; captions small and quiet; never more than two sizes on a frame"
+ },
+ "motion": {
+  "persona": "calm",
+  "camera": "swoopy camera, bouncy cuts",
+  "shot_len_s": [
+   3,
+   6
+  ],
+  "transitions": [
+   "cut",
+   "paper/page turn",
+   "iris to a detail"
+  ]
+ },
+ "signature": "a retro rocket-age cartoon world",
+ "sound": "soft foley, paper and pencil sounds, light music bed",
+ "rules": [
+  "the drawing medium shows its process (strokes, fills, texture) at least once per scene",
+  "hold landed frames 15-25 frames before the next change",
+  "no photos inside an illustrated world unless framed as a picture in the scene"
+ ],
+ "avoid": [
+  "grim realism"
+ ],
+ "qa": {
+  "profile": "layers"
+ },
+ "three": false
+}

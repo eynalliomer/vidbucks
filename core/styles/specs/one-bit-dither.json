@@ -1,0 +1,50 @@
+{
+ "id": "one-bit-dither",
+ "name": "1-bit Dither",
+ "family": "screen",
+ "category": "Screens & Interfaces",
+ "spec_version": 1,
+ "look": {
+  "palette": {
+   "bg": "#0b0b0b",
+   "ink": "#e6e6e6",
+   "accent": "#e6e6e6",
+   "accent2": "#7a7a7a",
+   "highlight": "#ffffff"
+  },
+  "dark": true,
+  "texture": "1-bit dithering, pixel grid"
+ },
+ "type": {
+  "display": "Silkscreen",
+  "text": "IBM Plex Mono",
+  "rule": "UI sans or mono; text >= 2.6 % of the short side"
+ },
+ "motion": {
+  "persona": "snappy",
+  "camera": "hard cuts, scanline wipes",
+  "shot_len_s": [
+   1.5,
+   4
+  ],
+  "transitions": [
+   "cut",
+   "zoom into a window or cell",
+   "scan or glitch only at act changes"
+  ]
+ },
+ "signature": "a dithered image that resolves as the signal improves",
+ "sound": "UI clicks, soft whooshes, synth pulses",
+ "rules": [
+  "rebuild interfaces as vector components; no real product UIs or logos",
+  "the cursor or the data drives every move",
+  "readable on a phone"
+ ],
+ "avoid": [
+  "colour gradients"
+ ],
+ "qa": {
+  "profile": "motion"
+ },
+ "three": false
+}

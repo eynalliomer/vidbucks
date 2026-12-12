@@ -1,0 +1,51 @@
+{
+ "id": "hardcore-info",
+ "name": "Line-Art Cutaway",
+ "family": "illustration",
+ "category": "Line Diagrams",
+ "spec_version": 1,
+ "look": {
+  "palette": {
+   "bg": "#f7f7f5",
+   "ink": "#0a0a0a",
+   "accent": "#ff3b00",
+   "accent2": "#0057ff",
+   "highlight": "#00c853"
+  },
+  "dark": false,
+  "texture": "dense labels, leader lines, technical tables"
+ },
+ "type": {
+  "display": "Space Mono",
+  "text": "IBM Plex Sans",
+  "rule": "one hand-made display face for titles; captions small and quiet; never more than two sizes on a frame"
+ },
+ "motion": {
+  "persona": "calm",
+  "camera": "crisp pans across a dense diagram",
+  "shot_len_s": [
+   3,
+   6
+  ],
+  "transitions": [
+   "cut",
+   "paper/page turn",
+   "iris to a detail"
+  ]
+ },
+ "signature": "every part labelled with a leader line and a spec value",
+ "sound": "soft foley, paper and pencil sounds, light music bed",
+ "rules": [
+  "the drawing medium shows its process (strokes, fills, texture) at least once per scene",
+  "hold landed frames 15-25 frames before the next change",
+  "no photos inside an illustrated world unless framed as a picture in the scene"
+ ],
+ "avoid": [
+  "vague labels",
+  "decoration"
+ ],
+ "qa": {
+  "profile": "layers"
+ },
+ "three": false
+}

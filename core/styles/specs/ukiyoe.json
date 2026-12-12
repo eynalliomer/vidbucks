@@ -1,0 +1,50 @@
+{
+ "id": "ukiyoe",
+ "name": "Ukiyo-e",
+ "family": "illustration",
+ "category": "Traditional Crafts",
+ "spec_version": 1,
+ "look": {
+  "palette": {
+   "bg": "#f3ead7",
+   "ink": "#1d2b3a",
+   "accent": "#c0392b",
+   "accent2": "#2e6f95",
+   "highlight": "#e9c46a"
+  },
+  "dark": false,
+  "texture": "woodblock texture, flat colour, bold outline"
+ },
+ "type": {
+  "display": "Sawarabi Mincho",
+  "text": "Noto Serif",
+  "rule": "one hand-made display face for titles; captions small and quiet; never more than two sizes on a frame"
+ },
+ "motion": {
+  "persona": "calm",
+  "camera": "slow horizontal scroll",
+  "shot_len_s": [
+   3,
+   6
+  ],
+  "transitions": [
+   "cut",
+   "paper/page turn",
+   "iris to a detail"
+  ]
+ },
+ "signature": "a wave or mountain in flat woodblock colours",
+ "sound": "soft foley, paper and pencil sounds, light music bed",
+ "rules": [
+  "the drawing medium shows its process (strokes, fills, texture) at least once per scene",
+  "hold landed frames 15-25 frames before the next change",
+  "no photos inside an illustrated world unless framed as a picture in the scene"
+ ],
+ "avoid": [
+  "photoreal"
+ ],
+ "qa": {
+  "profile": "layers"
+ },
+ "three": false
+}

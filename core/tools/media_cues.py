@@ -21,7 +21,7 @@ ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDe
 ap.add_argument("--edit", required=True); ap.add_argument("--timing", required=True); ap.add_argument("--out", required=True)
 ap.add_argument("--gain", type=float, default=1.0, help="scale every cue (the mix sets the final level)")
 a = ap.parse_args()
-E = json.loads(pathlib.Path(a.edit).read_text()); T = json.loads(pathlib.Path(a.timing).read_text())
+E = json.loads(pathlib.Path(a.edit).read_text(encoding="utf-8")); T = json.loads(pathlib.Path(a.timing).read_text(encoding="utf-8"))
 L = {l["id"]: l for l in T["lines"]}
 
 
@@ -61,6 +61,6 @@ for c in cues:
         if c["gain"] > kept[-1]["gain"]: kept[-1] = c
         continue
     kept.append(c)
-pathlib.Path(a.out).write_text(json.dumps(kept, indent=0))
+pathlib.Path(a.out).write_text(json.dumps(kept, indent=0), encoding="utf-8")
 from collections import Counter
 print(f"cues: {len(kept)} -> {a.out}  " + ", ".join(f"{k} {n}" for k, n in Counter(c['kind'] for c in kept).most_common()))

@@ -1,0 +1,50 @@
+{
+ "id": "scratch-film",
+ "name": "Scratch Film",
+ "family": "film",
+ "category": "Film & Tape",
+ "spec_version": 1,
+ "look": {
+  "palette": {
+   "bg": "#050505",
+   "ink": "#f5f5f5",
+   "accent": "#ff3b3b",
+   "accent2": "#ffd400",
+   "highlight": "#ffffff"
+  },
+  "dark": true,
+  "texture": "scratched emulsion, hand-painted frames"
+ },
+ "type": {
+  "display": "Special Elite",
+  "text": "IBM Plex Mono",
+  "rule": "period title cards or typewriter faces"
+ },
+ "motion": {
+  "persona": "premium",
+  "camera": "flicker cuts, frame-by-frame",
+  "shot_len_s": [
+   1.5,
+   5
+  ],
+  "transitions": [
+   "hard cut",
+   "flicker or frame-burn between scenes",
+   "intertitle"
+  ]
+ },
+ "signature": "marks scratched straight into black film",
+ "sound": "projector, tape hiss, period music",
+ "rules": [
+  "the film-stock artefacts stay below the flash limit (defects.py)",
+  "intertitles readable for >= 1.5 s",
+  "no modern UI inside a period frame"
+ ],
+ "avoid": [
+  "clean vector"
+ ],
+ "qa": {
+  "profile": "vlog"
+ },
+ "three": false
+}

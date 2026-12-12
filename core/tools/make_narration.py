@@ -45,6 +45,8 @@ ap.add_argument("--cb-exag", type=float, default=0.5, help="chatterbox emotion e
 ap.add_argument("--cb-cfg", type=float, default=0.5)
 ap.add_argument("--villain-pitch", type=float, default=-3.0, help="semitones for the whisper voice (piper: same model, pitched)")
 ap.add_argument("--lang", default="en")
+ap.add_argument("--takes", type=int, default=1, help="generate N takes per paragraph and keep the liveliest (pitch spread, pace band; tools/prosody.py)")
+ap.add_argument("--pace", default="140,175", help="words per minute band for --takes scoring")
 a = ap.parse_args()
 if a.whisper is None:   # an English-only model cannot hear Turkish: it scored every take near zero and burned retries
     a.whisper = "base.en" if (a.cb_lang if a.engine == "chatterbox" else a.lang).startswith("en") else "small"
@@ -67,6 +69,10 @@ print(f"{len(paras)} paragraphs, {sum(len(p.split()) for p in paras)} words, eng
 
 SR = 24000
 gap = int(a.gap * SR)
+# --takes: deterministic engines (Kokoro, Piper) get a small tempo variation per take so the takes differ; sampling
+# engines (OmniVoice, Chatterbox) vary on their own. TAKE["mul"] is the speed factor of the take being generated.
+TAKE = {"mul": 1.0}
+TAKE_SPEEDS = [1.0, 0.95, 1.05, 0.92, 1.08, 0.97, 1.03]
 
 def run_omnivoice():
     import torch
@@ -97,7 +103,7 @@ def run_kokoro():
         if vc:
             out = [np.asarray(x[2], dtype=np.float32) for x in vpipe(text, voice=a.villain_voice, speed=a.villain_speed)]
         else:
-            out = [np.asarray(x[2], dtype=np.float32) for x in pipe(text, voice=a.kokoro_voice, speed=a.speed)]
+            out = [np.asarray(x[2], dtype=np.float32) for x in pipe(text, voice=a.kokoro_voice, speed=a.speed * TAKE["mul"])]
         return np.concatenate(out)
     return build(gen)
 
@@ -109,13 +115,28 @@ def build(gen):
     redo = set() if not a.redo else ({"all"} if a.redo == "all" else {int(x) for x in a.redo.split(",") if x.strip()})
     vkey = json.dumps([a.engine, a.voice if a.engine == "omnivoice" else "", a.kokoro_voice, a.kokoro_lang, a.speed, a.villain_voice, a.villain_speed,
                        getattr(a, "piper_model", ""), getattr(a, "piper_length", 1), getattr(a, "cb_ref", None), getattr(a, "cb_lang", ""), getattr(a, "cb_exag", 0),
-                       getattr(a, "cb_cfg", 0), a.villain_pitch, a.tts_cmd or os.environ.get("VIDBUCKS_TTS_CMD", ""), a.tts_voice, a.tts_lang], sort_keys=True)
+                       getattr(a, "cb_cfg", 0), a.villain_pitch, a.tts_cmd or os.environ.get("VIDBUCKS_TTS_CMD", ""), a.tts_voice, a.tts_lang]
+                      + ([a.takes, a.pace] if a.takes > 1 else []), sort_keys=True)
+    def pick(i, text, vc):
+        """--takes N: N takes, the liveliest wins (pitch spread minus pace penalty); the whisper voice is not scored"""
+        if a.takes <= 1 or vc: return gen(i, text, vc)
+        import prosody
+        lo, hi = (float(x) for x in a.pace.split(","))
+        best = None
+        for k in range(a.takes):
+            TAKE["mul"] = TAKE_SPEEDS[k % len(TAKE_SPEEDS)]
+            w = gen(i, text, vc)
+            sc, m = prosody.score(w, SR, text, (lo, hi))
+            print(f"    take {k + 1}/{a.takes}: pitch sd {m['sd_st']} st, {m.get('wpm')} wpm -> {sc}", flush=True)
+            if best is None or sc > best[0]: best = (sc, w)
+        TAKE["mul"] = 1.0
+        return best[1]
     def cached_gen(i, text, vc):
         h = hashlib.sha1((vkey + "|" + str(vc) + "|" + text).encode()).hexdigest()[:16]
         f = os.path.join(cache, f"{h}.wav")
         if os.path.exists(f) and "all" not in redo and (i + 1) not in redo:
             w, _ = sf.read(f, dtype="float32"); print(f"  (cached) {text[:50]}", flush=True); return w
-        w = gen(i, text, vc); sf.write(f, w, SR); return w
+        w = pick(i, text, vc); sf.write(f, w, SR); return w
     chunks, spans, t, n = [], [], 0.0, 0
     for kind, val, vc in items:
         if kind == "pause":
@@ -135,7 +156,7 @@ def run_piper():
     def rs(x, src, dst):
         return np.interp(np.arange(0, len(x), src / dst), np.arange(len(x)), x).astype(np.float32) if len(x) else x
     def gen(i, text, vc=0):
-        cfg = SynthesisConfig(length_scale=a.piper_length * (1.0 / a.villain_speed if vc else 1.0), noise_scale=a.piper_noise, noise_w_scale=a.piper_noise_w)
+        cfg = SynthesisConfig(length_scale=a.piper_length / TAKE["mul"] * (1.0 / a.villain_speed if vc else 1.0), noise_scale=a.piper_noise, noise_w_scale=a.piper_noise_w)
         x = np.concatenate([np.asarray(c.audio_float_array, dtype=np.float32) for c in voice.synthesize(text, syn_config=cfg)])
         if vc and a.villain_pitch:
             k = 2 ** (a.villain_pitch / 12.0)          # play the clip slower: lower pitch (and a bit longer)
@@ -155,7 +176,7 @@ def run_custom():
         with tempfile.TemporaryDirectory() as tmp:
             tf, out = os.path.join(tmp, "text.txt"), os.path.join(tmp, "out.audio")
             open(tf, "w", encoding="utf-8").write(text)
-            subs = {"text_file": tf, "text": text, "out": out, "voice": a.tts_voice, "lang": a.tts_lang, "speed": str(a.speed)}
+            subs = {"text_file": tf, "text": text, "out": out, "voice": a.tts_voice, "lang": a.tts_lang, "speed": str(round(a.speed * TAKE["mul"], 3))}
             argv = [part.format(**subs) for part in shlex.split(cmd)]
             r = subprocess.run(argv, capture_output=True, text=True)
             if r.returncode != 0 or not os.path.exists(out): sys.exit(f"custom TTS failed ({r.returncode}): {(r.stderr or r.stdout)[-300:]}")
@@ -333,5 +354,5 @@ for sp in spans:
         fx_full[a0:a1] = 0; seg = y[: len(fx_full) - a0]; fx_full[a0:a0 + len(seg)] += seg
 if fx_full is not full and any(sp.get("voice") for sp in spans):
     sf.write(os.path.join(PUB, "narration_clean.wav"), full, SR); sf.write(wav, fx_full, SR)
-json.dump({"duration": round(len(full) / SR, 3), "paras": spans, "sentences": sents, "words": words}, open(os.path.join(VID, "timing.json"), "w"), indent=1)
+json.dump({"duration": round(len(full) / SR, 3), "paras": spans, "sentences": sents, "words": words}, open(os.path.join(VID, "timing.json"), "w", encoding="utf-8"), indent=1)
 print(f"DONE {len(full) / SR:.1f}s, {len(words)} words, {len(sents)} sentences -> {os.path.join(VID, 'timing.json')}")
