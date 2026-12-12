@@ -5,6 +5,8 @@ description: THE main path of the package. Turn ANY reference (YouTube link, mp4
 
 # vidbucks-reference-to-video
 
+Depth on demand: `references/calibration.md` (weak / right-but-flat / stronger versions of common beats) when planning beats and scoring drafts; `docs/shots/INDEX.md` (shot cards with parameter tables) before building a move; promos and ads follow `docs/shots/rhythm/promo-energy-arc.md` for their STORY beat table.
+
 Goal: the reference's STYLE and QUALITY level, with the user's own content. The reference decides the route; there is no fixed look. The steps are defaults, not limits.
 
 ## Autonomy rules (binding)

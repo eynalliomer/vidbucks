@@ -11,7 +11,7 @@ description: Quality gates for a built video and the revision protocol - words c
 - **Exact defects** (inside `quality_gate.py`, or alone: `python tools/defects.py <video>`): more than 3 flashes a second over a quarter of the frame (WCAG 2.3.1 - a seizure risk; a strobe the user asks for is kept under the limit), clipped / flat-topped audio, audio dropouts.
 - **The user's taste rules** (`knowledge/taste.json`, plus a video's own `taste.json` via `--taste`): measured ones become findings tagged `taste:<id>`; the rest are listed under "A human must still check" and are looked at on every draft. `python tools/taste.py list` shows them.
 - **Cut chain** (when the plan has one): `python tools/cut_chain.py check chain.json` on paper, `verify chain.json <render>` after the render (where the eye really is around each cut).
-- **Trust the analysers only after** `python tools/analysis_selftest.py` passes (8/8) on this machine and after any analyser change.
+- **Trust the analysers only after** `python tools/analysis_selftest.py` passes (12/12) on this machine and after any analyser change.
 0. On a fresh PC first `node tools/smoke.mjs` (render pipeline works without a TTS engine).
 1. `npx tsc --noEmit` clean · `python tools/blank_start.py <name>` reports 0 blank starts · `python tools/check_anchors.py <name>` clean (scene count = paragraph count; anchor words spoken).
 2. Contact sheets (`node tools/stills.mjs <name> --scale 0.4`): for every scene look at both frames. Defects to hunt: blank first half, text on a figure, objects outside the 1920×1080 frame or under the caption pill (y > 930), overlapping text, wrong content for the spoken paragraph (shifted scenes), unreadable color on `dark`, ghost-pale icons, text wider than its box.
@@ -21,6 +21,7 @@ description: Quality gates for a built video and the revision protocol - words c
 6. Compare against the Decision Card (length, language, title) and `knowledge/creator-playbook.md` §5 gates.
 
 ## The jury (offer it with every delivered draft; 2-3 minutes, no new render)
+Notes use the one-line format and P0/P1/P2 priorities in `references/review-notes.md` (load it now); run its stranger and pictures-alone tests first, and climb its slideshow-diagnosis ladder when a draft "feels like slides".
 Answer six questions from the gate report, the contact sheet and at most three frames, each with a timecode and one sentence:
 1. **Hook** - do the first 2 s show the subject acting? If not, what would?
 2. **Hero moment** - where is it, and does it land harder than everything around it?

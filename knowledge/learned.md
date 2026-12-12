@@ -412,3 +412,8 @@ Reference videos ARE downloaded for measurement since 2026-11-22 (user decision,
 - `prosody.py`: pitch spread (semitones sd, YIN-style F0 in numpy, no Praat) and pace over the SPOKEN span. Guide: < 2 st flat, 3-4 st normal, > 5 st theatrical. Tested on synthetic voices: flat 0.0 st, a +-4 st swing 2.78 st (theory 2.83).
 - `make_narration.py --takes N`: N takes per paragraph, the best "pitch sd minus a point per 10 wpm outside --pace" is cached. Kokoro and Piper are deterministic, so take k uses a small tempo variation (1.0, 0.95, 1.05, ...); OmniVoice and Chatterbox vary by sampling. The whisper (~) voice is not scored.
 - `separate.py` + `analyze_reference --stems`: beat on the music stem, Whisper on the voice stem (Demucs, optional install). Not exercised end to end yet: the model download was blocked where it was written.
+
+## 2026-12-12 - open-source study, wave 5 (knowledge)
+- `docs/shots/`: 20 shot cards (camera, type, data, transition, ui-entrance, rhythm, outro). The useful part of the format is the parameter table's third column, "how it feels when you change it": it turns a vague note ("too weak") into a number to change. Cards point to the kit/function that already implements them.
+- `promo-energy-arc` is the STORY template for promos and ads: open 8-12 %, hero 12-15 %, climb 55-65 % with breathing cards, finale 13-16 %, final hold >= 1 s.
+- Skills now load depth from `references/`: qa-revise `references/review-notes.md` (note = `t · where · problem -> change · what stays`, P0/P1/P2, stranger test, pictures-alone test, slideshow ladder) and reference-to-video `references/calibration.md` (weak / right-but-flat / stronger beats).

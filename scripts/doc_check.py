@@ -12,7 +12,7 @@ import pathlib, re, subprocess, sys
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 MANUALS = ["CLAUDE.md", "AGENTS.md", "README.md", "skills/*/SKILL.md", "skills/*/references/*.md", "commands/*.md",
-           "agents/*.md", "docs/*.md", "flow-bridge/*.md"]
+           "agents/*.md", "docs/*.md", "docs/shots/*.md", "docs/shots/*/*.md", "flow-bridge/*.md"]
 # a path-looking token in backticks or plain text: a known top folder, then segments, then a file extension
 PATH = re.compile(r"(?<![\w./-])((?:core/)?(?:tools|docs|scripts|knowledge|src|templates|skills|references|commands|agents|bin|hooks|flow-bridge|styles)/[\w./-]+\.(?:json|jsonl|yaml|yml|tsx|ts|mjs|js|py|md|swift|ps1|sh))(?![\w])")
 # a bare tool name such as quality_gate.py or doctor.mjs: it must be a file somewhere in the repo
