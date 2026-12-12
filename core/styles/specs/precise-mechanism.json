@@ -1,0 +1,50 @@
+{
+ "id": "precise-mechanism",
+ "name": "Color-Coded Mechanism",
+ "family": "illustration",
+ "category": "Line Diagrams",
+ "spec_version": 1,
+ "look": {
+  "palette": {
+   "bg": "#f5f6f7",
+   "ink": "#1a1a1a",
+   "accent": "#d62828",
+   "accent2": "#1d3557",
+   "highlight": "#fcbf49"
+  },
+  "dark": false,
+  "texture": "isometric hairline parts"
+ },
+ "type": {
+  "display": "Space Grotesk",
+  "text": "IBM Plex Sans",
+  "rule": "one hand-made display face for titles; captions small and quiet; never more than two sizes on a frame"
+ },
+ "motion": {
+  "persona": "calm",
+  "camera": "isometric exploded view, parts slide apart",
+  "shot_len_s": [
+   3,
+   6
+  ],
+  "transitions": [
+   "cut",
+   "paper/page turn",
+   "iris to a detail"
+  ]
+ },
+ "signature": "an exploded mechanism that re-assembles as it is explained",
+ "sound": "soft foley, paper and pencil sounds, light music bed",
+ "rules": [
+  "the drawing medium shows its process (strokes, fills, texture) at least once per scene",
+  "hold landed frames 15-25 frames before the next change",
+  "no photos inside an illustrated world unless framed as a picture in the scene"
+ ],
+ "avoid": [
+  "cartoon wobble"
+ ],
+ "qa": {
+  "profile": "layers"
+ },
+ "three": false
+}

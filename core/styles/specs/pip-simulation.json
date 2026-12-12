@@ -1,0 +1,49 @@
+{
+ "id": "pip-simulation",
+ "name": "Blob Simulation",
+ "family": "data",
+ "category": "Data & Maps",
+ "spec_version": 1,
+ "look": {
+  "palette": {
+   "bg": "#0f172a",
+   "ink": "#e2e8f0",
+   "accent": "#22d3ee",
+   "accent2": "#f472b6",
+   "highlight": "#facc15"
+  },
+  "dark": false,
+  "texture": "many small agents, trails"
+ },
+ "type": {
+  "display": "Space Grotesk",
+  "text": "Inter",
+  "rule": "tabular figures, a condensed sans for labels, a source line on every chart"
+ },
+ "motion": {
+  "persona": "confident",
+  "camera": "locked arena, zoom to one agent",
+  "shot_len_s": [
+   3,
+   6
+  ],
+  "transitions": [
+   "cut",
+   "camera move inside the same chart or map"
+  ]
+ },
+ "signature": "a population of dots that follows the rule being explained",
+ "sound": "ticks under counting numbers, soft whooshes for moves",
+ "rules": [
+  "every number is sourced or marked 'illustrative'",
+  "build the chart while the voice reads it",
+  "hold the result >= 0.6 s"
+ ],
+ "avoid": [
+  "static diagrams"
+ ],
+ "qa": {
+  "profile": "motion"
+ },
+ "three": false
+}

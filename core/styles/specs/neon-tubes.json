@@ -1,0 +1,49 @@
+{
+ "id": "neon-tubes",
+ "name": "Neon Tubes",
+ "family": "light",
+ "category": "Light & Lines",
+ "spec_version": 1,
+ "look": {
+  "palette": {
+   "bg": "#0a0612",
+   "ink": "#ffe9ff",
+   "accent": "#ff2bd6",
+   "accent2": "#00e5ff",
+   "highlight": "#fff36b"
+  },
+  "dark": true,
+  "texture": "glowing tubes, wet street reflections"
+ },
+ "type": {
+  "display": "Monoton",
+  "text": "Rajdhani",
+  "rule": "thin glowing sans; few words"
+ },
+ "motion": {
+  "persona": "calm",
+  "camera": "slow pushes on signs, flicker cuts",
+  "shot_len_s": [
+   3,
+   7
+  ],
+  "transitions": [
+   "fade through dark",
+   "light trails carry into the next shot"
+  ]
+ },
+ "signature": "a neon sign that flickers on word by word",
+ "sound": "drones, shimmer, soft pulses",
+ "rules": [
+  "light is the only moving element most of the time",
+  "keep a dark base so the glow reads",
+  "no more than one bright flash per scene"
+ ],
+ "avoid": [
+  "daylight scenes"
+ ],
+ "qa": {
+  "profile": "motion"
+ },
+ "three": false
+}

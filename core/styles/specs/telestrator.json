@@ -1,0 +1,50 @@
+{
+ "id": "telestrator",
+ "name": "Sports Telestrator",
+ "family": "documentary",
+ "category": "Edit & Documentary",
+ "spec_version": 1,
+ "look": {
+  "palette": {
+   "bg": "#0f3d1f",
+   "ink": "#ffffff",
+   "accent": "#ffeb3b",
+   "accent2": "#ff1744",
+   "highlight": "#00e5ff"
+  },
+  "dark": false,
+  "texture": "drawn circles and arrows on footage"
+ },
+ "type": {
+  "display": "Oswald",
+  "text": "Roboto Condensed",
+  "rule": "lower thirds and dates; one serif or condensed sans"
+ },
+ "motion": {
+  "persona": "premium",
+  "camera": "freeze, draw, resume",
+  "shot_len_s": [
+   2.5,
+   6
+  ],
+  "transitions": [
+   "cut",
+   "J/L cut on voice",
+   "slow dissolve only between eras"
+  ]
+ },
+ "signature": "freeze-frame with drawn arrows that trace the play",
+ "sound": "voice first, ambience, music ducked under speech",
+ "rules": [
+  "dates, names and numbers are sourced",
+  "cut on the voice, not on a timer",
+  "archival treatments are labelled as archival"
+ ],
+ "avoid": [
+  "unclear freeze points"
+ ],
+ "qa": {
+  "profile": "vlog"
+ },
+ "three": false
+}

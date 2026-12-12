@@ -1,0 +1,51 @@
+{
+ "id": "caption-news",
+ "name": "Caption News",
+ "family": "documentary",
+ "category": "Edit & Documentary",
+ "spec_version": 1,
+ "look": {
+  "palette": {
+   "bg": "#0f0f10",
+   "ink": "#ffffff",
+   "accent": "#e10600",
+   "accent2": "#1e88e5",
+   "highlight": "#ffd600"
+  },
+  "dark": true,
+  "texture": "bold bars, crisp edges"
+ },
+ "type": {
+  "display": "Anton",
+  "text": "Roboto Condensed",
+  "rule": "lower thirds and dates; one serif or condensed sans"
+ },
+ "motion": {
+  "persona": "premium",
+  "camera": "cuts on every sentence, quick punch-ins",
+  "shot_len_s": [
+   2.5,
+   6
+  ],
+  "transitions": [
+   "cut",
+   "J/L cut on voice",
+   "slow dissolve only between eras"
+  ]
+ },
+ "signature": "a big two-word caption bar that stamps each fact",
+ "sound": "voice first, ambience, music ducked under speech",
+ "rules": [
+  "dates, names and numbers are sourced",
+  "cut on the voice, not on a timer",
+  "archival treatments are labelled as archival"
+ ],
+ "avoid": [
+  "long paragraphs",
+  "slow fades"
+ ],
+ "qa": {
+  "profile": "vlog"
+ },
+ "three": false
+}

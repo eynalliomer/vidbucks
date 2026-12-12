@@ -1,0 +1,50 @@
+{
+ "id": "microscope",
+ "name": "Under the Microscope",
+ "family": "evidence",
+ "category": "Instruments & Evidence",
+ "spec_version": 1,
+ "look": {
+  "palette": {
+   "bg": "#03120e",
+   "ink": "#e8fff7",
+   "accent": "#00d1a0",
+   "accent2": "#ff6b9a",
+   "highlight": "#ffffff"
+  },
+  "dark": false,
+  "texture": "round field of view, soft focus, stain colours"
+ },
+ "type": {
+  "display": "IBM Plex Sans",
+  "text": "IBM Plex Mono",
+  "rule": "a sober serif or mono for labels; timestamps and sources always visible"
+ },
+ "motion": {
+  "persona": "calm",
+  "camera": "focus pulls, slow slide drift",
+  "shot_len_s": [
+   3,
+   7
+  ],
+  "transitions": [
+   "cut",
+   "push into a detail",
+   "slide between documents"
+  ]
+ },
+ "signature": "a circular microscope field with a scale bar",
+ "sound": "low drones, paper, shutter clicks, restrained music",
+ "rules": [
+  "every claim on screen carries its source (facts_check.py)",
+  "magnify, circle or pin the detail the voice names",
+  "no drama music under facts that are not dramatic"
+ ],
+ "avoid": [
+  "cartoon cells"
+ ],
+ "qa": {
+  "profile": "board"
+ },
+ "three": true
+}

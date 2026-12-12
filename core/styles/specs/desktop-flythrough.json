@@ -1,0 +1,50 @@
+{
+ "id": "desktop-flythrough",
+ "name": "Tabletop App Flythrough",
+ "family": "screen",
+ "category": "Screens & Interfaces",
+ "spec_version": 1,
+ "look": {
+  "palette": {
+   "bg": "#eef1f5",
+   "ink": "#111827",
+   "accent": "#3b82f6",
+   "accent2": "#f59e0b",
+   "highlight": "#ffffff"
+  },
+  "dark": false,
+  "texture": "soft UI shadows, glass panels"
+ },
+ "type": {
+  "display": "Inter",
+  "text": "Inter",
+  "rule": "UI sans or mono; text >= 2.6 % of the short side"
+ },
+ "motion": {
+  "persona": "snappy",
+  "camera": "camera glides between windows on a desktop",
+  "shot_len_s": [
+   1.5,
+   4
+  ],
+  "transitions": [
+   "cut",
+   "zoom into a window or cell",
+   "scan or glitch only at act changes"
+  ]
+ },
+ "signature": "the camera flies into the window that does the next step",
+ "sound": "UI clicks, soft whooshes, synth pulses",
+ "rules": [
+  "rebuild interfaces as vector components; no real product UIs or logos",
+  "the cursor or the data drives every move",
+  "readable on a phone"
+ ],
+ "avoid": [
+  "real product UIs or logos"
+ ],
+ "qa": {
+  "profile": "motion"
+ },
+ "three": false
+}

@@ -1,0 +1,50 @@
+{
+ "id": "tilt-shift",
+ "name": "Tilt-Shift Miniature",
+ "family": "illustration",
+ "category": "3D & Miniature",
+ "spec_version": 1,
+ "look": {
+  "palette": {
+   "bg": "#eef6f0",
+   "ink": "#1f2933",
+   "accent": "#e07a5f",
+   "accent2": "#3d5a80",
+   "highlight": "#f2cc8f"
+  },
+  "dark": false,
+  "texture": "miniature focus, saturated colour, sped-up time"
+ },
+ "type": {
+  "display": "Nunito",
+  "text": "Nunito",
+  "rule": "one hand-made display face for titles; captions small and quiet; never more than two sizes on a frame"
+ },
+ "motion": {
+  "persona": "calm",
+  "camera": "high angle, slow pans, time-lapse",
+  "shot_len_s": [
+   3,
+   6
+  ],
+  "transitions": [
+   "cut",
+   "paper/page turn",
+   "iris to a detail"
+  ]
+ },
+ "signature": "a real place that looks like a toy model",
+ "sound": "soft foley, paper and pencil sounds, light music bed",
+ "rules": [
+  "the drawing medium shows its process (strokes, fills, texture) at least once per scene",
+  "hold landed frames 15-25 frames before the next change",
+  "no photos inside an illustrated world unless framed as a picture in the scene"
+ ],
+ "avoid": [
+  "eye-level shots"
+ ],
+ "qa": {
+  "profile": "layers"
+ },
+ "three": true
+}

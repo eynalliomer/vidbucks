@@ -1,0 +1,50 @@
+{
+ "id": "crayon-world",
+ "name": "Crayon World 3D",
+ "family": "illustration",
+ "category": "3D & Miniature",
+ "spec_version": 1,
+ "look": {
+  "palette": {
+   "bg": "#f7f3e8",
+   "ink": "#2d2a26",
+   "accent": "#ef8354",
+   "accent2": "#4f5d75",
+   "highlight": "#ffd166"
+  },
+  "dark": false,
+  "texture": "crayon texture on simple 3D forms"
+ },
+ "type": {
+  "display": "Gochi Hand",
+  "text": "Nunito",
+  "rule": "one hand-made display face for titles; captions small and quiet; never more than two sizes on a frame"
+ },
+ "motion": {
+  "persona": "calm",
+  "camera": "miniature-world dolly moves",
+  "shot_len_s": [
+   3,
+   6
+  ],
+  "transitions": [
+   "cut",
+   "paper/page turn",
+   "iris to a detail"
+  ]
+ },
+ "signature": "small crayon-textured objects in a toy-like world",
+ "sound": "soft foley, paper and pencil sounds, light music bed",
+ "rules": [
+  "the drawing medium shows its process (strokes, fills, texture) at least once per scene",
+  "hold landed frames 15-25 frames before the next change",
+  "no photos inside an illustrated world unless framed as a picture in the scene"
+ ],
+ "avoid": [
+  "photoreal surfaces"
+ ],
+ "qa": {
+  "profile": "layers"
+ },
+ "three": true
+}

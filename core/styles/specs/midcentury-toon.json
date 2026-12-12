@@ -1,0 +1,51 @@
+{
+ "id": "midcentury-toon",
+ "name": "Mid-century Cartoon",
+ "family": "illustration",
+ "category": "Cartoons",
+ "spec_version": 1,
+ "look": {
+  "palette": {
+   "bg": "#f5e9d3",
+   "ink": "#2d2a26",
+   "accent": "#e07a5f",
+   "accent2": "#3d405b",
+   "highlight": "#81b29a"
+  },
+  "dark": false,
+  "texture": "flat 1950s shapes, limited palette, texture"
+ },
+ "type": {
+  "display": "Lobster",
+  "text": "Nunito",
+  "rule": "one hand-made display face for titles; captions small and quiet; never more than two sizes on a frame"
+ },
+ "motion": {
+  "persona": "calm",
+  "camera": "flat pans, simple cut-outs",
+  "shot_len_s": [
+   3,
+   6
+  ],
+  "transitions": [
+   "cut",
+   "paper/page turn",
+   "iris to a detail"
+  ]
+ },
+ "signature": "angular 1950s characters on a flat background",
+ "sound": "soft foley, paper and pencil sounds, light music bed",
+ "rules": [
+  "the drawing medium shows its process (strokes, fills, texture) at least once per scene",
+  "hold landed frames 15-25 frames before the next change",
+  "no photos inside an illustrated world unless framed as a picture in the scene"
+ ],
+ "avoid": [
+  "gradients",
+  "3D"
+ ],
+ "qa": {
+  "profile": "layers"
+ },
+ "three": false
+}

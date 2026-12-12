@@ -1,0 +1,51 @@
+{
+ "id": "game-show",
+ "name": "Rhythm Game Show",
+ "family": "illustration",
+ "category": "Games",
+ "spec_version": 1,
+ "look": {
+  "palette": {
+   "bg": "#14002e",
+   "ink": "#ffffff",
+   "accent": "#ffcc00",
+   "accent2": "#ff2e63",
+   "highlight": "#08d9d6"
+  },
+  "dark": false,
+  "texture": "stage lights, glossy panels"
+ },
+ "type": {
+  "display": "Luckiest Guy",
+  "text": "Nunito",
+  "rule": "one hand-made display face for titles; captions small and quiet; never more than two sizes on a frame"
+ },
+ "motion": {
+  "persona": "calm",
+  "camera": "punchy pushes, light chases",
+  "shot_len_s": [
+   3,
+   6
+  ],
+  "transitions": [
+   "cut",
+   "paper/page turn",
+   "iris to a detail"
+  ]
+ },
+ "signature": "a big reveal board that flips each answer",
+ "sound": "soft foley, paper and pencil sounds, light music bed",
+ "rules": [
+  "the drawing medium shows its process (strokes, fills, texture) at least once per scene",
+  "hold landed frames 15-25 frames before the next change",
+  "no photos inside an illustrated world unless framed as a picture in the scene"
+ ],
+ "avoid": [
+  "muted colours",
+  "slow pace"
+ ],
+ "qa": {
+  "profile": "layers"
+ },
+ "three": false
+}

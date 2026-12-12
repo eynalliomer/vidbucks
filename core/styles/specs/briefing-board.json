@@ -1,0 +1,51 @@
+{
+ "id": "briefing-board",
+ "name": "Engineering Briefing Board",
+ "family": "evidence",
+ "category": "Instruments & Evidence",
+ "spec_version": 1,
+ "look": {
+  "palette": {
+   "bg": "#e9e7e1",
+   "ink": "#202020",
+   "accent": "#c0392b",
+   "accent2": "#2c3e50",
+   "highlight": "#f1c40f"
+  },
+  "dark": false,
+  "texture": "corkboard, pins, printed cards, red string"
+ },
+ "type": {
+  "display": "Oswald",
+  "text": "Inter",
+  "rule": "a sober serif or mono for labels; timestamps and sources always visible"
+ },
+ "motion": {
+  "persona": "calm",
+  "camera": "one camera over the wall, pushes to each card",
+  "shot_len_s": [
+   3,
+   7
+  ],
+  "transitions": [
+   "cut",
+   "push into a detail",
+   "slide between documents"
+  ]
+ },
+ "signature": "a string that connects the cards as the logic is spoken",
+ "sound": "low drones, paper, shutter clicks, restrained music",
+ "rules": [
+  "every claim on screen carries its source (facts_check.py)",
+  "magnify, circle or pin the detail the voice names",
+  "no drama music under facts that are not dramatic"
+ ],
+ "avoid": [
+  "screens",
+  "fast cuts"
+ ],
+ "qa": {
+  "profile": "board"
+ },
+ "three": false
+}

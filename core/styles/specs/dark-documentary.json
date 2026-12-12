@@ -1,0 +1,52 @@
+{
+ "id": "dark-documentary",
+ "name": "Radar Sweep Documentary",
+ "family": "evidence",
+ "category": "Instruments & Evidence",
+ "spec_version": 1,
+ "look": {
+  "palette": {
+   "bg": "#0b0c0f",
+   "ink": "#d8d8d2",
+   "accent": "#b23a2c",
+   "accent2": "#5f6b73",
+   "highlight": "#f0e6d2"
+  },
+  "dark": true,
+  "texture": "deep blacks, film grain, low key light"
+ },
+ "type": {
+  "display": "Cormorant Garamond",
+  "text": "Inter",
+  "rule": "a sober serif or mono for labels; timestamps and sources always visible"
+ },
+ "motion": {
+  "persona": "calm",
+  "camera": "slow pushes, long holds, locked tripod",
+  "shot_len_s": [
+   3,
+   7
+  ],
+  "transitions": [
+   "cut",
+   "push into a detail",
+   "slide between documents"
+  ]
+ },
+ "signature": "a single serif line on black between dark archival images",
+ "sound": "low drones, paper, shutter clicks, restrained music",
+ "rules": [
+  "every claim on screen carries its source (facts_check.py)",
+  "magnify, circle or pin the detail the voice names",
+  "no drama music under facts that are not dramatic"
+ ],
+ "avoid": [
+  "bright colours",
+  "jokes",
+  "fast cuts"
+ ],
+ "qa": {
+  "profile": "board"
+ },
+ "three": false
+}

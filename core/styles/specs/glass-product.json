@@ -1,0 +1,51 @@
+{
+ "id": "glass-product",
+ "name": "Glass Product Render",
+ "family": "illustration",
+ "category": "3D & Miniature",
+ "spec_version": 1,
+ "look": {
+  "palette": {
+   "bg": "#eceff3",
+   "ink": "#0f172a",
+   "accent": "#7dd3fc",
+   "accent2": "#c4b5fd",
+   "highlight": "#ffffff"
+  },
+  "dark": false,
+  "texture": "frosted glass, caustics, soft studio light"
+ },
+ "type": {
+  "display": "Inter Tight",
+  "text": "Inter",
+  "rule": "one hand-made display face for titles; captions small and quiet; never more than two sizes on a frame"
+ },
+ "motion": {
+  "persona": "calm",
+  "camera": "slow orbit, macro slides along edges",
+  "shot_len_s": [
+   3,
+   6
+  ],
+  "transitions": [
+   "cut",
+   "paper/page turn",
+   "iris to a detail"
+  ]
+ },
+ "signature": "light passing through glass layers of the product",
+ "sound": "soft foley, paper and pencil sounds, light music bed",
+ "rules": [
+  "the drawing medium shows its process (strokes, fills, texture) at least once per scene",
+  "hold landed frames 15-25 frames before the next change",
+  "no photos inside an illustrated world unless framed as a picture in the scene"
+ ],
+ "avoid": [
+  "cheap plastic look",
+  "busy backgrounds"
+ ],
+ "qa": {
+  "profile": "layers"
+ },
+ "three": true
+}

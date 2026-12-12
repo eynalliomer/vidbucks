@@ -1,0 +1,50 @@
+{
+ "id": "crayon-book",
+ "name": "Crayon Picture Book",
+ "family": "illustration",
+ "category": "Painting & Illustration",
+ "spec_version": 1,
+ "look": {
+  "palette": {
+   "bg": "#fffdf6",
+   "ink": "#2b2b2b",
+   "accent": "#ff6b6b",
+   "accent2": "#4ecdc4",
+   "highlight": "#ffe66d"
+  },
+  "dark": false,
+  "texture": "wax crayon strokes, paper grain"
+ },
+ "type": {
+  "display": "Gochi Hand",
+  "text": "Patrick Hand",
+  "rule": "one hand-made display face for titles; captions small and quiet; never more than two sizes on a frame"
+ },
+ "motion": {
+  "persona": "calm",
+  "camera": "page turns and gentle slides",
+  "shot_len_s": [
+   3,
+   6
+  ],
+  "transitions": [
+   "cut",
+   "paper/page turn",
+   "iris to a detail"
+  ]
+ },
+ "signature": "a child-drawn world that wobbles as it moves",
+ "sound": "soft foley, paper and pencil sounds, light music bed",
+ "rules": [
+  "the drawing medium shows its process (strokes, fills, texture) at least once per scene",
+  "hold landed frames 15-25 frames before the next change",
+  "no photos inside an illustrated world unless framed as a picture in the scene"
+ ],
+ "avoid": [
+  "sharp vector edges"
+ ],
+ "qa": {
+  "profile": "layers"
+ },
+ "three": false
+}

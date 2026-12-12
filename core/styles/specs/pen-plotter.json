@@ -1,0 +1,51 @@
+{
+ "id": "pen-plotter",
+ "name": "Pen Plotter",
+ "family": "illustration",
+ "category": "Line Diagrams",
+ "spec_version": 1,
+ "look": {
+  "palette": {
+   "bg": "#f7f3ea",
+   "ink": "#1b1b1b",
+   "accent": "#d1495b",
+   "accent2": "#00798c",
+   "highlight": "#edae49"
+  },
+  "dark": false,
+  "texture": "single-weight pen lines, hatching"
+ },
+ "type": {
+  "display": "IBM Plex Mono",
+  "text": "IBM Plex Mono",
+  "rule": "one hand-made display face for titles; captions small and quiet; never more than two sizes on a frame"
+ },
+ "motion": {
+  "persona": "calm",
+  "camera": "camera follows the pen head",
+  "shot_len_s": [
+   3,
+   6
+  ],
+  "transitions": [
+   "cut",
+   "paper/page turn",
+   "iris to a detail"
+  ]
+ },
+ "signature": "a pen that plots contour lines and records",
+ "sound": "soft foley, paper and pencil sounds, light music bed",
+ "rules": [
+  "the drawing medium shows its process (strokes, fills, texture) at least once per scene",
+  "hold landed frames 15-25 frames before the next change",
+  "no photos inside an illustrated world unless framed as a picture in the scene"
+ ],
+ "avoid": [
+  "fills",
+  "shadows"
+ ],
+ "qa": {
+  "profile": "layers"
+ },
+ "three": false
+}

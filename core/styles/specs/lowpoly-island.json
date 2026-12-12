@@ -1,0 +1,50 @@
+{
+ "id": "lowpoly-island",
+ "name": "Low-poly Isometric Island",
+ "family": "illustration",
+ "category": "3D & Miniature",
+ "spec_version": 1,
+ "look": {
+  "palette": {
+   "bg": "#e8f4f8",
+   "ink": "#1d3557",
+   "accent": "#2a9d8f",
+   "accent2": "#e9c46a",
+   "highlight": "#f4a261"
+  },
+  "dark": false,
+  "texture": "flat-shaded polygons, soft sky"
+ },
+ "type": {
+  "display": "Fredoka",
+  "text": "Nunito",
+  "rule": "one hand-made display face for titles; captions small and quiet; never more than two sizes on a frame"
+ },
+ "motion": {
+  "persona": "calm",
+  "camera": "circling drone move around an island",
+  "shot_len_s": [
+   3,
+   6
+  ],
+  "transitions": [
+   "cut",
+   "paper/page turn",
+   "iris to a detail"
+  ]
+ },
+ "signature": "a small faceted island where each part of the topic lives",
+ "sound": "soft foley, paper and pencil sounds, light music bed",
+ "rules": [
+  "the drawing medium shows its process (strokes, fills, texture) at least once per scene",
+  "hold landed frames 15-25 frames before the next change",
+  "no photos inside an illustrated world unless framed as a picture in the scene"
+ ],
+ "avoid": [
+  "high-poly realism"
+ ],
+ "qa": {
+  "profile": "layers"
+ },
+ "three": true
+}

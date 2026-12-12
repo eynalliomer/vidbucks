@@ -1,0 +1,50 @@
+{
+ "id": "pictogram-motion",
+ "name": "Pictogram Motion",
+ "family": "graphic",
+ "category": "Graphic & Type",
+ "spec_version": 1,
+ "look": {
+  "palette": {
+   "bg": "#f2f2f2",
+   "ink": "#111111",
+   "accent": "#0072ce",
+   "accent2": "#e4002b",
+   "highlight": "#ffcc00"
+  },
+  "dark": false,
+  "texture": "flat pictograms, wayfinding signs"
+ },
+ "type": {
+  "display": "Barlow",
+  "text": "Barlow",
+  "rule": "type is the hero: one display face, strict sizes, a visible grid"
+ },
+ "motion": {
+  "persona": "confident",
+  "camera": "static frame, icons move along paths",
+  "shot_len_s": [
+   1.5,
+   4
+  ],
+  "transitions": [
+   "cut on the beat",
+   "graphic wipe",
+   "match cut on a shape"
+  ]
+ },
+ "signature": "public-sign pictograms that act out the story",
+ "sound": "tight hits and risers on the grid of the music",
+ "rules": [
+  "one lead element per frame",
+  "big moments on downbeats (beatmap.py)",
+  "one wow moment per film"
+ ],
+ "avoid": [
+  "detailed illustration"
+ ],
+ "qa": {
+  "profile": "motion"
+ },
+ "three": false
+}

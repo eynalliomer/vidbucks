@@ -1,0 +1,50 @@
+{
+ "id": "circuit-board",
+ "name": "Circuit Board",
+ "family": "light",
+ "category": "Light & Lines",
+ "spec_version": 1,
+ "look": {
+  "palette": {
+   "bg": "#08140f",
+   "ink": "#c9f2d9",
+   "accent": "#26d07c",
+   "accent2": "#f5a623",
+   "highlight": "#ffffff"
+  },
+  "dark": true,
+  "texture": "copper traces, solder mask green, glow on current"
+ },
+ "type": {
+  "display": "Orbitron",
+  "text": "Rajdhani",
+  "rule": "thin glowing sans; few words"
+ },
+ "motion": {
+  "persona": "calm",
+  "camera": "top-down glides along traces",
+  "shot_len_s": [
+   3,
+   7
+  ],
+  "transitions": [
+   "fade through dark",
+   "light trails carry into the next shot"
+  ]
+ },
+ "signature": "a pulse of light that travels the trace from cause to effect",
+ "sound": "drones, shimmer, soft pulses",
+ "rules": [
+  "light is the only moving element most of the time",
+  "keep a dark base so the glow reads",
+  "no more than one bright flash per scene"
+ ],
+ "avoid": [
+  "organic textures",
+  "people"
+ ],
+ "qa": {
+  "profile": "motion"
+ },
+ "three": false
+}

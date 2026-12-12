@@ -1,0 +1,50 @@
+{
+ "id": "spreadsheet",
+ "name": "Spreadsheet Film",
+ "family": "screen",
+ "category": "Screens & Interfaces",
+ "spec_version": 1,
+ "look": {
+  "palette": {
+   "bg": "#ffffff",
+   "ink": "#1f2937",
+   "accent": "#16a34a",
+   "accent2": "#dc2626",
+   "highlight": "#f59e0b"
+  },
+  "dark": false,
+  "texture": "cells, gridlines, formula bar"
+ },
+ "type": {
+  "display": "IBM Plex Sans",
+  "text": "IBM Plex Mono",
+  "rule": "UI sans or mono; text >= 2.6 % of the short side"
+ },
+ "motion": {
+  "persona": "snappy",
+  "camera": "scroll and zoom into cells",
+  "shot_len_s": [
+   1.5,
+   4
+  ],
+  "transitions": [
+   "cut",
+   "zoom into a window or cell",
+   "scan or glitch only at act changes"
+  ]
+ },
+ "signature": "a formula that fills a column and highlights the answer",
+ "sound": "UI clicks, soft whooshes, synth pulses",
+ "rules": [
+  "rebuild interfaces as vector components; no real product UIs or logos",
+  "the cursor or the data drives every move",
+  "readable on a phone"
+ ],
+ "avoid": [
+  "3D charts"
+ ],
+ "qa": {
+  "profile": "motion"
+ },
+ "three": false
+}

@@ -1,7 +1,7 @@
 #!/usr/bin/env python
 """style_registry.py - build core/styles/registry.json: every style Vidbucks knows, what content it suits, how it renders.
 
-  python tools/style_registry.py            # rebuild from third_party/lemo-opuscar/styles + Vidbucks kits/templates
+  python tools/style_registry.py            # rebuild from core/styles/catalog (MIT metadata) + core/styles/specs + Vidbucks kits
 
 Each entry: id, name, family (look family, for transitions/contrast), category, suits {tag: weight}, tone, dark (bool),
 renderer (board | type | layers | swiss-dance | media | whiteboard | countdown | null), preset (look/preset for the renderer), readiness:
@@ -12,7 +12,7 @@ quote document person emotion story humor tech data science history nature produ
 import json, pathlib
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
-LEMO = ROOT.parent / "third_party" / "lemo-opuscar" / "styles"
+CATALOG = ROOT / "styles" / "catalog"            # <id>.json: MIT metadata (names, category, uses); see its README
 CAT = {
     "Edit & Documentary": {"history": 1, "document": .8, "place": .6, "person": .6, "quote": .5},
     "Painting & Illustration": {"emotion": 1, "nature": .8, "story": .8, "person": .4},
@@ -79,15 +79,13 @@ FAMILY = lambda cat: {"Edit & Documentary": "documentary", "Print & Printmaking"
                       "Screens & Interfaces": "screen", "Light & Lines": "light", "Instruments & Evidence": "evidence", "Data & Maps": "data"}.get(cat, "illustration")
 
 out = []
-for d in sorted(LEMO.iterdir()):
-    j = d / "style.json"
-    if not j.exists() or d.name.startswith("_"): continue
-    s = json.loads(j.read_text(encoding="utf-8")); slug = d.name; cat = s.get("category_en", "")
+for j in sorted(CATALOG.glob("*.json")):
+    s = json.loads(j.read_text(encoding="utf-8")); slug = j.stem; cat = s.get("category_en", "")
     base = 0.35 if slug in EXTRA else 1.0          # a style with its own profile keeps only a trace of its category
     suits = {k: v * base for k, v in CAT.get(cat, {}).items()}
     for k, v in EXTRA.get(slug, {}).items(): suits[k] = max(suits.get(k, 0), v)
     e = {"id": slug, "name": s.get("en", slug), "category": cat, "family": FAMILY(cat), "dark": slug in DARK, "suits": suits,
-         "uses": s.get("uses", []), "source": "lemo-opuscar (CC BY-NC 4.0 docs)", "style_doc": f"third_party/lemo-opuscar/styles/{slug}/STYLE.md",
+         "uses": s.get("uses", []), "source": "vidbucks spec", "style_doc": f"core/styles/specs/{slug}.json",
          "needs": s.get("needs", [])}
     if slug in KITS: e.update(renderer=KITS[slug][0], preset=None, readiness=KITS[slug][1])
     elif slug in BOARD: lk, gr, rd = BOARD[slug]; e.update(renderer="board", preset={"look": lk, "grade": gr}, readiness=rd)
@@ -122,6 +120,9 @@ for mid, name, suits, dark in [("crosshatch-ink", "Crosshatch Ink (boiling line,
                 "source": "vidbucks", "renderer": "media", "preset": {"medium": MEDIUM_OF[mid]},
                 "readiness": "native"})
 dst = ROOT / "styles" / "registry.json"; dst.parent.mkdir(exist_ok=True)
+# kits with their own builders (these used to be added to registry.json by hand and were lost on every rebuild)
+KIT_ENTRIES = json.loads(r"""[{"id": "storm-world", "name": "Storm World (StormWorld kit: 2D paper-landscape documentary for weather, disasters, nature and science)", "category": "Vidbucks templates", "family": "vidbucks", "dark": false, "suits": {"place": 0.85, "science": 0.9, "story": 0.75, "number": 0.6, "comparison": 0.6, "title": 0.5, "map": 0.6}, "uses": ["Tornadoes, storms, floods, wildfires, earthquakes, volcanoes, tsunamis, blizzards", "Nature and earth-science explainers", "Field-notebook list videos (top-N of rare cases)", "Place stories with a map, newspaper and archive inserts"], "source": "vidbucks", "renderer": null, "preset": null, "readiness": "config"}, {"id": "archive-doc", "name": "Archive Doc (ArchiveDoc kit: dark archival documentary with real public-domain photos)", "category": "Vidbucks templates", "family": "vidbucks", "dark": true, "suits": {"place": 0.9, "story": 0.85, "number": 0.7, "quote": 0.8, "map": 0.7, "comparison": 0.7, "title": 0.6, "data": 0.5}, "uses": ["Military history and places ('what is still there')", "Disasters, expeditions, companies and true crime with archive photos", "Then-and-now stories with maps, records and memos"], "source": "vidbucks", "renderer": null, "preset": null, "readiness": "config"}]""")
+out += [e for e in KIT_ENTRIES if e["id"] not in {o["id"] for o in out}]
 dst.write_text(json.dumps(out, ensure_ascii=False, indent=1), encoding="utf-8")
 from collections import Counter
 print(f"{len(out)} styles -> {dst}", dict(Counter(e["readiness"] for e in out)))

@@ -1,0 +1,51 @@
+{
+ "id": "isometric-picture-book",
+ "name": "Isometric People Scene",
+ "family": "illustration",
+ "category": "3D & Miniature",
+ "spec_version": 1,
+ "look": {
+  "palette": {
+   "bg": "#fbf7ef",
+   "ink": "#2d3142",
+   "accent": "#ef8354",
+   "accent2": "#4f5d75",
+   "highlight": "#ffd166"
+  },
+  "dark": false,
+  "texture": "isometric tiles, soft picture-book colour"
+ },
+ "type": {
+  "display": "Baloo 2",
+  "text": "Nunito",
+  "rule": "one hand-made display face for titles; captions small and quiet; never more than two sizes on a frame"
+ },
+ "motion": {
+  "persona": "calm",
+  "camera": "isometric pan across a small town",
+  "shot_len_s": [
+   3,
+   6
+  ],
+  "transitions": [
+   "cut",
+   "paper/page turn",
+   "iris to a detail"
+  ]
+ },
+ "signature": "a tiny isometric town where each rule is acted out by its people",
+ "sound": "soft foley, paper and pencil sounds, light music bed",
+ "rules": [
+  "the drawing medium shows its process (strokes, fills, texture) at least once per scene",
+  "hold landed frames 15-25 frames before the next change",
+  "no photos inside an illustrated world unless framed as a picture in the scene"
+ ],
+ "avoid": [
+  "perspective camera",
+  "realism"
+ ],
+ "qa": {
+  "profile": "layers"
+ },
+ "three": false
+}

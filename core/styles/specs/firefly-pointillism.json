@@ -1,0 +1,50 @@
+{
+ "id": "firefly-pointillism",
+ "name": "Firefly Pointillism",
+ "family": "light",
+ "category": "Light & Lines",
+ "spec_version": 1,
+ "look": {
+  "palette": {
+   "bg": "#060914",
+   "ink": "#f8f1d8",
+   "accent": "#f9c74f",
+   "accent2": "#90be6d",
+   "highlight": "#ffffff"
+  },
+  "dark": true,
+  "texture": "points of light on dark, soft bloom"
+ },
+ "type": {
+  "display": "Cormorant",
+  "text": "Lato",
+  "rule": "thin glowing sans; few words"
+ },
+ "motion": {
+  "persona": "calm",
+  "camera": "slow drifts through a field of points",
+  "shot_len_s": [
+   3,
+   7
+  ],
+  "transitions": [
+   "fade through dark",
+   "light trails carry into the next shot"
+  ]
+ },
+ "signature": "many small lights that gather into one shape",
+ "sound": "drones, shimmer, soft pulses",
+ "rules": [
+  "light is the only moving element most of the time",
+  "keep a dark base so the glow reads",
+  "no more than one bright flash per scene"
+ ],
+ "avoid": [
+  "solid fills",
+  "busy text"
+ ],
+ "qa": {
+  "profile": "motion"
+ },
+ "three": true
+}

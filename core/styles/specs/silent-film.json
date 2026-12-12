@@ -1,0 +1,51 @@
+{
+ "id": "silent-film",
+ "name": "1920s Silent Film",
+ "family": "film",
+ "category": "Film & Tape",
+ "spec_version": 1,
+ "look": {
+  "palette": {
+   "bg": "#111111",
+   "ink": "#ece8df",
+   "accent": "#a8a29a",
+   "accent2": "#5f5a52",
+   "highlight": "#ffffff"
+  },
+  "dark": true,
+  "texture": "black and white, flicker, vignette"
+ },
+ "type": {
+  "display": "Rye",
+  "text": "Old Standard TT",
+  "rule": "period title cards or typewriter faces"
+ },
+ "motion": {
+  "persona": "premium",
+  "camera": "static frames, iris transitions",
+  "shot_len_s": [
+   1.5,
+   5
+  ],
+  "transitions": [
+   "hard cut",
+   "flicker or frame-burn between scenes",
+   "intertitle"
+  ]
+ },
+ "signature": "ornate intertitle cards between scenes",
+ "sound": "projector, tape hiss, period music",
+ "rules": [
+  "the film-stock artefacts stay below the flash limit (defects.py)",
+  "intertitles readable for >= 1.5 s",
+  "no modern UI inside a period frame"
+ ],
+ "avoid": [
+  "colour",
+  "voice-heavy edits"
+ ],
+ "qa": {
+  "profile": "vlog"
+ },
+ "three": false
+}

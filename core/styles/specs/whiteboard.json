@@ -1,0 +1,50 @@
+{
+ "id": "whiteboard",
+ "name": "Whiteboard Explainer",
+ "family": "illustration",
+ "category": "Sketch & Board",
+ "spec_version": 1,
+ "look": {
+  "palette": {
+   "bg": "#ffffff",
+   "ink": "#1c1c1c",
+   "accent": "#e63946",
+   "accent2": "#1d70b8",
+   "highlight": "#2a9d8f"
+  },
+  "dark": false,
+  "texture": "marker on white, a drawing hand"
+ },
+ "type": {
+  "display": "Patrick Hand",
+  "text": "Inter",
+  "rule": "one hand-made display face for titles; captions small and quiet; never more than two sizes on a frame"
+ },
+ "motion": {
+  "persona": "calm",
+  "camera": "locked board, eraser between boards",
+  "shot_len_s": [
+   3,
+   6
+  ],
+  "transitions": [
+   "cut",
+   "paper/page turn",
+   "iris to a detail"
+  ]
+ },
+ "signature": "a hand that draws each idea as it is spoken",
+ "sound": "soft foley, paper and pencil sounds, light music bed",
+ "rules": [
+  "the drawing medium shows its process (strokes, fills, texture) at least once per scene",
+  "hold landed frames 15-25 frames before the next change",
+  "no photos inside an illustrated world unless framed as a picture in the scene"
+ ],
+ "avoid": [
+  "photos"
+ ],
+ "qa": {
+  "profile": "layers"
+ },
+ "three": false
+}

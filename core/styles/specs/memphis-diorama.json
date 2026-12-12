@@ -1,0 +1,50 @@
+{
+ "id": "memphis-diorama",
+ "name": "Memphis Diorama",
+ "family": "illustration",
+ "category": "3D & Miniature",
+ "spec_version": 1,
+ "look": {
+  "palette": {
+   "bg": "#fff4e6",
+   "ink": "#22223b",
+   "accent": "#ff6f91",
+   "accent2": "#00c2a8",
+   "highlight": "#ffc75f"
+  },
+  "dark": false,
+  "texture": "squiggles, dots, pastel 3D shapes"
+ },
+ "type": {
+  "display": "Rubik",
+  "text": "Rubik",
+  "rule": "one hand-made display face for titles; captions small and quiet; never more than two sizes on a frame"
+ },
+ "motion": {
+  "persona": "calm",
+  "camera": "slow orbit, bouncy entrances",
+  "shot_len_s": [
+   3,
+   6
+  ],
+  "transitions": [
+   "cut",
+   "paper/page turn",
+   "iris to a detail"
+  ]
+ },
+ "signature": "a pastel diorama with squiggles that wiggle on the beat",
+ "sound": "soft foley, paper and pencil sounds, light music bed",
+ "rules": [
+  "the drawing medium shows its process (strokes, fills, texture) at least once per scene",
+  "hold landed frames 15-25 frames before the next change",
+  "no photos inside an illustrated world unless framed as a picture in the scene"
+ ],
+ "avoid": [
+  "dark gritty looks"
+ ],
+ "qa": {
+  "profile": "layers"
+ },
+ "three": true
+}

@@ -1,0 +1,51 @@
+{
+ "id": "swiss-motion",
+ "name": "Swiss Motion Graphics",
+ "family": "graphic",
+ "category": "Graphic & Type",
+ "spec_version": 1,
+ "look": {
+  "palette": {
+   "bg": "#f2f2f2",
+   "ink": "#111111",
+   "accent": "#e30613",
+   "accent2": "#0047ab",
+   "highlight": "#ffffff"
+  },
+  "dark": false,
+  "texture": "strict grid, flush-left type"
+ },
+ "type": {
+  "display": "Inter Tight",
+  "text": "Inter",
+  "rule": "type is the hero: one display face, strict sizes, a visible grid"
+ },
+ "motion": {
+  "persona": "confident",
+  "camera": "static grid; type and blocks move",
+  "shot_len_s": [
+   1.5,
+   4
+  ],
+  "transitions": [
+   "cut on the beat",
+   "graphic wipe",
+   "match cut on a shape"
+  ]
+ },
+ "signature": "big flush-left type on a visible grid",
+ "sound": "tight hits and risers on the grid of the music",
+ "rules": [
+  "one lead element per frame",
+  "big moments on downbeats (beatmap.py)",
+  "one wow moment per film"
+ ],
+ "avoid": [
+  "centred clutter",
+  "decoration"
+ ],
+ "qa": {
+  "profile": "motion"
+ },
+ "three": false
+}

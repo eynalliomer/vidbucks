@@ -1,0 +1,50 @@
+{
+ "id": "halftone-dossier",
+ "name": "Halftone Dossier",
+ "family": "print",
+ "category": "Print & Printmaking",
+ "spec_version": 1,
+ "look": {
+  "palette": {
+   "bg": "#f2eadf",
+   "ink": "#151515",
+   "accent": "#c1272d",
+   "accent2": "#1d3557",
+   "highlight": "#f5d547"
+  },
+  "dark": false,
+  "texture": "halftone photos, stamps, paper clips"
+ },
+ "type": {
+  "display": "Special Elite",
+  "text": "IBM Plex Mono",
+  "rule": "a period-appropriate display face plus a plain text face"
+ },
+ "motion": {
+  "persona": "confident",
+  "camera": "slides between files, push to stamps",
+  "shot_len_s": [
+   2.5,
+   5
+  ],
+  "transitions": [
+   "cut",
+   "layer slide",
+   "paper reveal"
+  ]
+ },
+ "signature": "a halftone case file with REDACTED bars and a stamp",
+ "sound": "paper, press and stamp hits, period music",
+ "rules": [
+  "limited inks (2-4) per frame",
+  "texture of the print process stays visible",
+  "misregistration or grain is a style, not noise: keep it consistent"
+ ],
+ "avoid": [
+  "clean digital look"
+ ],
+ "qa": {
+  "profile": "motion"
+ },
+ "three": false
+}

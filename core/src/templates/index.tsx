@@ -27,6 +27,8 @@ import { films } from "../kits/shots/films";
 import { HeroTest } from "../kits/bunker/HeroTest";
 import { FootageEdit, type FootageProps } from "../kits/footage/FootageEdit";
 import { CardGallery } from "../kits/cards/Cards";
+import { ThreeStage } from "../kits/three/ThreeStage";
+import { threeDemo } from "../kits/three/demo";
 import { MediaReel, MediaGallery, reelLength } from "../kits/media/Media";
 import { MediaSceneDemo, IconSheet } from "../kits/media/MediaScene";
 import { ChatStory, DEMO_CHAT } from "../kits/chat/ChatStory";
@@ -58,6 +60,7 @@ export const TemplateCompositions: React.FC = () => (
     <Composition id="Tpl-KineticType-Vertical" component={KineticType as React.FC<any>} defaultProps={{ cfg: kineticDemo }} width={kineticDemo.width} height={kineticDemo.height} fps={kineticDemo.fps} durationInFrames={kineticDuration(kineticDemo)} />
     <Composition id="Tpl-KineticType-Horizontal" component={KineticType as React.FC<any>} defaultProps={{ cfg: { ...kineticDemo, width: 1920, height: 1080 } }} width={1920} height={1080} fps={kineticDemo.fps} durationInFrames={kineticDuration(kineticDemo)} />
     <Composition id="Tpl-ParticleBloom" component={ParticleBloom as React.FC<any>} defaultProps={{ cfg: particleDemo }} width={particleDemo.width} height={particleDemo.height} fps={particleDemo.fps} durationInFrames={Math.round(particleDemo.durationSec * particleDemo.fps)} />
+    <Composition id="Tpl-ThreeStage" component={ThreeStage as React.FC<any>} defaultProps={{ cfg: threeDemo }} width={threeDemo.width} height={threeDemo.height} fps={threeDemo.fps} durationInFrames={Math.round(threeDemo.durationSec * threeDemo.fps)} />
     <Composition id="Tpl-BoardFilm" component={BoardFilm as React.FC<any>} defaultProps={{ cfg: boardDemo, timing: boardDemoTiming }} width={1920} height={1080} fps={30} durationInFrames={Math.round(boardDemoTiming.duration * 30)} />
     <Composition id="Tpl-LayerScene" component={LayerScene as React.FC<any>} defaultProps={{ cfg: layerDemo }} width={1920} height={1080} fps={30} durationInFrames={Math.round(layerDuration(layerDemo) * 30)} />
     <Composition id="Tpl-SwissDance" component={SwissDance as React.FC<any>} defaultProps={{ timing: swissDemoTiming }} width={1920} height={1080} fps={24} durationInFrames={Math.round(swissDemoTiming.duration * 24)} />

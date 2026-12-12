@@ -1,0 +1,51 @@
+{
+ "id": "dark-keynote",
+ "name": "Dark Tech Keynote",
+ "family": "screen",
+ "category": "Screens & Interfaces",
+ "spec_version": 1,
+ "look": {
+  "palette": {
+   "bg": "#000000",
+   "ink": "#f5f5f7",
+   "accent": "#2997ff",
+   "accent2": "#bf5af2",
+   "highlight": "#ffffff"
+  },
+  "dark": true,
+  "texture": "pure black, soft glow on product"
+ },
+ "type": {
+  "display": "Inter Tight",
+  "text": "Inter",
+  "rule": "UI sans or mono; text >= 2.6 % of the short side"
+ },
+ "motion": {
+  "persona": "snappy",
+  "camera": "slow product orbits, big type reveals",
+  "shot_len_s": [
+   1.5,
+   4
+  ],
+  "transitions": [
+   "cut",
+   "zoom into a window or cell",
+   "scan or glitch only at act changes"
+  ]
+ },
+ "signature": "one huge number or word, then the product turning in light",
+ "sound": "UI clicks, soft whooshes, synth pulses",
+ "rules": [
+  "rebuild interfaces as vector components; no real product UIs or logos",
+  "the cursor or the data drives every move",
+  "readable on a phone"
+ ],
+ "avoid": [
+  "busy backgrounds",
+  "many words"
+ ],
+ "qa": {
+  "profile": "motion"
+ },
+ "three": false
+}

@@ -1,0 +1,51 @@
+{
+ "id": "papercut-red",
+ "name": "Red Paper-cut",
+ "family": "illustration",
+ "category": "Traditional Crafts",
+ "spec_version": 1,
+ "look": {
+  "palette": {
+   "bg": "#b3001b",
+   "ink": "#fff4e0",
+   "accent": "#ffd166",
+   "accent2": "#7a0010",
+   "highlight": "#ffffff"
+  },
+  "dark": false,
+  "texture": "red paper cut patterns, layered depth"
+ },
+ "type": {
+  "display": "Ma Shan Zheng",
+  "text": "Noto Serif",
+  "rule": "one hand-made display face for titles; captions small and quiet; never more than two sizes on a frame"
+ },
+ "motion": {
+  "persona": "calm",
+  "camera": "slow parallax through cut layers",
+  "shot_len_s": [
+   3,
+   6
+  ],
+  "transitions": [
+   "cut",
+   "paper/page turn",
+   "iris to a detail"
+  ]
+ },
+ "signature": "a red paper-cut window that reveals the next scene",
+ "sound": "soft foley, paper and pencil sounds, light music bed",
+ "rules": [
+  "the drawing medium shows its process (strokes, fills, texture) at least once per scene",
+  "hold landed frames 15-25 frames before the next change",
+  "no photos inside an illustrated world unless framed as a picture in the scene"
+ ],
+ "avoid": [
+  "photos",
+  "neutral palettes"
+ ],
+ "qa": {
+  "profile": "layers"
+ },
+ "three": false
+}

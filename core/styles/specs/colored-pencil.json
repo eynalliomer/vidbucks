@@ -1,0 +1,50 @@
+{
+ "id": "colored-pencil",
+ "name": "Colored-Pencil Science Illustration",
+ "family": "illustration",
+ "category": "Painting & Illustration",
+ "spec_version": 1,
+ "look": {
+  "palette": {
+   "bg": "#fbf8f1",
+   "ink": "#3b3a36",
+   "accent": "#d9734e",
+   "accent2": "#5d9c8b",
+   "highlight": "#f2c14e"
+  },
+  "dark": false,
+  "texture": "pencil grain, hatched colour, paper tooth"
+ },
+ "type": {
+  "display": "Amatic SC",
+  "text": "Patrick Hand",
+  "rule": "one hand-made display face for titles; captions small and quiet; never more than two sizes on a frame"
+ },
+ "motion": {
+  "persona": "calm",
+  "camera": "gentle pans across a drawn page",
+  "shot_len_s": [
+   3,
+   6
+  ],
+  "transitions": [
+   "cut",
+   "paper/page turn",
+   "iris to a detail"
+  ]
+ },
+ "signature": "colour hatching that fills an outline as it is named",
+ "sound": "soft foley, paper and pencil sounds, light music bed",
+ "rules": [
+  "the drawing medium shows its process (strokes, fills, texture) at least once per scene",
+  "hold landed frames 15-25 frames before the next change",
+  "no photos inside an illustrated world unless framed as a picture in the scene"
+ ],
+ "avoid": [
+  "flat digital fills"
+ ],
+ "qa": {
+  "profile": "layers"
+ },
+ "three": false
+}

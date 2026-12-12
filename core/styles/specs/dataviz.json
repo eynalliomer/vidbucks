@@ -1,0 +1,50 @@
+{
+ "id": "dataviz",
+ "name": "Data Storytelling",
+ "family": "data",
+ "category": "Data & Maps",
+ "spec_version": 1,
+ "look": {
+  "palette": {
+   "bg": "#fbfbfa",
+   "ink": "#111827",
+   "accent": "#2563eb",
+   "accent2": "#f97316",
+   "highlight": "#10b981"
+  },
+  "dark": false,
+  "texture": "clean axes, thin gridlines"
+ },
+ "type": {
+  "display": "IBM Plex Sans Condensed",
+  "text": "IBM Plex Sans",
+  "rule": "tabular figures, a condensed sans for labels, a source line on every chart"
+ },
+ "motion": {
+  "persona": "confident",
+  "camera": "static chart; data moves",
+  "shot_len_s": [
+   3,
+   6
+  ],
+  "transitions": [
+   "cut",
+   "camera move inside the same chart or map"
+  ]
+ },
+ "signature": "one chart that builds and annotates itself line by line",
+ "sound": "ticks under counting numbers, soft whooshes for moves",
+ "rules": [
+  "every number is sourced or marked 'illustrative'",
+  "build the chart while the voice reads it",
+  "hold the result >= 0.6 s"
+ ],
+ "avoid": [
+  "3D charts",
+  "decorative icons"
+ ],
+ "qa": {
+  "profile": "motion"
+ },
+ "three": false
+}

@@ -1,0 +1,50 @@
+{
+ "id": "silhouette-rhythm",
+ "name": "Silhouette Rhythm",
+ "family": "graphic",
+ "category": "Graphic & Type",
+ "spec_version": 1,
+ "look": {
+  "palette": {
+   "bg": "#0d0221",
+   "ink": "#f8f7ff",
+   "accent": "#ff206e",
+   "accent2": "#41ead4",
+   "highlight": "#fbff12"
+  },
+  "dark": true,
+  "texture": "solid silhouettes on colour fields"
+ },
+ "type": {
+  "display": "Bebas Neue",
+  "text": "Inter",
+  "rule": "type is the hero: one display face, strict sizes, a visible grid"
+ },
+ "motion": {
+  "persona": "confident",
+  "camera": "cuts on the beat",
+  "shot_len_s": [
+   1.5,
+   4
+  ],
+  "transitions": [
+   "cut on the beat",
+   "graphic wipe",
+   "match cut on a shape"
+  ]
+ },
+ "signature": "silhouettes on a colour field that switches each beat",
+ "sound": "tight hits and risers on the grid of the music",
+ "rules": [
+  "one lead element per frame",
+  "big moments on downbeats (beatmap.py)",
+  "one wow moment per film"
+ ],
+ "avoid": [
+  "detailed faces"
+ ],
+ "qa": {
+  "profile": "motion"
+ },
+ "three": false
+}

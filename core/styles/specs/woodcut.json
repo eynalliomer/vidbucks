@@ -1,0 +1,50 @@
+{
+ "id": "woodcut",
+ "name": "Woodcut Print",
+ "family": "print",
+ "category": "Print & Printmaking",
+ "spec_version": 1,
+ "look": {
+  "palette": {
+   "bg": "#efe5d3",
+   "ink": "#1b1410",
+   "accent": "#9e2a2b",
+   "accent2": "#335c67",
+   "highlight": "#e09f3e"
+  },
+  "dark": false,
+  "texture": "carved block lines, ink texture"
+ },
+ "type": {
+  "display": "IM Fell DW Pica",
+  "text": "EB Garamond",
+  "rule": "a period-appropriate display face plus a plain text face"
+ },
+ "motion": {
+  "persona": "confident",
+  "camera": "slow pans across a print",
+  "shot_len_s": [
+   2.5,
+   5
+  ],
+  "transitions": [
+   "cut",
+   "layer slide",
+   "paper reveal"
+  ]
+ },
+ "signature": "a woodcut scene with carved texture and a banner title",
+ "sound": "paper, press and stamp hits, period music",
+ "rules": [
+  "limited inks (2-4) per frame",
+  "texture of the print process stays visible",
+  "misregistration or grain is a style, not noise: keep it consistent"
+ ],
+ "avoid": [
+  "smooth gradients"
+ ],
+ "qa": {
+  "profile": "motion"
+ },
+ "three": false
+}

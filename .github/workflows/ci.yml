@@ -18,6 +18,8 @@ jobs:
         run: python scripts/utf8_lint.py
       - name: every tool and doc the manuals name exists
         run: python scripts/doc_check.py
+      - name: style specs complete and linked
+        run: python core/tools/style_spec.py validate
       - uses: actions/setup-python@v5
         with: { python-version: "3.12" }
       - name: system tools

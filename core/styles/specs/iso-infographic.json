@@ -1,0 +1,50 @@
+{
+ "id": "iso-infographic",
+ "name": "Isometric Infographic",
+ "family": "illustration",
+ "category": "Line Diagrams",
+ "spec_version": 1,
+ "look": {
+  "palette": {
+   "bg": "#f5f7fa",
+   "ink": "#1f2933",
+   "accent": "#3e7cb1",
+   "accent2": "#f29e4c",
+   "highlight": "#81c995"
+  },
+  "dark": false,
+  "texture": "isometric blocks, soft shadows"
+ },
+ "type": {
+  "display": "Montserrat",
+  "text": "Inter",
+  "rule": "one hand-made display face for titles; captions small and quiet; never more than two sizes on a frame"
+ },
+ "motion": {
+  "persona": "calm",
+  "camera": "isometric pan, no perspective change",
+  "shot_len_s": [
+   3,
+   6
+  ],
+  "transitions": [
+   "cut",
+   "paper/page turn",
+   "iris to a detail"
+  ]
+ },
+ "signature": "an isometric process line with numbered stations",
+ "sound": "soft foley, paper and pencil sounds, light music bed",
+ "rules": [
+  "the drawing medium shows its process (strokes, fills, texture) at least once per scene",
+  "hold landed frames 15-25 frames before the next change",
+  "no photos inside an illustrated world unless framed as a picture in the scene"
+ ],
+ "avoid": [
+  "perspective camera"
+ ],
+ "qa": {
+  "profile": "layers"
+ },
+ "three": false
+}

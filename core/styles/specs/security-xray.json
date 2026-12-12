@@ -1,0 +1,50 @@
+{
+ "id": "security-xray",
+ "name": "Security X-ray",
+ "family": "evidence",
+ "category": "Instruments & Evidence",
+ "spec_version": 1,
+ "look": {
+  "palette": {
+   "bg": "#000814",
+   "ink": "#cfe8ff",
+   "accent": "#ff8800",
+   "accent2": "#00b4d8",
+   "highlight": "#ffffff"
+  },
+  "dark": true,
+  "texture": "x-ray false colour, conveyor"
+ },
+ "type": {
+  "display": "Share Tech Mono",
+  "text": "IBM Plex Mono",
+  "rule": "a sober serif or mono for labels; timestamps and sources always visible"
+ },
+ "motion": {
+  "persona": "calm",
+  "camera": "objects slide through a scanner frame",
+  "shot_len_s": [
+   3,
+   7
+  ],
+  "transitions": [
+   "cut",
+   "push into a detail",
+   "slide between documents"
+  ]
+ },
+ "signature": "a scan reveals what is inside, colour-coded by material",
+ "sound": "low drones, paper, shutter clicks, restrained music",
+ "rules": [
+  "every claim on screen carries its source (facts_check.py)",
+  "magnify, circle or pin the detail the voice names",
+  "no drama music under facts that are not dramatic"
+ ],
+ "avoid": [
+  "warm photos"
+ ],
+ "qa": {
+  "profile": "board"
+ },
+ "three": false
+}

@@ -1,0 +1,180 @@
+{
+ "illustration": {
+  "persona": "calm",
+  "shot_len_s": [
+   3,
+   6
+  ],
+  "transitions": [
+   "cut",
+   "paper/page turn",
+   "iris to a detail"
+  ],
+  "type": "one hand-made display face for titles; captions small and quiet; never more than two sizes on a frame",
+  "sound": "soft foley, paper and pencil sounds, light music bed",
+  "qa_profile": "layers",
+  "rules": [
+   "the drawing medium shows its process (strokes, fills, texture) at least once per scene",
+   "hold landed frames 15-25 frames before the next change",
+   "no photos inside an illustrated world unless framed as a picture in the scene"
+  ]
+ },
+ "evidence": {
+  "persona": "calm",
+  "shot_len_s": [
+   3,
+   7
+  ],
+  "transitions": [
+   "cut",
+   "push into a detail",
+   "slide between documents"
+  ],
+  "type": "a sober serif or mono for labels; timestamps and sources always visible",
+  "sound": "low drones, paper, shutter clicks, restrained music",
+  "qa_profile": "board",
+  "rules": [
+   "every claim on screen carries its source (facts_check.py)",
+   "magnify, circle or pin the detail the voice names",
+   "no drama music under facts that are not dramatic"
+  ]
+ },
+ "graphic": {
+  "persona": "confident",
+  "shot_len_s": [
+   1.5,
+   4
+  ],
+  "transitions": [
+   "cut on the beat",
+   "graphic wipe",
+   "match cut on a shape"
+  ],
+  "type": "type is the hero: one display face, strict sizes, a visible grid",
+  "sound": "tight hits and risers on the grid of the music",
+  "qa_profile": "motion",
+  "rules": [
+   "one lead element per frame",
+   "big moments on downbeats (beatmap.py)",
+   "one wow moment per film"
+  ]
+ },
+ "documentary": {
+  "persona": "premium",
+  "shot_len_s": [
+   2.5,
+   6
+  ],
+  "transitions": [
+   "cut",
+   "J/L cut on voice",
+   "slow dissolve only between eras"
+  ],
+  "type": "lower thirds and dates; one serif or condensed sans",
+  "sound": "voice first, ambience, music ducked under speech",
+  "qa_profile": "vlog",
+  "rules": [
+   "dates, names and numbers are sourced",
+   "cut on the voice, not on a timer",
+   "archival treatments are labelled as archival"
+  ]
+ },
+ "print": {
+  "persona": "confident",
+  "shot_len_s": [
+   2.5,
+   5
+  ],
+  "transitions": [
+   "cut",
+   "layer slide",
+   "paper reveal"
+  ],
+  "type": "a period-appropriate display face plus a plain text face",
+  "sound": "paper, press and stamp hits, period music",
+  "qa_profile": "motion",
+  "rules": [
+   "limited inks (2-4) per frame",
+   "texture of the print process stays visible",
+   "misregistration or grain is a style, not noise: keep it consistent"
+  ]
+ },
+ "data": {
+  "persona": "confident",
+  "shot_len_s": [
+   3,
+   6
+  ],
+  "transitions": [
+   "cut",
+   "camera move inside the same chart or map"
+  ],
+  "type": "tabular figures, a condensed sans for labels, a source line on every chart",
+  "sound": "ticks under counting numbers, soft whooshes for moves",
+  "qa_profile": "motion",
+  "rules": [
+   "every number is sourced or marked 'illustrative'",
+   "build the chart while the voice reads it",
+   "hold the result >= 0.6 s"
+  ]
+ },
+ "film": {
+  "persona": "premium",
+  "shot_len_s": [
+   1.5,
+   5
+  ],
+  "transitions": [
+   "hard cut",
+   "flicker or frame-burn between scenes",
+   "intertitle"
+  ],
+  "type": "period title cards or typewriter faces",
+  "sound": "projector, tape hiss, period music",
+  "qa_profile": "vlog",
+  "rules": [
+   "the film-stock artefacts stay below the flash limit (defects.py)",
+   "intertitles readable for >= 1.5 s",
+   "no modern UI inside a period frame"
+  ]
+ },
+ "light": {
+  "persona": "calm",
+  "shot_len_s": [
+   3,
+   7
+  ],
+  "transitions": [
+   "fade through dark",
+   "light trails carry into the next shot"
+  ],
+  "type": "thin glowing sans; few words",
+  "sound": "drones, shimmer, soft pulses",
+  "qa_profile": "motion",
+  "rules": [
+   "light is the only moving element most of the time",
+   "keep a dark base so the glow reads",
+   "no more than one bright flash per scene"
+  ]
+ },
+ "screen": {
+  "persona": "snappy",
+  "shot_len_s": [
+   1.5,
+   4
+  ],
+  "transitions": [
+   "cut",
+   "zoom into a window or cell",
+   "scan or glitch only at act changes"
+  ],
+  "type": "UI sans or mono; text >= 2.6 % of the short side",
+  "sound": "UI clicks, soft whooshes, synth pulses",
+  "qa_profile": "motion",
+  "rules": [
+   "rebuild interfaces as vector components; no real product UIs or logos",
+   "the cursor or the data drives every move",
+   "readable on a phone"
+  ]
+ }
+}

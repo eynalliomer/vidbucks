@@ -1,0 +1,51 @@
+{
+ "id": "cel-anime-80s",
+ "name": "80s Cel Anime",
+ "family": "illustration",
+ "category": "Cartoons",
+ "spec_version": 1,
+ "look": {
+  "palette": {
+   "bg": "#1b1f3b",
+   "ink": "#fdf6e3",
+   "accent": "#ff4f79",
+   "accent2": "#2ec4b6",
+   "highlight": "#ffd23f"
+  },
+  "dark": false,
+  "texture": "cel shading, film grain, soft halation"
+ },
+ "type": {
+  "display": "Kosugi Maru",
+  "text": "M PLUS Rounded 1c",
+  "rule": "one hand-made display face for titles; captions small and quiet; never more than two sizes on a frame"
+ },
+ "motion": {
+  "persona": "calm",
+  "camera": "speed-line pans, dramatic push on a held frame",
+  "shot_len_s": [
+   3,
+   6
+  ],
+  "transitions": [
+   "cut",
+   "paper/page turn",
+   "iris to a detail"
+  ]
+ },
+ "signature": "a held face frame with speed lines and a glint",
+ "sound": "soft foley, paper and pencil sounds, light music bed",
+ "rules": [
+  "the drawing medium shows its process (strokes, fills, texture) at least once per scene",
+  "hold landed frames 15-25 frames before the next change",
+  "no photos inside an illustrated world unless framed as a picture in the scene"
+ ],
+ "avoid": [
+  "3D renders",
+  "flat vector"
+ ],
+ "qa": {
+  "profile": "layers"
+ },
+ "three": false
+}

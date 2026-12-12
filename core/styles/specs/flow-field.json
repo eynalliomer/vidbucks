@@ -1,0 +1,50 @@
+{
+ "id": "flow-field",
+ "name": "Flow-field Wind Lines",
+ "family": "light",
+ "category": "Light & Lines",
+ "spec_version": 1,
+ "look": {
+  "palette": {
+   "bg": "#05070d",
+   "ink": "#e6f0ff",
+   "accent": "#4cc9f0",
+   "accent2": "#f72585",
+   "highlight": "#ffffff"
+  },
+  "dark": true,
+  "texture": "thousands of flowing particle lines"
+ },
+ "type": {
+  "display": "Space Grotesk",
+  "text": "Inter",
+  "rule": "thin glowing sans; few words"
+ },
+ "motion": {
+  "persona": "calm",
+  "camera": "slow drifts that follow the flow",
+  "shot_len_s": [
+   3,
+   7
+  ],
+  "transitions": [
+   "fade through dark",
+   "light trails carry into the next shot"
+  ]
+ },
+ "signature": "particles that trace the current or wind being explained",
+ "sound": "drones, shimmer, soft pulses",
+ "rules": [
+  "light is the only moving element most of the time",
+  "keep a dark base so the glow reads",
+  "no more than one bright flash per scene"
+ ],
+ "avoid": [
+  "static diagrams",
+  "heavy text"
+ ],
+ "qa": {
+  "profile": "motion"
+ },
+ "three": true
+}
