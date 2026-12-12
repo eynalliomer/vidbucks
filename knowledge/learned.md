@@ -407,3 +407,8 @@ Reference videos ARE downloaded for measurement since 2026-11-22 (user decision,
 - `motion_curve.py` (ported from HyperFrames curve.ts, Apache-2.0): a back.out(1.7) test move measured as back.out(1.5), 9.3 % overshoot; the tool names the Remotion easing. Use it when the FIX table cannot say why a move "feels" different.
 - `provenance.py`: noise must be read at FULL resolution (a downscaled frame averages the grain away) and on mid-tone areas (saturated colours clip synthetic noise to zero). Ken Burns is tested before "flat colour = coded", because a zoom over a drawn still is still_motion. A Lavf encoder tag only means ffmpeg muxed the file; only a platform tag means the noise evidence is weak.
 - `region_motion.py`: per-region travel (phase correlation) and change between reference and render; the change metric is the reliable one for small elements on a textured background.
+
+## 2026-12-12 - open-source study, wave 4 (voice)
+- `prosody.py`: pitch spread (semitones sd, YIN-style F0 in numpy, no Praat) and pace over the SPOKEN span. Guide: < 2 st flat, 3-4 st normal, > 5 st theatrical. Tested on synthetic voices: flat 0.0 st, a +-4 st swing 2.78 st (theory 2.83).
+- `make_narration.py --takes N`: N takes per paragraph, the best "pitch sd minus a point per 10 wpm outside --pace" is cached. Kokoro and Piper are deterministic, so take k uses a small tempo variation (1.0, 0.95, 1.05, ...); OmniVoice and Chatterbox vary by sampling. The whisper (~) voice is not scored.
+- `separate.py` + `analyze_reference --stems`: beat on the music stem, Whisper on the voice stem (Demucs, optional install). Not exercised end to end yet: the model download was blocked where it was written.

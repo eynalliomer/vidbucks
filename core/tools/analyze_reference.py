@@ -2,7 +2,7 @@
 """analyze_reference.py - measure a reference video and propose a scene-by-scene plan.
 
   python tools/analyze_reference.py --link <any video url> [--lang en] [--no-channel] [--no-fetch]
-  python tools/analyze_reference.py --file <video.mp4>   [--lang en] [--no-transcript]
+  python tools/analyze_reference.py --file <video.mp4>   [--lang en] [--no-transcript] [--stems]
   python tools/analyze_reference.py --compare <reference/fingerprint.json> <candidate/fingerprint.json>
 
 LINK mode reads public metadata, captions and the thumbnail, then DOWNLOADS the video (tools/fetch_reference.py:
@@ -569,7 +569,7 @@ def whisper_words(path, lang):
         words = [(w.start, w.word.strip()) for s in segs for w in (s.words or []) if w.word.strip()]
         return words, info.language
 
-def analyze_file(path, lang, want_tr, out=None):
+def analyze_file(path, lang, want_tr, out=None, use_stems=False):
     name = os.path.splitext(os.path.basename(path))[0]
     out = out or os.path.join(REFS, slug(name)[:30] + "-file"); os.makedirs(out, exist_ok=True)
     pr = probe(path)
@@ -638,12 +638,18 @@ def analyze_file(path, lang, want_tr, out=None):
           "shot_len_p10_s": round(float(np.percentile(lens, 10)), 2), "shot_len_p90_s": round(float(np.percentile(lens, 90)), 2), "cut_threshold": round(thr, 1), "roi_yxyx": list(roi) if roi else None, "roi_note": "measurements use only the changing region of the frame" if roi else "full frame",
           "palette": pal, "brightness_mean": round(float(bright.mean()), 3), "dark_frame_ratio": round(float((bright < 0.25).mean()), 3), "light_frame_ratio": round(float((bright > 0.7).mean()), 3),
           "motion_mean": round(float(motion.mean()), 4), "motion_p90": round(float(np.percentile(motion, 90)), 4)}
+    voice_src, music_src = path, path
+    if pr["has_audio"] and use_stems:                    # voice and music measured apart (tools/separate.py, Demucs)
+        import separate
+        st = separate.stems(path, os.path.join(out, "stems"))
+        if st: voice_src, music_src = st; fp["stems"] = {"voice": os.path.relpath(st[0], out), "music": os.path.relpath(st[1], out)}
+        else: fp["stems"] = "not separated (pip install demucs)"
     if pr["has_audio"]:
-        y, sr = audio_mono(path)
+        y, sr = audio_mono(music_src)
         fp["loudness"] = loudness(path); fp["beat"] = beat_analysis(y, sr, cut_t)
     ws, lg = ([], None)
     if want_tr:
-        ws, lg = whisper_words(path, lang)
+        ws, lg = whisper_words(voice_src, lang)
     words = tokenize_words(ws)
     lang_short = "tr" if lg == "tr" else "en"
     plan = []
@@ -853,6 +859,7 @@ def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--link"); ap.add_argument("--file"); ap.add_argument("--lang", default="")
     ap.add_argument("--no-channel", action="store_true"); ap.add_argument("--no-transcript", action="store_true")
+    ap.add_argument("--stems", action="store_true", help="file mode: separate voice and music first (Demucs): beat on the music, transcript on the voice")
     ap.add_argument("--no-fetch", action="store_true", help="link mode: metadata and captions only, no video download")
     ap.add_argument("--height", type=int, default=1080, help="link mode: max download height")
     ap.add_argument("--compare", nargs=2); ap.add_argument("--sidebyside", nargs=3, metavar=("REF_MP4", "CAND_MP4", "OUT_PNG"))
@@ -860,7 +867,7 @@ def main():
     if a.compare: compare(*a.compare); return
     if a.sidebyside: sidebyside(*a.sidebyside); return
     if a.link: out, fp, plan = link_then_file(a)
-    elif a.file: out, fp, plan = analyze_file(a.file, a.lang, not a.no_transcript)
+    elif a.file: out, fp, plan = analyze_file(a.file, a.lang, not a.no_transcript, use_stems=a.stems)
     else: ap.error("give --link, --file or --compare"); return
     print("OUT", out); print(open(os.path.join(out, "report.md"), encoding="utf-8").read())
 
