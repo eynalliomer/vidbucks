@@ -67,7 +67,12 @@ def main():
             if "node_modules" in p.parts:
                 continue
             src = p.read_text(encoding="utf-8")
-            calls = offenders(src)
+            try:
+                calls = offenders(src)
+            except SyntaxError as e:
+                print(f"{p.relative_to(ROOT)}:{e.lineno}: does not parse on Python {sys.version_info.major}.{sys.version_info.minor}: {e.msg}")
+                bad += 1
+                continue
             if not calls:
                 continue
             if do_fix:
