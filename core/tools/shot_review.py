@@ -14,6 +14,8 @@ How the agent fills answers.json (one entry per shot; leave a shot's "shot_type"
   size        ECU | CU | MCU | MS | WS | EWS          (face height: ECU > 60 % of frame, CU 35-60, MCU 20-35, MS 10-20, WS < 10)
   camera      static | handheld | pan_tilt | push | walk | orbit | fast   (what you SEE; the tool's measured class is beside it)
   method      ai_video | live_action | cg_3d | code_render | screen | still_motion | stock | unknown
+              (tasks.json carries a measured "method_hint" per shot - noise, flat colour, palette, repeated frames,
+              camera-over-a-still - and the file's own provenance tags; unsure shots are high priority)
   subject, action, place, light            short plain words
   on_screen_text   the words you can read, "" if none (burned text is a production fact, not decoration)
   prompt      the prompt structure you would use to remake this shot's FORM with new content
@@ -84,6 +86,13 @@ def build(ref, video):
     fr, fps = AR.read_frames(video, fps=12, w=96, h=54)
     g = fr.astype(np.float32).mean(3)
     tasks, answers = [], []
+    try:
+        import provenance as PV
+        prov = PV.file_tags(video)
+        fr2, fps2 = AR.read_frames(video, fps=12)                       # 192x108: enough detail to tell a camera move over a still
+        g2 = fr2.astype(np.float32).mean(3)
+    except Exception as e:
+        PV, prov = None, {"error": str(e)}
     for k, s in enumerate(shots, 1):
         i0, i1 = int(s["start"] * fps), max(int(s["start"] * fps) + 2, int(s["end"] * fps))
         cam = camera_class(g[i0:i1])
@@ -91,10 +100,12 @@ def build(ref, video):
         sheet(video, s["start"], s["end"], os.path.join(rd, img))
         said = " ".join(w for t, w in words if s["start"] <= t < s["end"])
         cut_in = "start" if k == 1 else next((v for t, v in kinds.items() if abs(t - s["start"]) <= 0.1), "cut")
-        tasks.append({"id": sid, "start": s["start"], "end": s["end"], "dur": s["dur"], "sheet": img, "cut_in": cut_in, "measured": {"camera": cam, "brightness": s.get("brightness"), "motion": s.get("motion"), "palette": s.get("palette")}, "words": said,
-                      "priority": "high" if s["dur"] >= 4 or k <= 3 else "normal"})
+        prior = PV.shot_prior(video, s["start"], s["end"], g2, fps2, prov.get("transcoded", False)) if PV else None
+        unsure = prior is not None and prior["sure"] < 0.4
+        tasks.append({"id": sid, "start": s["start"], "end": s["end"], "dur": s["dur"], "sheet": img, "cut_in": cut_in, "measured": {"camera": cam, "brightness": s.get("brightness"), "motion": s.get("motion"), "palette": s.get("palette"), "method_hint": prior}, "words": said,
+                      "priority": "high" if s["dur"] >= 4 or k <= 3 or unsure else "normal"})
         answers.append({"id": sid, "shot_type": "", "size": "", "camera": "", "method": "", "subject": "", "action": "", "place": "", "light": "", "on_screen_text": "", "prompt": "", "confidence": None, "evidence": ""})
-    json.dump({"video": os.path.abspath(video), "how_to": __doc__.split("How the agent fills")[1].split("`check`")[0].strip(), "tasks": tasks}, open(os.path.join(rd, "tasks.json"), "w", encoding="utf-8"), indent=1, ensure_ascii=False)
+    json.dump({"video": os.path.abspath(video), "provenance": prov, "how_to": __doc__.split("How the agent fills")[1].split("`check`")[0].strip(), "tasks": tasks}, open(os.path.join(rd, "tasks.json"), "w", encoding="utf-8"), indent=1, ensure_ascii=False)
     ap = os.path.join(rd, "answers.json")
     if not os.path.exists(ap): json.dump(answers, open(ap, "w", encoding="utf-8"), indent=1, ensure_ascii=False)
     hi = sum(1 for t in tasks if t["priority"] == "high")
@@ -124,6 +135,9 @@ def check(ref, quiet=False):
             warns.append(f"{a['id']}: you say static, the frames travel ({m}, drift {t['measured']['camera']['drift_px_s']} px/s) - look again or explain in evidence")
         if a.get("camera") in ("pan_tilt", "fast", "walk") and m == "static" and "measured" not in a.get("evidence", ""):
             warns.append(f"{a['id']}: you say {a['camera']}, the frames barely move - look again or explain in evidence")
+        hint = t["measured"].get("method_hint") or {}
+        if a.get("method") and hint.get("method") not in (None, "unknown") and hint.get("sure", 0) >= 0.7 and a["method"] != hint["method"] and "measured" not in a.get("evidence", ""):
+            warns.append(f"{a['id']}: you say {a['method']}, the pixels say {hint['method']} ({'; '.join(hint.get('reasons', [])[:1])}) - look again or explain in evidence")
         if t["words"] and a["shot_type"] in ("broll", "insert", "title") and "voice" not in a.get("evidence", "").lower() and "vo" not in a.get("evidence", "").lower():
             warns.append(f"{a['id']}: words are spoken during this {a['shot_type']} - mark it as voice-over in evidence or re-check the type")
         if a["shot_type"] in ("selfie", "third_person") and not a.get("prompt"):

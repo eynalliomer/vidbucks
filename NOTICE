@@ -19,6 +19,15 @@ THIRD-PARTY SOFTWARE (not part of this repository; installed by the user or by t
 - Map data used by the optional map kit: Natural Earth (public domain). The repository includes one derived Europe export
   (core/public/geo, core/src/geo/europe.ts); other regions are exported on demand by core/tools/geo_export.py, which downloads Natural Earth.
 
+CODE ADAPTED FROM OTHER OPEN-SOURCE PROJECTS (each file names its source in its header)
+- core/tools/motion_curve.py: ported from heygen-com/hyperframes packages/cli/src/measure/curve.ts.
+  Copyright HeyGen, Inc. Licensed under the Apache License, Version 2.0 (http://www.apache.org/licenses/LICENSE-2.0).
+- core/tools/color_match.py: method after JuneYaooo/capsule-cinema scripts/remake_color_match.py (Apache-2.0), reimplemented.
+- core/tools/footage.py (HDR tonemap chain, bounded auto-grade rules): after browser-use/video-use helpers/render.py and
+  helpers/grade.py. Copyright (c) 2026 Browser Use, MIT License.
+- Ideas only, no code: facts_check.py (VEED open-edit verify/numbers.ts, Apache-2.0), motion_check.py (anything2explainer,
+  agent-video-toolkit), slide_check.py (bang-motion, MIT; openmotion, Apache-2.0), scripts/doc_check.py (OpenMontage).
+
 THIRD-PARTY MEDIA
 Vidbucks never bundles media from other people. Assets it fetches for a video (Wikimedia Commons, Openverse, Pexels, Pixabay)
 carry their own licences; their credit lines are written to credits.json and must be added to the video description when
