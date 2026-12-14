@@ -1,0 +1,184 @@
+{
+ "film": "kahve",
+ "channel": "vidbucks-demos",
+ "input": {
+  "topic": "Kırk yıl hatırı olan bir fincan için önce cezve.",
+  "reference": null,
+  "mode": "original"
+ },
+ "lines": [
+  {
+   "id": 1,
+   "text": "Kırk yıl hatırı olan bir fincan için önce cezve.",
+   "meaning": "number"
+  },
+  {
+   "id": 2,
+   "text": "Fincan başına bir tatlı kaşığı kahve ve bir fincan soğuk su.",
+   "meaning": "statement"
+  },
+  {
+   "id": 3,
+   "text": "Şekeri şimdi ekleyin; sonra karıştırılmaz.",
+   "meaning": "statement"
+  },
+  {
+   "id": 4,
+   "text": "Kısık ateşte, acele etmeden.",
+   "meaning": "statement"
+  },
+  {
+   "id": 5,
+   "text": "Köpük kabarmaya başlayınca biraz fincanlara paylaştırın.",
+   "meaning": "statement"
+  },
+  {
+   "id": 6,
+   "text": "Kalanını bir kez daha kabartıp üstüne dökün.",
+   "meaning": "compare"
+  },
+  {
+   "id": 7,
+   "text": "Yanında bir bardak suyla servis edin.",
+   "meaning": "statement"
+  }
+ ],
+ "plan": {
+  "film": "kahve",
+  "mode": "original",
+  "beats": [
+   {
+    "lines": [
+     1
+    ],
+    "meaning": "number",
+    "style": "chalkboard",
+    "duration_s": 3.96,
+    "device": {
+     "layout": "photo",
+     "entrance": "develop",
+     "camera": "handheld",
+     "transition_in": "start",
+     "frame": "print",
+     "caption": "lower"
+    },
+    "why": "one recipe told by hand: a hand-held camera, photos that develop like prints on the board, chalk writing"
+   },
+   {
+    "lines": [
+     2
+    ],
+    "meaning": "statement",
+    "style": "chalkboard",
+    "duration_s": 4.4,
+    "device": {
+     "layout": "list",
+     "entrance": "develop",
+     "camera": "handheld",
+     "transition_in": "cut",
+     "frame": "print",
+     "caption": "lower"
+    },
+    "why": null
+   },
+   {
+    "lines": [
+     3
+    ],
+    "meaning": "statement",
+    "style": "chalkboard",
+    "duration_s": 3.48,
+    "device": {
+     "layout": "stamp",
+     "entrance": "develop",
+     "camera": "handheld",
+     "transition_in": "cut",
+     "frame": "print",
+     "caption": "lower"
+    },
+    "why": null
+   },
+   {
+    "lines": [
+     4
+    ],
+    "meaning": "statement",
+    "style": "chalkboard",
+    "duration_s": 2.66,
+    "device": {
+     "layout": "gauge",
+     "entrance": "develop",
+     "camera": "handheld",
+     "transition_in": "cut",
+     "frame": "print",
+     "caption": "lower"
+    },
+    "why": null
+   },
+   {
+    "lines": [
+     5
+    ],
+    "meaning": "statement",
+    "style": "chalkboard",
+    "duration_s": 4.16,
+    "device": {
+     "layout": "split",
+     "entrance": "develop",
+     "camera": "handheld",
+     "transition_in": "cut",
+     "frame": "print",
+     "caption": "lower"
+    },
+    "why": null
+   },
+   {
+    "lines": [
+     6
+    ],
+    "meaning": "compare",
+    "style": "chalkboard",
+    "duration_s": 3.6,
+    "device": {
+     "layout": "detail",
+     "entrance": "develop",
+     "camera": "handheld",
+     "transition_in": "cut",
+     "frame": "print",
+     "caption": "lower"
+    },
+    "why": null
+   },
+   {
+    "lines": [
+     7
+    ],
+    "meaning": "statement",
+    "style": "chalkboard",
+    "duration_s": 3.75,
+    "device": {
+     "layout": "photo",
+     "entrance": "develop",
+     "camera": "handheld",
+     "transition_in": "cut",
+     "frame": "print",
+     "caption": "lower"
+    },
+    "why": null
+   }
+  ]
+ },
+ "kits": [
+  "ShotFilm"
+ ],
+ "gates": {
+  "fail": 0,
+  "warn": 3
+ },
+ "source": "videos/films/kahve",
+ "status": "draft",
+ "approved_by": null,
+ "approved_on": null,
+ "revisions": [],
+ "updated": "2026-12-14"
+}

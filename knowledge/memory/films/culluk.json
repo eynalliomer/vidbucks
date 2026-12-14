@@ -1,0 +1,206 @@
+{
+ "film": "culluk",
+ "channel": "vidbucks-demos",
+ "input": {
+  "topic": "Alaska'da bir kuş havalanıyor ve on bir gün boyunca hiç inmeyecek.",
+  "reference": null,
+  "mode": "original"
+ },
+ "lines": [
+  {
+   "id": 1,
+   "text": "Alaska'da bir kuş havalanıyor ve on bir gün boyunca hiç inmeyecek.",
+   "meaning": "number"
+  },
+  {
+   "id": 2,
+   "text": "Kuyruğu çizgili bir çamurçulluğu.",
+   "meaning": "statement"
+  },
+  {
+   "id": 3,
+   "text": "Rotası Pasifik'in üstünden Yeni Zelanda'ya.",
+   "meaning": "place"
+  },
+  {
+   "id": 4,
+   "text": "On üç bin kilometreden fazla, tek seferde.",
+   "meaning": "number"
+  },
+  {
+   "id": 5,
+   "text": "Yolculuktan önce vücudunun büyük kısmı yağa dönüşür.",
+   "meaning": "statement"
+  },
+  {
+   "id": 6,
+   "text": "Sindirim organları küçülür, uçuşa yer açılır.",
+   "meaning": "statement"
+  },
+  {
+   "id": 7,
+   "text": "İndiğinde ağırlığının neredeyse yarısını kaybetmiştir.",
+   "meaning": "statement"
+  },
+  {
+   "id": 8,
+   "text": "Ve bir sonraki baharda, aynı yolu geri döner.",
+   "meaning": "statement"
+  }
+ ],
+ "plan": {
+  "film": "culluk",
+  "mode": "original",
+  "beats": [
+   {
+    "lines": [
+     1
+    ],
+    "meaning": "number",
+    "style": "silkscreen-poster",
+    "duration_s": 4.98,
+    "device": {
+     "layout": "photo",
+     "entrance": "tear",
+     "camera": "whip",
+     "transition_in": "start",
+     "frame": "torn",
+     "caption": "kinetic"
+    },
+    "why": "the take-off and the bird itself: a loud field poster, the camera whips in"
+   },
+   {
+    "lines": [
+     2
+    ],
+    "meaning": "statement",
+    "style": "silkscreen-poster",
+    "duration_s": 1.58,
+    "device": {
+     "layout": "diagram",
+     "entrance": "tear",
+     "camera": "whip",
+     "transition_in": "cut",
+     "frame": "torn",
+     "caption": "kinetic"
+    },
+    "why": null
+   },
+   {
+    "lines": [
+     3
+    ],
+    "meaning": "place",
+    "style": "flat-space-explainer",
+    "duration_s": 3.08,
+    "device": {
+     "layout": "map",
+     "entrance": "mask",
+     "camera": "kenburns",
+     "transition_in": "act-change",
+     "frame": "arch",
+     "caption": "karaoke"
+    },
+    "why": "the route: a night navigation chart, calm and wide"
+   },
+   {
+    "lines": [
+     4
+    ],
+    "meaning": "number",
+    "style": "flat-space-explainer",
+    "duration_s": 3.58,
+    "device": {
+     "layout": "number",
+     "entrance": "mask",
+     "camera": "kenburns",
+     "transition_in": "cut",
+     "frame": "arch",
+     "caption": "karaoke"
+    },
+    "why": null
+   },
+   {
+    "lines": [
+     5
+    ],
+    "meaning": "statement",
+    "style": "blueprint",
+    "duration_s": 4.42,
+    "device": {
+     "layout": "bigword",
+     "entrance": "scan",
+     "camera": "drift",
+     "transition_in": "act-change",
+     "frame": "window",
+     "caption": "typewriter"
+    },
+    "why": "inside the body: a technical plate, drifting slowly, typed notes"
+   },
+   {
+    "lines": [
+     6
+    ],
+    "meaning": "statement",
+    "style": "blueprint",
+    "duration_s": 3.86,
+    "device": {
+     "layout": "compare",
+     "entrance": "scan",
+     "camera": "drift",
+     "transition_in": "cut",
+     "frame": "window",
+     "caption": "typewriter"
+    },
+    "why": null
+   },
+   {
+    "lines": [
+     7
+    ],
+    "meaning": "statement",
+    "style": "blueprint",
+    "duration_s": 3.22,
+    "device": {
+     "layout": "ratio",
+     "entrance": "scan",
+     "camera": "drift",
+     "transition_in": "cut",
+     "frame": "window",
+     "caption": "typewriter"
+    },
+    "why": null
+   },
+   {
+    "lines": [
+     8
+    ],
+    "meaning": "statement",
+    "style": "silkscreen-poster",
+    "duration_s": 6.1,
+    "device": {
+     "layout": "map",
+     "entrance": "slide",
+     "camera": "punch",
+     "transition_in": "act-change",
+     "frame": "bleed",
+     "caption": "kinetic"
+    },
+    "why": "the return closes in the opening poster"
+   }
+  ]
+ },
+ "kits": [
+  "ShotFilm"
+ ],
+ "gates": {
+  "fail": 0,
+  "warn": 5
+ },
+ "source": "videos/films/culluk",
+ "status": "draft",
+ "approved_by": null,
+ "approved_on": null,
+ "revisions": [],
+ "updated": "2026-12-14"
+}

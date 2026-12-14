@@ -1,0 +1,2088 @@
+{
+ "film": "nsa-kesinti",
+ "channel": "vidbucks-demos",
+ "input": {
+  "topic": "NSA NETWORK OUTAGE · WHAT WE KNOW",
+  "reference": null,
+  "mode": "original"
+ },
+ "lines": [
+  {
+   "id": 1,
+   "text": "On Tuesday morning, the network America's spy agency uses to talk to itself went quiet.",
+   "meaning": "number"
+  },
+  {
+   "id": 2,
+   "text": "The National Security Agency's classified internal network stopped working. For a while, nobody outside Fort Meade could say why.",
+   "meaning": "statement"
+  },
+  {
+   "id": 3,
+   "text": "It was the latest in a run of failures that has hit the United States for six days straight.",
+   "meaning": "number"
+  },
+  {
+   "id": 4,
+   "text": "Email, flights, banks, and now the intelligence community. So was it an attack? Here is what we know, and what we still do not.",
+   "meaning": "list"
+  },
+  {
+   "id": 5,
+   "text": "The story broke on November seventeenth. CNN reported that the network, known inside the agency as NSA Net, was down, citing six people familiar with the matter. Nextgov confirmed the outage with six sources of its own.",
+   "meaning": "number"
+  },
+  {
+   "id": 6,
+   "text": "NSA Net is the classified backbone of the agency. Employees use it to share classified information, and Nextgov calls it the agency's primary platform for transmitting top secret data.",
+   "meaning": "list"
+  },
+  {
+   "id": 7,
+   "text": "A CNN reporter on the story compared it to a highly classified version of a workplace chat app.",
+   "meaning": "number"
+  },
+  {
+   "id": 8,
+   "text": "The effect was felt at the front gate.",
+   "meaning": "place"
+  },
+  {
+   "id": 9,
+   "text": "Sources told CBS News the agency staggered arrival times at its headquarters in Fort Meade, Maryland. The goal was to stop large numbers of employees logging on at the same moment.",
+   "meaning": "number"
+  },
+  {
+   "id": 10,
+   "text": "CBS reported that the modified schedule was known internally as Code Gray. Sources also said some work was shifted to other NSA facilities around the country. The campus itself stayed open, with its gates and services running normally.",
+   "meaning": "place"
+  },
+  {
+   "id": 11,
+   "text": "Later that day, the agency issued a statement. An NSA spokesperson said the agency, quote, experienced temporary degradation during scheduled routine maintenance. Some internal systems were affected, the statement said, but mission critical capabilities remained fully operational.",
+   "meaning": "list"
+  },
+  {
+   "id": 12,
+   "text": "The NSA added that its infrastructure has multiple layers of redundancy. Those layers are meant to keep work running during planned maintenance or unexpected events. The agency did not say which systems failed, or for how long.",
+   "meaning": "statement"
+  },
+  {
+   "id": 13,
+   "text": "So what caused it? The answers so far point inward, not outward. Four of the people who spoke to Nextgov pointed to a series of software upgrades on the network.",
+   "meaning": "number"
+  },
+  {
+   "id": 14,
+   "text": "Two sources told CBS News the disruption came from routine system patching.",
+   "meaning": "number"
+  },
+  {
+   "id": 15,
+   "text": "A person familiar with the incident told the Wall Street Journal the agency was simply updating its software to patch the system. That person said the network would be offline only temporarily.",
+   "meaning": "statement"
+  },
+  {
+   "id": 16,
+   "text": "The White House moved quickly to calm nerves. Spokesperson Lauren Bis said on Newsmax, quote, we see no evidence that this was a cyberattack. She added that there was no crisis for Americans to worry about.",
+   "meaning": "number"
+  },
+  {
+   "id": 17,
+   "text": "Two US officials told CBS the same thing. At this point, there is no evidence of a cyberattack. That is an important phrase.",
+   "meaning": "number"
+  },
+  {
+   "id": 18,
+   "text": "No evidence is not the same as proof of innocence. It means investigators have not found signs of an intruder.",
+   "meaning": "statement"
+  },
+  {
+   "id": 19,
+   "text": "What about the work that matters most? A current and a former US official told CNN the outage would not stop urgent intelligence reaching the president. He was travelling in Asia. They pointed to multiple backup networks.",
+   "meaning": "place"
+  },
+  {
+   "id": 20,
+   "text": "What about the allies? A source from one Five Eyes country and a former US intelligence official spoke to CNN. They said the separate system for sharing intelligence with Britain, Canada, Australia and New Zealand was not affected.",
+   "meaning": "number"
+  },
+  {
+   "id": 21,
+   "text": "To understand why this outage drew so much attention, you have to look at the calendar. The NSA was not the first major system in the United States to fail that week. Far from it.",
+   "meaning": "place"
+  },
+  {
+   "id": 22,
+   "text": "It started on Thursday, November twelfth. Around four in the afternoon, universal time, Microsoft three sixty five began failing. Outlook, Teams and SharePoint went down for users around the world.",
+   "meaning": "number"
+  },
+  {
+   "id": 23,
+   "text": "The problems lasted roughly twenty four hours. According to Fox News, Microsoft executive Charles Lamanna pointed to a previously undetected software defect, heavy traffic and reduced server capacity.",
+   "meaning": "number"
+  },
+  {
+   "id": 24,
+   "text": "He said there was no indication of malicious activity, and a full root cause report is still to come.",
+   "meaning": "list"
+  },
+  {
+   "id": 25,
+   "text": "The next day was worse. On Friday, November thirteenth, at about four in the afternoon Eastern time, the Federal Aviation Administration stopped departures across the entire country.",
+   "meaning": "number"
+  },
+  {
+   "id": 26,
+   "text": "The ground stop lasted more than four hours. According to CNBC, more than nine thousand flights were cancelled that Friday, about a third of the day's schedule. FlightAware counted about six thousand five hundred more cancellations on Saturday.",
+   "meaning": "number"
+  },
+  {
+   "id": 27,
+   "text": "The cause turned out to be surprisingly small. Transportation Secretary Sean Duffy said a single new router, installed in El Dorado, Arkansas, caused intermittent communications and radar signals at seventeen of the FAA's twenty two regional control centers.",
+   "meaning": "number"
+  },
+  {
+   "id": 28,
+   "text": "The router was part of a long running upgrade, replacing old copper lines with fiber optic cable.",
+   "meaning": "statement"
+  },
+  {
+   "id": 29,
+   "text": "The FAA said the device flooded the network with excessive data, at a rate of one thousand connection attempts every four to five seconds.",
+   "meaning": "time"
+  },
+  {
+   "id": 30,
+   "text": "Duffy put it this way on Fox News: we think it was the installation or the router that was the bad actor.",
+   "meaning": "number"
+  },
+  {
+   "id": 31,
+   "text": "FAA Administrator Bryan Bedford said there was zero evidence that anything nefarious, or anything driven by artificial intelligence, was involved.",
+   "meaning": "number"
+  },
+  {
+   "id": 32,
+   "text": "Not everyone agrees on where the fault lies. Hewlett Packard Enterprise, which owns the router's maker Juniper, said the device functioned as it was configured to by the installer. The contractor, L3Harris, said it is supporting the investigation.",
+   "meaning": "number"
+  },
+  {
+   "id": 33,
+   "text": "After the ground stop, the FAA paused new installations of these routers and disabled the ones already in place. For now, the air traffic network is running on older routers that have been in service for about twenty five years.",
+   "meaning": "number"
+  },
+  {
+   "id": 34,
+   "text": "Then came Monday, November sixteenth. Customers of Chase, Bank of America and Wells Fargo reported problems with online banking. Chase said a software release rolled out that day affected part of its systems, with no sign of malicious activity.",
+   "meaning": "list"
+  },
+  {
+   "id": 35,
+   "text": "Bank of America said its systems operated normally throughout the day. On the same Monday, United Airlines said a computer problem halted many departing flights.",
+   "meaning": "number"
+  },
+  {
+   "id": 36,
+   "text": "And then, on Tuesday morning, the NSA. Five major failures in six days. Where a cause was given, it sounded familiar. A software defect, a router during an upgrade, a software release, and scheduled maintenance.",
+   "meaning": "number"
+  },
+  {
+   "id": 37,
+   "text": "Put them on a timeline and they look like a pattern. Look at the stated causes, and the pattern starts to fall apart.",
+   "meaning": "number"
+  },
+  {
+   "id": 38,
+   "text": "No official has linked any of these events to each other, and none of them has been tied to an attack.",
+   "meaning": "list"
+  },
+  {
+   "id": 39,
+   "text": "Homeland Security Secretary Markwayne Mullin said, speaking about the flight disruption, that he was ninety eight percent certain it came from a fifty year old system, not from hackers.",
+   "meaning": "number"
+  },
+  {
+   "id": 40,
+   "text": "In separate remarks, he said companies may need to warn customers before scheduled upgrades.",
+   "meaning": "place"
+  },
+  {
+   "id": 41,
+   "text": "So why did so many people assume the worst? Part of the answer is history.",
+   "meaning": "statement"
+  },
+  {
+   "id": 42,
+   "text": "In November twenty twenty four, the FBI and the Cybersecurity and Infrastructure Security Agency said hackers linked to China had broken into American telecommunications networks. The campaign became known as Salt Typhoon.",
+   "meaning": "time"
+  },
+  {
+   "id": 43,
+   "text": "And this spring, a joint advisory from US agencies, including the NSA itself, warned that hackers linked to Iran were targeting American critical infrastructure. Against that backdrop, any silent network invites suspicion.",
+   "meaning": "place"
+  },
+  {
+   "id": 44,
+   "text": "Beth Sanner, a former deputy director of national intelligence, pushed back on that instinct. As quoted in the Jerusalem Post, she said, a cyberattack is the least likely scenario.",
+   "meaning": "number"
+  },
+  {
+   "id": 45,
+   "text": "She noted that the system is firewalled, and run by what she called the most competent cyber agency in the world.",
+   "meaning": "place"
+  },
+  {
+   "id": 46,
+   "text": "On CNN, Sanner also warned against seeing patterns where none exist. The human brain, she said, wants to line these events up. Sometimes, there is no pattern at all.",
+   "meaning": "number"
+  },
+  {
+   "id": 47,
+   "text": "Here is something that rarely comes up in the coverage. The NSA has been here before. In late January of the year two thousand, the agency's headquarters computer network went down for about three days.",
+   "meaning": "time"
+  },
+  {
+   "id": 48,
+   "text": "At the time, the agency said the outage did not affect intelligence collection, but did affect the processing of intelligence. It took about seventy two hours and roughly one and a half million dollars to bring the system back.",
+   "meaning": "number"
+  },
+  {
+   "id": 49,
+   "text": "An NSA spokeswoman said the cause was not a virus and not the year two thousand date problem.",
+   "meaning": "time"
+  },
+  {
+   "id": 50,
+   "text": "The Los Angeles Times later reported that the director, Michael Hayden, blamed a software anomaly in a complex network running near its capacity.",
+   "meaning": "list"
+  },
+  {
+   "id": 51,
+   "text": "Twenty six years apart, the two incidents share a lesson. Even the most secret networks in the world are still networks. They run on software, they get updated, and updates sometimes fail.",
+   "meaning": "number"
+  },
+  {
+   "id": 52,
+   "text": "That is the uncomfortable thread running through this whole week. Almost every official explanation involves a change. An upgrade, a patch, a new router, a new software release. Systems broke while people were trying to improve them.",
+   "meaning": "list"
+  },
+  {
+   "id": 53,
+   "text": "Chris Krebs, the former director of the Cybersecurity and Infrastructure Security Agency, made that point on CNN. Any time you push a patch or roll out an update, he said, it can destabilize a system.",
+   "meaning": "number"
+  },
+  {
+   "id": 54,
+   "text": "Krebs said organisations are now finding and patching software flaws at a much faster pace than before, partly with the help of artificial intelligence.",
+   "meaning": "compare"
+  },
+  {
+   "id": 55,
+   "text": "Moving that fast, he argued, means some services will stumble. He said he expects more disruptions in the coming months.",
+   "meaning": "place"
+  },
+  {
+   "id": 56,
+   "text": "He also pointed to age. During the FAA work, he noted, decades old equipment was being connected to modern fiber, and the old and new technology did not get along.",
+   "meaning": "list"
+  },
+  {
+   "id": 57,
+   "text": "Secretary Duffy has said the air traffic system was neglected for decades.",
+   "meaning": "statement"
+  },
+  {
+   "id": 58,
+   "text": "The administration has asked Congress for fifty point one billion dollars to modernise the air traffic system and improve airports. Ten point one billion of that would go to the air traffic control system itself.",
+   "meaning": "number"
+  },
+  {
+   "id": 59,
+   "text": "There is also a question of people. The Cybersecurity and Infrastructure Security Agency, the federal government's lead civilian cyber defence agency, lost around one thousand employees in twenty twenty five, according to Axios.",
+   "meaning": "time"
+  },
+  {
+   "id": 60,
+   "text": "That was close to a third of its workforce.",
+   "meaning": "statement"
+  },
+  {
+   "id": 61,
+   "text": "The agency announced plans this year to hire more than three hundred people.",
+   "meaning": "number"
+  },
+  {
+   "id": 62,
+   "text": "Krebs told CNN that most of this week's failures would have happened even with a fully staffed agency, because the patches were pushed by private companies themselves.",
+   "meaning": "statement"
+  },
+  {
+   "id": 63,
+   "text": "So, where does this leave us? Let's separate what is confirmed from what is not.",
+   "meaning": "place"
+  },
+  {
+   "id": 64,
+   "text": "Confirmed: the NSA's internal network suffered a disruption on Tuesday. The agency says it happened during scheduled maintenance, and that mission critical work continued. Officials say they have seen no evidence of a cyberattack.",
+   "meaning": "number"
+  },
+  {
+   "id": 65,
+   "text": "Also confirmed: the flight ground stop has been tied to a router during an upgrade. Microsoft says it saw no malicious activity. Chase pointed to its own software release.",
+   "meaning": "statement"
+  },
+  {
+   "id": 66,
+   "text": "Reported, but not independently confirmed: the Code Gray schedule, work moving to other sites, the Five Eyes system staying online, and the patching detail in the Wall Street Journal's account.",
+   "meaning": "number"
+  },
+  {
+   "id": 67,
+   "text": "And still unknown: how long the NSA network was down, exactly which update caused it, why the FAA router failed, and what Microsoft's final report will say. Nobody has shown that these events are connected.",
+   "meaning": "list"
+  },
+  {
+   "id": 68,
+   "text": "Lawmakers are already asking questions. Senate Democrats wrote to Secretary Duffy that identifying the device that failed does not establish why it failed. That sentence could apply to the whole week.",
+   "meaning": "statement"
+  },
+  {
+   "id": 69,
+   "text": "For now, the most likely explanation, according to every official on the record, is not a foreign hacker. It is the risky, unglamorous work of updating old systems while they are still running.",
+   "meaning": "number"
+  },
+  {
+   "id": 70,
+   "text": "That may be reassuring. It may also be the bigger warning.",
+   "meaning": "statement"
+  },
+  {
+   "id": 71,
+   "text": "If routine maintenance can disrupt the NSA's own network, even briefly, the question is not only who might attack these systems, but how well they hold up on their own.",
+   "meaning": "number"
+  },
+  {
+   "id": 72,
+   "text": "Do you think the failures this week are a coincidence, or a warning? Tell us in the comments.",
+   "meaning": "place"
+  },
+  {
+   "id": 73,
+   "text": "We will keep following this story as the investigations continue. All sources for this report are linked in the description.",
+   "meaning": "place"
+  }
+ ],
+ "plan": {
+  "film": "nsa-kesinti",
+  "mode": "original",
+  "beats": [
+   {
+    "lines": [
+     1
+    ],
+    "meaning": "statement",
+    "style": "news-package",
+    "duration_s": 2.42,
+    "device": {
+     "layout": "breaking",
+     "transition_in": "flash",
+     "entrance": null,
+     "camera": null
+    }
+   },
+   {
+    "lines": [
+     2
+    ],
+    "meaning": "statement",
+    "style": "news-package",
+    "duration_s": 2.42,
+    "device": {
+     "layout": "network",
+     "transition_in": "whip",
+     "entrance": null,
+     "camera": null
+    }
+   },
+   {
+    "lines": [
+     3
+    ],
+    "meaning": "statement",
+    "style": "news-package",
+    "duration_s": 7.61,
+    "device": {
+     "layout": "photo",
+     "transition_in": "flash",
+     "entrance": null,
+     "camera": null
+    }
+   },
+   {
+    "lines": [
+     4
+    ],
+    "meaning": "statement",
+    "style": "news-package",
+    "duration_s": 4.66,
+    "device": {
+     "layout": "wall",
+     "transition_in": "zoom",
+     "entrance": null,
+     "camera": null
+    }
+   },
+   {
+    "lines": [
+     5
+    ],
+    "meaning": "statement",
+    "style": "news-package",
+    "duration_s": 4.79,
+    "device": {
+     "layout": "headline",
+     "transition_in": "glitch",
+     "entrance": null,
+     "camera": null
+    }
+   },
+   {
+    "lines": [
+     6
+    ],
+    "meaning": "statement",
+    "style": "news-package",
+    "duration_s": 3.27,
+    "device": {
+     "layout": "headline",
+     "transition_in": "whip",
+     "entrance": null,
+     "camera": null
+    }
+   },
+   {
+    "lines": [
+     7
+    ],
+    "meaning": "statement",
+    "style": "news-package",
+    "duration_s": 2.6,
+    "device": {
+     "layout": "chapter",
+     "transition_in": "glitch",
+     "entrance": null,
+     "camera": null
+    }
+   },
+   {
+    "lines": [
+     8
+    ],
+    "meaning": "statement",
+    "style": "news-package",
+    "duration_s": 5.44,
+    "device": {
+     "layout": "article",
+     "transition_in": "stack",
+     "entrance": null,
+     "camera": null
+    }
+   },
+   {
+    "lines": [
+     9
+    ],
+    "meaning": "statement",
+    "style": "news-package",
+    "duration_s": 3.59,
+    "device": {
+     "layout": "stat",
+     "transition_in": "push",
+     "entrance": null,
+     "camera": null
+    }
+   },
+   {
+    "lines": [
+     10
+    ],
+    "meaning": "statement",
+    "style": "news-package",
+    "duration_s": 3.41,
+    "device": {
+     "layout": "article",
+     "transition_in": "luma",
+     "entrance": null,
+     "camera": null
+    }
+   },
+   {
+    "lines": [
+     11
+    ],
+    "meaning": "statement",
+    "style": "news-package",
+    "duration_s": 7.26,
+    "device": {
+     "layout": "photo",
+     "transition_in": "zoom",
+     "entrance": null,
+     "camera": null
+    }
+   },
+   {
+    "lines": [
+     12
+    ],
+    "meaning": "statement",
+    "style": "news-package",
+    "duration_s": 5.48,
+    "device": {
+     "layout": "headline",
+     "transition_in": "stack",
+     "entrance": null,
+     "camera": null
+    }
+   },
+   {
+    "lines": [
+     13
+    ],
+    "meaning": "statement",
+    "style": "news-package",
+    "duration_s": 2.49,
+    "device": {
+     "layout": "photo",
+     "transition_in": "push",
+     "entrance": null,
+     "camera": null
+    }
+   },
+   {
+    "lines": [
+     14
+    ],
+    "meaning": "statement",
+    "style": "news-package",
+    "duration_s": 5.82,
+    "device": {
+     "layout": "article",
+     "transition_in": "luma",
+     "entrance": null,
+     "camera": null
+    }
+   },
+   {
+    "lines": [
+     15
+    ],
+    "meaning": "statement",
+    "style": "news-package",
+    "duration_s": 4.13,
+    "device": {
+     "layout": "map",
+     "transition_in": "zoom",
+     "entrance": null,
+     "camera": null
+    }
+   },
+   {
+    "lines": [
+     16
+    ],
+    "meaning": "statement",
+    "style": "news-package",
+    "duration_s": 4.04,
+    "device": {
+     "layout": "headline",
+     "transition_in": "stack",
+     "entrance": null,
+     "camera": null
+    }
+   },
+   {
+    "lines": [
+     17
+    ],
+    "meaning": "statement",
+    "style": "news-package",
+    "duration_s": 7.89,
+    "device": {
+     "layout": "photo",
+     "transition_in": "push",
+     "entrance": null,
+     "camera": null
+    }
+   },
+   {
+    "lines": [
+     18
+    ],
+    "meaning": "statement",
+    "style": "news-package",
+    "duration_s": 9.82,
+    "device": {
+     "layout": "article",
+     "transition_in": "luma",
+     "entrance": null,
+     "camera": null
+    }
+   },
+   {
+    "lines": [
+     19
+    ],
+    "meaning": "emotion",
+    "style": "news-package",
+    "duration_s": 6.68,
+    "device": {
+     "layout": "headline",
+     "transition_in": "zoom",
+     "entrance": null,
+     "camera": null
+    }
+   },
+   {
+    "lines": [
+     20
+    ],
+    "meaning": "statement",
+    "style": "news-package",
+    "duration_s": 4.32,
+    "device": {
+     "layout": "photo",
+     "transition_in": "stack",
+     "entrance": null,
+     "camera": null
+    }
+   },
+   {
+    "lines": [
+     21
+    ],
+    "meaning": "statement",
+    "style": "news-package",
+    "duration_s": 8.5,
+    "device": {
+     "layout": "photo",
+     "transition_in": "push",
+     "entrance": null,
+     "camera": null
+    }
+   },
+   {
+    "lines": [
+     22
+    ],
+    "meaning": "statement",
+    "style": "news-package",
+    "duration_s": 2.6,
+    "device": {
+     "layout": "chapter",
+     "transition_in": "glitch",
+     "entrance": null,
+     "camera": null
+    }
+   },
+   {
+    "lines": [
+     23
+    ],
+    "meaning": "statement",
+    "style": "news-package",
+    "duration_s": 3.19,
+    "device": {
+     "layout": "headline",
+     "transition_in": "luma",
+     "entrance": null,
+     "camera": null
+    }
+   },
+   {
+    "lines": [
+     24
+    ],
+    "meaning": "statement",
+    "style": "news-package",
+    "duration_s": 2.9,
+    "device": {
+     "layout": "article",
+     "transition_in": "iris",
+     "entrance": null,
+     "camera": null
+    }
+   },
+   {
+    "lines": [
+     25
+    ],
+    "meaning": "statement",
+    "style": "news-package",
+    "duration_s": 5.53,
+    "device": {
+     "layout": "photo",
+     "transition_in": "diagonal",
+     "entrance": null,
+     "camera": null
+    }
+   },
+   {
+    "lines": [
+     26
+    ],
+    "meaning": "statement",
+    "style": "news-package",
+    "duration_s": 6.22,
+    "device": {
+     "layout": "xpost",
+     "transition_in": "push",
+     "entrance": null,
+     "camera": null
+    }
+   },
+   {
+    "lines": [
+     27
+    ],
+    "meaning": "statement",
+    "style": "news-package",
+    "duration_s": 3.52,
+    "device": {
+     "layout": "article",
+     "transition_in": "luma",
+     "entrance": null,
+     "camera": null
+    }
+   },
+   {
+    "lines": [
+     28
+    ],
+    "meaning": "statement",
+    "style": "news-package",
+    "duration_s": 6.97,
+    "device": {
+     "layout": "photo",
+     "transition_in": "iris",
+     "entrance": null,
+     "camera": null
+    }
+   },
+   {
+    "lines": [
+     29
+    ],
+    "meaning": "statement",
+    "style": "news-package",
+    "duration_s": 3.26,
+    "device": {
+     "layout": "article",
+     "transition_in": "diagonal",
+     "entrance": null,
+     "camera": null
+    }
+   },
+   {
+    "lines": [
+     30
+    ],
+    "meaning": "statement",
+    "style": "news-package",
+    "duration_s": 7.59,
+    "device": {
+     "layout": "article",
+     "transition_in": "push",
+     "entrance": null,
+     "camera": null
+    }
+   },
+   {
+    "lines": [
+     31
+    ],
+    "meaning": "statement",
+    "style": "news-package",
+    "duration_s": 6.58,
+    "device": {
+     "layout": "headline",
+     "transition_in": "luma",
+     "entrance": null,
+     "camera": null
+    }
+   },
+   {
+    "lines": [
+     32
+    ],
+    "meaning": "statement",
+    "style": "news-package",
+    "duration_s": 7.41,
+    "device": {
+     "layout": "photo",
+     "transition_in": "iris",
+     "entrance": null,
+     "camera": null
+    }
+   },
+   {
+    "lines": [
+     33
+    ],
+    "meaning": "statement",
+    "style": "news-package",
+    "duration_s": 3.66,
+    "device": {
+     "layout": "network",
+     "transition_in": "diagonal",
+     "entrance": null,
+     "camera": null
+    }
+   },
+   {
+    "lines": [
+     34
+    ],
+    "meaning": "statement",
+    "style": "news-package",
+    "duration_s": 6.43,
+    "device": {
+     "layout": "photo",
+     "transition_in": "push",
+     "entrance": null,
+     "camera": null
+    }
+   },
+   {
+    "lines": [
+     35
+    ],
+    "meaning": "number",
+    "style": "news-package",
+    "duration_s": 6.47,
+    "device": {
+     "layout": "headline",
+     "transition_in": "luma",
+     "entrance": null,
+     "camera": null
+    }
+   },
+   {
+    "lines": [
+     36
+    ],
+    "meaning": "statement",
+    "style": "news-package",
+    "duration_s": 2.6,
+    "device": {
+     "layout": "chapter",
+     "transition_in": "tiles",
+     "entrance": null,
+     "camera": null
+    }
+   },
+   {
+    "lines": [
+     37
+    ],
+    "meaning": "statement",
+    "style": "news-package",
+    "duration_s": 7.75,
+    "device": {
+     "layout": "timeline",
+     "transition_in": "push",
+     "entrance": null,
+     "camera": null
+    }
+   },
+   {
+    "lines": [
+     38
+    ],
+    "meaning": "statement",
+    "style": "news-package",
+    "duration_s": 5.7,
+    "device": {
+     "layout": "timeline",
+     "transition_in": "zoom",
+     "entrance": null,
+     "camera": null
+    }
+   },
+   {
+    "lines": [
+     39
+    ],
+    "meaning": "statement",
+    "style": "news-package",
+    "duration_s": 5.7,
+    "device": {
+     "layout": "article",
+     "transition_in": "flash",
+     "entrance": null,
+     "camera": null
+    }
+   },
+   {
+    "lines": [
+     40
+    ],
+    "meaning": "statement",
+    "style": "news-package",
+    "duration_s": 5.75,
+    "device": {
+     "layout": "stat",
+     "transition_in": "stack",
+     "entrance": null,
+     "camera": null
+    }
+   },
+   {
+    "lines": [
+     41
+    ],
+    "meaning": "statement",
+    "style": "news-package",
+    "duration_s": 5.75,
+    "device": {
+     "layout": "photo",
+     "transition_in": "whip",
+     "entrance": null,
+     "camera": null
+    }
+   },
+   {
+    "lines": [
+     42
+    ],
+    "meaning": "statement",
+    "style": "news-package",
+    "duration_s": 6.14,
+    "device": {
+     "layout": "photo",
+     "transition_in": "push",
+     "entrance": null,
+     "camera": null
+    }
+   },
+   {
+    "lines": [
+     43
+    ],
+    "meaning": "statement",
+    "style": "news-package",
+    "duration_s": 3.41,
+    "device": {
+     "layout": "timeline",
+     "transition_in": "zoom",
+     "entrance": null,
+     "camera": null
+    }
+   },
+   {
+    "lines": [
+     44
+    ],
+    "meaning": "place",
+    "style": "news-package",
+    "duration_s": 3.41,
+    "device": {
+     "layout": "xpost",
+     "transition_in": "flash",
+     "entrance": null,
+     "camera": null
+    }
+   },
+   {
+    "lines": [
+     45
+    ],
+    "meaning": "statement",
+    "style": "news-package",
+    "duration_s": 3.41,
+    "device": {
+     "layout": "archive",
+     "transition_in": "stack",
+     "entrance": null,
+     "camera": null
+    }
+   },
+   {
+    "lines": [
+     46
+    ],
+    "meaning": "list",
+    "style": "news-package",
+    "duration_s": 2.57,
+    "device": {
+     "layout": "xpost",
+     "transition_in": "whip",
+     "entrance": null,
+     "camera": null
+    }
+   },
+   {
+    "lines": [
+     47
+    ],
+    "meaning": "statement",
+    "style": "news-package",
+    "duration_s": 3.48,
+    "device": {
+     "layout": "stat",
+     "transition_in": "push",
+     "entrance": null,
+     "camera": null
+    }
+   },
+   {
+    "lines": [
+     48
+    ],
+    "meaning": "statement",
+    "style": "news-package",
+    "duration_s": 5.7,
+    "device": {
+     "layout": "stat",
+     "transition_in": "zoom",
+     "entrance": null,
+     "camera": null
+    }
+   },
+   {
+    "lines": [
+     49
+    ],
+    "meaning": "statement",
+    "style": "news-package",
+    "duration_s": 2.97,
+    "device": {
+     "layout": "xpost",
+     "transition_in": "flash",
+     "entrance": null,
+     "camera": null
+    }
+   },
+   {
+    "lines": [
+     50
+    ],
+    "meaning": "statement",
+    "style": "news-package",
+    "duration_s": 6.27,
+    "device": {
+     "layout": "photo",
+     "transition_in": "stack",
+     "entrance": null,
+     "camera": null
+    }
+   },
+   {
+    "lines": [
+     51
+    ],
+    "meaning": "statement",
+    "style": "news-package",
+    "duration_s": 4.62,
+    "device": {
+     "layout": "grid",
+     "transition_in": "whip",
+     "entrance": null,
+     "camera": null
+    }
+   },
+   {
+    "lines": [
+     52
+    ],
+    "meaning": "statement",
+    "style": "news-package",
+    "duration_s": 5.53,
+    "device": {
+     "layout": "split",
+     "transition_in": "push",
+     "entrance": null,
+     "camera": null
+    }
+   },
+   {
+    "lines": [
+     53
+    ],
+    "meaning": "statement",
+    "style": "news-package",
+    "duration_s": 3.74,
+    "device": {
+     "layout": "stat",
+     "transition_in": "zoom",
+     "entrance": null,
+     "camera": null
+    }
+   },
+   {
+    "lines": [
+     54
+    ],
+    "meaning": "statement",
+    "style": "news-package",
+    "duration_s": 3.74,
+    "device": {
+     "layout": "archive",
+     "transition_in": "flash",
+     "entrance": null,
+     "camera": null
+    }
+   },
+   {
+    "lines": [
+     55
+    ],
+    "meaning": "statement",
+    "style": "news-package",
+    "duration_s": 5.67,
+    "device": {
+     "layout": "article",
+     "transition_in": "stack",
+     "entrance": null,
+     "camera": null
+    }
+   },
+   {
+    "lines": [
+     56
+    ],
+    "meaning": "quote",
+    "style": "news-package",
+    "duration_s": 8.08,
+    "device": {
+     "layout": "headline",
+     "transition_in": "whip",
+     "entrance": null,
+     "camera": null
+    }
+   },
+   {
+    "lines": [
+     57
+    ],
+    "meaning": "statement",
+    "style": "news-package",
+    "duration_s": 9.23,
+    "device": {
+     "layout": "headline",
+     "transition_in": "push",
+     "entrance": null,
+     "camera": null
+    }
+   },
+   {
+    "lines": [
+     58
+    ],
+    "meaning": "statement",
+    "style": "news-package",
+    "duration_s": 4.06,
+    "device": {
+     "layout": "quote",
+     "transition_in": "zoom",
+     "entrance": null,
+     "camera": null
+    }
+   },
+   {
+    "lines": [
+     59
+    ],
+    "meaning": "statement",
+    "style": "news-package",
+    "duration_s": 5.8,
+    "device": {
+     "layout": "article",
+     "transition_in": "flash",
+     "entrance": null,
+     "camera": null
+    }
+   },
+   {
+    "lines": [
+     60
+    ],
+    "meaning": "statement",
+    "style": "news-package",
+    "duration_s": 5.37,
+    "device": {
+     "layout": "archive",
+     "transition_in": "stack",
+     "entrance": null,
+     "camera": null
+    }
+   },
+   {
+    "lines": [
+     61
+    ],
+    "meaning": "statement",
+    "style": "news-package",
+    "duration_s": 7.85,
+    "device": {
+     "layout": "timeline",
+     "transition_in": "whip",
+     "entrance": null,
+     "camera": null
+    }
+   },
+   {
+    "lines": [
+     62
+    ],
+    "meaning": "statement",
+    "style": "news-package",
+    "duration_s": 6.14,
+    "device": {
+     "layout": "photo",
+     "transition_in": "push",
+     "entrance": null,
+     "camera": null
+    }
+   },
+   {
+    "lines": [
+     63
+    ],
+    "meaning": "statement",
+    "style": "news-package",
+    "duration_s": 3.46,
+    "device": {
+     "layout": "photo",
+     "transition_in": "zoom",
+     "entrance": null,
+     "camera": null
+    }
+   },
+   {
+    "lines": [
+     64
+    ],
+    "meaning": "statement",
+    "style": "news-package",
+    "duration_s": 4.83,
+    "device": {
+     "layout": "photo",
+     "transition_in": "flash",
+     "entrance": null,
+     "camera": null
+    }
+   },
+   {
+    "lines": [
+     65
+    ],
+    "meaning": "statement",
+    "style": "news-package",
+    "duration_s": 6.4,
+    "device": {
+     "layout": "timeline",
+     "transition_in": "stack",
+     "entrance": null,
+     "camera": null
+    }
+   },
+   {
+    "lines": [
+     66
+    ],
+    "meaning": "statement",
+    "style": "news-package",
+    "duration_s": 4.62,
+    "device": {
+     "layout": "causes",
+     "transition_in": "whip",
+     "entrance": null,
+     "camera": null
+    }
+   },
+   {
+    "lines": [
+     67
+    ],
+    "meaning": "statement",
+    "style": "news-package",
+    "duration_s": 2.64,
+    "device": {
+     "layout": "wall",
+     "transition_in": "push",
+     "entrance": null,
+     "camera": null
+    }
+   },
+   {
+    "lines": [
+     68
+    ],
+    "meaning": "number",
+    "style": "news-package",
+    "duration_s": 3.71,
+    "device": {
+     "layout": "headline",
+     "transition_in": "zoom",
+     "entrance": null,
+     "camera": null
+    }
+   },
+   {
+    "lines": [
+     69
+    ],
+    "meaning": "statement",
+    "style": "news-package",
+    "duration_s": 5.3,
+    "device": {
+     "layout": "headline",
+     "transition_in": "flash",
+     "entrance": null,
+     "camera": null
+    }
+   },
+   {
+    "lines": [
+     70
+    ],
+    "meaning": "statement",
+    "style": "news-package",
+    "duration_s": 9.39,
+    "device": {
+     "layout": "stat",
+     "transition_in": "stack",
+     "entrance": null,
+     "camera": null
+    }
+   },
+   {
+    "lines": [
+     71
+    ],
+    "meaning": "statement",
+    "style": "news-package",
+    "duration_s": 5.32,
+    "device": {
+     "layout": "photo",
+     "transition_in": "whip",
+     "entrance": null,
+     "camera": null
+    }
+   },
+   {
+    "lines": [
+     72
+    ],
+    "meaning": "statement",
+    "style": "news-package",
+    "duration_s": 2.6,
+    "device": {
+     "layout": "chapter",
+     "transition_in": "tiles",
+     "entrance": null,
+     "camera": null
+    }
+   },
+   {
+    "lines": [
+     73
+    ],
+    "meaning": "statement",
+    "style": "news-package",
+    "duration_s": 1.78,
+    "device": {
+     "layout": "photo",
+     "transition_in": "glitch",
+     "entrance": null,
+     "camera": null
+    }
+   },
+   {
+    "lines": [
+     74
+    ],
+    "meaning": "statement",
+    "style": "news-package",
+    "duration_s": 6.5,
+    "device": {
+     "layout": "article",
+     "transition_in": "flash",
+     "entrance": null,
+     "camera": null
+    }
+   },
+   {
+    "lines": [
+     75
+    ],
+    "meaning": "statement",
+    "style": "news-package",
+    "duration_s": 6.5,
+    "device": {
+     "layout": "headline",
+     "transition_in": "whip",
+     "entrance": null,
+     "camera": null
+    }
+   },
+   {
+    "lines": [
+     76
+    ],
+    "meaning": "statement",
+    "style": "news-package",
+    "duration_s": 8.98,
+    "device": {
+     "layout": "photo",
+     "transition_in": "bars",
+     "entrance": null,
+     "camera": null
+    }
+   },
+   {
+    "lines": [
+     77
+    ],
+    "meaning": "statement",
+    "style": "news-package",
+    "duration_s": 3.71,
+    "device": {
+     "layout": "headline",
+     "transition_in": "glitch",
+     "entrance": null,
+     "camera": null
+    }
+   },
+   {
+    "lines": [
+     78
+    ],
+    "meaning": "statement",
+    "style": "news-package",
+    "duration_s": 10.46,
+    "device": {
+     "layout": "article",
+     "transition_in": "flash",
+     "entrance": null,
+     "camera": null
+    }
+   },
+   {
+    "lines": [
+     79
+    ],
+    "meaning": "statement",
+    "style": "news-package",
+    "duration_s": 6.23,
+    "device": {
+     "layout": "photo",
+     "transition_in": "whip",
+     "entrance": null,
+     "camera": null
+    }
+   },
+   {
+    "lines": [
+     80
+    ],
+    "meaning": "statement",
+    "style": "news-package",
+    "duration_s": 4.16,
+    "device": {
+     "layout": "headline",
+     "transition_in": "bars",
+     "entrance": null,
+     "camera": null
+    }
+   },
+   {
+    "lines": [
+     81
+    ],
+    "meaning": "statement",
+    "style": "news-package",
+    "duration_s": 5.53,
+    "device": {
+     "layout": "network",
+     "transition_in": "glitch",
+     "entrance": null,
+     "camera": null
+    }
+   },
+   {
+    "lines": [
+     82
+    ],
+    "meaning": "statement",
+    "style": "news-package",
+    "duration_s": 2.6,
+    "device": {
+     "layout": "chapter",
+     "transition_in": "glitch",
+     "entrance": null,
+     "camera": null
+    }
+   },
+   {
+    "lines": [
+     83
+    ],
+    "meaning": "statement",
+    "style": "news-package",
+    "duration_s": 7.98,
+    "device": {
+     "layout": "article",
+     "transition_in": "iris",
+     "entrance": null,
+     "camera": null
+    }
+   },
+   {
+    "lines": [
+     84
+    ],
+    "meaning": "statement",
+    "style": "news-package",
+    "duration_s": 6.36,
+    "device": {
+     "layout": "article",
+     "transition_in": "wave",
+     "entrance": null,
+     "camera": null
+    }
+   },
+   {
+    "lines": [
+     85
+    ],
+    "meaning": "statement",
+    "style": "news-package",
+    "duration_s": 4.76,
+    "device": {
+     "layout": "compare",
+     "transition_in": "luma",
+     "entrance": null,
+     "camera": null
+    }
+   },
+   {
+    "lines": [
+     86
+    ],
+    "meaning": "number",
+    "style": "news-package",
+    "duration_s": 5.41,
+    "device": {
+     "layout": "headline",
+     "transition_in": "iris",
+     "entrance": null,
+     "camera": null
+    }
+   },
+   {
+    "lines": [
+     87
+    ],
+    "meaning": "statement",
+    "style": "news-package",
+    "duration_s": 7.56,
+    "device": {
+     "layout": "article",
+     "transition_in": "wave",
+     "entrance": null,
+     "camera": null
+    }
+   },
+   {
+    "lines": [
+     88
+    ],
+    "meaning": "number",
+    "style": "news-package",
+    "duration_s": 5.4,
+    "device": {
+     "layout": "headline",
+     "transition_in": "luma",
+     "entrance": null,
+     "camera": null
+    }
+   },
+   {
+    "lines": [
+     89
+    ],
+    "meaning": "statement",
+    "style": "news-package",
+    "duration_s": 3.69,
+    "device": {
+     "layout": "archive",
+     "transition_in": "iris",
+     "entrance": null,
+     "camera": null
+    }
+   },
+   {
+    "lines": [
+     90
+    ],
+    "meaning": "statement",
+    "style": "news-package",
+    "duration_s": 2.6,
+    "device": {
+     "layout": "chapter",
+     "transition_in": "tiles",
+     "entrance": null,
+     "camera": null
+    }
+   },
+   {
+    "lines": [
+     91
+    ],
+    "meaning": "statement",
+    "style": "news-package",
+    "duration_s": 10.46,
+    "device": {
+     "layout": "causes",
+     "transition_in": "zoom",
+     "entrance": null,
+     "camera": null
+    }
+   },
+   {
+    "lines": [
+     92
+    ],
+    "meaning": "statement",
+    "style": "news-package",
+    "duration_s": 6.17,
+    "device": {
+     "layout": "photo",
+     "transition_in": "luma",
+     "entrance": null,
+     "camera": null
+    }
+   },
+   {
+    "lines": [
+     93
+    ],
+    "meaning": "statement",
+    "style": "news-package",
+    "duration_s": 5.04,
+    "device": {
+     "layout": "headline",
+     "transition_in": "push",
+     "entrance": null,
+     "camera": null
+    }
+   },
+   {
+    "lines": [
+     94
+    ],
+    "meaning": "statement",
+    "style": "news-package",
+    "duration_s": 4.28,
+    "device": {
+     "layout": "photo",
+     "transition_in": "diagonal",
+     "entrance": null,
+     "camera": null
+    }
+   },
+   {
+    "lines": [
+     95
+    ],
+    "meaning": "statement",
+    "style": "news-package",
+    "duration_s": 4.29,
+    "device": {
+     "layout": "photo",
+     "transition_in": "zoom",
+     "entrance": null,
+     "camera": null
+    }
+   },
+   {
+    "lines": [
+     96
+    ],
+    "meaning": "statement",
+    "style": "news-package",
+    "duration_s": 6.84,
+    "device": {
+     "layout": "headline",
+     "transition_in": "luma",
+     "entrance": null,
+     "camera": null
+    }
+   },
+   {
+    "lines": [
+     97
+    ],
+    "meaning": "statement",
+    "style": "news-package",
+    "duration_s": 9.25,
+    "device": {
+     "layout": "split",
+     "transition_in": "push",
+     "entrance": null,
+     "camera": null
+    }
+   },
+   {
+    "lines": [
+     98
+    ],
+    "meaning": "statement",
+    "style": "news-package",
+    "duration_s": 2.16,
+    "device": {
+     "layout": "archive",
+     "transition_in": "diagonal",
+     "entrance": null,
+     "camera": null
+    }
+   },
+   {
+    "lines": [
+     99
+    ],
+    "meaning": "statement",
+    "style": "news-package",
+    "duration_s": 2.16,
+    "device": {
+     "layout": "photo",
+     "transition_in": "zoom",
+     "entrance": null,
+     "camera": null
+    }
+   },
+   {
+    "lines": [
+     100
+    ],
+    "meaning": "statement",
+    "style": "news-package",
+    "duration_s": 6.29,
+    "device": {
+     "layout": "stat",
+     "transition_in": "luma",
+     "entrance": null,
+     "camera": null
+    }
+   },
+   {
+    "lines": [
+     101
+    ],
+    "meaning": "statement",
+    "style": "news-package",
+    "duration_s": 5.09,
+    "device": {
+     "layout": "stat",
+     "transition_in": "push",
+     "entrance": null,
+     "camera": null
+    }
+   },
+   {
+    "lines": [
+     102
+    ],
+    "meaning": "statement",
+    "style": "news-package",
+    "duration_s": 7.03,
+    "device": {
+     "layout": "photo",
+     "transition_in": "diagonal",
+     "entrance": null,
+     "camera": null
+    }
+   },
+   {
+    "lines": [
+     103
+    ],
+    "meaning": "statement",
+    "style": "news-package",
+    "duration_s": 7.03,
+    "device": {
+     "layout": "stat",
+     "transition_in": "zoom",
+     "entrance": null,
+     "camera": null
+    }
+   },
+   {
+    "lines": [
+     104
+    ],
+    "meaning": "statement",
+    "style": "news-package",
+    "duration_s": 2.96,
+    "device": {
+     "layout": "headline",
+     "transition_in": "luma",
+     "entrance": null,
+     "camera": null
+    }
+   },
+   {
+    "lines": [
+     105
+    ],
+    "meaning": "statement",
+    "style": "news-package",
+    "duration_s": 4.57,
+    "device": {
+     "layout": "stat",
+     "transition_in": "push",
+     "entrance": null,
+     "camera": null
+    }
+   },
+   {
+    "lines": [
+     106
+    ],
+    "meaning": "statement",
+    "style": "news-package",
+    "duration_s": 4.2,
+    "device": {
+     "layout": "photo",
+     "transition_in": "diagonal",
+     "entrance": null,
+     "camera": null
+    }
+   },
+   {
+    "lines": [
+     107
+    ],
+    "meaning": "statement",
+    "style": "news-package",
+    "duration_s": 4.2,
+    "device": {
+     "layout": "photo",
+     "transition_in": "zoom",
+     "entrance": null,
+     "camera": null
+    }
+   },
+   {
+    "lines": [
+     108
+    ],
+    "meaning": "statement",
+    "style": "news-package",
+    "duration_s": 5.08,
+    "device": {
+     "layout": "chapter",
+     "transition_in": "tiles",
+     "entrance": null,
+     "camera": null
+    }
+   },
+   {
+    "lines": [
+     109
+    ],
+    "meaning": "statement",
+    "style": "news-package",
+    "duration_s": 12.38,
+    "device": {
+     "layout": "board",
+     "transition_in": "luma",
+     "entrance": null,
+     "camera": null
+    }
+   },
+   {
+    "lines": [
+     110
+    ],
+    "meaning": "statement",
+    "style": "news-package",
+    "duration_s": 4.46,
+    "device": {
+     "layout": "wall",
+     "transition_in": "stack",
+     "entrance": null,
+     "camera": null
+    }
+   },
+   {
+    "lines": [
+     111
+    ],
+    "meaning": "statement",
+    "style": "news-package",
+    "duration_s": 5.07,
+    "device": {
+     "layout": "board",
+     "transition_in": "push",
+     "entrance": null,
+     "camera": null
+    }
+   },
+   {
+    "lines": [
+     112
+    ],
+    "meaning": "statement",
+    "style": "news-package",
+    "duration_s": 9.81,
+    "device": {
+     "layout": "board",
+     "transition_in": "luma",
+     "entrance": null,
+     "camera": null
+    }
+   },
+   {
+    "lines": [
+     113
+    ],
+    "meaning": "statement",
+    "style": "news-package",
+    "duration_s": 11.54,
+    "device": {
+     "layout": "board",
+     "transition_in": "stack",
+     "entrance": null,
+     "camera": null
+    }
+   },
+   {
+    "lines": [
+     114
+    ],
+    "meaning": "statement",
+    "style": "news-package",
+    "duration_s": 5.22,
+    "device": {
+     "layout": "photo",
+     "transition_in": "push",
+     "entrance": null,
+     "camera": null
+    }
+   },
+   {
+    "lines": [
+     115
+    ],
+    "meaning": "statement",
+    "style": "news-package",
+    "duration_s": 5.22,
+    "device": {
+     "layout": "quote",
+     "transition_in": "luma",
+     "entrance": null,
+     "camera": null
+    }
+   },
+   {
+    "lines": [
+     116
+    ],
+    "meaning": "statement",
+    "style": "news-package",
+    "duration_s": 5.05,
+    "device": {
+     "layout": "photo",
+     "transition_in": "stack",
+     "entrance": null,
+     "camera": null
+    }
+   },
+   {
+    "lines": [
+     117
+    ],
+    "meaning": "statement",
+    "style": "news-package",
+    "duration_s": 4.2,
+    "device": {
+     "layout": "photo",
+     "transition_in": "push",
+     "entrance": null,
+     "camera": null
+    }
+   },
+   {
+    "lines": [
+     118
+    ],
+    "meaning": "statement",
+    "style": "news-package",
+    "duration_s": 3.59,
+    "device": {
+     "layout": "headline",
+     "transition_in": "luma",
+     "entrance": null,
+     "camera": null
+    }
+   },
+   {
+    "lines": [
+     119
+    ],
+    "meaning": "statement",
+    "style": "news-package",
+    "duration_s": 8.5,
+    "device": {
+     "layout": "network",
+     "transition_in": "stack",
+     "entrance": null,
+     "camera": null
+    }
+   },
+   {
+    "lines": [
+     120
+    ],
+    "meaning": "statement",
+    "style": "news-package",
+    "duration_s": 4.9,
+    "device": {
+     "layout": "headline",
+     "transition_in": "push",
+     "entrance": null,
+     "camera": null
+    }
+   },
+   {
+    "lines": [
+     121
+    ],
+    "meaning": "statement",
+    "style": "news-package",
+    "duration_s": 7.95,
+    "device": {
+     "layout": "photo",
+     "transition_in": "luma",
+     "entrance": null,
+     "camera": null
+    }
+   }
+  ]
+ },
+ "kits": [
+  "NewsFilm"
+ ],
+ "gates": {
+  "fail": 0,
+  "warn": 0
+ },
+ "status": "draft",
+ "approved_by": null,
+ "approved_on": null,
+ "revisions": [],
+ "updated": "2026-12-14"
+}

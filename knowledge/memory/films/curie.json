@@ -1,0 +1,206 @@
+{
+ "film": "curie",
+ "channel": "vidbucks-demos",
+ "input": {
+  "topic": "İki farklı bilim dalında Nobel kazanan ilk ve tek insan.",
+  "reference": null,
+  "mode": "original"
+ },
+ "lines": [
+  {
+   "id": 1,
+   "text": "İki farklı bilim dalında Nobel kazanan ilk ve tek insan.",
+   "meaning": "number"
+  },
+  {
+   "id": 2,
+   "text": "Varşova'da doğdu, okumak için Paris'e gitti.",
+   "meaning": "place"
+  },
+  {
+   "id": 3,
+   "text": "Eşi Pierre ile birlikte radyoaktiviteyi araştırdı.",
+   "meaning": "statement"
+  },
+  {
+   "id": 4,
+   "text": "Bin sekiz yüz doksan sekizde polonyum ve radyumu keşfettiler.",
+   "meaning": "time"
+  },
+  {
+   "id": 5,
+   "text": "Bin dokuz yüz üçte fizik Nobel'i geldi.",
+   "meaning": "time"
+  },
+  {
+   "id": 6,
+   "text": "Bin dokuz yüz on birde kimya Nobel'i.",
+   "meaning": "time"
+  },
+  {
+   "id": 7,
+   "text": "Defterleri bugün hâlâ radyoaktif; okumak için koruyucu önlem gerekiyor.",
+   "meaning": "statement"
+  },
+  {
+   "id": 8,
+   "text": "Onun ışığı hâlâ sönmedi.",
+   "meaning": "statement"
+  }
+ ],
+ "plan": {
+  "film": "curie",
+  "mode": "original",
+  "beats": [
+   {
+    "lines": [
+     1
+    ],
+    "meaning": "number",
+    "style": "art-deco",
+    "duration_s": 4.6,
+    "device": {
+     "layout": "title",
+     "entrance": "mask",
+     "camera": "drift",
+     "transition_in": "start",
+     "frame": "arch",
+     "caption": "lower"
+    },
+    "why": "Paris of the 1890s: an ornamental title and an inked map"
+   },
+   {
+    "lines": [
+     2
+    ],
+    "meaning": "place",
+    "style": "art-deco",
+    "duration_s": 2.26,
+    "device": {
+     "layout": "map",
+     "entrance": "mask",
+     "camera": "drift",
+     "transition_in": "cut",
+     "frame": "arch",
+     "caption": "lower"
+    },
+    "why": null
+   },
+   {
+    "lines": [
+     3
+    ],
+    "meaning": "statement",
+    "style": "newsreel",
+    "duration_s": 2.76,
+    "device": {
+     "layout": "photo",
+     "entrance": "projector",
+     "camera": "handheld",
+     "transition_in": "act-change",
+     "frame": "strip",
+     "caption": "lower"
+    },
+    "why": "the working years and the prizes as newsreel: hand-held, projected, film strip"
+   },
+   {
+    "lines": [
+     4
+    ],
+    "meaning": "time",
+    "style": "newsreel",
+    "duration_s": 7.58,
+    "device": {
+     "layout": "timeline",
+     "entrance": "projector",
+     "camera": "handheld",
+     "transition_in": "cut",
+     "frame": "strip",
+     "caption": "lower"
+    },
+    "why": null
+   },
+   {
+    "lines": [
+     5
+    ],
+    "meaning": "time",
+    "style": "newsreel",
+    "duration_s": 1.62,
+    "device": {
+     "layout": "bigword",
+     "entrance": "projector",
+     "camera": "handheld",
+     "transition_in": "cut",
+     "frame": "strip",
+     "caption": "lower"
+    },
+    "why": null
+   },
+   {
+    "lines": [
+     6
+    ],
+    "meaning": "time",
+    "style": "newsreel",
+    "duration_s": 3.08,
+    "device": {
+     "layout": "document",
+     "entrance": "projector",
+     "camera": "handheld",
+     "transition_in": "cut",
+     "frame": "strip",
+     "caption": "lower"
+    },
+    "why": null
+   },
+   {
+    "lines": [
+     7
+    ],
+    "meaning": "statement",
+    "style": "oscilloscope-math",
+    "duration_s": 2.22,
+    "device": {
+     "layout": "detail",
+     "entrance": "glitch",
+     "camera": "locked",
+     "transition_in": "act-change",
+     "frame": "crt",
+     "caption": "typewriter"
+    },
+    "why": "the radiation that outlived her: a dark tube glow, typed readings"
+   },
+   {
+    "lines": [
+     8
+    ],
+    "meaning": "statement",
+    "style": "oscilloscope-math",
+    "duration_s": 7.0,
+    "device": {
+     "layout": "photo",
+     "entrance": "glitch",
+     "camera": "locked",
+     "transition_in": "cut",
+     "frame": "crt",
+     "caption": "typewriter"
+    },
+    "why": null
+   }
+  ]
+ },
+ "kits": [
+  "ShotFilm"
+ ],
+ "gates": {
+  "fail": 0,
+  "warn": 3
+ },
+ "source": "videos/films/curie",
+ "status": "draft",
+ "approved_by": null,
+ "approved_on": null,
+ "revisions": [],
+ "updated": "2026-12-14"
+}

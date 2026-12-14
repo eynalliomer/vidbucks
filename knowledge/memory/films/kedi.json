@@ -1,0 +1,162 @@
+{
+ "film": "kedi",
+ "channel": "vidbucks-demos",
+ "input": {
+  "topic": "Saat altı. Kedim, beni uyandırmak için masadan bir bardak düşürüyor.",
+  "reference": null,
+  "mode": "original"
+ },
+ "lines": [
+  {
+   "id": 1,
+   "text": "Saat altı. Kedim, beni uyandırmak için masadan bir bardak düşürüyor.",
+   "meaning": "number"
+  },
+  {
+   "id": 2,
+   "text": "Mama kabı dolu, ama ortası görünüyor; demek ki boş.",
+   "meaning": "statement"
+  },
+  {
+   "id": 3,
+   "text": "Öğlen: güneşin düştüğü tek kareyi kaplıyor.",
+   "meaning": "statement"
+  },
+  {
+   "id": 4,
+   "text": "Akşam: ona aldığım pahalı yatak yerine kargo kutusunu seçiyor.",
+   "meaning": "statement"
+  },
+  {
+   "id": 5,
+   "text": "Gece üçte koridorda nedensiz bir yarış.",
+   "meaning": "statement"
+  },
+  {
+   "id": 6,
+   "text": "Ve sabah, hiçbir şey olmamış gibi, yine o bardak.",
+   "meaning": "list"
+  }
+ ],
+ "plan": {
+  "film": "kedi",
+  "mode": "original",
+  "beats": [
+   {
+    "lines": [
+     1
+    ],
+    "meaning": "number",
+    "style": "silent-film",
+    "duration_s": 5.92,
+    "device": {
+     "layout": "photo",
+     "entrance": "projector",
+     "camera": "punch",
+     "transition_in": "start",
+     "frame": "bleed",
+     "caption": "subtitle"
+    },
+    "why": "one slapstick day: a silent comedy with jump-cut punch-ins, an iris and big intertitles"
+   },
+   {
+    "lines": [
+     2
+    ],
+    "meaning": "statement",
+    "style": "silent-film",
+    "duration_s": 3.96,
+    "device": {
+     "layout": "detail",
+     "entrance": "projector",
+     "camera": "punch",
+     "transition_in": "cut",
+     "frame": "bleed",
+     "caption": "subtitle"
+    },
+    "why": null
+   },
+   {
+    "lines": [
+     3
+    ],
+    "meaning": "statement",
+    "style": "silent-film",
+    "duration_s": 3.64,
+    "device": {
+     "layout": "photo",
+     "entrance": "projector",
+     "camera": "punch",
+     "transition_in": "cut",
+     "frame": "bleed",
+     "caption": "subtitle"
+    },
+    "why": null
+   },
+   {
+    "lines": [
+     4
+    ],
+    "meaning": "statement",
+    "style": "silent-film",
+    "duration_s": 4.56,
+    "device": {
+     "layout": "compare",
+     "entrance": "projector",
+     "camera": "punch",
+     "transition_in": "cut",
+     "frame": "bleed",
+     "caption": "subtitle"
+    },
+    "why": null
+   },
+   {
+    "lines": [
+     5
+    ],
+    "meaning": "statement",
+    "style": "silent-film",
+    "duration_s": 3.38,
+    "device": {
+     "layout": "bigword",
+     "entrance": "projector",
+     "camera": "punch",
+     "transition_in": "cut",
+     "frame": "bleed",
+     "caption": "subtitle"
+    },
+    "why": null
+   },
+   {
+    "lines": [
+     6
+    ],
+    "meaning": "list",
+    "style": "silent-film",
+    "duration_s": 4.79,
+    "device": {
+     "layout": "stamp",
+     "entrance": "projector",
+     "camera": "punch",
+     "transition_in": "cut",
+     "frame": "bleed",
+     "caption": "subtitle"
+    },
+    "why": null
+   }
+  ]
+ },
+ "kits": [
+  "ShotFilm"
+ ],
+ "gates": {
+  "fail": 0,
+  "warn": 4
+ },
+ "source": "videos/films/kedi",
+ "status": "draft",
+ "approved_by": null,
+ "approved_on": null,
+ "revisions": [],
+ "updated": "2026-12-14"
+}

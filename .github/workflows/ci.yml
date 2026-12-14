@@ -26,6 +26,8 @@ jobs:
         run: sudo apt-get update && sudo apt-get install -y ffmpeg
       - name: python packages
         run: pip install numpy scipy pillow soundfile faster-whisper "av<16"
+      - name: unit tests (director brain and tools)
+        run: python -m unittest discover -s core/tests -t . -v
       - name: json manifests
         run: |
           python -c "import json,glob;[json.load(open(f)) for f in ['package.json','core/package.json','hooks/hooks.json','.claude-plugin/plugin.json','.claude-plugin/marketplace.json']];print('json ok')"

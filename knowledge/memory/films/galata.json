@@ -1,0 +1,206 @@
+{
+ "film": "galata",
+ "channel": "vidbucks-demos",
+ "input": {
+  "topic": "İstanbul'un siluetinde yedi yüz yıllık bir kule durur.",
+  "reference": null,
+  "mode": "original"
+ },
+ "lines": [
+  {
+   "id": 1,
+   "text": "İstanbul'un siluetinde yedi yüz yıllık bir kule durur.",
+   "meaning": "number"
+  },
+  {
+   "id": 2,
+   "text": "Galata Kulesi, bin üç yüz kırk sekizde Cenevizliler tarafından tamamlandı.",
+   "meaning": "time"
+  },
+  {
+   "id": 3,
+   "text": "Adı o zamanlar İsa Kulesi'ydi.",
+   "meaning": "statement"
+  },
+  {
+   "id": 4,
+   "text": "Osmanlı döneminde yangın gözetleme kulesi oldu.",
+   "meaning": "time"
+  },
+  {
+   "id": 5,
+   "text": "Rivayete göre on yedinci yüzyılda Hezarfen Ahmet Çelebi buradan Üsküdar'a uçtu.",
+   "meaning": "time"
+  },
+  {
+   "id": 6,
+   "text": "Kule, yüzyıllar içinde yangın ve depremlerden sonra yeniden yapıldı.",
+   "meaning": "time"
+  },
+  {
+   "id": 7,
+   "text": "Bugün yaklaşık altmış yedi metre yüksekliğiyle şehrin simgelerinden biri.",
+   "meaning": "number"
+  },
+  {
+   "id": 8,
+   "text": "Ve hâlâ, Haliç'e yukarıdan bakan aynı pencereler orada.",
+   "meaning": "place"
+  }
+ ],
+ "plan": {
+  "film": "galata",
+  "mode": "original",
+  "beats": [
+   {
+    "lines": [
+     1
+    ],
+    "meaning": "number",
+    "style": "engraving",
+    "duration_s": 4.32,
+    "device": {
+     "layout": "bigword",
+     "entrance": "unfold",
+     "camera": "rostrum",
+     "transition_in": "start",
+     "frame": "print",
+     "caption": "lower"
+    },
+    "why": "the medieval tower: studied like an old print, a rostrum camera over paper"
+   },
+   {
+    "lines": [
+     2
+    ],
+    "meaning": "time",
+    "style": "engraving",
+    "duration_s": 5.48,
+    "device": {
+     "layout": "timeline",
+     "entrance": "unfold",
+     "camera": "rostrum",
+     "transition_in": "cut",
+     "frame": "print",
+     "caption": "lower"
+    },
+    "why": null
+   },
+   {
+    "lines": [
+     3
+    ],
+    "meaning": "statement",
+    "style": "engraving",
+    "duration_s": 2.82,
+    "device": {
+     "layout": "detail",
+     "entrance": "unfold",
+     "camera": "rostrum",
+     "transition_in": "cut",
+     "frame": "print",
+     "caption": "lower"
+    },
+    "why": null
+   },
+   {
+    "lines": [
+     4
+    ],
+    "meaning": "time",
+    "style": "halftone-dossier",
+    "duration_s": 3.74,
+    "device": {
+     "layout": "photo",
+     "entrance": "drop",
+     "camera": "handheld",
+     "transition_in": "act-change",
+     "frame": "polaroid",
+     "caption": "typewriter"
+    },
+    "why": "Ottoman centuries as a case file: finds dropped on a board, a typed legend, fires and quakes pinned together"
+   },
+   {
+    "lines": [
+     5
+    ],
+    "meaning": "time",
+    "style": "halftone-dossier",
+    "duration_s": 4.56,
+    "device": {
+     "layout": "typed",
+     "entrance": "drop",
+     "camera": "handheld",
+     "transition_in": "cut",
+     "frame": "polaroid",
+     "caption": "typewriter"
+    },
+    "why": null
+   },
+   {
+    "lines": [
+     6
+    ],
+    "meaning": "time",
+    "style": "halftone-dossier",
+    "duration_s": 4.06,
+    "device": {
+     "layout": "board",
+     "entrance": "drop",
+     "camera": "handheld",
+     "transition_in": "cut",
+     "frame": "polaroid",
+     "caption": "typewriter"
+    },
+    "why": null
+   },
+   {
+    "lines": [
+     7
+    ],
+    "meaning": "number",
+    "style": "silkscreen-poster",
+    "duration_s": 6.1,
+    "device": {
+     "layout": "number",
+     "entrance": "mask",
+     "camera": "drift",
+     "transition_in": "act-change",
+     "frame": "bleed",
+     "caption": "kinetic"
+    },
+    "why": "back to today: a loud poster, the number and the view"
+   },
+   {
+    "lines": [
+     8
+    ],
+    "meaning": "place",
+    "style": "silkscreen-poster",
+    "duration_s": 6.09,
+    "device": {
+     "layout": "photo",
+     "entrance": "mask",
+     "camera": "drift",
+     "transition_in": "cut",
+     "frame": "bleed",
+     "caption": "kinetic"
+    },
+    "why": null
+   }
+  ]
+ },
+ "kits": [
+  "ShotFilm"
+ ],
+ "gates": {
+  "fail": 0,
+  "warn": 6
+ },
+ "source": "videos/films/galata",
+ "status": "draft",
+ "approved_by": null,
+ "approved_on": null,
+ "revisions": [],
+ "updated": "2026-12-14"
+}

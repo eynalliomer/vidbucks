@@ -1,0 +1,206 @@
+{
+ "film": "petek",
+ "channel": "vidbucks-demos",
+ "input": {
+  "topic": "Bir arı kovanının içine bakın: her yer altıgen.",
+  "reference": null,
+  "mode": "original"
+ },
+ "lines": [
+  {
+   "id": 1,
+   "text": "Bir arı kovanının içine bakın: her yer altıgen.",
+   "meaning": "statement"
+  },
+  {
+   "id": 2,
+   "text": "Peki neden kare ya da daire değil?",
+   "meaning": "statement"
+  },
+  {
+   "id": 3,
+   "text": "Daireler yan yana gelince aralarında boşluk kalır.",
+   "meaning": "statement"
+  },
+  {
+   "id": 4,
+   "text": "Kareler boşluk bırakmaz, ama altıgen aynı alanı en kısa duvarla çevirir.",
+   "meaning": "statement"
+  },
+  {
+   "id": 5,
+   "text": "Bu da daha az bal mumu demek.",
+   "meaning": "compare"
+  },
+  {
+   "id": 6,
+   "text": "Matematikçi Thomas Hales bunu bin dokuz yüz doksan dokuzda kanıtladı.",
+   "meaning": "time"
+  },
+  {
+   "id": 7,
+   "text": "Bazı araştırmalara göre ısınan mum, hücreleri kendiliğinden bu şekle iter.",
+   "meaning": "compare"
+  },
+  {
+   "id": 8,
+   "text": "Doğa, en az malzemeyle en çok alanı seçer.",
+   "meaning": "statement"
+  }
+ ],
+ "plan": {
+  "film": "petek",
+  "mode": "original",
+  "beats": [
+   {
+    "lines": [
+     1
+    ],
+    "meaning": "statement",
+    "style": "flat-space-explainer",
+    "duration_s": 2.94,
+    "device": {
+     "layout": "photo",
+     "entrance": "mask",
+     "camera": "kenburns",
+     "transition_in": "start",
+     "frame": "bleed",
+     "caption": "karaoke"
+    },
+    "why": "the hook: a look inside the hive, then the question in two big words"
+   },
+   {
+    "lines": [
+     2
+    ],
+    "meaning": "statement",
+    "style": "flat-space-explainer",
+    "duration_s": 1.9,
+    "device": {
+     "layout": "bigword",
+     "entrance": "mask",
+     "camera": "kenburns",
+     "transition_in": "cut",
+     "frame": "bleed",
+     "caption": "karaoke"
+    },
+    "why": null
+   },
+   {
+    "lines": [
+     3
+    ],
+    "meaning": "statement",
+    "style": "blueprint",
+    "duration_s": 2.62,
+    "device": {
+     "layout": "compare",
+     "entrance": "blinds",
+     "camera": "rostrum",
+     "transition_in": "act-change",
+     "frame": "hex",
+     "caption": "margin"
+    },
+    "why": "the proof: geometry plates, pictures seen through hexagons, a rostrum camera, notes in the margin"
+   },
+   {
+    "lines": [
+     4
+    ],
+    "meaning": "statement",
+    "style": "blueprint",
+    "duration_s": 5.26,
+    "device": {
+     "layout": "bars",
+     "entrance": "blinds",
+     "camera": "rostrum",
+     "transition_in": "cut",
+     "frame": "hex",
+     "caption": "margin"
+    },
+    "why": null
+   },
+   {
+    "lines": [
+     5
+    ],
+    "meaning": "compare",
+    "style": "blueprint",
+    "duration_s": 2.58,
+    "device": {
+     "layout": "ratio",
+     "entrance": "blinds",
+     "camera": "rostrum",
+     "transition_in": "cut",
+     "frame": "hex",
+     "caption": "margin"
+    },
+    "why": null
+   },
+   {
+    "lines": [
+     6
+    ],
+    "meaning": "time",
+    "style": "blueprint",
+    "duration_s": 1.08,
+    "device": {
+     "layout": "typed",
+     "entrance": "blinds",
+     "camera": "rostrum",
+     "transition_in": "cut",
+     "frame": "hex",
+     "caption": "margin"
+    },
+    "why": null
+   },
+   {
+    "lines": [
+     7
+    ],
+    "meaning": "compare",
+    "style": "risograph",
+    "duration_s": 3.36,
+    "device": {
+     "layout": "detail",
+     "entrance": "tear",
+     "camera": "handheld",
+     "transition_in": "act-change",
+     "frame": "torn",
+     "caption": "kinetic"
+    },
+    "why": "back to the bees: warm ink, torn prints, a hand-held look"
+   },
+   {
+    "lines": [
+     8
+    ],
+    "meaning": "statement",
+    "style": "risograph",
+    "duration_s": 13.4,
+    "device": {
+     "layout": "photo",
+     "entrance": "tear",
+     "camera": "handheld",
+     "transition_in": "cut",
+     "frame": "torn",
+     "caption": "kinetic"
+    },
+    "why": null
+   }
+  ]
+ },
+ "kits": [
+  "ShotFilm"
+ ],
+ "gates": {
+  "fail": 0,
+  "warn": 0
+ },
+ "source": "videos/films/petek",
+ "status": "draft",
+ "approved_by": null,
+ "approved_on": null,
+ "revisions": [],
+ "updated": "2026-12-14"
+}

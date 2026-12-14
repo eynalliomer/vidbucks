@@ -1,0 +1,184 @@
+{
+ "film": "deprem",
+ "channel": "vidbucks-demos",
+ "input": {
+  "topic": "Deprem anı saniyelerdir; hazırlık ise bugün yapılır.",
+  "reference": null,
+  "mode": "original"
+ },
+ "lines": [
+  {
+   "id": 1,
+   "text": "Deprem anı saniyelerdir; hazırlık ise bugün yapılır.",
+   "meaning": "statement"
+  },
+  {
+   "id": 2,
+   "text": "Çantanızda en az üç günlük su olsun.",
+   "meaning": "number"
+  },
+  {
+   "id": 3,
+   "text": "Bozulmayan yiyecekler ve bir el feneri.",
+   "meaning": "list"
+  },
+  {
+   "id": 4,
+   "text": "Bir düdük: sesiniz yetmediğinde sizi o duyurur.",
+   "meaning": "statement"
+  },
+  {
+   "id": 5,
+   "text": "İlk yardım seti ve düzenli kullandığınız ilaçlar.",
+   "meaning": "list"
+  },
+  {
+   "id": 6,
+   "text": "Kimlik fotokopileri ve biraz nakit.",
+   "meaning": "list"
+  },
+  {
+   "id": 7,
+   "text": "Çantayı kapının yanında tutun, ailece buluşma noktanızı belirleyin.",
+   "meaning": "statement"
+  }
+ ],
+ "plan": {
+  "film": "deprem",
+  "mode": "original",
+  "beats": [
+   {
+    "lines": [
+     1
+    ],
+    "meaning": "statement",
+    "style": "pictogram-motion",
+    "duration_s": 4.48,
+    "device": {
+     "layout": "bigword",
+     "entrance": "slide",
+     "camera": "locked",
+     "transition_in": "start",
+     "frame": "circle",
+     "caption": "karaoke"
+    },
+    "why": "one public checklist in one voice: a locked camera, round frames, the spoken word lights up; every item is its own graphic"
+   },
+   {
+    "lines": [
+     2
+    ],
+    "meaning": "number",
+    "style": "pictogram-motion",
+    "duration_s": 3.24,
+    "device": {
+     "layout": "pictos",
+     "entrance": "slide",
+     "camera": "locked",
+     "transition_in": "cut",
+     "frame": "circle",
+     "caption": "karaoke"
+    },
+    "why": null
+   },
+   {
+    "lines": [
+     3
+    ],
+    "meaning": "list",
+    "style": "pictogram-motion",
+    "duration_s": 3.26,
+    "device": {
+     "layout": "list",
+     "entrance": "slide",
+     "camera": "locked",
+     "transition_in": "cut",
+     "frame": "circle",
+     "caption": "karaoke"
+    },
+    "why": null
+   },
+   {
+    "lines": [
+     4
+    ],
+    "meaning": "statement",
+    "style": "pictogram-motion",
+    "duration_s": 3.6,
+    "device": {
+     "layout": "title",
+     "entrance": "slide",
+     "camera": "locked",
+     "transition_in": "cut",
+     "frame": "circle",
+     "caption": "karaoke"
+    },
+    "why": null
+   },
+   {
+    "lines": [
+     5
+    ],
+    "meaning": "list",
+    "style": "pictogram-motion",
+    "duration_s": 4.3,
+    "device": {
+     "layout": "collage",
+     "entrance": "slide",
+     "camera": "locked",
+     "transition_in": "cut",
+     "frame": "circle",
+     "caption": "karaoke"
+    },
+    "why": null
+   },
+   {
+    "lines": [
+     6
+    ],
+    "meaning": "list",
+    "style": "pictogram-motion",
+    "duration_s": 3.26,
+    "device": {
+     "layout": "diagram",
+     "entrance": "slide",
+     "camera": "locked",
+     "transition_in": "cut",
+     "frame": "circle",
+     "caption": "karaoke"
+    },
+    "why": null
+   },
+   {
+    "lines": [
+     7
+    ],
+    "meaning": "statement",
+    "style": "pictogram-motion",
+    "duration_s": 5.59,
+    "device": {
+     "layout": "photo",
+     "entrance": "slide",
+     "camera": "locked",
+     "transition_in": "cut",
+     "frame": "circle",
+     "caption": "karaoke"
+    },
+    "why": null
+   }
+  ]
+ },
+ "kits": [
+  "ShotFilm"
+ ],
+ "gates": {
+  "fail": 0,
+  "warn": 4
+ },
+ "source": "videos/films/deprem",
+ "status": "draft",
+ "approved_by": null,
+ "approved_on": null,
+ "revisions": [],
+ "updated": "2026-12-14"
+}

@@ -13,6 +13,7 @@ Checks (FAIL blocks delivery, WARN is shown with a timecode and a fix):
   life       share of near-still moments (0.25 s steps); every shot must change something (static shots listed)
   settle     (motion/layers/board) every designed shot holds still >= 0.5 s once it lands (motion_check.py)
   freeze     one part of the frame pixel-frozen >= 1 s while the rest moves (stuck overlay, frozen AI subject)
+  rhythm     the render's changes on a timer (metronome) or the same edit pattern every 4-16 s (rhythm_check.py)
   repeats    adjacent shots with the same framing; one-frame pops/flashes; frozen and black stretches
   dead air   silences >= 1.2 s (ffmpeg silencedetect) and the longest one
   text       words burned into the picture (Apple Vision OCR on macOS; tesseract if installed; else "not checked")
@@ -219,6 +220,13 @@ def gate(path, a):
         for sev, chk, msg, fix, t in MC.findings(gf, fps, shots, getattr(a, "profile", "vlog")): add(sev, chk, msg, fix, t)
     except Exception as e:
         add("INFO", "settle", f"settle / freeze not checked ({e})")
+    try:                                                                  # template rhythm in the render (rhythm_check.py)
+        import rhythm_check as RC
+        ev, _d = RC.events_from_frames(fr, fps, cuts)
+        R["rhythm"] = RC.findings(ev, dur)
+        for x in R["rhythm"]["findings"]: add("WARN", "rhythm", x, "vary shot lengths and moves by meaning; see docs/shots and the director brain's plan", None)
+    except Exception as e:
+        add("INFO", "rhythm", f"rhythm not checked ({e})")
     for s, e in statics:
         add("WARN", "life", f"static shot {tc(s)}-{tc(e)} ({e - s:.1f} s): nothing changes", "give it an action or a camera move, or cut it shorter", s)
     for i in range(1, len(mids)):
