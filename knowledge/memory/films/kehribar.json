@@ -1,0 +1,184 @@
+{
+ "film": "kehribar",
+ "channel": "vidbucks-demos",
+ "input": {
+  "topic": "Bin dokuz yüz kırk bir. Bir saray odası parça parça sökülüyor.",
+  "reference": null,
+  "mode": "original"
+ },
+ "lines": [
+  {
+   "id": 1,
+   "text": "Bin dokuz yüz kırk bir. Bir saray odası parça parça sökülüyor.",
+   "meaning": "time"
+  },
+  {
+   "id": 2,
+   "text": "Duvarları tamamen kehribardan: Kehribar Oda.",
+   "meaning": "statement"
+  },
+  {
+   "id": 3,
+   "text": "On sekizinci yüzyılda Prusya kralı onu Rus Çarı Büyük Petro'ya hediye etmişti.",
+   "meaning": "time"
+  },
+  {
+   "id": 4,
+   "text": "İkinci Dünya Savaşı'nda Alman askerleri odayı Königsberg'e taşıdı.",
+   "meaning": "place"
+  },
+  {
+   "id": 5,
+   "text": "Bin dokuz yüz kırk beşten sonra iz kayboldu.",
+   "meaning": "time"
+  },
+  {
+   "id": 6,
+   "text": "Bugün sarayda gördüğünüz oda, sonradan yapılmış bir kopya.",
+   "meaning": "statement"
+  },
+  {
+   "id": 7,
+   "text": "Orijinali hâlâ kayıp.",
+   "meaning": "statement"
+  }
+ ],
+ "plan": {
+  "film": "kehribar",
+  "mode": "original",
+  "beats": [
+   {
+    "lines": [
+     1
+    ],
+    "meaning": "time",
+    "style": "spy-titles",
+    "duration_s": 5.74,
+    "device": {
+     "layout": "photo",
+     "entrance": "slide",
+     "camera": "whip",
+     "transition_in": "start",
+     "frame": "bleed",
+     "caption": "kinetic"
+    },
+    "why": "a cold open in 1941: whip pans, slabs of type"
+   },
+   {
+    "lines": [
+     2
+    ],
+    "meaning": "statement",
+    "style": "spy-titles",
+    "duration_s": 3.72,
+    "device": {
+     "layout": "detail",
+     "entrance": "slide",
+     "camera": "whip",
+     "transition_in": "cut",
+     "frame": "bleed",
+     "caption": "kinetic"
+    },
+    "why": null
+   },
+   {
+    "lines": [
+     3
+    ],
+    "meaning": "time",
+    "style": "woodcut",
+    "duration_s": 4.0,
+    "device": {
+     "layout": "document",
+     "entrance": "tear",
+     "camera": "locked",
+     "transition_in": "act-change",
+     "frame": "torn",
+     "caption": "lower"
+    },
+    "why": "the eighteenth-century gift and the wartime route: old ink on torn paper"
+   },
+   {
+    "lines": [
+     4
+    ],
+    "meaning": "place",
+    "style": "woodcut",
+    "duration_s": 4.32,
+    "device": {
+     "layout": "map",
+     "entrance": "tear",
+     "camera": "locked",
+     "transition_in": "cut",
+     "frame": "torn",
+     "caption": "lower"
+    },
+    "why": null
+   },
+   {
+    "lines": [
+     5
+    ],
+    "meaning": "time",
+    "style": "halftone-dossier",
+    "duration_s": 5.5,
+    "device": {
+     "layout": "stamp",
+     "entrance": "drop",
+     "camera": "kenburns",
+     "transition_in": "act-change",
+     "frame": "polaroid",
+     "caption": "typewriter"
+    },
+    "why": "the open case file: polaroids dropped on a desk, typed notes, a board that ends on a question"
+   },
+   {
+    "lines": [
+     6
+    ],
+    "meaning": "statement",
+    "style": "halftone-dossier",
+    "duration_s": 4.54,
+    "device": {
+     "layout": "compare",
+     "entrance": "drop",
+     "camera": "kenburns",
+     "transition_in": "cut",
+     "frame": "polaroid",
+     "caption": "typewriter"
+    },
+    "why": null
+   },
+   {
+    "lines": [
+     7
+    ],
+    "meaning": "statement",
+    "style": "halftone-dossier",
+    "duration_s": 2.71,
+    "device": {
+     "layout": "board",
+     "entrance": "drop",
+     "camera": "kenburns",
+     "transition_in": "cut",
+     "frame": "polaroid",
+     "caption": "typewriter"
+    },
+    "why": null
+   }
+  ]
+ },
+ "kits": [
+  "ShotFilm"
+ ],
+ "gates": {
+  "fail": 0,
+  "warn": 2
+ },
+ "source": "videos/films/kehribar",
+ "status": "draft",
+ "approved_by": null,
+ "approved_on": null,
+ "revisions": [],
+ "updated": "2026-12-14"
+}

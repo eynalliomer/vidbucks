@@ -1,0 +1,162 @@
+{
+ "film": "nova",
+ "channel": "vidbucks-demos",
+ "input": {
+  "topic": "Bileğinizdeki saat artık sizi dinliyor.",
+  "reference": null,
+  "mode": "original"
+ },
+ "lines": [
+  {
+   "id": 1,
+   "text": "Bileğinizdeki saat artık sizi dinliyor.",
+   "meaning": "statement"
+  },
+  {
+   "id": 2,
+   "text": "Nova S, yedi gün süren pille geliyor.",
+   "meaning": "number"
+  },
+  {
+   "id": 3,
+   "text": "Kalp ritmi, uyku ve oksijen tek ekranda.",
+   "meaning": "list"
+  },
+  {
+   "id": 4,
+   "text": "Kasası yalnızca otuz iki gram.",
+   "meaning": "number"
+  },
+  {
+   "id": 5,
+   "text": "Üç renk: gece, kum ve okyanus.",
+   "meaning": "number"
+  },
+  {
+   "id": 6,
+   "text": "Ön siparişler bugün başlıyor.",
+   "meaning": "statement"
+  }
+ ],
+ "plan": {
+  "film": "nova",
+  "mode": "original",
+  "beats": [
+   {
+    "lines": [
+     1
+    ],
+    "meaning": "statement",
+    "style": "dark-keynote",
+    "duration_s": 3.44,
+    "device": {
+     "layout": "photo",
+     "entrance": "scan",
+     "camera": "whip",
+     "transition_in": "start",
+     "frame": "window",
+     "caption": "kinetic"
+    },
+    "why": "one launch in one voice: the product scans in, whip moves, huge spoken phrases"
+   },
+   {
+    "lines": [
+     2
+    ],
+    "meaning": "number",
+    "style": "dark-keynote",
+    "duration_s": 3.0,
+    "device": {
+     "layout": "number",
+     "entrance": "scan",
+     "camera": "whip",
+     "transition_in": "cut",
+     "frame": "window",
+     "caption": "kinetic"
+    },
+    "why": null
+   },
+   {
+    "lines": [
+     3
+    ],
+    "meaning": "list",
+    "style": "dark-keynote",
+    "duration_s": 1.94,
+    "device": {
+     "layout": "diagram",
+     "entrance": "scan",
+     "camera": "whip",
+     "transition_in": "cut",
+     "frame": "window",
+     "caption": "kinetic"
+    },
+    "why": null
+   },
+   {
+    "lines": [
+     4
+    ],
+    "meaning": "number",
+    "style": "dark-keynote",
+    "duration_s": 3.02,
+    "device": {
+     "layout": "bigword",
+     "entrance": "scan",
+     "camera": "whip",
+     "transition_in": "cut",
+     "frame": "window",
+     "caption": "kinetic"
+    },
+    "why": null
+   },
+   {
+    "lines": [
+     5
+    ],
+    "meaning": "number",
+    "style": "dark-keynote",
+    "duration_s": 2.82,
+    "device": {
+     "layout": "filmstrip",
+     "entrance": "scan",
+     "camera": "whip",
+     "transition_in": "cut",
+     "frame": "window",
+     "caption": "kinetic"
+    },
+    "why": null
+   },
+   {
+    "lines": [
+     6
+    ],
+    "meaning": "statement",
+    "style": "dark-keynote",
+    "duration_s": 4.68,
+    "device": {
+     "layout": "title",
+     "entrance": "scan",
+     "camera": "whip",
+     "transition_in": "cut",
+     "frame": "window",
+     "caption": "kinetic"
+    },
+    "why": null
+   }
+  ]
+ },
+ "kits": [
+  "ShotFilm"
+ ],
+ "gates": {
+  "fail": 0,
+  "warn": 1
+ },
+ "source": "videos/films/nova",
+ "status": "draft",
+ "approved_by": null,
+ "approved_on": null,
+ "revisions": [],
+ "updated": "2026-12-14"
+}

@@ -1,0 +1,184 @@
+{
+ "film": "enflasyon",
+ "channel": "vidbucks-demos",
+ "input": {
+  "topic": "Aynı yüz lira, geçen yıl daha dolu bir sepet alıyordu.",
+  "reference": null,
+  "mode": "original"
+ },
+ "lines": [
+  {
+   "id": 1,
+   "text": "Aynı yüz lira, geçen yıl daha dolu bir sepet alıyordu.",
+   "meaning": "number"
+  },
+  {
+   "id": 2,
+   "text": "Buna enflasyon diyoruz: fiyatların genel olarak artması.",
+   "meaning": "statement"
+  },
+  {
+   "id": 3,
+   "text": "Para hızla çoğaldığında ya da maliyetler yükseldiğinde fiyatlar tırmanır.",
+   "meaning": "statement"
+  },
+  {
+   "id": 4,
+   "text": "Yüzde on enflasyon, yüz liralık sepetin yüz on lira olması demek.",
+   "meaning": "number"
+  },
+  {
+   "id": 5,
+   "text": "Maaşlar aynı hızla artmazsa alım gücü düşer.",
+   "meaning": "statement"
+  },
+  {
+   "id": 6,
+   "text": "Merkez bankaları bu yüzden faizi bir fren gibi kullanır.",
+   "meaning": "statement"
+  },
+  {
+   "id": 7,
+   "text": "Sepetinize her baktığınızda aslında bir grafik görüyorsunuz.",
+   "meaning": "statement"
+  }
+ ],
+ "plan": {
+  "film": "enflasyon",
+  "mode": "original",
+  "beats": [
+   {
+    "lines": [
+     1
+    ],
+    "meaning": "number",
+    "style": "dataviz",
+    "duration_s": 4.2,
+    "device": {
+     "layout": "versus",
+     "entrance": "mask",
+     "camera": "locked",
+     "transition_in": "start",
+     "frame": "window",
+     "caption": "subtitle"
+    },
+    "why": "one explanation in one voice: a locked camera, every line a different graphic that carries the fact"
+   },
+   {
+    "lines": [
+     2
+    ],
+    "meaning": "statement",
+    "style": "dataviz",
+    "duration_s": 4.26,
+    "device": {
+     "layout": "bigword",
+     "entrance": "mask",
+     "camera": "locked",
+     "transition_in": "cut",
+     "frame": "window",
+     "caption": "subtitle"
+    },
+    "why": null
+   },
+   {
+    "lines": [
+     3
+    ],
+    "meaning": "statement",
+    "style": "dataviz",
+    "duration_s": 4.92,
+    "device": {
+     "layout": "steps",
+     "entrance": "mask",
+     "camera": "locked",
+     "transition_in": "cut",
+     "frame": "window",
+     "caption": "subtitle"
+    },
+    "why": null
+   },
+   {
+    "lines": [
+     4
+    ],
+    "meaning": "number",
+    "style": "dataviz",
+    "duration_s": 5.08,
+    "device": {
+     "layout": "bars",
+     "entrance": "mask",
+     "camera": "locked",
+     "transition_in": "cut",
+     "frame": "window",
+     "caption": "subtitle"
+    },
+    "why": null
+   },
+   {
+    "lines": [
+     5
+    ],
+    "meaning": "statement",
+    "style": "dataviz",
+    "duration_s": 3.66,
+    "device": {
+     "layout": "gauge",
+     "entrance": "mask",
+     "camera": "locked",
+     "transition_in": "cut",
+     "frame": "window",
+     "caption": "subtitle"
+    },
+    "why": null
+   },
+   {
+    "lines": [
+     6
+    ],
+    "meaning": "statement",
+    "style": "dataviz",
+    "duration_s": 3.98,
+    "device": {
+     "layout": "photo",
+     "entrance": "mask",
+     "camera": "locked",
+     "transition_in": "cut",
+     "frame": "window",
+     "caption": "subtitle"
+    },
+    "why": null
+   },
+   {
+    "lines": [
+     7
+    ],
+    "meaning": "statement",
+    "style": "dataviz",
+    "duration_s": 5.43,
+    "device": {
+     "layout": "document",
+     "entrance": "mask",
+     "camera": "locked",
+     "transition_in": "cut",
+     "frame": "window",
+     "caption": "subtitle"
+    },
+    "why": null
+   }
+  ]
+ },
+ "kits": [
+  "ShotFilm"
+ ],
+ "gates": {
+  "fail": 0,
+  "warn": 6
+ },
+ "source": "videos/films/enflasyon",
+ "status": "draft",
+ "approved_by": null,
+ "approved_on": null,
+ "revisions": [],
+ "updated": "2026-12-14"
+}

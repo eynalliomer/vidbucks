@@ -55,6 +55,7 @@ ok = run(PY, ["../scripts/doc_check.py"], "every tool and doc the manuals name e
 ok = run(PY, ["../scripts/utf8_lint.py"], "text files are read/written as UTF-8 (Windows code pages)") && ok;
 ok = run(PY, ["tools/style_spec.py", "validate"], "every style spec complete and linked from the registry") && ok;
 ok = run(PY, ["-m", "unittest", "discover", "-s", "tests", "-t", "."], "unit tests (director brain and tools)") && ok;
+ok = run(PY, ["tools/brain_inventory.py"], "director brain inventory rebuilt from the code") && ok;
 ok = run("node", ["tools/register.mjs"], "register video") && ok;
 ok = ok && run("npx", ["tsc", "--noEmit"], "typescript compiles");
 ok = ok && run(PY, ["tools/check_anchors.py", name], "anchors match the narration timing");

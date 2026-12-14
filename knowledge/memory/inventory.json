@@ -1,0 +1,2239 @@
+{
+ "built": "2026-12-14",
+ "items": [
+  {
+   "kind": "composition",
+   "id": "Tpl-IconStory",
+   "does": "",
+   "evidence": []
+  },
+  {
+   "kind": "composition",
+   "id": "Tpl-ObjectStory",
+   "does": "",
+   "evidence": []
+  },
+  {
+   "kind": "composition",
+   "id": "Tpl-KineticType-Vertical",
+   "does": "",
+   "evidence": []
+  },
+  {
+   "kind": "composition",
+   "id": "Tpl-KineticType-Horizontal",
+   "does": "",
+   "evidence": []
+  },
+  {
+   "kind": "composition",
+   "id": "Tpl-ParticleBloom",
+   "does": "",
+   "evidence": []
+  },
+  {
+   "kind": "composition",
+   "id": "Tpl-ThreeStage",
+   "does": "",
+   "evidence": []
+  },
+  {
+   "kind": "composition",
+   "id": "Tpl-BoardFilm",
+   "does": "",
+   "evidence": []
+  },
+  {
+   "kind": "composition",
+   "id": "Tpl-LayerScene",
+   "does": "",
+   "evidence": []
+  },
+  {
+   "kind": "composition",
+   "id": "Tpl-SwissDance",
+   "does": "",
+   "evidence": []
+  },
+  {
+   "kind": "composition",
+   "id": "Tpl-MultiStyle",
+   "does": "",
+   "evidence": []
+  },
+  {
+   "kind": "composition",
+   "id": "Tpl-MultiStyle-Many",
+   "does": "",
+   "evidence": []
+  },
+  {
+   "kind": "composition",
+   "id": "Tpl-ShotFilm",
+   "does": "",
+   "evidence": [
+    {
+     "film": "culluk",
+     "status": "draft"
+    },
+    {
+     "film": "curie",
+     "status": "draft"
+    },
+    {
+     "film": "deprem",
+     "status": "draft"
+    },
+    {
+     "film": "enflasyon",
+     "status": "draft"
+    },
+    {
+     "film": "fifties",
+     "status": "draft"
+    },
+    {
+     "film": "galata",
+     "status": "draft"
+    },
+    {
+     "film": "kahve",
+     "status": "draft"
+    },
+    {
+     "film": "kedi",
+     "status": "draft"
+    },
+    {
+     "film": "kehribar",
+     "status": "draft"
+    },
+    {
+     "film": "nova",
+     "status": "draft"
+    },
+    {
+     "film": "petek",
+     "status": "draft"
+    },
+    {
+     "film": "shots-piri",
+     "status": "draft"
+    }
+   ]
+  },
+  {
+   "kind": "composition",
+   "id": "MediaReel",
+   "does": "",
+   "evidence": []
+  },
+  {
+   "kind": "composition",
+   "id": "MediaScene-demo",
+   "does": "",
+   "evidence": []
+  },
+  {
+   "kind": "composition",
+   "id": "MediaScene-demo-v",
+   "does": "",
+   "evidence": []
+  },
+  {
+   "kind": "composition",
+   "id": "MediaIconSheet",
+   "does": "",
+   "evidence": []
+  },
+  {
+   "kind": "composition",
+   "id": "ChatStory",
+   "does": "",
+   "evidence": []
+  },
+  {
+   "kind": "composition",
+   "id": "DataRace",
+   "does": "",
+   "evidence": []
+  },
+  {
+   "kind": "composition",
+   "id": "Countdown",
+   "does": "",
+   "evidence": []
+  },
+  {
+   "kind": "composition",
+   "id": "MorphDemo",
+   "does": "",
+   "evidence": []
+  },
+  {
+   "kind": "composition",
+   "id": "Whiteboard",
+   "does": "",
+   "evidence": []
+  },
+  {
+   "kind": "composition",
+   "id": "AdSpot",
+   "does": "",
+   "evidence": []
+  },
+  {
+   "kind": "composition",
+   "id": "ArchiveDoc",
+   "does": "",
+   "evidence": []
+  },
+  {
+   "kind": "composition",
+   "id": "InkStory",
+   "does": "",
+   "evidence": []
+  },
+  {
+   "kind": "composition",
+   "id": "InkStoryAI",
+   "does": "",
+   "evidence": []
+  },
+  {
+   "kind": "composition",
+   "id": "StormWorld",
+   "does": "",
+   "evidence": []
+  },
+  {
+   "kind": "composition",
+   "id": "LogoReveal",
+   "does": "",
+   "evidence": []
+  },
+  {
+   "kind": "composition",
+   "id": "MythDoc",
+   "does": "",
+   "evidence": []
+  },
+  {
+   "kind": "composition",
+   "id": "ClipVlog",
+   "does": "",
+   "evidence": []
+  },
+  {
+   "kind": "composition",
+   "id": "VidbucksPromo",
+   "does": "",
+   "evidence": []
+  },
+  {
+   "kind": "composition",
+   "id": "VidbucksPromo2",
+   "does": "",
+   "evidence": []
+  },
+  {
+   "kind": "composition",
+   "id": "VidbucksPromo3",
+   "does": "",
+   "evidence": []
+  },
+  {
+   "kind": "composition",
+   "id": "VidbucksPromo4",
+   "does": "",
+   "evidence": []
+  },
+  {
+   "kind": "composition",
+   "id": "MediaGallery",
+   "does": "",
+   "evidence": []
+  },
+  {
+   "kind": "composition",
+   "id": "CardGallery",
+   "does": "",
+   "evidence": []
+  },
+  {
+   "kind": "composition",
+   "id": "FootageEdit",
+   "does": "",
+   "evidence": []
+  },
+  {
+   "kind": "composition",
+   "id": "NSA-News",
+   "does": "",
+   "evidence": []
+  },
+  {
+   "kind": "composition",
+   "id": "Bunker-demo",
+   "does": "",
+   "evidence": []
+  },
+  {
+   "kind": "composition",
+   "id": "Gym-tech",
+   "does": "",
+   "evidence": []
+  },
+  {
+   "kind": "composition",
+   "id": "Gym-edit",
+   "does": "",
+   "evidence": []
+  },
+  {
+   "kind": "composition",
+   "id": "Bunker-herotest",
+   "does": "",
+   "evidence": []
+  },
+  {
+   "kind": "composition",
+   "id": "DollarLira",
+   "does": "",
+   "evidence": []
+  },
+  {
+   "kind": "composition",
+   "id": "DolarPromo",
+   "does": "",
+   "evidence": []
+  },
+  {
+   "kind": "composition",
+   "id": "AiAgents",
+   "does": "",
+   "evidence": []
+  },
+  {
+   "kind": "composition",
+   "id": "LaptopGlass",
+   "does": "",
+   "evidence": []
+  },
+  {
+   "kind": "composition",
+   "id": "JericoLaptop",
+   "does": "",
+   "evidence": []
+  },
+  {
+   "kind": "composition",
+   "id": "JericoCinematic",
+   "does": "",
+   "evidence": []
+  },
+  {
+   "kind": "kit",
+   "id": "ad",
+   "does": "",
+   "evidence": []
+  },
+  {
+   "kind": "kit",
+   "id": "archive",
+   "does": "",
+   "evidence": []
+  },
+  {
+   "kind": "kit",
+   "id": "board",
+   "does": "",
+   "evidence": []
+  },
+  {
+   "kind": "kit",
+   "id": "bunker",
+   "does": "",
+   "evidence": []
+  },
+  {
+   "kind": "kit",
+   "id": "cards",
+   "does": "",
+   "evidence": []
+  },
+  {
+   "kind": "kit",
+   "id": "chat",
+   "does": "",
+   "evidence": []
+  },
+  {
+   "kind": "kit",
+   "id": "data",
+   "does": "",
+   "evidence": []
+  },
+  {
+   "kind": "kit",
+   "id": "footage",
+   "does": "",
+   "evidence": []
+  },
+  {
+   "kind": "kit",
+   "id": "gym",
+   "does": "",
+   "evidence": []
+  },
+  {
+   "kind": "kit",
+   "id": "ink",
+   "does": "",
+   "evidence": []
+  },
+  {
+   "kind": "kit",
+   "id": "layers",
+   "does": "",
+   "evidence": []
+  },
+  {
+   "kind": "kit",
+   "id": "list",
+   "does": "",
+   "evidence": []
+  },
+  {
+   "kind": "kit",
+   "id": "logo",
+   "does": "",
+   "evidence": []
+  },
+  {
+   "kind": "kit",
+   "id": "media",
+   "does": "",
+   "evidence": []
+  },
+  {
+   "kind": "kit",
+   "id": "multi",
+   "does": "",
+   "evidence": []
+  },
+  {
+   "kind": "kit",
+   "id": "myth",
+   "does": "",
+   "evidence": []
+  },
+  {
+   "kind": "kit",
+   "id": "news",
+   "does": "",
+   "evidence": []
+  },
+  {
+   "kind": "kit",
+   "id": "promo",
+   "does": "",
+   "evidence": []
+  },
+  {
+   "kind": "kit",
+   "id": "shots",
+   "does": "",
+   "evidence": []
+  },
+  {
+   "kind": "kit",
+   "id": "storm",
+   "does": "",
+   "evidence": []
+  },
+  {
+   "kind": "kit",
+   "id": "swiss",
+   "does": "",
+   "evidence": []
+  },
+  {
+   "kind": "kit",
+   "id": "three",
+   "does": "",
+   "evidence": []
+  },
+  {
+   "kind": "kit",
+   "id": "type",
+   "does": "",
+   "evidence": []
+  },
+  {
+   "kind": "kit",
+   "id": "vlog",
+   "does": "",
+   "evidence": []
+  },
+  {
+   "kind": "tool",
+   "id": "ad_variants.py",
+   "does": "ad_variants.py - one ad template x a CSV of rows = N finished ad variants (AdSpot kit), each in every aspect it asks for.",
+   "evidence": []
+  },
+  {
+   "kind": "tool",
+   "id": "align_script.py",
+   "does": "align_script.py - forced alignment: OUR script's words placed on the narration (no transcription guesswork).",
+   "evidence": []
+  },
+  {
+   "kind": "tool",
+   "id": "analysis_selftest.py",
+   "does": "analysis_selftest.py - prove the analysers are right before trusting them on a real reference.",
+   "evidence": []
+  },
+  {
+   "kind": "tool",
+   "id": "analyze_reference.py",
+   "does": "analyze_reference.py - measure a reference video and propose a scene-by-scene plan.",
+   "evidence": []
+  },
+  {
+   "kind": "tool",
+   "id": "archive_build.py",
+   "does": "archive_build.py - turn an ArchiveDoc film plan into render props and sound cues, timed to the narration.",
+   "evidence": []
+  },
+  {
+   "kind": "tool",
+   "id": "archive_clips.py",
+   "does": "Period footage from trusted public archives, with the licence checked per item.",
+   "evidence": []
+  },
+  {
+   "kind": "tool",
+   "id": "asr_line_check.py",
+   "does": "asr_line_check.py - every narration line is heard back exactly as written (catches TTS skips, slurs, wrong numbers).",
+   "evidence": []
+  },
+  {
+   "kind": "tool",
+   "id": "beatmap.py",
+   "does": "beatmap.py - the beat grid of a music track, and big moments snapped onto it.",
+   "evidence": []
+  },
+  {
+   "kind": "tool",
+   "id": "blank_start.py",
+   "does": "python tools/blank_start.py <video> [--fix]  -> scenes whose first visible object appears later than 0.6 s after the scene start.",
+   "evidence": []
+  },
+  {
+   "kind": "tool",
+   "id": "board_map.py",
+   "does": "board_map.py - a map print for BoardFilm from Natural Earth (public domain), projected straight into world pixels.",
+   "evidence": []
+  },
+  {
+   "kind": "tool",
+   "id": "brain_backfill.py",
+   "does": "brain_backfill.py - turn the films and references Vidbucks already has into memory records, so the director brain",
+   "evidence": []
+  },
+  {
+   "kind": "tool",
+   "id": "brain_inventory.py",
+   "does": "brain_inventory.py - what Vidbucks can do, read from the code itself, so the director brain plans only what can be",
+   "evidence": []
+  },
+  {
+   "kind": "tool",
+   "id": "brain_memory.py",
+   "does": "brain_memory.py - the director brain's edit memory: what was made, how, for which channel, and what the user approved.",
+   "evidence": []
+  },
+  {
+   "kind": "tool",
+   "id": "brain_plan.py",
+   "does": "brain_plan.py - the edit plan format of the director brain, and the periodicity measure both the plan scorer and the",
+   "evidence": []
+  },
+  {
+   "kind": "tool",
+   "id": "brain_text.py",
+   "does": "brain_text.py - what each script line MEANS, and how alike two scripts are. The director brain chooses a device from",
+   "evidence": []
+  },
+  {
+   "kind": "tool",
+   "id": "build-library-index.mjs",
+   "does": "Merge every audio source into one searchable index: src/audio-lib.json (+ public/audio-lib/CREDITS.txt).",
+   "evidence": []
+  },
+  {
+   "kind": "tool",
+   "id": "cards.py",
+   "does": "cards.py - the motion-graphic card library (core/styles/cards.json; components in src/kits/cards/Cards.tsx).",
+   "evidence": []
+  },
+  {
+   "kind": "tool",
+   "id": "chapters.py",
+   "does": "Chapter lines for the YouTube description from scene start times.",
+   "evidence": []
+  },
+  {
+   "kind": "tool",
+   "id": "chat_story.py",
+   "does": "chat_story.py - a text-message story as data -> a timed thread (+ optional voices) -> sound cues, for the ChatStory kit.",
+   "evidence": []
+  },
+  {
+   "kind": "tool",
+   "id": "check_anchors.py",
+   "does": "python tools/check_anchors.py <video>  -> lists anchor words that are NOT spoken inside their scene (they would fall back to the scene start).",
+   "evidence": []
+  },
+  {
+   "kind": "tool",
+   "id": "color_match.py",
+   "does": "color_match.py - give a render the reference's overall colour: brightness, warm/cool cast, contrast, saturation.",
+   "evidence": []
+  },
+  {
+   "kind": "tool",
+   "id": "contact_sheet.py",
+   "does": "python tools/contact_sheet.py <dir> <first> <last>  -> sheet-<k>.png with 12 scenes (each: frame a | frame b) per sheet.",
+   "evidence": []
+  },
+  {
+   "kind": "tool",
+   "id": "credits.py",
+   "does": "Lists every audio-library entry a video actually uses (music beds + rotated SFX variants) and prints the credit lines",
+   "evidence": []
+  },
+  {
+   "kind": "tool",
+   "id": "cut_chain.py",
+   "does": "cut_chain.py - plan cuts as an eye trace: where the eye is when a shot ends, and where the next shot picks it up.",
+   "evidence": []
+  },
+  {
+   "kind": "tool",
+   "id": "cutout.py",
+   "does": "cutout.py - turn a licensed object photo into a grayscale PNG with transparent background (no ML needed).",
+   "evidence": []
+  },
+  {
+   "kind": "tool",
+   "id": "defects.py",
+   "does": "defects.py - exact defects a measure finds, no model: flashing past the safe limit, clipped or flat-topped audio,",
+   "evidence": []
+  },
+  {
+   "kind": "tool",
+   "id": "director_cases.py",
+   "does": "director_cases.py - the director's memory: approved films become worked cases that teach the next decisions.",
+   "evidence": []
+  },
+  {
+   "kind": "tool",
+   "id": "director_core.py",
+   "does": "director_core.py - the style director as a trainable model (used by style_director.py and director_train.py).",
+   "evidence": []
+  },
+  {
+   "kind": "tool",
+   "id": "director_train.py",
+   "does": "director_train.py - measure and teach the style director against a gold set (knowledge/director/gold/*.json).",
+   "evidence": []
+  },
+  {
+   "kind": "tool",
+   "id": "doctor.mjs",
+   "does": "Vidbucks doctor: what is installed, what is missing, what to install first.   node core/tools/doctor.mjs [--json] [--set KEY=value]",
+   "evidence": []
+  },
+  {
+   "kind": "tool",
+   "id": "facts_check.py",
+   "does": "facts_check.py - every number on screen must come from somewhere: the narration, the script, the brief or a facts file.",
+   "evidence": []
+  },
+  {
+   "kind": "tool",
+   "id": "fetch-audio.mjs",
+   "does": "Build the openly-licensed part of the audio library from Openverse (no API key).",
+   "evidence": []
+  },
+  {
+   "kind": "tool",
+   "id": "fetch-stock.mjs",
+   "does": "Fetch openly-licensed stock images/videos into public/stock and record the credits.",
+   "evidence": []
+  },
+  {
+   "kind": "tool",
+   "id": "fetch_reference.py",
+   "does": "fetch_reference.py - download a reference video (any public link) so it can be measured frame by frame.",
+   "evidence": []
+  },
+  {
+   "kind": "tool",
+   "id": "footage.py",
+   "does": "footage.py - edit raw footage by its words: transcript in, cut list (EDL) out, one-pass render, verified.",
+   "evidence": []
+  },
+  {
+   "kind": "tool",
+   "id": "gates.py",
+   "does": "gates.py - three cheap approvals before an expensive build: STORY -> LOOK -> BOARD. Nothing is fully rendered",
+   "evidence": []
+  },
+  {
+   "kind": "tool",
+   "id": "geo_export.py",
+   "does": "Export a map region for the GeoMap engine from Natural Earth (public domain).",
+   "evidence": []
+  },
+  {
+   "kind": "tool",
+   "id": "kit_cues.py",
+   "does": "kit_cues.py - every sound hit the picture makes, from the scene data (items announce their own cues).",
+   "evidence": []
+  },
+  {
+   "kind": "tool",
+   "id": "kit_timing.py",
+   "does": "kit_timing.py - one timing file for the kits (BoardFilm, LayerScene, Swiss): lines + Whisper word times.",
+   "evidence": []
+  },
+  {
+   "kind": "tool",
+   "id": "kittime.py",
+   "does": "Shared time-expression resolver for the kits (mirror of src/kits/time.ts), used by kit_cues.py and layer_check.py.",
+   "evidence": []
+  },
+  {
+   "kind": "tool",
+   "id": "layer_check.py",
+   "does": "layer_check.py - the production contract for LayerScene manifests (layers.json). FAIL blocks the render.",
+   "evidence": []
+  },
+  {
+   "kind": "tool",
+   "id": "logo_prep.py",
+   "does": "logo_prep.py - the user's own logo (SVG) -> plain parts for the LogoReveal kit (+ its sound logo cues).",
+   "evidence": []
+  },
+  {
+   "kind": "tool",
+   "id": "make_narration.py",
+   "does": "Narration + word timings for one video.",
+   "evidence": []
+  },
+  {
+   "kind": "tool",
+   "id": "make_placeholders.py",
+   "does": "make_placeholders.py - neutral shaded placeholder objects for the ObjectStory demo (no photos, no licences).",
+   "evidence": []
+  },
+  {
+   "kind": "tool",
+   "id": "make_pulse_track.py",
+   "does": "make_pulse_track.py - synthesise a royalty-free mood track at an exact BPM so cuts can sit on the beat grid.",
+   "evidence": []
+  },
+  {
+   "kind": "tool",
+   "id": "make_synth_library.py",
+   "does": "Synthesised audio library (no samples, no third-party material).",
+   "evidence": []
+  },
+  {
+   "kind": "tool",
+   "id": "media_cues.py",
+   "does": "media_cues.py - the sound of a media film, from its edit: every beat that enters the picture gets the hit its medium makes.",
+   "evidence": []
+  },
+  {
+   "kind": "tool",
+   "id": "media_hunt.py",
+   "does": "media_hunt.py - real, licensed pictures for every line of a film: search wide, look, pick (never one generic image reused).",
+   "evidence": []
+  },
+  {
+   "kind": "tool",
+   "id": "mix_film.py",
+   "does": "mix_film.py - voice + effects + optional music into one master: compressed voice, music ducked under it, two-pass loudnorm.",
+   "evidence": []
+  },
+  {
+   "kind": "tool",
+   "id": "motion_check.py",
+   "does": "motion_check.py - two motion faults the global \"life\" number cannot see. Used by quality_gate.py; runs alone too.",
+   "evidence": []
+  },
+  {
+   "kind": "tool",
+   "id": "motion_curve.py",
+   "does": "motion_curve.py - the ease of one graphic move as numbers: overshoot, anticipation, duration and the closest named ease.",
+   "evidence": []
+  },
+  {
+   "kind": "tool",
+   "id": "prosody.py",
+   "does": "prosody.py - how alive a voice line sounds, in numbers: pitch spread (semitones) and pace (words per minute).",
+   "evidence": []
+  },
+  {
+   "kind": "tool",
+   "id": "provenance.py",
+   "does": "provenance.py - measured clues to HOW a video and each of its shots were made, before anyone looks.",
+   "evidence": []
+  },
+  {
+   "kind": "tool",
+   "id": "pycmd.mjs",
+   "does": "Resolves the Python command once: VIDBUCKS_PYTHON, then python, then python3 (many systems only have python3).",
+   "evidence": []
+  },
+  {
+   "kind": "tool",
+   "id": "qa.mjs",
+   "does": "Final-video gate.   node tools/qa.mjs <file.mp4> [--minutes 8] [--tol 30] [--maxmb 400]",
+   "evidence": []
+  },
+  {
+   "kind": "tool",
+   "id": "quality_gate.py",
+   "does": "quality_gate.py - the measured gate every Vidbucks video passes before it is called done.",
+   "evidence": []
+  },
+  {
+   "kind": "tool",
+   "id": "readcheck.py",
+   "does": "readcheck.py - every text a viewer must read stays on screen long enough to read it.",
+   "evidence": []
+  },
+  {
+   "kind": "tool",
+   "id": "region_motion.py",
+   "does": "region_motion.py - is the render's motion as big as the reference's, region by region? (\"too timid\" / \"too busy\")",
+   "evidence": []
+  },
+  {
+   "kind": "tool",
+   "id": "register.mjs",
+   "does": "Scans videos/*/ and writes src/registry.ts so Remotion knows every video. Run after adding a video.",
+   "evidence": []
+  },
+  {
+   "kind": "tool",
+   "id": "review_sheets.py",
+   "does": "review_sheets.py - the sheets to LOOK at before calling a render done (and to compare it with a reference).",
+   "evidence": []
+  },
+  {
+   "kind": "tool",
+   "id": "scenekit.py",
+   "does": "scenekit — authoring helpers for scenes.json (the pattern used to build the 89-scene sample).",
+   "evidence": []
+  },
+  {
+   "kind": "tool",
+   "id": "script_lint.py",
+   "does": "Text-quality gate for a narration script (English). Heuristic, fast, no network.",
+   "evidence": []
+  },
+  {
+   "kind": "tool",
+   "id": "segment_draft.py",
+   "does": "segment_draft.py - turn the director's plan into a renderable edit.json: a first draft of every segment's scene data.",
+   "evidence": []
+  },
+  {
+   "kind": "tool",
+   "id": "separate.py",
+   "does": "separate.py - split a soundtrack into voice and music (Demucs), so each is measured on its own.",
+   "evidence": []
+  },
+  {
+   "kind": "tool",
+   "id": "sfx_packs.py",
+   "does": "sfx_packs.py - install real, CC0-licensed sound-effect packs next to the synthesised library and index them.",
+   "evidence": []
+  },
+  {
+   "kind": "tool",
+   "id": "sfx_synth.py",
+   "does": "sfx_synth.py - every sound effect from a cue list: a real CC0 sample when the packs are installed, else synthesised (noise + partials).",
+   "evidence": []
+  },
+  {
+   "kind": "tool",
+   "id": "shot_review.py",
+   "does": "shot_review.py - turn a measured reference into a VERIFIED shot-by-shot breakdown (the agent is the vision model).",
+   "evidence": []
+  },
+  {
+   "kind": "tool",
+   "id": "shot_timing.py",
+   "does": "shot_timing.py - shared by the shot-list kits (StormWorld, ArchiveDoc): fit shot durations to narration lines.",
+   "evidence": []
+  },
+  {
+   "kind": "tool",
+   "id": "silent_timing.py",
+   "does": "Timing for a video WITHOUT narration (music-driven short films, e.g. wordless slice-of-life short films).",
+   "evidence": []
+  },
+  {
+   "kind": "tool",
+   "id": "slide_check.py",
+   "does": "slide_check.py - does the render feel like a slideshow? Measured on the video itself, so it works for every kit.",
+   "evidence": []
+  },
+  {
+   "kind": "tool",
+   "id": "smoke.mjs",
+   "does": "End-to-end smoke test of the render pipeline WITHOUT any TTS engine.   node tools/smoke.mjs [--keep]",
+   "evidence": []
+  },
+  {
+   "kind": "tool",
+   "id": "stills.mjs",
+   "does": "QA: renders 2 stills per scene (about 35% and 85% of each scene) from ONE bundle and builds contact sheets.",
+   "evidence": []
+  },
+  {
+   "kind": "tool",
+   "id": "storm_build.py",
+   "does": "storm_build.py - turn a StormWorld film plan into render props and sound cues, timed to the narration.",
+   "evidence": []
+  },
+  {
+   "kind": "tool",
+   "id": "stretch_narration.py",
+   "does": "Slow down / speed up an existing narration WITHOUT re-running the TTS, and rescale timing.json to match.",
+   "evidence": []
+  },
+  {
+   "kind": "tool",
+   "id": "style_director.py",
+   "does": "style_director.py - decide which style(s) a film uses, segment by segment, from its topic and the content of each line.",
+   "evidence": []
+  },
+  {
+   "kind": "tool",
+   "id": "style_registry.py",
+   "does": "style_registry.py - build core/styles/registry.json: every style Vidbucks knows, what content it suits, how it renders.",
+   "evidence": []
+  },
+  {
+   "kind": "tool",
+   "id": "style_spec.py",
+   "does": "style_spec.py - Vidbucks' own style specs: one structured file per style in core/styles/specs/<id>.json.",
+   "evidence": []
+  },
+  {
+   "kind": "tool",
+   "id": "sync_check.py",
+   "does": "sync_check.py - the sound is the master clock: prove that timing, narration and render agree before anyone watches.",
+   "evidence": []
+  },
+  {
+   "kind": "tool",
+   "id": "taste.py",
+   "does": "taste.py - the user's standing corrections as rules that run, not prose.",
+   "evidence": []
+  },
+  {
+   "kind": "tool",
+   "id": "text_check.py",
+   "does": "text_check.py - every piece of text on screen, measured: cut by the frame edge, overlapping other text, outside the",
+   "evidence": []
+  },
+  {
+   "kind": "tool",
+   "id": "variety_check.py",
+   "does": "variety_check.py - flags sameness: inside a film and across a batch of films.",
+   "evidence": []
+  },
+  {
+   "kind": "tool",
+   "id": "visual_check.py",
+   "does": "visual_check.py - the visual treatment (visuals.json) must be specific, varied and edited, before anything renders.",
+   "evidence": []
+  },
+  {
+   "kind": "tool",
+   "id": "vo_words.py",
+   "does": "vo_words.py - quick voice-over + word timings (Whisper) for short kinetic-type videos. Default voice: Kokoro; ANY other voice via --tts-cmd.",
+   "evidence": []
+  },
+  {
+   "kind": "tool",
+   "id": "words_check.py",
+   "does": "words_check.py - check a video's words BEFORE anything is generated or rendered (script lines, captions, prompts).",
+   "evidence": []
+  },
+  {
+   "kind": "tool",
+   "id": "yt_research.py",
+   "does": "yt_research.py - niche, outlier and channel research for YouTube without paid credits.",
+   "evidence": []
+  },
+  {
+   "kind": "shot_card",
+   "id": "camera/crash-zoom",
+   "does": "A 6-10 frame zoom slam into a detail, with a one-frame motion smear.",
+   "use": "A reveal, a punchline, a 'look at this' moment; once or twice a film.",
+   "energy": "high",
+   "evidence": []
+  },
+  {
+   "kind": "shot_card",
+   "id": "camera/handheld-breath",
+   "does": "A tiny, slow, seeded drift that keeps a held frame alive.",
+   "use": "Long holds in documentary or archive films; a still that must not feel frozen.",
+   "energy": "very low",
+   "evidence": []
+  },
+  {
+   "kind": "shot_card",
+   "id": "camera/match-cut-shape",
+   "does": "Two shots share one shape at the cut: same position, size and spin.",
+   "use": "Act changes, before/after, idea A becomes idea B.",
+   "energy": "medium",
+   "evidence": []
+  },
+  {
+   "kind": "shot_card",
+   "id": "camera/parallax-depth",
+   "does": "Three depth layers move at different speeds during one slow lateral move.",
+   "use": "Stills, documents, maps: make a flat picture feel like a space without inventing motion.",
+   "energy": "low",
+   "evidence": []
+  },
+  {
+   "kind": "shot_card",
+   "id": "camera/push-in-on-word",
+   "does": "A slow camera push that lands its last 10 % on the key spoken word.",
+   "use": "Explainers and talking heads: give one sentence its weight without a cut.",
+   "energy": "low-medium",
+   "evidence": []
+  },
+  {
+   "kind": "shot_card",
+   "id": "data/bar-grow-settle",
+   "does": "Bars grow from the axis with an overshoot of 3-6 % and settle.",
+   "use": "Comparisons, rankings.",
+   "energy": "medium",
+   "evidence": []
+  },
+  {
+   "kind": "shot_card",
+   "id": "data/map-route-draw",
+   "does": "A route draws on with its moving marker; labels arrive behind it.",
+   "use": "Journeys, supply chains, campaigns.",
+   "energy": "medium",
+   "evidence": []
+  },
+  {
+   "kind": "shot_card",
+   "id": "data/timeline-scrub",
+   "does": "A camera moves along a dated line; years tick past and stop on the event.",
+   "use": "History, product timelines.",
+   "energy": "medium",
+   "evidence": []
+  },
+  {
+   "kind": "shot_card",
+   "id": "outro/logo-hold-end",
+   "does": "The film ends on one still, held long enough to read, with the sound's tail.",
+   "use": "Every branded ending.",
+   "energy": "low",
+   "evidence": []
+  },
+  {
+   "kind": "shot_card",
+   "id": "rhythm/beat-grid-cuts",
+   "does": "Big changes on the music's downbeats; small changes on beats.",
+   "use": "Promos, montages, intros.",
+   "energy": "medium-high",
+   "evidence": []
+  },
+  {
+   "kind": "shot_card",
+   "id": "rhythm/promo-energy-arc",
+   "does": "A promo's energy over time: open, hero, climb, finale.",
+   "use": "Ads and launches 15-60 s.",
+   "energy": "arc",
+   "evidence": []
+  },
+  {
+   "kind": "shot_card",
+   "id": "transition/hard-cut-default",
+   "does": "Most changes are plain cuts; special transitions are saved for act changes.",
+   "use": "Every film.",
+   "energy": "n/a",
+   "evidence": []
+  },
+  {
+   "kind": "shot_card",
+   "id": "transition/shape-iris",
+   "does": "A shape grows from a point in shot A to reveal shot B.",
+   "use": "Bridging two worlds, zooming into a detail.",
+   "energy": "medium",
+   "evidence": []
+  },
+  {
+   "kind": "shot_card",
+   "id": "transition/whip-pan",
+   "does": "A fast pan with directional blur that hides the cut in its middle.",
+   "use": "Location changes, energetic montages.",
+   "energy": "high",
+   "evidence": []
+  },
+  {
+   "kind": "shot_card",
+   "id": "type/counter-roll",
+   "does": "A number counts up to its value with a settle and an underline hit.",
+   "use": "Stats, prices, years in data films.",
+   "energy": "medium",
+   "evidence": []
+  },
+  {
+   "kind": "shot_card",
+   "id": "type/line-reveal-mask",
+   "does": "A line slides up from behind a mask edge, staggered by word.",
+   "use": "Titles and section openers.",
+   "energy": "medium",
+   "evidence": []
+  },
+  {
+   "kind": "shot_card",
+   "id": "type/one-size-leads",
+   "does": "One text size leads each frame; a second size at most.",
+   "use": "Any title, lower third, card.",
+   "energy": "n/a",
+   "evidence": []
+  },
+  {
+   "kind": "shot_card",
+   "id": "type/word-on-beat",
+   "does": "Key words appear on the exact spoken word, nothing else on screen moves.",
+   "use": "Kinetic captions, quotes, hooks.",
+   "energy": "medium",
+   "evidence": []
+  },
+  {
+   "kind": "shot_card",
+   "id": "ui-entrance/card-lift",
+   "does": "A UI card rises 24-40 px with a shadow that grows, then settles.",
+   "use": "Product and app promos.",
+   "energy": "medium",
+   "evidence": []
+  },
+  {
+   "kind": "shot_card",
+   "id": "ui-entrance/cursor-guided-tour",
+   "does": "A cursor moves with eased arcs to each feature and clicks with a ripple.",
+   "use": "Software demos.",
+   "energy": "medium",
+   "evidence": []
+  },
+  {
+   "kind": "style",
+   "id": "archive-lighttable",
+   "does": "a loupe circle that magnifies the detail being named",
+   "family": "evidence",
+   "three": false,
+   "evidence": []
+  },
+  {
+   "kind": "style",
+   "id": "art-deco",
+   "does": "a fan of gold rays that opens behind each title",
+   "family": "graphic",
+   "three": false,
+   "evidence": [
+    {
+     "film": "curie",
+     "status": "draft"
+    }
+   ]
+  },
+  {
+   "kind": "style",
+   "id": "ascii-crt",
+   "does": "pictures drawn out of characters, typed line by line",
+   "family": "film",
+   "three": false,
+   "evidence": []
+  },
+  {
+   "kind": "style",
+   "id": "assembly-line-diagram",
+   "does": "a token moving through numbered stations while each one acts",
+   "family": "illustration",
+   "three": false,
+   "evidence": []
+  },
+  {
+   "kind": "style",
+   "id": "backrooms",
+   "does": "a corridor that repeats a little wrong each time",
+   "family": "film",
+   "three": false,
+   "evidence": []
+  },
+  {
+   "kind": "style",
+   "id": "bauhaus-shapes",
+   "does": "circle, square and triangle that assemble into the idea",
+   "family": "graphic",
+   "three": false,
+   "evidence": []
+  },
+  {
+   "kind": "style",
+   "id": "blueprint",
+   "does": "dimension lines that measure the part as it is named",
+   "family": "illustration",
+   "three": false,
+   "evidence": [
+    {
+     "film": "culluk",
+     "status": "draft"
+    },
+    {
+     "film": "petek",
+     "status": "draft"
+    }
+   ]
+  },
+  {
+   "kind": "style",
+   "id": "brick-toy",
+   "does": "the thing builds itself brick by brick on the beat",
+   "family": "illustration",
+   "three": true,
+   "evidence": []
+  },
+  {
+   "kind": "style",
+   "id": "briefing-board",
+   "does": "a string that connects the cards as the logic is spoken",
+   "family": "evidence",
+   "three": false,
+   "evidence": []
+  },
+  {
+   "kind": "style",
+   "id": "caption-news",
+   "does": "a big two-word caption bar that stamps each fact",
+   "family": "documentary",
+   "three": false,
+   "evidence": []
+  },
+  {
+   "kind": "style",
+   "id": "cel-anime-80s",
+   "does": "a held face frame with speed lines and a glint",
+   "family": "illustration",
+   "three": false,
+   "evidence": []
+  },
+  {
+   "kind": "style",
+   "id": "chalkboard",
+   "does": "a chalk line that draws the idea as it is said, then is half-erased",
+   "family": "illustration",
+   "three": false,
+   "evidence": [
+    {
+     "film": "kahve",
+     "status": "draft"
+    }
+   ]
+  },
+  {
+   "kind": "style",
+   "id": "circuit-board",
+   "does": "a pulse of light that travels the trace from cause to effect",
+   "family": "light",
+   "three": false,
+   "evidence": []
+  },
+  {
+   "kind": "style",
+   "id": "city-symphony",
+   "does": "a rhythm of repeated city motions cut on the music",
+   "family": "documentary",
+   "three": false,
+   "evidence": []
+  },
+  {
+   "kind": "style",
+   "id": "colored-pencil",
+   "does": "colour hatching that fills an outline as it is named",
+   "family": "illustration",
+   "three": false,
+   "evidence": []
+  },
+  {
+   "kind": "style",
+   "id": "comic-history",
+   "does": "a map or scene told in comic panels with speech balloons",
+   "family": "illustration",
+   "three": false,
+   "evidence": []
+  },
+  {
+   "kind": "style",
+   "id": "countdown",
+   "does": "a big rank number that slams in before each item",
+   "family": "documentary",
+   "three": false,
+   "evidence": []
+  },
+  {
+   "kind": "style",
+   "id": "crayon-book",
+   "does": "a child-drawn world that wobbles as it moves",
+   "family": "illustration",
+   "three": false,
+   "evidence": []
+  },
+  {
+   "kind": "style",
+   "id": "crayon-world",
+   "does": "small crayon-textured objects in a toy-like world",
+   "family": "illustration",
+   "three": true,
+   "evidence": []
+  },
+  {
+   "kind": "style",
+   "id": "dark-documentary",
+   "does": "a single serif line on black between dark archival images",
+   "family": "evidence",
+   "three": false,
+   "evidence": []
+  },
+  {
+   "kind": "style",
+   "id": "dark-keynote",
+   "does": "one huge number or word, then the product turning in light",
+   "family": "screen",
+   "three": false,
+   "evidence": [
+    {
+     "film": "nova",
+     "status": "draft"
+    }
+   ]
+  },
+  {
+   "kind": "style",
+   "id": "data-physical",
+   "does": "data as physical objects (stacks, jars, coins) that grow",
+   "family": "data",
+   "three": true,
+   "evidence": []
+  },
+  {
+   "kind": "style",
+   "id": "dataviz",
+   "does": "one chart that builds and annotates itself line by line",
+   "family": "data",
+   "three": false,
+   "evidence": [
+    {
+     "film": "enflasyon",
+     "status": "draft"
+    }
+   ]
+  },
+  {
+   "kind": "style",
+   "id": "desktop-flythrough",
+   "does": "the camera flies into the window that does the next step",
+   "family": "screen",
+   "three": false,
+   "evidence": []
+  },
+  {
+   "kind": "style",
+   "id": "double-exposure",
+   "does": "a profile silhouette filled with the place or memory it is about",
+   "family": "film",
+   "three": false,
+   "evidence": []
+  },
+  {
+   "kind": "style",
+   "id": "engraving",
+   "does": "an engraved plate with numbered callouts and a Latin-style caption",
+   "family": "print",
+   "three": false,
+   "evidence": [
+    {
+     "film": "galata",
+     "status": "draft"
+    },
+    {
+     "film": "shots-piri",
+     "status": "draft"
+    }
+   ]
+  },
+  {
+   "kind": "style",
+   "id": "firefly-pointillism",
+   "does": "many small lights that gather into one shape",
+   "family": "light",
+   "three": true,
+   "evidence": []
+  },
+  {
+   "kind": "style",
+   "id": "flat-space-explainer",
+   "does": "a scale ladder: the same object compared at each zoom step",
+   "family": "graphic",
+   "three": true,
+   "evidence": [
+    {
+     "film": "culluk",
+     "status": "draft"
+    },
+    {
+     "film": "petek",
+     "status": "draft"
+    }
+   ]
+  },
+  {
+   "kind": "style",
+   "id": "flow-field",
+   "does": "particles that trace the current or wind being explained",
+   "family": "light",
+   "three": true,
+   "evidence": []
+  },
+  {
+   "kind": "style",
+   "id": "game-show",
+   "does": "a big reveal board that flips each answer",
+   "family": "illustration",
+   "three": false,
+   "evidence": []
+  },
+  {
+   "kind": "style",
+   "id": "gilded-illumination",
+   "does": "a decorated initial letter that grows a scene inside it",
+   "family": "illustration",
+   "three": false,
+   "evidence": []
+  },
+  {
+   "kind": "style",
+   "id": "glass-product",
+   "does": "light passing through glass layers of the product",
+   "family": "illustration",
+   "three": true,
+   "evidence": []
+  },
+  {
+   "kind": "style",
+   "id": "halftone-dossier",
+   "does": "a halftone case file with REDACTED bars and a stamp",
+   "family": "print",
+   "three": false,
+   "evidence": [
+    {
+     "film": "galata",
+     "status": "draft"
+    },
+    {
+     "film": "kehribar",
+     "status": "draft"
+    },
+    {
+     "film": "shots-piri",
+     "status": "draft"
+    }
+   ]
+  },
+  {
+   "kind": "style",
+   "id": "hardcore-info",
+   "does": "every part labelled with a leader line and a spec value",
+   "family": "illustration",
+   "three": false,
+   "evidence": []
+  },
+  {
+   "kind": "style",
+   "id": "hd-2d",
+   "does": "pixel characters lit by real light in a miniature 3D set",
+   "family": "illustration",
+   "three": true,
+   "evidence": []
+  },
+  {
+   "kind": "style",
+   "id": "hologram-hud",
+   "does": "a wireframe model with spec callouts that lock on",
+   "family": "screen",
+   "three": true,
+   "evidence": []
+  },
+  {
+   "kind": "style",
+   "id": "impasto",
+   "does": "paint strokes that move as if still wet",
+   "family": "illustration",
+   "three": false,
+   "evidence": []
+  },
+  {
+   "kind": "style",
+   "id": "ink-wash",
+   "does": "a single brush stroke that blooms into the scene",
+   "family": "illustration",
+   "three": false,
+   "evidence": []
+  },
+  {
+   "kind": "style",
+   "id": "instruction-manual",
+   "does": "numbered step panels with arrows and a check mark",
+   "family": "illustration",
+   "three": false,
+   "evidence": []
+  },
+  {
+   "kind": "style",
+   "id": "ipad-sketch",
+   "does": "a sketch drawn stroke by stroke with highlighter marks",
+   "family": "illustration",
+   "three": false,
+   "evidence": []
+  },
+  {
+   "kind": "style",
+   "id": "iso-infographic",
+   "does": "an isometric process line with numbered stations",
+   "family": "illustration",
+   "three": false,
+   "evidence": []
+  },
+  {
+   "kind": "style",
+   "id": "isometric-picture-book",
+   "does": "a tiny isometric town where each rule is acted out by its people",
+   "family": "illustration",
+   "three": false,
+   "evidence": []
+  },
+  {
+   "kind": "style",
+   "id": "kino-montage",
+   "does": "diagonal type slashes cut on the beat",
+   "family": "documentary",
+   "three": false,
+   "evidence": []
+  },
+  {
+   "kind": "style",
+   "id": "lidar-survey",
+   "does": "a scan sweep that turns points into a place",
+   "family": "evidence",
+   "three": true,
+   "evidence": []
+  },
+  {
+   "kind": "style",
+   "id": "lowpoly-island",
+   "does": "a small faceted island where each part of the topic lives",
+   "family": "illustration",
+   "three": true,
+   "evidence": []
+  },
+  {
+   "kind": "style",
+   "id": "manga-panels",
+   "does": "a dramatic panel with screentone and a sound-effect word",
+   "family": "illustration",
+   "three": false,
+   "evidence": []
+  },
+  {
+   "kind": "style",
+   "id": "map-explainer",
+   "does": "a route or border that draws while the voice explains it",
+   "family": "data",
+   "three": false,
+   "evidence": []
+  },
+  {
+   "kind": "style",
+   "id": "marker-paper",
+   "does": "a worked problem written step by step with circled answers",
+   "family": "illustration",
+   "three": false,
+   "evidence": []
+  },
+  {
+   "kind": "style",
+   "id": "memphis-diorama",
+   "does": "a pastel diorama with squiggles that wiggle on the beat",
+   "family": "illustration",
+   "three": true,
+   "evidence": []
+  },
+  {
+   "kind": "style",
+   "id": "microgame",
+   "does": "the explanation played as a tiny game level",
+   "family": "illustration",
+   "three": false,
+   "evidence": []
+  },
+  {
+   "kind": "style",
+   "id": "microscope",
+   "does": "a circular microscope field with a scale bar",
+   "family": "evidence",
+   "three": true,
+   "evidence": []
+  },
+  {
+   "kind": "style",
+   "id": "midcentury-toon",
+   "does": "angular 1950s characters on a flat background",
+   "family": "illustration",
+   "three": false,
+   "evidence": []
+  },
+  {
+   "kind": "style",
+   "id": "neon-tubes",
+   "does": "a neon sign that flickers on word by word",
+   "family": "light",
+   "three": false,
+   "evidence": []
+  },
+  {
+   "kind": "style",
+   "id": "news-package",
+   "does": "a lower third and a ticker framing each fact",
+   "family": "documentary",
+   "three": false,
+   "evidence": [
+    {
+     "film": "nsa-kesinti",
+     "status": "draft"
+    }
+   ]
+  },
+  {
+   "kind": "style",
+   "id": "newsreel",
+   "does": "a spinning-newspaper headline between archival shots",
+   "family": "documentary",
+   "three": false,
+   "evidence": [
+    {
+     "film": "curie",
+     "status": "draft"
+    },
+    {
+     "film": "fifties",
+     "status": "draft"
+    },
+    {
+     "film": "shots-piri",
+     "status": "draft"
+    }
+   ]
+  },
+  {
+   "kind": "style",
+   "id": "one-bit-dither",
+   "does": "a dithered image that resolves as the signal improves",
+   "family": "screen",
+   "three": false,
+   "evidence": []
+  },
+  {
+   "kind": "style",
+   "id": "one-line",
+   "does": "one unbroken line that draws the whole story",
+   "family": "illustration",
+   "three": false,
+   "evidence": []
+  },
+  {
+   "kind": "style",
+   "id": "oscilloscope-math",
+   "does": "a live trace that draws the equation being explained",
+   "family": "light",
+   "three": false,
+   "evidence": [
+    {
+     "film": "curie",
+     "status": "draft"
+    }
+   ]
+  },
+  {
+   "kind": "style",
+   "id": "paper-lantern",
+   "does": "lanterns that carry words up into the dark",
+   "family": "illustration",
+   "three": false,
+   "evidence": []
+  },
+  {
+   "kind": "style",
+   "id": "paper-popup",
+   "does": "a pop-up page that unfolds the next scene",
+   "family": "illustration",
+   "three": false,
+   "evidence": []
+  },
+  {
+   "kind": "style",
+   "id": "papercut-red",
+   "does": "a red paper-cut window that reveals the next scene",
+   "family": "illustration",
+   "three": false,
+   "evidence": []
+  },
+  {
+   "kind": "style",
+   "id": "pen-plotter",
+   "does": "a pen that plots contour lines and records",
+   "family": "illustration",
+   "three": false,
+   "evidence": []
+  },
+  {
+   "kind": "style",
+   "id": "pictogram-motion",
+   "does": "public-sign pictograms that act out the story",
+   "family": "graphic",
+   "three": false,
+   "evidence": [
+    {
+     "film": "deprem",
+     "status": "draft"
+    }
+   ]
+  },
+  {
+   "kind": "style",
+   "id": "pip-simulation",
+   "does": "a population of dots that follows the rule being explained",
+   "family": "data",
+   "three": false,
+   "evidence": []
+  },
+  {
+   "kind": "style",
+   "id": "pixel-rpg",
+   "does": "a dialogue box narrating while a sprite walks the map",
+   "family": "illustration",
+   "three": false,
+   "evidence": []
+  },
+  {
+   "kind": "style",
+   "id": "pop-art",
+   "does": "a dotted close-up with a bold exclamation",
+   "family": "print",
+   "three": false,
+   "evidence": []
+  },
+  {
+   "kind": "style",
+   "id": "precise-mechanism",
+   "does": "an exploded mechanism that re-assembles as it is explained",
+   "family": "illustration",
+   "three": false,
+   "evidence": []
+  },
+  {
+   "kind": "style",
+   "id": "printed-long-take",
+   "does": "a single long take across a printed landscape",
+   "family": "print",
+   "three": false,
+   "evidence": []
+  },
+  {
+   "kind": "style",
+   "id": "risograph",
+   "does": "two ink colours that overprint and shift",
+   "family": "print",
+   "three": false,
+   "evidence": [
+    {
+     "film": "petek",
+     "status": "draft"
+    }
+   ]
+  },
+  {
+   "kind": "style",
+   "id": "rubber-hose",
+   "does": "characters bouncing on the beat with rubber-hose limbs",
+   "family": "illustration",
+   "three": false,
+   "evidence": []
+  },
+  {
+   "kind": "style",
+   "id": "satellite-briefing",
+   "does": "a zoom from orbit to the site with a target box",
+   "family": "evidence",
+   "three": false,
+   "evidence": []
+  },
+  {
+   "kind": "style",
+   "id": "scifi-toon",
+   "does": "a retro rocket-age cartoon world",
+   "family": "illustration",
+   "three": false,
+   "evidence": []
+  },
+  {
+   "kind": "style",
+   "id": "scratch-film",
+   "does": "marks scratched straight into black film",
+   "family": "film",
+   "three": false,
+   "evidence": []
+  },
+  {
+   "kind": "style",
+   "id": "security-xray",
+   "does": "a scan reveals what is inside, colour-coded by material",
+   "family": "evidence",
+   "three": false,
+   "evidence": []
+  },
+  {
+   "kind": "style",
+   "id": "shadow-puppet",
+   "does": "jointed silhouettes in front of a glowing screen",
+   "family": "illustration",
+   "three": false,
+   "evidence": []
+  },
+  {
+   "kind": "style",
+   "id": "silent-film",
+   "does": "ornate intertitle cards between scenes",
+   "family": "film",
+   "three": false,
+   "evidence": [
+    {
+     "film": "kedi",
+     "status": "draft"
+    }
+   ]
+  },
+  {
+   "kind": "style",
+   "id": "silhouette-rhythm",
+   "does": "silhouettes on a colour field that switches each beat",
+   "family": "graphic",
+   "three": false,
+   "evidence": []
+  },
+  {
+   "kind": "style",
+   "id": "silkscreen-poster",
+   "does": "a travel-poster composition with three flat inks",
+   "family": "print",
+   "three": false,
+   "evidence": [
+    {
+     "film": "culluk",
+     "status": "draft"
+    },
+    {
+     "film": "galata",
+     "status": "draft"
+    }
+   ]
+  },
+  {
+   "kind": "style",
+   "id": "sketchnote",
+   "does": "a page of visual notes that fills as the lecture goes",
+   "family": "illustration",
+   "three": false,
+   "evidence": []
+  },
+  {
+   "kind": "style",
+   "id": "spreadsheet",
+   "does": "a formula that fills a column and highlights the answer",
+   "family": "screen",
+   "three": false,
+   "evidence": []
+  },
+  {
+   "kind": "style",
+   "id": "spy-titles",
+   "does": "silhouettes inside bold shapes, with credits sliding through",
+   "family": "graphic",
+   "three": false,
+   "evidence": [
+    {
+     "film": "kehribar",
+     "status": "draft"
+    }
+   ]
+  },
+  {
+   "kind": "style",
+   "id": "stained-glass",
+   "does": "a window whose panes light up as the story is told",
+   "family": "illustration",
+   "three": false,
+   "evidence": []
+  },
+  {
+   "kind": "style",
+   "id": "stick-explainer",
+   "does": "stick figures acting out each idea",
+   "family": "illustration",
+   "three": false,
+   "evidence": []
+  },
+  {
+   "kind": "style",
+   "id": "swiss-motion",
+   "does": "big flush-left type on a visible grid",
+   "family": "graphic",
+   "three": false,
+   "evidence": []
+  },
+  {
+   "kind": "style",
+   "id": "teardown",
+   "does": "a device taken apart layer by layer with labelled parts",
+   "family": "illustration",
+   "three": false,
+   "evidence": []
+  },
+  {
+   "kind": "style",
+   "id": "telestrator",
+   "does": "freeze-frame with drawn arrows that trace the play",
+   "family": "documentary",
+   "three": false,
+   "evidence": []
+  },
+  {
+   "kind": "style",
+   "id": "text-flash-cuts",
+   "does": "single words flashing in time with hits",
+   "family": "graphic",
+   "three": false,
+   "evidence": []
+  },
+  {
+   "kind": "style",
+   "id": "thermal-camera",
+   "does": "a heat map with a live temperature readout",
+   "family": "evidence",
+   "three": false,
+   "evidence": []
+  },
+  {
+   "kind": "style",
+   "id": "tilt-shift",
+   "does": "a real place that looks like a toy model",
+   "family": "illustration",
+   "three": true,
+   "evidence": []
+  },
+  {
+   "kind": "style",
+   "id": "transit-map",
+   "does": "a route that draws itself along 45-degree lines with stations",
+   "family": "data",
+   "three": false,
+   "evidence": []
+  },
+  {
+   "kind": "style",
+   "id": "ukiyoe",
+   "does": "a wave or mountain in flat woodblock colours",
+   "family": "illustration",
+   "three": false,
+   "evidence": []
+  },
+  {
+   "kind": "style",
+   "id": "urban-sketch",
+   "does": "a quick ink-and-wash street sketch that fills in",
+   "family": "illustration",
+   "three": false,
+   "evidence": []
+  },
+  {
+   "kind": "style",
+   "id": "vintage-collage",
+   "does": "cut-out pieces sliding together on aged paper",
+   "family": "print",
+   "three": false,
+   "evidence": []
+  },
+  {
+   "kind": "style",
+   "id": "visual-investigation",
+   "does": "a frame with timestamp and a circled detail, matched to a map pin",
+   "family": "documentary",
+   "three": false,
+   "evidence": []
+  },
+  {
+   "kind": "style",
+   "id": "watercolor",
+   "does": "colour that blooms into a shape on wet paper",
+   "family": "illustration",
+   "three": false,
+   "evidence": []
+  },
+  {
+   "kind": "style",
+   "id": "white-model",
+   "does": "an all-white model where one colour marks the change",
+   "family": "data",
+   "three": true,
+   "evidence": []
+  },
+  {
+   "kind": "style",
+   "id": "whiteboard",
+   "does": "a hand that draws each idea as it is spoken",
+   "family": "illustration",
+   "three": false,
+   "evidence": []
+  },
+  {
+   "kind": "style",
+   "id": "woodcut",
+   "does": "a woodcut scene with carved texture and a banner title",
+   "family": "print",
+   "three": false,
+   "evidence": [
+    {
+     "film": "kehribar",
+     "status": "draft"
+    }
+   ]
+  }
+ ],
+ "vocab": {
+  "layout": [
+   "archive",
+   "article",
+   "bars",
+   "bigword",
+   "board",
+   "breaking",
+   "causes",
+   "chapter",
+   "collage",
+   "compare",
+   "detail",
+   "diagram",
+   "document",
+   "filmstrip",
+   "gauge",
+   "grid",
+   "headline",
+   "list",
+   "map",
+   "montage",
+   "network",
+   "number",
+   "photo",
+   "pictos",
+   "quote",
+   "ratio",
+   "split",
+   "stamp",
+   "stat",
+   "steps",
+   "timeline",
+   "title",
+   "typed",
+   "versus",
+   "wall",
+   "xpost"
+  ],
+  "transition_in": [
+   "act-change",
+   "bars",
+   "blob",
+   "cut",
+   "diagonal",
+   "dip",
+   "dissolve",
+   "fade",
+   "flash",
+   "flip",
+   "glitch",
+   "iris",
+   "knife",
+   "luma",
+   "push",
+   "spin",
+   "split",
+   "stack",
+   "start",
+   "tiles",
+   "wave",
+   "whip",
+   "wipe",
+   "zoom"
+  ],
+  "entrance": [
+   "blinds",
+   "cut",
+   "develop",
+   "drop",
+   "glitch",
+   "mask",
+   "projector",
+   "scan",
+   "slide",
+   "tear",
+   "unfold"
+  ],
+  "camera": [
+   "drift",
+   "handheld",
+   "kenburns",
+   "locked",
+   "punch",
+   "rostrum",
+   "whip"
+  ],
+  "style": [
+   "archive-lighttable",
+   "art-deco",
+   "ascii-crt",
+   "assembly-line-diagram",
+   "backrooms",
+   "bauhaus-shapes",
+   "blueprint",
+   "brick-toy",
+   "briefing-board",
+   "caption-news",
+   "cel-anime-80s",
+   "chalkboard",
+   "circuit-board",
+   "city-symphony",
+   "colored-pencil",
+   "comic-history",
+   "countdown",
+   "crayon-book",
+   "crayon-world",
+   "dark-documentary",
+   "dark-keynote",
+   "data-physical",
+   "dataviz",
+   "desktop-flythrough",
+   "double-exposure",
+   "engraving",
+   "firefly-pointillism",
+   "flat-space-explainer",
+   "flow-field",
+   "game-show",
+   "gilded-illumination",
+   "glass-product",
+   "halftone-dossier",
+   "hardcore-info",
+   "hd-2d",
+   "hologram-hud",
+   "impasto",
+   "ink-wash",
+   "instruction-manual",
+   "ipad-sketch",
+   "iso-infographic",
+   "isometric-picture-book",
+   "kino-montage",
+   "lidar-survey",
+   "lowpoly-island",
+   "manga-panels",
+   "map-explainer",
+   "marker-paper",
+   "memphis-diorama",
+   "microgame",
+   "microscope",
+   "midcentury-toon",
+   "neon-tubes",
+   "news-package",
+   "newsreel",
+   "one-bit-dither",
+   "one-line",
+   "oscilloscope-math",
+   "paper-lantern",
+   "paper-popup",
+   "papercut-red",
+   "pen-plotter",
+   "pictogram-motion",
+   "pip-simulation",
+   "pixel-rpg",
+   "pop-art",
+   "precise-mechanism",
+   "printed-long-take",
+   "risograph",
+   "rubber-hose",
+   "satellite-briefing",
+   "scifi-toon",
+   "scratch-film",
+   "security-xray",
+   "shadow-puppet",
+   "silent-film",
+   "silhouette-rhythm",
+   "silkscreen-poster",
+   "sketchnote",
+   "spreadsheet",
+   "spy-titles",
+   "stained-glass",
+   "stick-explainer",
+   "swiss-motion",
+   "teardown",
+   "telestrator",
+   "text-flash-cuts",
+   "thermal-camera",
+   "tilt-shift",
+   "transit-map",
+   "ukiyoe",
+   "urban-sketch",
+   "vintage-collage",
+   "visual-investigation",
+   "watercolor",
+   "white-model",
+   "whiteboard",
+   "woodcut"
+  ]
+ }
+}
