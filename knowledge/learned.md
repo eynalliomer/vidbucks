@@ -423,3 +423,9 @@ Reference videos ARE downloaded for measurement since 2026-11-22 (user decision,
 - Found while rebuilding: `storm-world` and `archive-doc` had been added to registry.json by hand and `style_registry.py` dropped them on every rebuild; they are now part of the generator (KIT_ENTRIES), and a rebuild reproduces the registry exactly.
 - ThreeStage kit (three.js 0.187 via @remotion/three 4.0.532 + @react-three/fiber 9.8): a scene that reads a spec's palette roles. Rendered and looked at (glass torus, metal sphere, matte box, title) with `--gl=swangle`.
 - Sandboxed machines whose HTTPS goes through an inspecting proxy: Remotion's own headless shell cannot be downloaded and the Playwright headless shell rejects the proxy CA for Google Fonts; a full Chromium with `--browser-executable=<chrome> --chrome-mode=chrome-for-testing` uses the system NSS store and renders.
+
+## 2026-12-14 - director brain C-1 (edit memory + style selector)
+- The brain decides the edit by itself: the agent writes three candidate plans, `plan_score.py` measures them. Learning is by approved cases and revision rules, not by learned weights (the 2026-11-13 director experiment: weights memorise on small data).
+- Memory backfilled from 13 films (all drafts: only the user's approval makes a film a case). Line meanings tag idioms as numbers ("kırk yıl"): the agent corrects the tag in the plan.
+- Similarity band: the 12 style demos show no relation between content and edit similarity (r 0.07) because each demo is a different style on purpose; the band's lower bound was loosened, and a channel with 3 approved films gets its OWN band learned from its pairs (`channel_band`). Recalibrate with the first real series.
+- Render rhythm: a change is signed by kind + next shot length class + motion level; a plain "cut" signature alone makes every video look periodic.

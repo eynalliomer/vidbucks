@@ -72,6 +72,32 @@ class Band(unittest.TestCase):
         self.assertTrue(any("identity" in x for x in b["findings"]), b)
 
 
+class ChannelBand(unittest.TestCase):
+    def series(self):
+        base = ["photo", "number", "map", "quote", "timeline", "split", "detail", "list"]
+        out = []
+        for i in range(4):
+            lay = base[i:] + base[:i]
+            out.append({"film": f"ep{i}", "channel": "kin", "status": "approved", "plan": plan(lay),
+                        "lines": [{"text": t} for t in [f"Bölüm {i} samuray yolculuğu", "Kılıç ustası ormanda", "Turnalar gölün üstünde"]]})
+        return out
+
+    def test_band_learned_from_channel(self):
+        b = PS.channel_band(self.series())
+        self.assertIsNotNone(b); self.assertGreater(b["center_at"](0.5), 0.3)
+
+    def test_far_plan_is_identity_break_with_learned_band(self):
+        far = plan(["title", "stamp", "gauge", "ratio"], trans=["whip"] * 4, durs=[0.6, 0.7, 0.8, 0.6], style="art-deco", camera="handheld", entrance="fade")
+        far["channel"] = "kin"
+        r = PS.band(far, ["Bölüm 9 samuray yolculuğu", "Kılıç ustası ormanda"], self.series(), "kin")
+        self.assertTrue(any("identity" in x for x in r["findings"]), r)
+
+    def test_series_like_plan_in_band(self):
+        ok = plan(["split", "photo", "number", "map", "quote", "timeline", "detail", "list"]); ok["channel"] = "kin"
+        r = PS.band(ok, ["Bölüm 9 samuray yolculuğu", "Kılıç ustası ormanda", "Turnalar gölün üstünde"], self.series(), "kin")
+        self.assertEqual(r["findings"], [], r)
+
+
 class RulesAndFeasibility(unittest.TestCase):
     def test_missing_hard_rule_eliminates(self):
         r = [{"id": "vary-joins", "text": "vary transitions", "strength": "hard", "scope": "all"}]

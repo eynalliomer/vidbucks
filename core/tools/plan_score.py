@@ -7,7 +7,8 @@ cannot approve itself. Parts (0..1 each, findings in plain words):
              one layout on more than a third of the beats, a launch-template skeleton
   text_fit   each beat's device suits what its line means (a number is counted, a place mapped, a quote set as a quote)
   band       edit similarity to the channel's approved films sits in a band set by how alike the CONTENT is:
-             same channel [0.30 + 0.45 cs +- 0.12]; above = template, below = identity break; other channels: above only
+             same channel: the channel's own learned band once it has 3 approved films, else [0.10 + 0.30 cs, 0.42 + 0.45 cs];
+             above = template, below = identity break; other channels: above 0.25 + 0.45 cs = template
   identity   the channel identity is kept (style families, hook layout, beat tempo)
   ref_fit    (reference / blend mode) pace and transition mix near the reference's edit DNA
   rules      every hard rule in scope is applied (plan.rules_applied[id] says how) - a missing one ELIMINATES the plan;
@@ -111,14 +112,40 @@ def edit_sim(a, b):
     return round(0.6 * _cos(_ngrams(a), _ngrams(b)) + 0.2 * (len(sa & sb) / len(sa | sb) if sa | sb else 0) + 0.2 * rh, 4)
 
 
+def _lines(film): return [l.get("text", "") for l in film.get("lines") or []]
+
+
+def channel_band(films, min_films=3):
+    """learn the channel's own band from its approved films: edit_sim = a + b x content_sim (least squares, b >= 0) over
+    every pair, width = max(0.08, 2 x residual sd). None until the channel has min_films approved films."""
+    import itertools
+    import brain_text as BT
+    fs = [f for f in films if f.get("status") in ("approved", "published") and f.get("plan")]
+    if len(fs) < min_films: return None
+    vec = {f["film"]: BT.content_vector(_lines(f)) for f in fs}
+    pts = [(BT.content_sim(vec[a["film"]], vec[b["film"]]), edit_sim(a["plan"], b["plan"])) for a, b in itertools.combinations(fs, 2)]
+    xs, ys = [p[0] for p in pts], [p[1] for p in pts]
+    mx, my = statistics.mean(xs), statistics.mean(ys); vx = sum((x - mx) ** 2 for x in xs)
+    b = max(0.0, sum((x - mx) * (y - my) for x, y in pts) / vx) if vx > 1e-9 else 0.0
+    a = my - b * mx
+    res = statistics.pstdev([y - (a + b * x) for x, y in pts]) if len(pts) > 1 else 0.0
+    w = max(0.08, 2 * res)
+    return {"a": round(a, 4), "b": round(b, 4), "width": round(w, 4), "pairs": len(pts), "center_at": lambda cs: a + b * cs}
+
+
 def band(plan, lines, channel_films, channel):
+    """design default until the channel has 3 approved films (same channel [0.10 + 0.30 cs, 0.42 + 0.45 cs], calibrated
+    on the 12 style demos: knowledge/memory/CALIBRATION.md); then the channel's own learned band (channel_band)"""
     import brain_text as BT
     cv = BT.content_vector(lines); f = []; fits = []; rows = []
+    learned = channel_band([x for x in channel_films if x.get("channel") == channel])
     for film in channel_films:
         if film.get("status") not in ("approved", "published") or not film.get("plan"): continue
-        cs = BT.content_sim(cv, BT.content_vector([l.get("text", "") for l in film.get("lines") or []]))
+        cs = BT.content_sim(cv, BT.content_vector(_lines(film)))
         es = edit_sim(plan, film["plan"]); same = film.get("channel") == channel
-        lo, hi = (0.30 + 0.45 * cs - 0.12, 0.30 + 0.45 * cs + 0.12) if same else (0.0, 0.25 + 0.45 * cs)
+        if same and learned: c = learned["center_at"](cs); lo, hi = c - learned["width"], c + learned["width"]
+        elif same: lo, hi = 0.10 + 0.30 * cs, 0.42 + 0.45 * cs
+        else: lo, hi = 0.0, 0.25 + 0.45 * cs
         rows.append({"film": film["film"], "content_sim": round(cs, 3), "edit_sim": es, "band": [round(lo, 3), round(hi, 3)], "same_channel": same})
         if es > hi: fits.append(_clamp(1 - (es - hi) / 0.25)); f.append(f"template: edit {es:.2f} vs '{film['film']}' above its band (content {cs:.2f} -> max {hi:.2f})")
         elif same and es < lo: fits.append(_clamp(1 - (lo - es) / 0.25)); f.append(f"identity break: edit {es:.2f} vs '{film['film']}' below its band (content {cs:.2f} -> min {lo:.2f})")
