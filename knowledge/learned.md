@@ -429,3 +429,8 @@ Reference videos ARE downloaded for measurement since 2026-11-22 (user decision,
 - Memory backfilled from 13 films (all drafts: only the user's approval makes a film a case). Line meanings tag idioms as numbers ("kırk yıl"): the agent corrects the tag in the plan.
 - Similarity band: the 12 style demos show no relation between content and edit similarity (r 0.07) because each demo is a different style on purpose; the band's lower bound was loosened, and a channel with 3 approved films gets its OWN band learned from its pairs (`channel_band`). Recalibrate with the first real series.
 - Render rhythm: a change is signed by kind + next shot length class + motion level; a plain "cut" signature alone makes every video look periodic.
+
+## 2026-12-15 - director brain C-2 (learn from every output)
+- Instead of a multi-round self-critique loop, every render leaves a measured round on the film card and the film's fate labels it; lessons need >= 3 films and must beat the overall approval rate by 10 points (a style every film used is no lesson).
+- One fix round only, cheapest first (free -> one-render -> paid); the second render is kept only if it is not worse on gates, readback and plan score.
+- Readback without OCR skips the number rules instead of failing them; voice-only numbers are "weak", never "mismatch".

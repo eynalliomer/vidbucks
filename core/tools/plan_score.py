@@ -14,6 +14,8 @@ cannot approve itself. Parts (0..1 each, findings in plain words):
   rules      every hard rule in scope is applied (plan.rules_applied[id] says how) - a missing one ELIMINATES the plan;
              a missing soft rule costs; an avoid rule that the plan applies costs
   feasible   every device value is in the inventory or declared in plan.new_devices (then it is a gap to build)
+  history    (when lessons.json exists) every avoid lesson in scope that the plan repeats costs 0.05, floor 0.7;
+             prefer lessons and kit weaknesses are reported only
 
   python tools/plan_score.py cand-1.json cand-2.json cand-3.json --script videos/x/script.txt --channel X [--json out.json]
 """
@@ -208,6 +210,26 @@ def feasible(plan, inv):
     return {"score": round(1 - bad / n, 3) if n else 1.0, "findings": f}
 
 
+def history(plan, lessons, kits=None):
+    """what finished films taught (brain_lessons.py): every avoid lesson in scope that this plan repeats costs 0.05
+    (at most 0.3); prefer lessons are only reported"""
+    import brain_lessons as BL
+    feats = BL.plan_feats(plan); ch = plan.get("channel"); kits = set(kits or plan.get("kits") or []); s = 1.0; f = []
+    for l in lessons or []:
+        sc = l.get("scope") or {}
+        if sc.get("channel") and sc["channel"] != ch: continue
+        if sc.get("kit") and sc["kit"] not in kits: continue
+        if l["kind"] == "kit_weakness":
+            if sc.get("kit") in kits: f.append(f"kit {l['value']} keeps failing {l['check']} ({l['support']} films): check it early")
+            continue
+        if (l["feature"], l["value"]) not in feats: continue
+        if l["kind"] == "avoid":
+            s -= 0.05; f.append(f"repeats {l['feature']} {l['value']}: {l['support']} films, {l['share']:.0%} ended in revision")
+        else:
+            f.append(f"uses {l['feature']} {l['value']}: {l['support']} films, {l['share']:.0%} approved")
+    return {"score": round(max(0.7, s), 3), "findings": f}
+
+
 def score(plan, ctx):
     parts = {"flow": flow(plan), "slop": slop(plan), "text_fit": text_fit(plan),
              "band": band(plan, ctx.get("lines") or [], ctx.get("channel_films") or [], plan.get("channel")),
@@ -215,6 +237,7 @@ def score(plan, ctx):
              "feasible": feasible(plan, ctx.get("inventory"))}
     rf = ref_fit(plan, ctx.get("reference"))
     if rf: parts["ref_fit"] = rf
+    if ctx.get("lessons"): parts["history"] = history(plan, ctx["lessons"], ctx.get("kits"))
     errs = BP.validate(plan)
     total = statistics.mean(p["score"] for p in parts.values())
     return {"film": plan.get("film"), "total": round(total, 3), "eliminated": bool(errs) or parts["rules"]["eliminated"],
@@ -232,11 +255,13 @@ def pick(cands, ctx, threshold=0.7):
 
 def load_ctx(script=None, channel=None, reference=None):
     import brain_inventory as BI
+    import brain_lessons as BL
     import brain_memory as BM
     import brain_text as BT
     return {"lines": BT.script_lines(script) if script else [], "channel_films": BM.films(None, BM.APPROVED),
             "identity": BM.channel_identity(channel) if channel else None, "rules": BM.rules(channel),
-            "inventory": BI.load(), "reference": BM.load_reference(reference) if reference else None}
+            "inventory": BI.load(), "reference": BM.load_reference(reference) if reference else None,
+            "lessons": BL.load()}
 
 
 def main():
