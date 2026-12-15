@@ -43,10 +43,17 @@ Memory layout and rules: `knowledge/memory/README.md`. Run the tools from `core/
 - Copy the winner to `videos/<film>/edit_plan.json`; write to `DECISIONS.md`: winner, total, why it beat the others,
   the band pairs (content vs edit similarity to the channel's films).
 
-## 4. Build, then check what came out
-Hand `edit_plan.json` to the route's builder (visuals.json / scenes.json / a kit config: one beat -> one shot). After the
-render: `quality_gate.py` (it runs the render rhythm check), and read the film back - for every line, what the picture
-shows (the render's shot_review sheets): where the voice says one thing and the picture shows another, fix the plan.
+## 4. Build, then read what came out (one fix round)
+Hand `edit_plan.json` to the route's builder (visuals.json / scenes.json / a kit config: one beat -> one shot). Save the
+film card first (section 5, `add-film`), then after EVERY render:
+1. `python tools/brain_report.py videos/<film> out/<film>.mp4 --film <film> --render-s <seconds>` - gate (with the
+   render rhythm), slide check, sync, readback (does each beat show what it says: the spoken number on screen, a visible
+   turn, a map/chart that is a graphic), jury (if `jury.json`), plan score -> one round on the film card.
+2. `python tools/brain_fix.py <film>` - the fixes, cheapest first: `free` (a pass on the finished file), `one-render`,
+   `paid` (new generated media: only when nothing cheaper fixes it, and say so in `DECISIONS.md`).
+3. Apply the free and one-render fixes together, render ONCE more, report it as in 1 (`--fix`).
+4. `python tools/brain_fix.py <film> --compare 1 2` - round 2 is kept only if it is not worse on gates, readback and plan
+   score; otherwise round 1 stays. No third round: what is still open goes to `DECISIONS.md` for the user.
 
 ## 5. Remember (the learning loop)
 - Save the card: write `videos/<film>/brain_card.json` (input, lines + meanings, the plan, kits used, gate counts) and
@@ -54,4 +61,9 @@ shows (the render's shot_review sheets): where the voice says one thing and the 
 - The user approves -> `python tools/brain_memory.py approve <film> --by <who>` (only on the user's explicit approval).
 - The user gives notes -> after the revision's outcome is known: `python tools/brain_memory.py revise <film> --note "<one ask>" --outcome approved|rejected [--scope all|channel|genre|style]`
   (one call per ask; scope = how far the note reaches: a channel habit, a genre rule, or everything).
+- The film's fate stamps its rounds: approved -> the kept round `approved`, others `superseded`; notes -> `revised`;
+  `python tools/brain_memory.py publish <film>` when it goes out; `drop <film> --why "..."` when it is abandoned.
+- After every outcome: `python tools/brain_lessons.py --write` - patterns that keep ending in approval or revision across
+  >= 3 films become lessons (`knowledge/memory/lessons.json`); `plan_score.py` reads them as its `history` part, and a
+  kit whose gate check keeps failing is written to `gaps.jsonl`.
 - Never approve, revise as approved or delete memory records on your own initiative.
