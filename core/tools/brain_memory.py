@@ -3,7 +3,8 @@
 
 knowledge/memory/ (plain JSON, in git, no media; VIDBUCKS_MEMORY overrides the folder):
   films/<film>.json        film card: input, lines + meanings, the edit plan (beats with devices), kits, gates, revisions,
-                           status draft|approved|published|dropped, approved_by
+                           rounds (one per render, brain_report.py; outcome pending until the film's fate is known:
+                           approved / published / revised / superseded / dropped), status draft|approved|published|dropped
   references/<slug>.json   reference edit DNA (brain_backfill.dna_from_fingerprint)
   cases/<film>.json        written when a film is approved: input -> plan -> why (+ before/note/after of revisions)
   channels/<channel>.json  channel identity from its approved films (styles, hook layout, entrances, cameras, beat tempo)
@@ -15,6 +16,7 @@ Success = approval by the user (Omer or whoever uses Vidbucks); nothing else cou
   python tools/brain_memory.py approve <film> --by <who>
   python tools/brain_memory.py revise <film> --note "..." --outcome approved|rejected|pending [--scope all|channel|genre|style]
   python tools/brain_memory.py query [--channel X] [--script videos/x/script.txt] [--k 8]
+  python tools/brain_memory.py drop <film> --why "..."     |  publish <film>
   python tools/brain_memory.py identity <channel>
   python tools/brain_memory.py rules [--channel X]
 """
@@ -55,9 +57,36 @@ def save_reference(dna): _write(root() / "references" / f"{_slug(dna['slug'])}.j
 def load_reference(slug): return _read(root() / "references" / f"{_slug(slug)}.json")
 
 
+# ------------------------------------------------------------------ rounds: every render leaves evidence (brain_report.py)
+def add_round(film, rnd):
+    """append a measured round to the film card; outcome stays pending until the film's fate is known"""
+    c = load_film(film); rs = c.setdefault("rounds", [])
+    rnd = dict(rnd); rnd["round"] = len(rs) + 1; rnd.setdefault("date", _today()); rnd["outcome"] = "pending"; rnd.setdefault("kept", True)
+    rs.append(rnd); save_film(c); return rnd
+
+
+def _stamp(c, kept_to, other_to):
+    """pending rounds get their outcome: the last kept round -> kept_to, every other pending round -> other_to"""
+    rs = c.get("rounds") or []
+    pend = [r for r in rs if r.get("outcome") == "pending"]
+    last_kept = next((r for r in reversed(pend) if r.get("kept", True)), None)
+    for r in pend: r["outcome"] = kept_to if r is last_kept else other_to
+
+
+def drop(film, why=""):
+    c = load_film(film); c["status"] = "dropped"; c["dropped_why"] = why; _stamp(c, "dropped", "dropped"); save_film(c); return c
+
+
+def publish(film):
+    c = load_film(film); c["status"] = "published"; c["published_on"] = _today()
+    for r in c.get("rounds") or []:
+        if r.get("outcome") == "approved": r["outcome"] = "published"
+    _stamp(c, "published", "superseded"); save_film(c); return c
+
+
 # ------------------------------------------------------------------ approval -> case + channel identity
 def approve(film, by):
-    c = load_film(film); c["status"] = "approved"; c["approved_by"] = by; c["approved_on"] = _today(); save_film(c)
+    c = load_film(film); c["status"] = "approved"; c["approved_by"] = by; c["approved_on"] = _today(); _stamp(c, "approved", "superseded"); save_film(c)
     case = {"film": c["film"], "channel": c.get("channel"), "input": c.get("input"), "lines": c.get("lines"), "plan": c.get("plan"),
             "why": [b.get("why") for b in (c.get("plan") or {}).get("beats", []) if b.get("why")],
             "revisions": [r for r in c.get("revisions", []) if r.get("outcome") == "approved"], "approved_by": by}
@@ -115,7 +144,10 @@ def _events():
 def revise(film, note, outcome="pending", scope=None, channel=None, scope_value=None):
     """record a revision on the film card; an approved or rejected outcome becomes rule evidence. -> the rule or None"""
     c = load_film(film)
-    c.setdefault("revisions", []).append({"date": _today(), "note": note, "outcome": outcome}); save_film(c)
+    c.setdefault("revisions", []).append({"date": _today(), "note": note, "outcome": outcome})
+    for r in c.get("rounds") or []:                       # the rounds the user asked to change were not the final film
+        if r.get("outcome") == "pending": r["outcome"] = "revised"; r.setdefault("revision_notes", []).append(note)
+    save_film(c)
     if outcome not in ("approved", "rejected"): return None
     channel = channel or c.get("channel")
     scope = scope or ("channel" if channel else "all")
@@ -156,8 +188,8 @@ def query(channel=None, script=None, k=8):
 
 def main():
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
-    ap.add_argument("cmd", choices=["add-film", "approve", "revise", "query", "identity", "rules"]); ap.add_argument("arg", nargs="?")
-    ap.add_argument("--by"); ap.add_argument("--note"); ap.add_argument("--outcome", default="pending"); ap.add_argument("--scope")
+    ap.add_argument("cmd", choices=["add-film", "approve", "revise", "query", "identity", "rules", "drop", "publish"]); ap.add_argument("arg", nargs="?")
+    ap.add_argument("--by"); ap.add_argument("--note"); ap.add_argument("--why", default=""); ap.add_argument("--outcome", default="pending"); ap.add_argument("--scope")
     ap.add_argument("--channel"); ap.add_argument("--script"); ap.add_argument("--k", type=int, default=8)
     a = ap.parse_args()
     if a.cmd == "add-film": print(save_film(_read(pathlib.Path(a.arg)))["film"])
@@ -169,6 +201,8 @@ def main():
         import brain_text as BT
         lines = BT.script_lines(a.script) if a.script else None
         for c in query(a.channel, lines, a.k): print(c["film"], c.get("channel"), c.get("status"))
+    elif a.cmd == "drop": print(drop(a.arg, a.why)["status"])
+    elif a.cmd == "publish": print(publish(a.arg)["status"])
     elif a.cmd == "identity": print(json.dumps(channel_identity(a.arg), ensure_ascii=False, indent=1))
     elif a.cmd == "rules":
         for r in rules(a.channel): print(f"{r['strength']:5s} {r['scope']:7s} {r['text']}")
