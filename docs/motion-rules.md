@@ -62,3 +62,13 @@ These are defaults with reasons, not bans: when the user's direction differs, fo
     Note: a smooth, morph-driven edit reads ~0.6 "still" to `quality_gate --profile motion` (slow glides at 64x36);
     judge it on the review sheets, not on rule 32's cut-rate targets, which are for fast sizzle cuts.
 
+35. **The camera goes to what the narrator says** (user note, 2026-11-18, viking-life). Never the same centre zoom on every
+    image: keyframe the focus point in IMAGE space onto the thing named in the line (the hearth on "smoky", the sword on
+    "fight", the axe on "axe", the stone on "runes"); you do not have to show the whole picture. Vary the move (pan along,
+    tilt up, pull back to reveal, punch in on the key word, rocking for a storm).
+36. **Sounds belong to content, not to cuts.** No whoosh on every transition; a whoosh only for 1-2 big moves. Each sound
+    is caused by something on screen (sword hit, thunder, coins, crowd, sparkle, a sad drop). Two images that form one
+    line are joined by a continuous slide, not a hard cut, so the edit does not feel rushed.
+37. **Every drawn line, label and doodle says something about the line being spoken** (smoke on "smoky", a crossed-out
+    ABC on "before you can read", snow on "winter", a dotted route on "somewhere new", two-way arrows on "trade", Zzz on
+    "exhausted"). Labels and doodles live in image space so arrows stay on their target while the camera moves.

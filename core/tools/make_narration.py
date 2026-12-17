@@ -89,7 +89,13 @@ def run_omnivoice():
         vp = model.create_voice_clone_prompt(ref_audio=ref, ref_text=paras[0]); vp.save(vp_path)
     def gen(i, text, vc=0):
         if i == 0 and first is not None: return first
-        return np.asarray(model.generate(text=text, voice_clone_prompt=vp, num_step=a.steps)[0], dtype=np.float32)
+        # One sentence per call: on long paragraphs OmniVoice skips, repeats and invents words.
+        parts = [s for s in re.split(r"(?<=[.!?])\s+", text.strip()) if s.strip()]
+        pause = np.zeros(int(0.15 * SR), dtype=np.float32)
+        out = []
+        for s in parts:
+            out += [np.asarray(model.generate(text=s, voice_clone_prompt=vp, num_step=a.steps)[0], dtype=np.float32), pause]
+        return np.concatenate(out[:-1]) if out else np.zeros(1, dtype=np.float32)
     try:
         return build(gen)
     finally:
