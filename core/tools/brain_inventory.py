@@ -83,6 +83,7 @@ def has(inv, slot, value):
 
 def gap(film, meaning, wanted, note=""):
     ev = {"date": datetime.date.today().isoformat(), "film": film, "meaning": meaning, "wanted": wanted, "note": note}
+    BM.guard("gap")
     with open(BM.root() / "gaps.jsonl", "a", encoding="utf-8") as f: f.write(json.dumps(ev, ensure_ascii=False) + "\n")
     return ev
 
@@ -104,4 +105,4 @@ def main():
 
 
 if __name__ == "__main__":
-    main()
+    BM.cli(main)

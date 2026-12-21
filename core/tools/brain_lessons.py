@@ -119,6 +119,7 @@ def load():
 def build(write=False):
     ls = mine(BM.films())
     if write:
+        BM.guard("lessons --write")
         (BM.root() / "lessons.json").write_text(json.dumps(ls, indent=1, ensure_ascii=False) + "\n", encoding="utf-8")
         record_gaps(ls)
     return ls
@@ -133,4 +134,4 @@ def main():
 
 
 if __name__ == "__main__":
-    main()
+    BM.cli(main)
