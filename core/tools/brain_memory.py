@@ -1,7 +1,14 @@
 #!/usr/bin/env python
 """brain_memory.py - the director brain's edit memory: what was made, how, for which channel, and what the user approved.
 
-knowledge/memory/ (plain JSON, in git, no media; VIDBUCKS_MEMORY overrides the folder):
+Where the memory lives (first that is set):
+  1. VIDBUCKS_MEMORY=<folder>
+  2. "memory" in .vidbucks/config.json (per machine, git-ignored): node bin/vidbucks.mjs config set memory ../vidbucks-memory
+     (a relative path is read from the repository root)
+  3. knowledge/memory/ in this repository: the PUBLIC DEMO memory. Writing to it is refused unless VIDBUCKS_MEMORY_DEMO=1,
+     because a film card holds the script, the plan, the user's notes and approvals - keep your own in a private folder or
+     repository (see knowledge/memory/README.md). Reading it is always allowed.
+Plain JSON, no media:
   films/<film>.json        film card: input, lines + meanings, the edit plan (beats with devices), kits, gates, revisions,
                            rounds (one per render, brain_report.py; outcome pending until the film's fate is known:
                            approved / published / revised / superseded / dropped), status draft|approved|published|dropped
@@ -27,14 +34,49 @@ ROOT = pathlib.Path(__file__).resolve().parent.parent.parent
 APPROVED = ("approved", "published")
 
 
+DEMO = ROOT / "knowledge" / "memory"
+
+
+def _configured():
+    if os.environ.get("VIDBUCKS_MEMORY"): return pathlib.Path(os.environ["VIDBUCKS_MEMORY"])
+    try: m = json.loads((ROOT / ".vidbucks" / "config.json").read_text(encoding="utf-8")).get("memory")
+    except (OSError, ValueError): m = None
+    if m:
+        p = pathlib.Path(os.path.expanduser(m))
+        return p if p.is_absolute() else (ROOT / p).resolve()
+    return None
+
+
 def root():
-    r = pathlib.Path(os.environ.get("VIDBUCKS_MEMORY") or ROOT / "knowledge" / "memory")
+    r = _configured() or DEMO
     for d in ("films", "references", "cases", "channels"): (r / d).mkdir(parents=True, exist_ok=True)
     return r
 
 
+def is_demo():
+    return root().resolve() == DEMO.resolve()
+
+
+class PublicMemory(RuntimeError):
+    pass
+
+
+def guard(what="write"):
+    """refuse to write private evidence into the public demo memory"""
+    if is_demo() and os.environ.get("VIDBUCKS_MEMORY_DEMO") != "1":
+        raise PublicMemory(f"{what}: no private memory is set, and knowledge/memory/ is the PUBLIC demo memory of an open "
+                           "repository. Set your own folder once: node bin/vidbucks.mjs config set memory ../vidbucks-memory "
+                           "(or VIDBUCKS_MEMORY=<folder>). To edit the demo on purpose: VIDBUCKS_MEMORY_DEMO=1.")
+
+
 def _today(): return datetime.date.today().isoformat()
-def _write(p, obj): p.write_text(json.dumps(obj, indent=1, ensure_ascii=False) + "\n", encoding="utf-8")
+def cli(fn):
+    """run a tool's main(); a refused write prints its reason instead of a traceback"""
+    try: fn()
+    except PublicMemory as e: print(f"refused: {e}", file=sys.stderr); sys.exit(2)
+
+
+def _write(p, obj): guard(f"write {p.name}"); p.write_text(json.dumps(obj, indent=1, ensure_ascii=False) + "\n", encoding="utf-8")
 def _read(p): return json.loads(p.read_text(encoding="utf-8"))
 def _slug(s): return re.sub(r"[^a-z0-9]+", "-", s.lower()).strip("-")[:60] or "x"
 
@@ -155,6 +197,7 @@ def revise(film, note, outcome="pending", scope=None, channel=None, scope_value=
     rid = existing["id"] if existing else _rule_id(note)
     ev = {"event": "evidence", "rule": rid, "text": note, "outcome": outcome, "film": c["film"], "date": _today(),
           "scope": scope, "scope_value": scope_value or (channel if scope == "channel" else None)}
+    guard("revise")
     with open(root() / "rules.jsonl", "a", encoding="utf-8") as f: f.write(json.dumps(ev, ensure_ascii=False) + "\n")
     return next(r for r in rules() if r["id"] == rid)
 
@@ -192,6 +235,7 @@ def main():
     ap.add_argument("--by"); ap.add_argument("--note"); ap.add_argument("--why", default=""); ap.add_argument("--outcome", default="pending"); ap.add_argument("--scope")
     ap.add_argument("--channel"); ap.add_argument("--script"); ap.add_argument("--k", type=int, default=8)
     a = ap.parse_args()
+    if a.cmd in ("add-film", "approve", "revise", "drop", "publish"): guard(a.cmd)
     if a.cmd == "add-film": print(save_film(_read(pathlib.Path(a.arg)))["film"])
     elif a.cmd == "approve":
         if not a.by: sys.exit("--by <who> is required: approval is the user's")
@@ -209,4 +253,4 @@ def main():
 
 
 if __name__ == "__main__":
-    main()
+    cli(main)

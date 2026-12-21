@@ -11,6 +11,10 @@ language, voice, claims, money, publishing, final title/thumbnail). Every decisi
 Memory layout and rules: `knowledge/memory/README.md`. Run the tools from `core/`.
 
 ## 1. Inputs and memory (before writing anything)
+0. The memory must be the user's PRIVATE one: `node bin/vidbucks.mjs config get` shows `memory` (or `VIDBUCKS_MEMORY` is
+   set). If neither is set, the tools only read the public demo and refuse to save: ask the user where their private
+   memory is (normally a private repo cloned next to this one) and set it - never save a real film into `knowledge/memory/`.
+   Pull it before the film (`git -C <memory> pull`) and commit + push it after.
 1. The film folder `videos/<film>/`: `script.txt` (paragraph = line), the channel (ask only if unknown and it matters),
    the reference if any (`knowledge/references/<slug>/`; measure it first with `analyze_reference.py` + `shot_review.py`,
    then `python tools/brain_backfill.py --reference knowledge/references/<slug>/fingerprint.json`).

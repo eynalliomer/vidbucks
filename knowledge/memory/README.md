@@ -1,7 +1,20 @@
 # Director brain memory
 
-What Vidbucks has made, how, for which channel, and what the user approved. Plain JSON in git (no media), shared by
-every machine through the repository. Written by the tools, read by the director brain (`skills/vidbucks-director-brain`).
+What Vidbucks has made, how, for which channel, and what the user approved. Plain JSON (no media). Written by the tools,
+read by the director brain (`skills/vidbucks-director-brain`).
+
+**This folder is the PUBLIC DEMO memory** of an open repository: 13 backfilled draft films so a fresh clone has something
+to start from. The tools only read it. Your own memory (film cards hold the script, the plan, your notes and approvals,
+the channel identity) belongs in a PRIVATE folder - best a private git repository, so every machine shares it:
+
+```bash
+git clone <your private memory repo> ../vidbucks-memory     # next to this repository
+node bin/vidbucks.mjs config set memory ../vidbucks-memory   # per machine; .vidbucks/ is git-ignored
+```
+or set `VIDBUCKS_MEMORY=<folder>`. To seed it, copy this folder's contents into it once. Every write into this demo
+folder (`add-film`, `approve`, `revise`, rounds, lessons, gaps) is refused unless `VIDBUCKS_MEMORY_DEMO=1`; the inventory
+(read from the code, nothing private) is rebuilt wherever the memory is. Commit and push the private repository after a
+session, like any other repository.
 
 | Path | Written by | What |
 |---|---|---|

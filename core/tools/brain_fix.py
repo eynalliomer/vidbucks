@@ -13,6 +13,8 @@ One round only: fix -> render once -> report -> keep the better (better()). Neve
 """
 import sys
 
+import brain_memory as BM
+
 # gate / slide / sync check id -> (action, cost)
 FIX = {
     "audio":       ("normalise loudness on the mix (ffmpeg loudnorm, target in the gate message)", "free"),
@@ -117,4 +119,4 @@ def main():
 
 
 if __name__ == "__main__":
-    main()
+    BM.cli(main)
