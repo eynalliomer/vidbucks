@@ -202,3 +202,13 @@ and an optional title. Styles marked `"three": true` in `core/styles/specs/` sui
 white-model, memphis-diorama, hologram-hud, lidar-survey, brick-toy, tilt-shift ...). Built on three.js (MIT) through
 @remotion/three and @react-three/fiber. WebGL is needed: `--gl=angle` with a GPU, `--gl=swangle` on CPU.
 
+## NoirStage (three.js night documentary)
+`core/src/kits/three/noir/`: a film is a list of `Shot`s (`build(scene)` makes the set once and returns a per-frame update;
+`cam`, `look`, `overlay` are functions of time). `props.ts` holds the models, all procedural and in metres: posable faceless
+`figure` (+ `walk`, `SIT`), `dog`, 1970s `sedan` (open or closed), `hydrant`, `lampPost`, `tree`, row-house `street` with wet
+reflections, office and kitchen furniture, printed `card`s. Two forensic looks work on any prop or set: `outline` (glowing
+contour on black, for violence or a reconstruction) and `clay` (white scale model with one or two coloured objects).
+`pipeline.ts`: MSAA scene -> depth of field + ambient occlusion -> bloom -> grade with grain.
+- Render ONE TAB per process (`--concurrency 1`): several tabs of one browser corrupt full-size software-WebGL frames
+  (the picture comes back tiled). Split the film by shot into separate processes, then concatenate.
+- On a CPU a 1080p street frame costs about 3 s at `renderScale` 0.8; on a GPU use `--gl=angle`.

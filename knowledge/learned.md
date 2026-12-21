@@ -434,3 +434,8 @@ Reference videos ARE downloaded for measurement since 2026-11-22 (user decision,
 - Instead of a multi-round self-critique loop, every render leaves a measured round on the film card and the film's fate labels it; lessons need >= 3 films and must beat the overall approval rate by 10 points (a style every film used is no lesson).
 - One fix round only, cheapest first (free -> one-render -> paid); the second render is kept only if it is not worse on gates, readback and plan score.
 - Readback without OCR skips the number rules instead of failing them; voice-only numbers are "weak", never "mismatch".
+
+## 2026-12-21 - NoirStage kit (three.js night documentary)
+- Software WebGL + several tabs in one browser = tiled, broken frames, and stills do not show it. Check frames of a real render before a long one; one tab per process is clean.
+- What made it cheap on a CPU: Lambert for rough surfaces, reflections only on metal and paint, a depth pre-pass, blur at half size, a slightly smaller 3D layer under full-size type and grain.
+- Study a reference before building: 57 public stills corrected the assumed look (wide 2:1+ frame, low saturation, outline and white-model reconstructions, real archive in most shots).
