@@ -14,21 +14,24 @@ const HEAD = `
 precision highp float; varying vec2 v; uniform sampler2D tC, tD, tB; uniform float near, far, focus, ap, ao, asp, tanf; uniform vec2 px;
 float z(vec2 u){ float d = texture2D(tD, u).x * 2. - 1.; return 2. * near * far / (far + near - d * (far - near)); }
 float coc(float d){ return clamp(abs(1. / focus - 1. / d) * focus * ap, 0., 1.); }
-float h(vec2 p){ return fract(52.9829189 * fract(dot(p, vec2(.06711056, .00583715)))); }`;
+float h(vec2 p){ return fract(52.9829189 * fract(dot(p, vec2(.06711056, .00583715)))); }
+// one broken pixel (NaN/Inf) would be spread over the whole frame by the bloom: drop it here
+float ok(float x){ return x >= 0. && x < 1e4 ? min(x, 60.) : 0.; }
+vec3 px3(vec2 u){ vec3 c = texture2D(tC, u).rgb; return vec3(ok(c.r), ok(c.g), ok(c.b)); }`;
 // half resolution: gather blur (rgb) and how much of it to show (a), so a soft foreground spills over a sharp background
 const BLUR = HEAD + `
 void main(){
-  float d = z(v), cc = coc(d), a0 = h(gl_FragCoord.xy) * 6.2831, maxR = 14.; vec3 s = texture2D(tC, v).rgb; float w = 1., fg = 0.;
+  float d = z(v), cc = coc(d), a0 = h(gl_FragCoord.xy) * 6.2831, maxR = 14.; vec3 s = px3(v); float w = 1., fg = 0.;
   for (int i = 0; i < 24; i++) { float a = a0 + float(i) * 2.39996, r = maxR * sqrt((float(i) + .5) / 24.); vec2 u = v + vec2(cos(a), sin(a)) * r * px;
-    float ds = z(u), cs = coc(ds), k = ds < d ? cs : min(cs, cc), m = smoothstep(r - 2., r + 2., k * maxR); s += min(texture2D(tC, u).rgb, vec3(12.)) * m; w += m; if (ds < d - .15) fg += m; }
+    float ds = z(u), cs = coc(ds), k = ds < d ? cs : min(cs, cc), m = smoothstep(r - 2., r + 2., k * maxR); s += min(px3(u), vec3(12.)) * m; w += m; if (ds < d - .15) fg += m; }
   gl_FragColor = vec4(s / w, max(smoothstep(.06, .22, cc), smoothstep(2., 10., fg)));
 }`;
 const LENS = HEAD + `
 void main(){
-  float d = z(v); vec3 c = texture2D(tC, v).rgb; vec4 b = texture2D(tB, v); c = mix(c, b.rgb, ap > 0. ? b.a : 0.);
+  float d = z(v); vec3 c = px3(v); vec4 b = texture2D(tB, v); c = mix(c, b.rgb, ap > 0. ? b.a : 0.);
   if (ao > 0. && d < 60.) {                                        // depth-only occlusion, radius .45 m
     float occ = 0., a0 = h(gl_FragCoord.xy) * 6.2831, R = clamp(.45 / (d * tanf * 2.), .003, .12);
-    for (int i = 0; i < 7; i++) { float a = a0 + float(i) * 2.39996, r = R * sqrt((float(i) + .5) / 7.); vec2 o = vec2(cos(a), sin(a) * asp) * r;
+    for (int i = 0; i < 7; i++) { float a = a0 + float(i) * 2.39996, r = R * sqrt((float(i) + .5) / 7.); vec2 o = vec2(cos(a), sin(a) * asp) * r; if (any(lessThan(v - abs(o), vec2(0.))) || any(greaterThan(v + abs(o), vec2(1.)))) continue;
       float s = (d - z(v + o) + d - z(v - o)) * .5;                  // plane-corrected: a flat slope cancels out
       occ += smoothstep(.01, .12, s) * (1. - smoothstep(.5, 1.6, s)); }
     c *= 1. - ao * occ / 7.;
