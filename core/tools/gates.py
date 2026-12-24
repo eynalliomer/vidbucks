@@ -13,7 +13,10 @@ until all three are approved, or waived, by the user (a wrong story or look cost
 story.json: {"title", "idea": one line, "device": the sayable device, "format", "style", "length_s", "bpm"?,
   "beats": [{"t": 0.0, "title": "...", "what": "what we see / hear", "bridge": "how it joins the next beat", "sound": "role of the sound: silence, the loudest hit, a riser ..."}]}
 Gate state lives in <project_dir>/gates.json (with notes and the panels marked down). A change to story.json after its
-approval re-opens the story gate (and the later ones), so an approved plan cannot drift silently."""
+approval re-opens the story gate (and the later ones), so an approved plan cannot drift silently.
+An approved intent card (<project_dir>/intent.json, tools/intent.py) is the user's one yes: it stands for every gate that has
+no verdict of its own, so the build runs on; a gate the user sent back (changes) stays closed. A card that is not approved, or
+changed since, keeps all gates closed. Without a card nothing is different."""
 import argparse, datetime, hashlib, json, pathlib, subprocess, sys
 from PIL import Image, ImageDraw, ImageFont
 
@@ -99,11 +102,19 @@ def cmd_status(a):
     pd = pathlib.Path(a.dir); s = reopen_if_changed(pd, state(pd))
     for g in ORDER: print(f"{g:6} {s[g]['status']:9} {s[g].get('notes') or ''} {('panels down ' + str(s[g]['panels_down'])) if s[g].get('panels_down') else ''}")
 
+def intent_verdict(pd):
+    """(None, "") without an intent card, else (approved and unchanged?, why)"""
+    p = pd / "intent.json"
+    if not p.exists(): return None, ""
+    import intent
+    return intent.ready(json.loads(p.read_text(encoding="utf-8")))
+
 def cmd_check(a):
-    pd = pathlib.Path(a.dir); s = reopen_if_changed(pd, state(pd))
-    missing = [g for g in ORDER if s[g]["status"] not in ("approved", "waived")]
+    pd = pathlib.Path(a.dir); s = reopen_if_changed(pd, state(pd)); ok, why = intent_verdict(pd)
+    if ok is False: print(f"GATES CLOSED: intent card: {why} -> show the plan (intent.py show) and take the user's yes"); sys.exit(1)
+    missing = [g for g in ORDER if s[g]["status"] not in ("approved", "waived") and not (ok and s[g]["status"] != "changes")]
     if missing: print("GATES CLOSED: " + ", ".join(f"{g} ({s[g]['status']})" for g in missing) + " -> no full render yet"); sys.exit(1)
-    print("GATES OPEN: " + ", ".join(f"{g} {s[g]['status']}" for g in ORDER))
+    print("GATES OPEN: " + ", ".join(f"{g} {s[g]['status'] if s[g]['status'] in ('approved', 'waived') else 'covered by the intent card'}" for g in ORDER))
 
 def cmd_waive(a):
     """The user skips gates (all, or the ones named): the render may go ahead; the note says who decided."""

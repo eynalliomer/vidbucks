@@ -1,5 +1,12 @@
 # Changelog
 
+## Unreleased - Intent card
+- `vidbucks-intent` skill and `tools/intent.py`: one short sentence -> a plan with the origin of every value -> one approval -> a build that
+  does not stop. Invented quotes, ignored standing wishes, guessed spending and more than one question are refused.
+- `tools/user_profile.py`: the user's standing wishes with their own words, in the private memory; readings of the assistant wait for a yes.
+- `tools/intent_exam.py`: a fixed set of requests (private) scored the same way for every version, with a blind reader for judged fields.
+- `gates.py`: an approved intent card stands for the story, look and board approvals; an unapproved or changed card closes them.
+
 ## 2.2.0 - Footage, drawn films, format kits and a stricter clock
 - Footage route: `tools/footage.py` (transcribe, pack, tighten, render, verify by re-hearing each cut, finish, highlights, B-roll,
   formats), active-speaker reframe, `FootageEdit` layer, skill `vidbucks-footage-edit`.
