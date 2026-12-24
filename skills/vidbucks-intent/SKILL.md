@@ -31,13 +31,17 @@ channel could publish, not a film about the test.
 ## 3. Fill the card (`core/videos/<film>/intent.json`, format in `python core/tools/intent.py --help`)
 Order of trust: words of this request > words later in this talk > standing wish (`wishes`) > the channel > earlier films > measured
 references > your guess. This request always beats an older wish: put their words in `overrides` and do not argue.
+- **One source per value:** `value` holds only what that source says. Anything you add (a scene idea, "local only", a male voice) goes into
+  `added`, so the plan never shows your idea as "you said it".
 - **Do not leave gaps:** decide what they did not say and mark it `guess` with the reason. `if_wrong: rework` when a wrong guess
-  costs a rebuild (language, topic, length, format, style), else `cheap`.
+  costs a rebuild (language, topic, length, format, style), else `cheap`. No topic given: propose one that fits the channel and the last films.
 - **Named style (channel, film, look):** `basis: measured:<slug>` if it is in the memory, else `measure_first` and a step that watches
   and measures its real videos before designing. Never design from what you think that style is.
 - **Money, accounts, publishing:** `none` unless they said so in words. Local tools do the work. If the job truly cannot be done without
   a paid tool, `ask` is your one question.
 - **Sound and voice** are part of the plan, not a default at the end: write what is heard.
+- **Set-up missing** (`needs_setup`): it is step 1 of the plan, with what gets installed, how big, and the voice engine you chose; the one
+  approval covers it, so the set-up skill's own questions are already answered.
 - A text, prompt, list or advice job stays that size: no film, no render, no production steps.
 
 ## 4. At most one question

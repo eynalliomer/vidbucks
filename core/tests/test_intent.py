@@ -74,7 +74,9 @@ class Card(Base):
 class Approval(Base):
     def test_shown_plan_carries_guesses_cost_and_question(self):
         c = card(); c["question"] = {"field": "language", "text": "English?", "why": "not said"}; t = I.show(c)
-        for w in ("What I understood", "My guesses", "wrong means a rebuild", "No paid tools", "My one question", "measured first", "no estimate"): self.assertIn(w, t)
+        c["fields"]["topic"]["added"] = "a storm night"
+        t = I.show(c)
+        for w in ("What I understood", "added by me: a storm night", "Why: usual for this", "My guesses", "wrong means a rebuild", "No paid tools", "My one question", "measured first", "no estimate"): self.assertIn(w, t)
         c["ui"] = "tr"; self.assertIn("Anladığım", I.show(c))
 
     def test_approval_then_change(self):

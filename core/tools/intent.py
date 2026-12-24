@@ -16,6 +16,7 @@ source     evidence
   history    a film id in the memory
   measured   a reference slug in <memory>/references or a measured folder
   guess      why this is the likely reading
+"value" says only what its evidence carries; what you add yourself goes into "added" and is shown as yours.
 style_reference also has "basis": "measured:<slug>" | "measure_first" | "unmeasured: <why>" | "none"
 
   python tools/intent.py context  --request "..." [--channel x] [--job make_video] [--as-of YYYY-MM-DD]   # what is already known
@@ -49,14 +50,14 @@ LABEL = {"tr": dict(deliverable="Teslim", topic="Konu", goal="Amaç", audience="
                     renderer="Araçlar", voice="Anlatım sesi", sound="Efekt ve müzik", visuals="Görüntü", paid_tools="Ücretli araç", accounts="Hesap", publishing="Yayın", delivery="Teslim şekli"),
          "en": dict(deliverable="Delivery", topic="Topic", goal="Goal", audience="Audience", language="Language", duration_s="Length", aspect="Format", style_reference="Style reference",
                     renderer="Tools", voice="Narration", sound="Effects and music", visuals="Picture", paid_tools="Paid tools", accounts="Accounts", publishing="Publishing", delivery="Handover")}
-TEXT = {"tr": dict(understood="Anladığım", will="Yapacağım", plan="Plan", guess="Tahminlerim (yanlışsa söyle)", cost="Maliyet", free="Ücretli araç yok.", time="Süre tahmini", notime="ölçülmüş benzer iş yok, tahmin vermiyorum",
+TEXT = {"tr": dict(understood="Anladığım", will="Yapacağım", plan="Plan", guess="Tahminlerim (yanlışsa söyle)", cost="Maliyet", free="Ücretli araç yok.", time="İş ne kadar sürer", notime="ölçülmüş benzer iş yok, tahmin vermiyorum",
                    ask="Tek sorum", ok="Onaylıyor musun? \"Başla\" demen yeter; sonra durmadan çalışırım.", stop="Yalnız para, hesap ya da yayın gerekirse veya plan tutmazsa dururum.", sec="sn", min="dk",
                    src=dict(said="sen söyledin", profile="kalıcı isteğin", channel="kanal bilgisi", history="önceki film", measured="ölçüldü", guess="tahmin"),
-                   first="önce ölçeceğim", unmeasured="ölçülemedi", rework="yanlışsa baştan yapılır"),
-        "en": dict(understood="What I understood", will="What I will do", plan="Plan", guess="My guesses (correct me)", cost="Cost", free="No paid tools.", time="Time", notime="no measured job like this, so no estimate",
+                   first="önce ölçeceğim", known="ölçüsü hafızada", why="Neden", added="eklediğim", unmeasured="ölçülemedi", rework="yanlışsa baştan yapılır"),
+        "en": dict(understood="What I understood", will="What I will do", plan="Plan", guess="My guesses (correct me)", cost="Cost", free="No paid tools.", time="How long the work takes", notime="no measured job like this, so no estimate",
                    ask="My one question", ok="Do you approve? \"Go\" is enough; after that I work without stopping.", stop="I stop only for money, accounts, publishing, or when the plan breaks.", sec="s", min="min",
                    src=dict(said="you said it", profile="your standing wish", channel="known channel", history="earlier film", measured="measured", guess="guess"),
-                   first="measured first", unmeasured="could not be measured", rework="wrong means a rebuild")}
+                   first="measured first", known="already measured", why="Why", added="added by me", unmeasured="could not be measured", rework="wrong means a rebuild")}
 
 
 class IntentError(ValueError):
@@ -144,16 +145,16 @@ def _val(n, f, ui):
         return " - ".join(one(x) for x in v) if isinstance(v, list) else one(v) if isinstance(v, (int, float)) else str(v)
     s = ", ".join(map(str, v)) if isinstance(v, list) else str(v)
     b = str(f.get("basis") or "")
-    return s + (f" ({T['first']})" if b == "measure_first" else f" ({T['unmeasured']}{b[10:]})" if b.startswith("unmeasured") else "")
+    return s + (f" ({T['first']})" if b == "measure_first" else f" ({T['known']})" if b.startswith("measured:") else f" ({T['unmeasured']}{b[10:]})" if b.startswith("unmeasured") else "")
 
 
 def show(c):
     ui = c.get("ui") if c.get("ui") in TEXT else "en"; T, L, F = TEXT[ui], LABEL[ui], c["fields"]
     out = [f"**{T['understood']}:** {c['understood']}", "", f"**{T['will']}:**", *[f"{i}. {s}" for i, s in enumerate(c["steps"], 1)], "", f"**{T['plan']}:**"]
     order = [n for n in L if n in F and n not in MONEY]
-    out += [f"- {L[n]}: {_val(n, F[n], ui)} ({T['src'][F[n]['source']]})" for n in order if F[n]["source"] != "guess"]
+    out += [f"- {L[n]}: {_val(n, F[n], ui)} ({T['src'][F[n]['source']]})" + (f"; {T['added']}: {F[n]['added']}" if F[n].get("added") else "") for n in order if F[n]["source"] != "guess"]
     g = sorted((n for n in order if F[n]["source"] == "guess"), key=lambda n: F[n].get("if_wrong") != "rework")
-    if g: out += ["", f"**{T['guess']}:**", *[f"- {L[n]}: {_val(n, F[n], ui)}. {F[n]['evidence']}" + (f" ({T['rework']})" if F[n].get("if_wrong") == "rework" else "") for n in g]]
+    if g: out += ["", f"**{T['guess']}:**", *[f"- {L[n]}: {_val(n, F[n], ui)}" + (f" ({T['rework']})" if F[n].get("if_wrong") == "rework" else "") + f"\n  {T['why']}: {F[n]['evidence']}" for n in g]]
     paid = [f"{L[n]}: {_val(n, F[n], ui)}" for n in MONEY if n in F and F[n]["value"] != MONEY[n]]
     out += ["", f"**{T['cost']}:** " + ("; ".join(paid) or T["free"]), f"**{T['time']}:** {c.get('time') or T['notime']}"]
     if c.get("question"): out += ["", f"**{T['ask']}:** {c['question']['text']} ({c['question']['why']})"]
