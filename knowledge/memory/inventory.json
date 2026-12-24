@@ -1,5 +1,5 @@
 {
- "built": "2026-12-24",
+ "built": "2026-12-14",
  "items": [
   {
    "kind": "composition",
@@ -544,20 +544,8 @@
   },
   {
    "kind": "tool",
-   "id": "brain_fix.py",
-   "does": "brain_fix.py - the one-round fix: what a measured round (brain_report.py) says to change, what each change costs,",
-   "evidence": []
-  },
-  {
-   "kind": "tool",
    "id": "brain_inventory.py",
    "does": "brain_inventory.py - what Vidbucks can do, read from the code itself, so the director brain plans only what can be",
-   "evidence": []
-  },
-  {
-   "kind": "tool",
-   "id": "brain_lessons.py",
-   "does": "brain_lessons.py - what every finished film taught: patterns that keep ending in approval or in revision.",
    "evidence": []
   },
   {
@@ -570,12 +558,6 @@
    "kind": "tool",
    "id": "brain_plan.py",
    "does": "brain_plan.py - the edit plan format of the director brain, and the periodicity measure both the plan scorer and the",
-   "evidence": []
-  },
-  {
-   "kind": "tool",
-   "id": "brain_report.py",
-   "does": "brain_report.py - every render leaves evidence. One command after a render collects what the existing tools measure",
    "evidence": []
   },
   {
@@ -718,18 +700,6 @@
   },
   {
    "kind": "tool",
-   "id": "intent.py",
-   "does": "intent.py - the intent card: a short request -> a plan the user approves once -> a build that runs without stopping.",
-   "evidence": []
-  },
-  {
-   "kind": "tool",
-   "id": "intent_exam.py",
-   "does": "intent_exam.py - does Vidbucks understand a short request the first time? A fixed set of requests, scored the same way",
-   "evidence": []
-  },
-  {
-   "kind": "tool",
    "id": "kit_cues.py",
    "does": "kit_cues.py - every sound hit the picture makes, from the scene data (items announce their own cues).",
    "evidence": []
@@ -814,12 +784,6 @@
   },
   {
    "kind": "tool",
-   "id": "plan_score.py",
-   "does": "plan_score.py - the director brain's judge. The agent writes candidate edit plans; this code measures them, so a plan",
-   "evidence": []
-  },
-  {
-   "kind": "tool",
    "id": "prosody.py",
    "does": "prosody.py - how alive a voice line sounds, in numbers: pitch spread (semitones) and pace (words per minute).",
    "evidence": []
@@ -850,12 +814,6 @@
   },
   {
    "kind": "tool",
-   "id": "readback.py",
-   "does": "readback.py - reads a render back against its edit plan: does each beat SHOW what it SAYS?",
-   "evidence": []
-  },
-  {
-   "kind": "tool",
    "id": "readcheck.py",
    "does": "readcheck.py - every text a viewer must read stays on screen long enough to read it.",
    "evidence": []
@@ -876,12 +834,6 @@
    "kind": "tool",
    "id": "review_sheets.py",
    "does": "review_sheets.py - the sheets to LOOK at before calling a render done (and to compare it with a reference).",
-   "evidence": []
-  },
-  {
-   "kind": "tool",
-   "id": "rhythm_check.py",
-   "does": "rhythm_check.py - does the RENDER feel templated? The plan scorer judges the plan; this checks what came out.",
    "evidence": []
   },
   {
@@ -1002,12 +954,6 @@
    "kind": "tool",
    "id": "text_check.py",
    "does": "text_check.py - every piece of text on screen, measured: cut by the frame edge, overlapping other text, outside the",
-   "evidence": []
-  },
-  {
-   "kind": "tool",
-   "id": "user_profile.py",
-   "does": "user_profile.py - what this user has already told Vidbucks, so they never have to say it twice.",
    "evidence": []
   },
   {
